@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small craft spreads four triangular sails between two worlds."><title>Solar wind</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="cosmos-sail-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="cosmos-sail-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="cosmos-sail-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="cosmos-sail-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="cosmos-sail-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-cosmos-sail-dark-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="cosmos-sail-dark"] [data-layer="sonde"]{animation:comet-cosmos-sail-dark-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="cosmos-sail-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g data-layer="himmel">
+<circle cx="1040" cy="165" r="73" fill="#FF5041" data-fill="primary"/><g transform="translate(750 126) rotate(0) scale(5)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="959" cy="69" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="702" cy="281" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="1059" cy="255" r="3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="1164" cy="184" r="2" fill="#76B8FF" data-fill="accent"/>
+</g>
+<g data-layer="sonde">
+<path fill="none" stroke="#A1B6D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M659 356Q747 346 836 270" stroke-dasharray="3 7"/><g transform="translate(875 214) rotate(-22) scale(1)"><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M-78 -78L78 78M-78 78L78 -78"/><g transform="translate(0 0) rotate(0) scale(1)"><path fill="#76B8FF" data-fill="accent" d="M-68 -72L0 -5L68 -72Q3 -61 -68 -72Z"/></g><g transform="translate(0 0) rotate(90) scale(1)"><path fill="#293E66" d="M-68 -72L0 -5L68 -72Q3 -61 -68 -72Z"/></g><g transform="translate(0 0) rotate(180) scale(1)"><path fill="#76B8FF" data-fill="accent" d="M-68 -72L0 -5L68 -72Q3 -61 -68 -72Z"/></g><g transform="translate(0 0) rotate(270) scale(1)"><path fill="#293E66" d="M-68 -72L0 -5L68 -72Q3 -61 -68 -72Z"/></g><rect x="-13" y="-13" width="26" height="26" rx="4" fill="#FFF9EF" data-fill="text-primary"/><circle cx="0" cy="0" r="6" fill="#101D33" data-fill="background-secondary"/></g>
+</g>
+<g data-layer="rand">
+<path fill="#293E66" d="M0 440Q562 350 749 382Q926 310 1200 257V440Z"/><path fill="#1B3255" d="M0 438Q582 363 777 396Q1025 303 1200 289V440H0Z"/><path fill="#0E233E" d="M533 440Q925 345 1200 305V440Z"/><path fill="#071221" d="M0 440Q549 342 953 440Z"/>
+</g>
+
+</g>
+</svg>

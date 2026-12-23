@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A red disc casts a beam of light towards a blue star."><title>Light cone</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="lines-beam-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="lines-beam-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="lines-beam-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="lines-beam-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="lines-beam-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="lines-beam-dark"] [data-stroke="background-secondary"]{stroke:var(--orb-background-secondary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-lines-beam-dark-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="lines-beam-dark"] [data-layer="sterne"]{animation:comet-lines-beam-dark-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="lines-beam-dark">
+<g data-layer="himmel">
+<rect width="1200" height="440" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="translate(898 220)">
+<g data-layer="sterne">
+<g transform="translate(-231 -94) rotate(0) scale(8)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#76B8FF" data-fill="accent"/></g><circle cx="-278" cy="-26" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="80" cy="170" r="3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="189" cy="88" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="261" cy="-41" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="-120" cy="-150" r="2" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(-20 177) rotate(0) scale(10)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#FFF9EF" data-fill="text-primary"/></g>
+</g>
+<g data-layer="bahnen">
+<g transform="translate(0 0) rotate(31) scale(1)"><ellipse rx="263" ry="102" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.5"/><circle cx="195.45" cy="-68.25" r="5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="165.51" cy="79.27" r="5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="-119.4" cy="90.88" r="4" fill="#FFF9EF" data-fill="text-primary"/></g><g transform="translate(0 0) rotate(-26) scale(1)"><ellipse rx="284" ry="137" fill="none" stroke="#97A9C6" stroke-width="1.38" stroke-dasharray="0.5 7.5" stroke-linecap="round"/><circle cx="106.39" cy="-127.02" r="3" fill="#97A9C6"/><circle cx="-275.56" cy="-33.14" r="4" fill="#97A9C6"/></g>
+</g>
+<g data-layer="zentrum">
+<circle cx="-20" cy="6" r="128" fill="#101D33" data-fill="background-secondary"/><circle cx="-20" cy="6" r="125" fill="#FF5041" data-fill="primary"/><g transform="translate(-20 6) rotate(-29) scale(1)"><path d="M0 0L208 -45V45Z" fill="#101D33" data-fill="background-secondary"/><path d="M0 0L216 -9V9Z" fill="#FF5041" data-fill="primary"/><path d="M-245 0H0" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M-125 0H0" fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="0" r="19" fill="#101D33" data-fill="background-secondary"/><circle cx="0" cy="0" r="10" fill="#76B8FF" data-fill="accent"/><path d="M147 -41A153 153 0 0 1 147 41M175 -50A182 182 0 0 1 175 50" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g data-layer="vordergrund">
+<g transform="translate(-20 6) rotate(-29) scale(1)"><circle cx="219" cy="0" r="31" fill="#101D33" data-fill="background-secondary"/><g transform="translate(219 0) rotate(0) scale(37)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#76B8FF" data-fill="accent"/></g><circle cx="-245" cy="0" r="10" fill="#FFF9EF" data-fill="text-primary"/><circle cx="-245" cy="0" r="8" fill="#101D33" data-fill="background-secondary"/><circle cx="-245" cy="0" r="2.7" fill="#FFF9EF" data-fill="text-primary"/></g>
+</g>
+</g>
+</g>
+</svg>

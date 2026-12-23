@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="141 -113 1039 1039" role="img" aria-label="Comet disappears in a puff of smoke. Two paws and a tail remain." class="orb-comet-pose-smoke" stroke-linecap="round" stroke-linejoin="round">
+<style>
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes orb-comet-pose-smoke-schwanz-1{50%{transform:translate(1779px,327px) rotate(-8deg) translate(-1779px,-327px)}66%{transform:translate(1779px,327px) rotate(3.2deg) translate(-1779px,-327px)}0%,33%,81%,100%{transform:translate(1779px,327px) rotate(0deg) translate(-1779px,-327px)}}
+.orb-comet-pose-smoke-schwanz-1{animation:orb-comet-pose-smoke-schwanz-1 5.7s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-smoke-schal-2{50%{transform:translate(1822px,417px) rotate(-4deg) translate(-1822px,-417px)}66%{transform:translate(1822px,417px) rotate(1.6deg) translate(-1822px,-417px)}0%,33%,81%,100%{transform:translate(1822px,417px) rotate(0deg) translate(-1822px,-417px)}}
+.orb-comet-pose-smoke-schal-2{animation:orb-comet-pose-smoke-schal-2 6.1s ease-in-out 0.4s infinite;}
+@keyframes orb-comet-pose-smoke-kick-3{50%{transform:translate(1682px,336px) rotate(7deg) translate(-1682px,-336px)}66%{transform:translate(1682px,336px) rotate(-2.8deg) translate(-1682px,-336px)}0%,33%,81%,100%{transform:translate(1682px,336px) rotate(0deg) translate(-1682px,-336px)}}
+.orb-comet-pose-smoke-kick-3{animation:orb-comet-pose-smoke-kick-3 4.4s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-smoke-flail-4{50%{transform:translate(1835px,337px) rotate(-9deg) translate(-1835px,-337px)}66%{transform:translate(1835px,337px) rotate(3.6deg) translate(-1835px,-337px)}0%,33%,81%,100%{transform:translate(1835px,337px) rotate(0deg) translate(-1835px,-337px)}}
+.orb-comet-pose-smoke-flail-4{animation:orb-comet-pose-smoke-flail-4 4.4s ease-in-out 0.4s infinite;}
+@keyframes orb-comet-pose-smoke-vanish-5{50%{transform:translate(-9px,-14px)}0%,100%{transform:translate(0px,0px)}}
+.orb-comet-pose-smoke-vanish-5{animation:orb-comet-pose-smoke-vanish-5 6.6s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-smoke-puff-6{50%{transform:translate(-19px,-29px)}0%,100%{transform:translate(0px,0px)}}
+.orb-comet-pose-smoke-puff-6{animation:orb-comet-pose-smoke-puff-6 6.6s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-smoke-target-7{50%{transform:translate(13px,2px)}0%,100%{transform:translate(0px,0px)}}
+.orb-comet-pose-smoke-target-7{animation:orb-comet-pose-smoke-target-7 6.5s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-smoke-spark-8{34%{opacity:0.15}39%{opacity:1}45%{opacity:0.45}0%,24%,52%,100%{opacity:1}}
+.orb-comet-pose-smoke-spark-8{animation:orb-comet-pose-smoke-spark-8 6.3s ease-in-out 0.8s infinite;}
+}
+@media (prefers-reduced-motion:reduce),print{.orb-comet-pose-smoke [class^="orb-comet-"]{animation:none!important}}
+</style>
+<g transform="translate(-1111 0) rotate(0) scale(1)"><g class="orb-comet-pose-smoke-schwanz-1"><g data-part="schwanz" data-pivot="1779 327">
+<path fill="#808B9E" d="M1738 319C1825 240 1660 208 1736 119Q1776 74 1838 88Q1848 77 1829 60Q1885 61 1880 117Q1891 112 1895 96C1941 159 1858 210 1840 170C1824 145 1778 153 1799 205Q1836 287 1798 333Z"/>
+<path fill="#46536A" d="M1717 189Q1753 163 1786 174L1789 190Q1750 182 1722 209Z M1731 221Q1758 198 1796 205L1802 222Q1770 217 1745 240Z"/>
+<path fill="none" stroke="#101D33" stroke-width="12" d="M1738 319C1825 240 1660 208 1736 119Q1776 74 1838 88Q1848 77 1829 60Q1885 61 1880 117Q1891 112 1895 96C1941 159 1858 210 1840 170C1824 145 1778 153 1799 205Q1836 287 1798 333Z"/>
+</g></g><g class="orb-comet-pose-smoke-schal-2"><g data-part="schal-ende" data-pivot="1822 417">
+<path fill="#F33E2E" stroke="#101D33" stroke-width="12" d="M1730 468C1788 390 1874 377 1918 244Q1946 183 2013 174Q1996 195 1994 227Q2041 194 2096 208Q2061 234 2040 298C2023 349 1977 340 1936 382Q1896 424 1844 445Z"/>
+</g></g><g class="orb-comet-pose-smoke-kick-3"><g data-part="hinterpfote-links" data-pivot="1682 336">
+<path fill="#FFFEFA" stroke="#101D33" stroke-width="11" d="M1656 370L1628 316C1569 324 1554 271 1594 232C1622 203 1673 208 1690 250L1729 334Z"/>
+<path fill="#101D33" d="M1601 277Q1604 305 1632 303Q1647 299 1654 290Q1628 287 1626 257Q1640 285 1667 284Q1654 316 1624 317Q1597 308 1601 277Z"/>
+</g></g><g class="orb-comet-pose-smoke-flail-4"><g data-part="hinterpfote-rechts" data-pivot="1835 337">
+<path fill="#FFFEFA" stroke="#101D33" stroke-width="11" d="M1801 339L1836 262C1863 219 1939 258 1942 291Q1948 340 1892 330L1850 383Z"/>
+<path fill="#101D33" d="M1854 307Q1879 323 1893 282Q1896 309 1872 319Q1904 333 1918 299Q1918 322 1904 332Q1869 336 1854 307Z"/>
+</g></g><g data-part="koerper" data-pivot="1739 420">
+<path fill="#101D33" stroke="#101D33" stroke-width="11" d="M1619 422C1622 290 1777 266 1866 360C1837 395 1799 413 1735 459Z"/>
+</g></g><g class="orb-comet-pose-smoke-vanish-5"><g transform="translate(652 554) rotate(6) scale(0.91)"><path d="M-268 109C-429 69-387-138-253-124C-251-249-101-284-47-171C39-343 228-270 198-142C359-195 432 21 291 91C319 204 168 251 85 168C-8 262-168 235-177 162Q-268 188-268 109Z" fill="#CDDAF3" stroke="#101D33" stroke-width="12"/><path d="M-290 6Q-288-57-228-56M-148-161Q-97-187-83-130M213 25Q276 10 238-55" fill="none" stroke="#FFFEFA" stroke-width="16"/></g></g><g class="orb-comet-pose-smoke-puff-6"><circle cx="330" cy="260" r="50" fill="#CDDAF3" stroke="#101D33" stroke-width="10"/><circle cx="262" cy="177" r="24" fill="#CDDAF3" stroke="#101D33" stroke-width="9"/></g><g class="orb-comet-pose-smoke-target-7"><circle cx="1060" cy="640" r="35" fill="#1559E9"/></g><g transform="translate(1003 237) rotate(0) scale(0.85)"><g class="orb-comet-pose-smoke-spark-8"><g transform="translate(0 0) rotate(0) scale(0.95)"><path d="M0-40Q4-6 39 0Q5 6 0 40Q-6 6-39 0Q-5-6 0-40Z" fill="#1559E9"/></g><g transform="translate(61 -54) rotate(0) scale(0.5)"><path d="M0-40Q4-6 39 0Q5 6 0 40Q-6 6-39 0Q-5-6 0-40Z" fill="#F33E2E"/></g></g></g>
+</svg>

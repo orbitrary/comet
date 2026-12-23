@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Card game">
+  <g data-layer="bahn">
+    <path d="M53 109C27 71 106 54 169 78C220 97 265 134 245 151" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="99" cy="66" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    <g transform="translate(66 148) scale(0.8)">
+    <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    </g>
+    <circle cx="255" cy="72" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
+    <circle cx="53" cy="109" r="2.6" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+  </g>
+  <g data-layer="zeichen">
+    <g transform="translate(160 100)">
+    <g transform="rotate(0 0 0)">
+    <g transform="translate(-60 -60)">
+    <g transform="rotate(-14 45 74)">
+    <rect x="13" y="11" width="69" height="96" rx="8" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M23 23V45" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(12 74 63)">
+    <rect x="35" y="10" width="79" height="106" rx="13" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <rect x="40" y="15" width="69" height="96" rx="8" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M74 81C33 55 68 40 74 55C81 40 116 55 74 81Z" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <circle cx="53" cy="29" r="4" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <circle cx="96" cy="97" r="4" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    </g>
+    </g>
+    </g>
+    </g>
+  </g>
+  <g data-layer="satellit">
+    <path d="M245 151Q237 157 218 154" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".6 7"/>
+    <circle cx="218" cy="154" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
+  </g>
+</svg>

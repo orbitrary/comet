@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A little owl looks out from the fork of a pine. The branch cuts across the moon."><title>Nest in the boughs</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="habitat-owl-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="habitat-owl-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="habitat-owl-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="habitat-owl-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-habitat-owl-dark-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="habitat-owl-dark"] [data-layer="stars"]{animation:comet-habitat-owl-dark-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="habitat-owl-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="944" cy="205" r="126" fill="#FF5041" data-fill="primary"/><circle cx="889" cy="154" r="85" fill="#101D33" data-fill="background-secondary"/><g opacity="0.56"><circle cx="924" cy="199" r="79" fill="#3B3159"/></g><g data-layer="stars">
+<g transform="translate(699 178) rotate(0) scale(5)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="784" cy="72" r="2" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(964 112) rotate(0) scale(5)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1011" cy="109" r="2" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<path fill="#3B3159" d="M0 371Q424 413 737 316L887 323L1200 245V440H0Z"/><g transform="translate(635 381) rotate(0) scale(1.08)"><path fill="#2D2446" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(688 371) rotate(0) scale(1.5)"><path fill="#2D2446" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(729 360) rotate(0) scale(1.22)"><path fill="#2D2446" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(792 362) rotate(0) scale(0.82)"><path fill="#2D2446" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1049 346) rotate(0) scale(1.07)"><path fill="#2D2446" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1105 350) rotate(0) scale(1.43)"><path fill="#2D2446" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><path fill="#2D2446" d="M0 377Q447 452 759 333Q1047 372 1200 302V440H0Z"/><path fill="#0F0F21" d="M1200 0L1140 0L1149 61L1025 34L1152 84L1140 171L1072 217L1093 126L1056 225L969 257L843 251L755 204L826 254L737 246L854 273L960 276L1072 253L1140 215L1121 366L1076 440H1200Z M0 427L361 406L806 440H0Z"/><g transform="translate(925 256) rotate(0) scale(1)"><path fill="#0F0F21" d="M-27 4Q-62 -29 -46 -78L-56 -119L-28 -103Q0 -112 28 -103L56 -119L46 -78Q62 -29 27 4Z"/><path fill="#1B1630" d="M-42 -61Q-32 1 4 -8L38 -61Z"/><circle cx="-21" cy="-73" r="19" fill="#C2B6D7"/><circle cx="-21" cy="-73" r="11" fill="#101D33" data-fill="background-secondary"/><circle cx="-18" cy="-76" r="3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="21" cy="-73" r="19" fill="#C2B6D7"/><circle cx="21" cy="-73" r="11" fill="#101D33" data-fill="background-secondary"/><circle cx="24" cy="-76" r="3" fill="#FFF9EF" data-fill="text-primary"/><path fill="#FF5041" data-fill="primary" d="M-7 -61H7L0 -47Z"/><path fill="none" stroke="#C2B6D7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M-14 -34L-7 -29L0 -34M2 -22L9 -16L16 -22"/></g>
+</g>
+</svg>

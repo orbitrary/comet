@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="The illuminated side of a moon lines up with a ridge of white spires."><title>Dione</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-moonrise-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-moonrise-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-moonrise-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-moonrise-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-moonrise-light-rise{50%{transform:translateY(-3px)}}
+.hero-motion [data-orb-hero="project-moonrise-light"] [data-layer="breath"]{animation:comet-project-moonrise-light-rise 24s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-moonrise-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="breath">
+<circle cx="955" cy="158" r="103" fill="#F33E2E" data-fill="primary"/>
+
+
+<circle cx="911" cy="138" r="97" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+
+<g transform="translate(843 96) rotate(0) scale(10)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="802" cy="177" r="2" fill="#101D33" data-fill="text-primary"/>
+<circle cx="878" cy="129" r="3" fill="#101D33" data-fill="text-primary"/>
+<path fill="#BACDE7" d="M0 361L636 335L750 211L831 250L906 219L995 338L1200 305V440H0Z"/>
+<path fill="#7294BB" d="M0 410L653 330L797 283L848 316L887 254L958 290L1111 184L1200 267V440Z"/>
+<path fill="#36577F" d="M0 395L645 366L883 350L954 258L1007 303L1077 197L1111 184L1200 301V440H0Z"/>
+<path fill="#E9F1F8" d="M823 371L954 258L928 313L899 318Z M974 344L1077 197L1039 302L1027 279Z M1064 289L1111 184L1141 226L1107 219Z"/>
+<path fill="#172B46" d="M0 428L707 379L881 404L1018 349L1200 327V440Z"/>
+</g>
+</svg>

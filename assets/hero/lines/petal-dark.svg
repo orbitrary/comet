@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Curved orbits form petals around a red centre."><title>Orbital flower</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="lines-petal-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="lines-petal-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="lines-petal-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="lines-petal-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="lines-petal-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="lines-petal-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#FF5041)}
+[data-orb-hero="lines-petal-dark"] [data-stroke="background-secondary"]{stroke:var(--orb-background-secondary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-lines-petal-dark-turn{50%{transform:rotate(3deg)}}
+.hero-motion [data-orb-hero="lines-petal-dark"] [data-layer="zentrum"]{transform-box:fill-box;transform-origin:50% 50%;animation:comet-lines-petal-dark-turn 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="lines-petal-dark">
+<g data-layer="himmel">
+<rect width="1200" height="440" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="translate(898 220)">
+<g data-layer="sterne">
+<g transform="translate(-228 75) rotate(0) scale(12)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#61DFC9"/></g><g transform="translate(-183 -88) rotate(0) scale(9)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#FFF9EF" data-fill="text-primary"/></g><circle cx="-78" cy="-152" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="64" cy="-178" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="211" cy="119" r="2" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(162 152) rotate(0) scale(11)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#76B8FF" data-fill="accent"/></g><circle cx="-39" cy="192" r="2" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<g data-layer="bahnen">
+<g transform="translate(0 0) rotate(-30) scale(1)"><ellipse rx="284" ry="122" fill="none" stroke="#97A9C6" stroke-width="1.3" stroke-dasharray="0.5 7.5" stroke-linecap="round"/><circle cx="-271.59" cy="-35.67" r="5" fill="#97A9C6"/><circle cx="277.79" cy="25.37" r="4" fill="#97A9C6"/></g><g transform="translate(0 0) rotate(19) scale(1)"><ellipse rx="285" ry="91" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.3"/><circle cx="-282.23" cy="-12.66" r="5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="215.09" cy="59.7" r="4" fill="#FFF9EF" data-fill="text-primary"/></g>
+</g>
+<g data-layer="zentrum">
+<g transform="translate(0 0) rotate(-11) scale(1)"><path d="M0 0C-85 -53 -60 -136 0 -164C58 -120 61 -37 0 0Z" fill="#101D33" data-fill="background-secondary"/><path d="M0 0C-85 -53 -60 -136 0 -164C58 -120 61 -37 0 0Z" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0Q-26 -97 0 -164" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(0 0) rotate(49) scale(1)"><path d="M0 0C-85 -53 -60 -136 0 -164C58 -120 61 -37 0 0Z" fill="#FF5041" data-fill="primary"/><path d="M0 0C-85 -53 -60 -136 0 -164C58 -120 61 -37 0 0Z" fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0Q-26 -97 0 -164" fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(0 0) rotate(109) scale(1)"><path d="M0 0C-85 -53 -60 -136 0 -164C58 -120 61 -37 0 0Z" fill="#101D33" data-fill="background-secondary"/><path d="M0 0C-85 -53 -60 -136 0 -164C58 -120 61 -37 0 0Z" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0Q-26 -97 0 -164" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(0 0) rotate(169) scale(1)"><path d="M0 0C-85 -53 -60 -136 0 -164C58 -120 61 -37 0 0Z" fill="#101D33" data-fill="background-secondary"/><path d="M0 0C-85 -53 -60 -136 0 -164C58 -120 61 -37 0 0Z" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0Q-26 -97 0 -164" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(0 0) rotate(229) scale(1)"><path d="M0 0C-85 -53 -60 -136 0 -164C58 -120 61 -37 0 0Z" fill="#61DFC9"/><path d="M0 0C-85 -53 -60 -136 0 -164C58 -120 61 -37 0 0Z" fill="none" stroke="#61DFC9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0Q-26 -97 0 -164" fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(0 0) rotate(289) scale(1)"><path d="M0 0C-85 -53 -60 -136 0 -164C58 -120 61 -37 0 0Z" fill="#101D33" data-fill="background-secondary"/><path d="M0 0C-85 -53 -60 -136 0 -164C58 -120 61 -37 0 0Z" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0Q-26 -97 0 -164" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g data-layer="vordergrund">
+<circle cx="0" cy="0" r="64" fill="#101D33" data-fill="background-secondary"/><circle cx="0" cy="0" r="61" fill="#FF5041" data-fill="primary"/><g transform="translate(0 0) rotate(-30) scale(1)"><circle cx="283.61" cy="6.38" r="24" fill="#101D33" data-fill="background-secondary"/><circle cx="283.61" cy="6.38" r="21" fill="#76B8FF" data-fill="accent"/></g>
+</g>
+</g>
+</g>
+</svg>

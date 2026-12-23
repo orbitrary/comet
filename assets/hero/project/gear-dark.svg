@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two moons on crossing tracks line up over a split ridge."><title>Janus</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-gear-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-gear-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-gear-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-gear-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-gear-dark-drift{50%{transform:translate(-5px,3px)}}
+.hero-motion [data-orb-hero="project-gear-dark"] [data-layer="breath"]{animation:comet-project-gear-dark-drift 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-gear-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M546 349Q751 39 1199 91M635 90Q897 68 1178 303"/>
+<circle cx="894" cy="133" r="68" fill="#FF5041" data-fill="primary"/>
+<g data-layer="breath">
+<circle cx="973" cy="148" r="39" fill="#76B8FF" data-fill="accent"/>
+
+
+<path fill="#B8C8EB" d="M950 118Q978 129 986 184L998 178Q1006 103 950 118Z"/>
+</g>
+
+<path fill="#273757" d="M0 359L629 329L804 206L918 295L1075 173L1200 225V440H0Z"/>
+<path fill="#1C2A48" d="M0 398L510 325L698 362L804 206L816 317L935 331L1008 260L1111 248L1200 222V440H0Z"/>
+<path fill="#11223D" d="M0 415L702 290L864 372L910 322L913 440H0Z"/>
+<path fill="#070F22" d="M0 423L707 371L854 414L924 440H0Z M934 440L965 299L1011 252L1043 311L1200 253V440Z"/>
+<path fill="#B8C8EB" d="M910 322L923 413L965 299L931 440H913Z"/>
+</g>
+</svg>

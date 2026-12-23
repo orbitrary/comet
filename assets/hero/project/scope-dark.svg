@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A second blue light emerges just above a horizontal red crescent."><title>Alcor</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-scope-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-scope-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-scope-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-scope-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-scope-dark-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="project-scope-dark"] [data-layer="breath"]{animation:comet-project-scope-dark-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-scope-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="906" cy="187" r="133" fill="#FF5041" data-fill="primary"/>
+<circle cx="895" cy="149" r="126" fill="#101D33" data-fill="background-secondary"/>
+<g data-layer="breath">
+<g transform="translate(942 150) rotate(0) scale(17)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<g transform="translate(904 168) rotate(0) scale(7)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="1124" cy="81" r="2" fill="#FFF9EF" data-fill="text-primary"/>
+<circle cx="726" cy="202" r="3" fill="#FFF9EF" data-fill="text-primary"/>
+<path fill="#603648" d="M0 373Q338 421 722 312L849 339L976 281L1200 327V440H0Z"/>
+<path fill="#442D42" d="M0 410L463 350L665 384L738 373L1164 301L1200 282V440H0Z"/>
+<path fill="#2D2033" d="M0 390L532 362L764 379L792 335L832 327L870 266L887 254L899 298L920 347L1200 327V440H0Z"/>
+<path fill="#161525" d="M0 421L506 387L765 423L908 342L1027 293L1062 312L1147 228L1200 214V440H0Z"/>
+<path fill="#E8BBA4" d="M868 272L887 254L900 304L875 267L818 340Z"/>
+</g>
+</svg>

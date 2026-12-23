@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A bell hangs in a vaulted tower, framed by the setting sun above tiled roofs."><title>The evening bell</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="district-clocktower-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="district-clocktower-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="district-clocktower-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="district-clocktower-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="district-clocktower-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-district-clocktower-dark-hang{50%{transform:rotate(-4deg)}}
+.hero-motion [data-orb-hero="district-clocktower-dark"] [data-layer="bell"]{transform-box:fill-box;transform-origin:50% 0%;animation:comet-district-clocktower-dark-hang 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="district-clocktower-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="913" cy="224" r="117" fill="#FF5041" data-fill="primary"/><circle cx="685" cy="206" r="2" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(816 110) rotate(0) scale(5)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1081" cy="124" r="4" fill="#76B8FF" data-fill="accent"/><path fill="#3B3159" d="M0 367L590 348L704 265L803 319L837 299L946 297L1139 244L1200 250V440H0Z"/><path fill="#2D2446" d="M0 382L613 340L694 302L787 356L1001 306L1146 291L1200 318V440H0Z"/><path fill="#1B1630" d="M838 371V256H1056V371Z"/><path fill="#0F0F21" d="M860 350V115H1034V335H997V186A50 50 0 0 0 897 186V356Z M827 117L947 37L1064 117Z"/><path fill="#1B1630" d="M947 37L1064 117H995Z M860 116H873V332H860Z"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M947 53V19"/><circle cx="947" cy="19" r="5" fill="#76B8FF" data-fill="accent"/><path fill="none" stroke="#0F0F21" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M947 126V158"/><g data-layer="bell">
+<path fill="#0F0F21" d="M917 215Q928 208 926 182Q947 141 968 182Q966 208 977 215Z"/><circle cx="947" cy="219" r="6" fill="#0F0F21"/><path fill="none" stroke="#C2B6D7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M934 197V186L940 179"/>
+</g>
+<path fill="#0F0F21" d="M0 409L681 371L744 305L848 347L912 335L1070 305L1164 248L1200 278V440H0Z"/><rect x="911" y="279" width="11" height="34" rx="5" fill="#C2B6D7"/><rect x="944" y="279" width="11" height="34" rx="5" fill="#C2B6D7"/><rect x="977" y="279" width="11" height="34" rx="5" fill="#C2B6D7"/><rect x="1113" y="332" width="13" height="27" rx="0" fill="#76B8FF" data-fill="accent"/>
+</g>
+</svg>

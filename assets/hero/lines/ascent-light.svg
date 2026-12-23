@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="An arrow rises over a red disc."><title>Ascent</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="lines-ascent-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="lines-ascent-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="lines-ascent-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="lines-ascent-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="lines-ascent-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="lines-ascent-light"] [data-stroke="background-secondary"]{stroke:var(--orb-background-secondary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-lines-ascent-light-lift{50%{transform:translateY(-5px)}}
+.hero-motion [data-orb-hero="lines-ascent-light"] [data-layer="zentrum"]{animation:comet-lines-ascent-light-lift 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="lines-ascent-light">
+<g data-layer="himmel">
+<rect width="1200" height="440" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="translate(898 220)">
+<g data-layer="sterne">
+<g transform="translate(-211 -81) rotate(0) scale(10)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#101D33" data-fill="text-primary"/></g><circle cx="-156" cy="9" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="-167" cy="142" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="165" cy="70" r="2" fill="#101D33" data-fill="text-primary"/><g transform="translate(211 127) rotate(0) scale(11)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#F33E2E" data-fill="primary"/></g><circle cx="52" cy="-150" r="3" fill="#101D33" data-fill="text-primary"/><g transform="translate(271 -35) rotate(0) scale(7)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#1559E9" data-fill="accent"/></g><circle cx="-88" cy="-158" r="2.4" fill="#101D33" data-fill="text-primary"/>
+</g>
+<g data-layer="bahnen">
+<g transform="translate(0 0) rotate(5) scale(1)"><ellipse rx="273" ry="115" fill="none" stroke="#64768C" stroke-width="1.35"/><circle cx="272.33" cy="8.02" r="4" fill="#64768C"/><circle cx="-264.89" cy="27.82" r="4" fill="#64768C"/></g><g transform="translate(0 0) rotate(-32) scale(1)"><ellipse rx="271" ry="144" fill="none" stroke="#64768C" stroke-width="1" stroke-dasharray="0.5 7.5" stroke-linecap="round"/><circle cx="237.02" cy="69.81" r="3" fill="#64768C"/><circle cx="-237.02" cy="-69.81" r="4" fill="#64768C"/></g>
+</g>
+<g data-layer="zentrum">
+<circle cx="-8" cy="8" r="121" fill="#F33E2E" data-fill="primary"/>
+</g>
+<g data-layer="vordergrund">
+<g transform="translate(-8 8) rotate(-35) scale(1)"><path d="M-356 0H366M-287 -18H-107M-222 19H-75" fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M-123 0H123" fill="none" stroke="#FFF9EF" data-stroke="background-secondary" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M-122 -18H64M-113 19H41" fill="none" stroke="#FFF9EF" data-stroke="background-secondary" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-204" cy="0" r="9" fill="#101D33" data-fill="text-primary"/><circle cx="-204" cy="0" r="7" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="-204" cy="0" r="2.4" fill="#101D33" data-fill="text-primary"/><path d="M103 -34L212 0L103 34L129 0Z" fill="#1559E9" data-fill="accent"/><path d="M129 0L176 0L115 18Z" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="251" cy="0" r="5" fill="#101D33" data-fill="text-primary"/></g>
+</g>
+</g>
+</g>
+</svg>

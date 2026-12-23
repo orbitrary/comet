@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A tiny submarine follows a shoal of fish below the surface."><title>Submerged</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="coasts-submerge-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="coasts-submerge-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="coasts-submerge-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="coasts-submerge-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-coasts-submerge-light-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="coasts-submerge-light"] [data-layer="schwarm"]{animation:comet-coasts-submerge-light-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="coasts-submerge-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="horizont">
+<circle cx="844" cy="235" r="61" fill="#F33E2E" data-fill="primary"/><g transform="translate(989 142) rotate(0) scale(6)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="732" cy="98" r="2.1" fill="#101D33" data-fill="text-primary"/><path fill="#B7DCD9" d="M0 370L562 330Q746 253 863 254T1200 234V440H0Z"/><path fill="#73AFB4" d="M0 384L529 353Q744 275 931 268T1200 241V440H0Z"/>
+</g>
+<g data-layer="oberflaeche">
+<path fill="none" stroke="#465778" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M598 316C712 272 798 247 908 255S1081 231 1200 233"/><g transform="translate(975 277) rotate(0) scale(1.99)"><path fill="#E3F4EF" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(1149 261) rotate(0) scale(1.23)"><path fill="#E3F4EF" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+<g data-layer="kabine">
+<g transform="translate(957 332) rotate(-8) scale(1)"><rect x="-51" y="-20" width="90" height="42" rx="21" fill="#112E43"/><rect x="-18" y="-29" width="26" height="10" rx="3" fill="#112E43"/><path fill="none" stroke="#112E43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M-6 -23V-39H-14"/><path fill="#112E43" d="M32 -8L57 -17V18L32 10Z"/><circle cx="-28" cy="0" r="12" fill="#E3F4EF"/><circle cx="-28" cy="0" r="8" fill="#1559E9" data-fill="accent"/><path fill="none" stroke="#E3F4EF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M23 -5H9M23 3H9"/><circle cx="65" cy="-12" r="4" fill="#E3F4EF"/><circle cx="77" cy="-21" r="3.3" fill="#E3F4EF"/><circle cx="82" cy="-34" r="2" fill="#E3F4EF"/></g>
+</g>
+<g data-layer="schwarm">
+<g transform="translate(796 317) rotate(0) scale(1)"><path fill="#112E43" d="M-10 0Q-1 -7 8 0L16 -6V6L8 0Q-1 7 -10 0Z"/></g><g transform="translate(828 331) rotate(0) scale(0.8)"><path fill="#112E43" d="M-10 0Q-1 -7 8 0L16 -6V6L8 0Q-1 7 -10 0Z"/></g><g transform="translate(849 311) rotate(0) scale(0.65)"><path fill="#112E43" d="M-10 0Q-1 -7 8 0L16 -6V6L8 0Q-1 7 -10 0Z"/></g><g transform="translate(826 304) rotate(0) scale(0.53)"><path fill="#112E43" d="M-10 0Q-1 -7 8 0L16 -6V6L8 0Q-1 7 -10 0Z"/></g>
+</g>
+<g data-layer="riff">
+<path fill="#296073" d="M0 390L495 364Q725 319 838 376T1200 338V440H0Z"/><path fill="#112E43" d="M0 377Q392 355 731 417T1200 301V440H0Z"/>
+</g>
+
+</g>
+</svg>

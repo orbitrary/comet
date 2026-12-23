@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three drops follow the tail of a diving whale across a low sun."><title>Deep dive</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="coasts-fluke-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="coasts-fluke-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="coasts-fluke-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="coasts-fluke-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-coasts-fluke-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="coasts-fluke-light"] [data-layer="wellen"]{animation:comet-coasts-fluke-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="coasts-fluke-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="licht">
+<circle cx="923" cy="245" r="88" fill="#F33E2E" data-fill="primary"/><circle cx="741" cy="156" r="2.7" fill="#101D33" data-fill="text-primary"/><g transform="translate(1120 127) rotate(0) scale(7)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="695" cy="243" r="2" fill="#101D33" data-fill="text-primary"/>
+</g>
+<g data-layer="wasser">
+<path fill="#BACDE7" d="M0 364Q443 355 671 323T1200 307V440H0Z"/><path fill="#7294BB" d="M0 374Q313 363 712 332C880 320 964 358 1200 314V440H0Z"/>
+</g>
+<g data-layer="fluke">
+<g transform="translate(928 322) rotate(-12) scale(1)"><path fill="#172B46" d="M-24 0Q-16 -43 -58 -54Q-97 -64 -108 -98C-72 -90 -30 -102 -3 -71Q23 -102 96 -110C88 -81 68 -64 42 -54Q16 -39 19 0Z"/><path fill="none" stroke="#E9F1F8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M-1 -67Q-6 -54 -1 -26M4 -68Q37 -91 76 -96"/><circle cx="96" cy="-67" r="6" fill="#1559E9" data-fill="accent"/><circle cx="109" cy="-82" r="3.8" fill="#1559E9" data-fill="accent"/><circle cx="95" cy="-101" r="2" fill="#1559E9" data-fill="accent"/></g>
+</g>
+<g data-layer="wellen">
+<path fill="#7294BB" d="M607 339Q796 340 874 307Q907 290 959 311Q1025 335 1200 319V440H607Z"/><path fill="none" stroke="#E9F1F8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M719 337Q834 328 886 305Q914 295 950 310T1045 327"/><path fill="none" stroke="#E9F1F8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M817 331Q898 297 935 315"/><path fill="#36577F" d="M0 357C466 412 633 331 827 355C946 370 1003 330 1200 326V440H0Z"/><path fill="#172B46" d="M0 407C235 327 529 435 821 390C1040 356 1034 408 1200 366V440H0Z"/>
+</g>
+
+</g>
+</svg>

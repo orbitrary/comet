@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A blue craft flies between rails of light into a broken ring suspended between two rocky walls."><title>The crossing</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="beyond-gate-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="beyond-gate-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="beyond-gate-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="beyond-gate-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#76B8FF)}
+[data-orb-hero="beyond-gate-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#FF5041)}
+[data-orb-hero="beyond-gate-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-beyond-gate-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="beyond-gate-dark"] [data-layer="wake"]{animation:comet-beyond-gate-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="beyond-gate-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="702" cy="105" r="4" fill="#76B8FF" data-fill="accent"/><circle cx="758" cy="73" r="2" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(1133 144) rotate(0) scale(6)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1022" cy="61" r="2" fill="#FFF9EF" data-fill="text-primary"/><path fill="#273757" d="M0 396L571 317L649 212L750 291L890 314L1033 254L1200 64V440H0Z"/><path fill="#1C2A48" d="M220 440L636 292L751 336L883 350L1054 292L1200 133V440Z"/><circle cx="943" cy="226" r="137" fill="none" stroke="#11223D" stroke-width="19"/><circle cx="943" cy="226" r="123" fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="3"/><circle cx="943" cy="226" r="115" fill="none" stroke="#B8C8EB" stroke-width="3"/><g transform="translate(943 226) rotate(0) scale(1)"><g transform="translate(0 0) rotate(0) scale(1)"><path fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M-62 -122A137 137 0 0 1 64 -121"/><rect x="-15" y="-155" width="30" height="50" rx="0" fill="#070F22"/><rect x="-9" y="-148" width="18" height="19" rx="0" fill="#76B8FF" data-fill="accent"/></g><g transform="translate(0 0) rotate(90) scale(1)"><path fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M-62 -122A137 137 0 0 1 64 -121"/><rect x="-15" y="-155" width="30" height="50" rx="0" fill="#070F22"/><rect x="-9" y="-148" width="18" height="19" rx="0" fill="#76B8FF" data-fill="accent"/></g><g transform="translate(0 0) rotate(180) scale(1)"><path fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M-62 -122A137 137 0 0 1 64 -121"/><rect x="-15" y="-155" width="30" height="50" rx="0" fill="#070F22"/><rect x="-9" y="-148" width="18" height="19" rx="0" fill="#76B8FF" data-fill="accent"/></g><g transform="translate(0 0) rotate(270) scale(1)"><path fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" d="M-62 -122A137 137 0 0 1 64 -121"/><rect x="-15" y="-155" width="30" height="50" rx="0" fill="#070F22"/><rect x="-9" y="-148" width="18" height="19" rx="0" fill="#76B8FF" data-fill="accent"/></g></g><path fill="#11223D" d="M0 400L580 354L709 271L846 362L965 395L1056 272L1200 200V440H0Z"/><g data-layer="wake">
+<path fill="#76B8FF" data-fill="accent" d="M391 440L924 243L542 440Z M1066 440L974 248L1200 429V440Z"/><path fill="#B8C8EB" d="M555 440L921 247L674 440Z M962 239L1154 440H1140Z"/>
+</g>
+<g transform="translate(940 216) rotate(23) scale(1)"><path fill="#76B8FF" data-fill="accent" d="M0 -54L47 28L0 6L-48 28Z"/><path fill="#070F22" d="M0 -54L0 6L-48 28Z"/><path fill="#FF5041" data-fill="primary" d="M-9 13H9L0 58Z"/></g><path fill="#070F22" d="M0 418L394 385L686 303L301 440H0Z M1099 353L1200 264V440Z"/>
+</g>
+</svg>

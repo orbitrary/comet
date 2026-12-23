@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="The twin pillars return the rhythm of a star as nested arcs over a still lake."><title>Errai</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-tuning-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-tuning-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-tuning-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-tuning-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-tuning-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-tuning-dark-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="project-tuning-dark"] [data-layer="breath"]{animation:comet-project-tuning-dark-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-tuning-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="916" cy="168" r="65" fill="#FF5041" data-fill="primary"/>
+<g transform="translate(913 76) rotate(0) scale(10)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="1044" cy="95" r="3" fill="#FFF9EF" data-fill="text-primary"/>
+<circle cx="744" cy="123" r="2" fill="#FFF9EF" data-fill="text-primary"/>
+<path fill="#284B4C" d="M0 355L512 328L719 260L883 298L1030 230L1200 279V440H0Z"/>
+<path fill="#1B3B40" d="M0 368L526 333L1200 320V440H0Z"/>
+<path fill="#ABCFAE" d="M802 322L1023 317L891 342L1012 351L803 385L948 354L845 345Z"/>
+<path fill="#0D2B33" d="M0 362L546 330L768 290L797 142L824 130L844 315L610 388L0 389Z"/>
+<path fill="#07191F" d="M1200 219L1105 281L1040 310L1023 119L1007 109L990 305L946 329L1200 362Z"/>
+<g data-layer="breath">
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M846 202Q914 290 980 201M845 227Q910 307 983 225M847 251Q911 327 982 250"/>
+</g>
+
+<path fill="#07191F" d="M0 393Q374 368 750 421L1200 379V440H0Z"/>
+<path fill="none" stroke="#FF997E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M856 339h68M877 352h44M816 373h40"/>
+</g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="The orbit of a moon completes a stone arch above a river of light."><title>Halimede</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-bridge-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-bridge-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-bridge-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-bridge-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-bridge-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-bridge-dark-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="project-bridge-dark"] [data-layer="breath"]{animation:comet-project-bridge-dark-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-bridge-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="923" cy="218" r="91" fill="#FF5041" data-fill="primary"/>
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M614 247Q926 -57 1200 190"/>
+<g data-layer="breath">
+<g transform="translate(1032 97) rotate(0) scale(14)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<circle cx="810" cy="115" r="3" fill="#FFF9EF" data-fill="text-primary"/>
+<path fill="#603648" d="M0 385L597 325L729 286L783 336L950 266L1074 319L1200 248V440H0Z"/>
+<path fill="#442D42" d="M0 424L697 334L871 305L978 303L1200 370V440Z"/>
+<path fill="#E8BBA4" d="M908 309L964 307L902 334L985 357L906 440H697L925 358L844 341Z"/>
+<path fill="#2D2033" d="M0 406L529 352L656 289L686 217Q901 97 1169 159L1200 132V440H1037L1065 304Q1053 151 922 173Q796 183 803 313L723 389L793 440H0Z"/>
+<path fill="#161525" d="M0 415L626 350L686 222L804 187L769 281L726 315L801 342L673 440H0Z M996 199L1146 183L1082 226L1106 286L1200 306V440H968L1066 342Q1073 238 996 199Z"/>
+<path fill="none" stroke="#E8BBA4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M690 217Q819 154 937 155"/>
+<path fill="none" stroke="#FF997E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M871 333l47 -4M889 383h27"/>
+</g>
+</svg>

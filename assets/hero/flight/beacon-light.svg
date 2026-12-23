@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A striped windsock overlooks a runway between two beacons."><title>Approach</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-beacon-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="flight-beacon-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="flight-beacon-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="flight-beacon-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="flight-beacon-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-flight-beacon-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="flight-beacon-light"] [data-layer="wind"]{animation:comet-flight-beacon-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-beacon-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="himmel">
+<g transform="translate(751 144) rotate(0) scale(6)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1104" cy="136" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="829" cy="199" r="2" fill="#1559E9" data-fill="accent"/><g transform="translate(1063 242) rotate(0) scale(0.5)"><path fill="#D3D7E2" d="M-86 0Q-85 -5 -52 -6Q-39 -25 -19 -15Q4 -55 38 -12Q63 -17 71 -5L106 0Z"/></g><g transform="translate(718 297) rotate(0) scale(0.7)"><path fill="#D3D7E2" d="M-86 0Q-85 -5 -52 -6Q-39 -25 -19 -15Q4 -55 38 -12Q63 -17 71 -5L106 0Z"/></g>
+</g>
+<g data-layer="bahn">
+<path fill="#D3D7E2" d="M0 368L668 307L782 325L1134 291L1200 312V440H0Z"/><path fill="#8A9EBB" d="M0 346L629 331L1200 319V440H0Z"/><path fill="#546282" d="M0 382L659 354L1200 368V440H0Z"/><path fill="#24304E" d="M530 440L821 337L844 337L752 440Z"/><path fill="none" stroke="#F2F4FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M828 341L795 358M779 367L732 392M711 402L633 443"/><circle cx="691" cy="365" r="4" fill="#1559E9" data-fill="accent"/><circle cx="846" cy="366" r="4" fill="#1559E9" data-fill="accent"/>
+</g>
+<g data-layer="wind">
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M965 157V361"/><circle cx="965" cy="154" r="7" fill="#1559E9" data-fill="accent"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M965 172L935 136M965 172L921 198"/><g transform="translate(928 167) rotate(12) scale(1)"><path fill="#F33E2E" data-fill="primary" d="M0 -32L-154 -14V14L0 32Z"/><path fill="#F2F4FF" d="M-32 -28L-64 -24V24L-32 28ZM-94 -21L-126 -17V17L-94 21Z"/><ellipse cx="0" cy="0" rx="9" ry="32" fill="#24304E"/><ellipse cx="2" cy="0" rx="5" ry="28" fill="#FB8B69"/></g>
+</g>
+
+</g>
+</svg>

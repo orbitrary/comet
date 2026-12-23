@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A lattice mast cuts across the low sun."><title>Antenna</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="places-antenna-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="places-antenna-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="places-antenna-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="places-antenna-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="places-antenna-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-places-antenna-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="places-antenna-dark"] [data-layer="mast"]{animation:comet-places-antenna-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="places-antenna-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g data-layer="himmel">
+<circle cx="879" cy="200" r="92" fill="#FF5041" data-fill="primary"/><g transform="translate(749 96) rotate(0) scale(7)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1087" cy="153" r="2.5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="697" cy="244" r="2" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<g data-layer="huegel">
+<path fill="#273757" d="M0 367L587 335L744 285L817 316L1028 258L1200 285V440H0Z"/><path fill="#1C2A48" d="M0 397L535 352L670 369L930 307L1080 310L1200 259V440H0Z"/>
+</g>
+<g data-layer="mast">
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M760 351L926 166L1097 328M827 355L925 220L1018 334"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M884 354L926 114L969 354M926 115V86"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M914 178L943 214L903 250L954 280L893 320L968 348M938 178L908 214L950 250L897 280L961 320L886 348"/><rect x="894" y="159" width="64" height="8" rx="3" fill="#76B8FF" data-fill="accent"/><rect x="906" y="124" width="40" height="7" rx="3" fill="#76B8FF" data-fill="accent"/><circle cx="926" cy="84" r="6" fill="#76B8FF" data-fill="accent"/>
+</g>
+<g data-layer="wald">
+<path fill="#11223D" d="M0 394L561 369L761 342L950 313L1200 327V440H0Z"/><g transform="translate(713 353) rotate(0) scale(0.58)"><path fill="#11223D" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(755 350) rotate(0) scale(0.68)"><path fill="#11223D" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(780 360) rotate(0) scale(0.87)"><path fill="#11223D" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1049 335) rotate(0) scale(0.45)"><path fill="#11223D" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1162 339) rotate(0) scale(0.72)"><path fill="#11223D" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><path fill="#070F22" d="M0 415L568 379L756 399L1097 346L1200 349V440H0Z"/><g transform="translate(652 415) rotate(0) scale(0.51)"><path fill="#070F22" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1101 375) rotate(0) scale(0.82)"><path fill="#070F22" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1127 372) rotate(0) scale(0.66)"><path fill="#070F22" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g>
+</g>
+
+</g>
+</svg>

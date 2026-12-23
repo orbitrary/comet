@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A thin wake connects a red canoe to the tip of a reflected constellation."><title>Carina</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-canoe-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-canoe-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-canoe-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-canoe-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-canoe-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-canoe-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-canoe-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="project-canoe-light"] [data-layer="breath"]{animation:comet-project-canoe-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-canoe-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="967" cy="159" r="84" fill="#F33E2E" data-fill="primary"/>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M709 139L802 187L907 98L1102 125"/>
+<circle cx="709" cy="139" r="4" fill="#101D33" data-fill="text-primary"/>
+<g data-layer="breath">
+<g transform="translate(804 186) rotate(0) scale(14)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<circle cx="907" cy="98" r="4" fill="#101D33" data-fill="text-primary"/>
+<circle cx="1102" cy="125" r="4" fill="#101D33" data-fill="text-primary"/>
+<path fill="#B7DCD9" d="M0 334Q617 392 849 240Q961 265 1200 181V440H0Z"/>
+<path fill="#73AFB4" d="M0 377Q672 306 856 289Q1067 270 1200 187V440H0Z"/>
+<path fill="#E3F4EF" d="M801 440L892 392L825 343L960 283L905 276L1000 269L935 278L1008 280L875 344L1109 417L1156 440Z"/>
+<path fill="#112E43" d="M0 395L693 321L791 239L865 269L905 277L806 292L851 312L740 328L719 354L826 390L735 440H0Z"/>
+<path fill="#296073" d="M1200 218L1117 240L953 319L1045 368L1200 398Z"/>
+<path fill="#F33E2E" data-fill="primary" d="M902 309Q927 316 971 298L957 315Q905 331 902 309Z"/>
+<circle cx="933" cy="296" r="6" fill="#112E43"/>
+<path fill="none" stroke="#112E43" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M933 300v11M914 290l40 28"/>
+<g data-layer="breath">
+<path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M984 320L948 337L902 327"/>
+
+
+<path fill="#E3F4EF" d="M1050 354L1108 367L1002 355Z"/>
+</g>
+
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Sunbeams pick out the shell of a sea turtle swimming between corals."><title>Reef passage</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="habitat-turtle-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="habitat-turtle-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="habitat-turtle-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="habitat-turtle-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#FF5041)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-habitat-turtle-dark-lift{50%{transform:translateY(-5px)}}
+.hero-motion [data-orb-hero="habitat-turtle-dark"] [data-layer="air"]{animation:comet-habitat-turtle-dark-lift 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="habitat-turtle-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<path fill="#284B4C" d="M0 391C518 394 723 349 915 166Q1050 31 1200 68V440H0Z"/><path fill="#1B3B40" d="M0 413C559 398 766 339 932 184Q1080 46 1200 85V440H0Z"/><g opacity="0.43"><path fill="#ABCFAE" d="M955 163L982 145L1040 399L946 393Z M985 145L1035 114L1152 394Z M897 215L927 189L849 417Z"/></g><path fill="none" stroke="#ABCFAE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M960 139L1054 95M1078 96L1118 85"/><g transform="translate(922 264) rotate(-21) scale(1)"><path fill="#07191F" d="M-59 -4Q-91 -20 -99 -8L-86 7L-113 30L-71 29L-49 14L21 23Q63 106 88 60L52 14Q117 25 106 -4Q100 -21 61 -11Q49 -74 9 -67L16 -36Z"/><ellipse cx="-2" cy="-7" rx="69" ry="42" fill="#528C88"/><path fill="none" stroke="#ABCFAE" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M-71 -7Q-52 -59 5 -48Q53 -48 66 -10M-44 -8L-16 -32L19 -27L42 -5L22 18L-21 17ZM-16 -32L-23 -45M42 -5L64 -11M-44 -8L-66 -12"/><path fill="#76B8FF" data-fill="accent" d="M26 26Q54 64 79 60L57 47Z"/><circle cx="91" cy="-6" r="3" fill="#FFF9EF" data-fill="text-primary"/></g><g data-layer="air">
+<circle cx="1037" cy="187" r="6" fill="none" stroke="#ABCFAE" stroke-width="2"/><circle cx="1047" cy="165" r="3" fill="none" stroke="#ABCFAE" stroke-width="2"/><circle cx="1024" cy="180" r="2" fill="#ABCFAE"/>
+</g>
+<path fill="#0D2B33" d="M0 410Q406 430 660 371L930 440H0Z"/><g transform="translate(1129 411) rotate(0) scale(1.3)"><path fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M0 0Q-12 -54 5 -87M-3 -33Q30 -46 34 -76M24 -54L20 -71M0 -63L-24 -74L-27 -104M-26 -80L-44 -95"/></g><g transform="translate(740 420) rotate(0) scale(0.74)"><path fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M0 0Q-12 -54 5 -87M-3 -33Q30 -46 34 -76M24 -54L20 -71M0 -63L-24 -74L-27 -104M-26 -80L-44 -95"/></g><path fill="#07191F" d="M0 432L496 407L790 440H0Z M900 440L1011 395L1066 417L1150 355L1200 328V440Z"/>
+</g>
+</svg>

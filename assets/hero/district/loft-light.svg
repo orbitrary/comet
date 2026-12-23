@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A red shirt moves on a line between two rooftop terraces. The sunset catches the chimney pots."><title>Last laundry</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="district-loft-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="district-loft-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="district-loft-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="district-loft-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="district-loft-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-district-loft-light-hang{50%{transform:rotate(-4deg)}}
+.hero-motion [data-orb-hero="district-loft-light"] [data-layer="linen"]{transform-box:fill-box;transform-origin:50% 0%;animation:comet-district-loft-light-hang 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="district-loft-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="1040" cy="218" r="101" fill="#F33E2E" data-fill="primary"/><circle cx="719" cy="181" r="4" fill="#1559E9" data-fill="accent"/><g transform="translate(838 77) rotate(0) scale(5)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1082" cy="69" r="2" fill="#101D33" data-fill="text-primary"/><path fill="#E3C6AE" d="M0 380L529 369L619 329H697V304H758V337H823V277H909V293L941 267L972 285L1044 265L1200 303V440H0Z"/><path fill="#BB8271" d="M0 400L537 367L655 355L737 369V309H843L926 342H953V302H978L1083 242L1200 307V440H0Z"/><rect x="597" y="296" width="138" height="121" rx="0" fill="#76495B"/><rect x="1029" y="289" width="171" height="126" rx="0" fill="#76495B"/><rect x="1072" y="193" width="35" height="102" rx="0" fill="#76495B"/><rect x="1067" y="185" width="46" height="13" rx="0" fill="#76495B"/><rect x="1116" y="218" width="22" height="82" rx="0" fill="#76495B"/><rect x="1072" y="198" width="7" height="92" rx="0" fill="#FB8B69"/><path fill="#312438" d="M0 426L597 349L751 322V440H0Z M1028 289L1200 317V440H995Z"/><path fill="none" stroke="#312438" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M689 315V151M1144 315V136"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M689 158Q917 217 1144 143"/><g data-layer="linen">
+<path fill="#F33E2E" data-fill="primary" d="M807 179L835 182Q849 197 865 182L892 183L904 209L885 218L878 210L875 264L816 261L819 209L797 214L791 193Z"/><path fill="#FB8B69" d="M820 198L817 255L839 259Z"/>
+</g>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M820 177V185M880 178V186"/><path fill="none" stroke="#312438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M715 374V296H591M1025 290H1200M712 324H609M1132 292L1132 260H1200"/><rect x="782" y="344" width="12" height="22" rx="0" fill="#FFF0D7"/><rect x="818" y="344" width="12" height="22" rx="0" fill="#FFF0D7"/><rect x="854" y="344" width="12" height="22" rx="0" fill="#FFF0D7"/><rect x="890" y="344" width="12" height="22" rx="0" fill="#FFF0D7"/><rect x="1035" y="318" width="5" height="45" rx="0" fill="#1559E9" data-fill="accent"/>
+</g>
+</svg>

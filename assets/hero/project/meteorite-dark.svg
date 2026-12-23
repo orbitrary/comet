@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A string of fragments winds round a shattered red moon."><title>Helike</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-meteorite-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-meteorite-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-meteorite-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-meteorite-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-meteorite-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-meteorite-dark-track{50%{transform:translate(5px,-1px)}}
+.hero-motion [data-orb-hero="project-meteorite-dark"] [data-layer="breath"]{animation:comet-project-meteorite-dark-track 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-meteorite-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<path fill="#FF5041" data-fill="primary" d="M899 75Q974 36 1031 116L988 166L953 155L914 216L814 185Q819 106 899 75Z"/>
+<path fill="#0F273B" d="M899 75L908 129L953 155L914 216L814 185L867 151Z"/>
+<path fill="#FF5041" data-fill="primary" d="M1054 125Q1100 244 955 288L945 230L1000 182L1018 187Z"/>
+<path fill="#FF997E" d="M1054 125L1018 187L1000 182L969 232L986 193L1006 150Z"/>
+<g data-layer="breath">
+<path fill="#76B8FF" data-fill="accent" d="M877 237L912 218L934 263L888 279Z"/>
+
+
+<path fill="#FFF9EF" data-fill="text-primary" d="M853 271L869 292L829 299Z"/>
+</g>
+
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M768 207Q666 77 855 116M985 263Q1228 318 1083 192"/>
+<circle cx="738" cy="143" r="4" fill="#FFF9EF" data-fill="text-primary"/>
+<circle cx="1116" cy="235" r="5" fill="#76B8FF" data-fill="accent"/>
+<path fill="#254758" d="M0 373Q813 445 1200 269V440H0Z"/>
+<path fill="#163844" d="M0 418Q761 346 1200 384V440Z"/>
+<path fill="#061923" d="M0 440L683 396L1200 439Z"/>
+</g>
+</svg>

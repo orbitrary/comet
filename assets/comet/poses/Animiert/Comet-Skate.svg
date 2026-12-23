@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="211 -23 926 926" role="img" aria-label="Comet leaps above a skateboard. The landing is still an open question." class="orb-comet-pose-skate" stroke-linecap="round" stroke-linejoin="round">
+<style>
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes orb-comet-pose-skate-spin-1{50%{transform:translate(-165px,81px) rotate(126deg) translate(165px,-81px)}66%{transform:translate(-165px,81px) rotate(-50.4deg) translate(165px,-81px)}0%,33%,81%,100%{transform:translate(-165px,81px) rotate(0deg) translate(165px,-81px)}}
+.orb-comet-pose-skate-spin-1{animation:orb-comet-pose-skate-spin-1 6.4s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-skate-spin-2{50%{transform:translate(141px,81px) rotate(126deg) translate(-141px,-81px)}66%{transform:translate(141px,81px) rotate(-50.4deg) translate(-141px,-81px)}0%,33%,81%,100%{transform:translate(141px,81px) rotate(0deg) translate(-141px,-81px)}}
+.orb-comet-pose-skate-spin-2{animation:orb-comet-pose-skate-spin-2 6.4s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-skate-schwanz-3{50%{transform:translate(287px,499px) rotate(8deg) translate(-287px,-499px)}66%{transform:translate(287px,499px) rotate(-3.2deg) translate(-287px,-499px)}0%,33%,81%,100%{transform:translate(287px,499px) rotate(0deg) translate(-287px,-499px)}}
+.orb-comet-pose-skate-schwanz-3{animation:orb-comet-pose-skate-schwanz-3 5.7s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-skate-schal-4{50%{transform:translate(316px,416px) rotate(-5deg) translate(-316px,-416px)}66%{transform:translate(316px,416px) rotate(2deg) translate(-316px,-416px)}0%,33%,81%,100%{transform:translate(316px,416px) rotate(0deg) translate(-316px,-416px)}}
+.orb-comet-pose-skate-schal-4{animation:orb-comet-pose-skate-schal-4 6.1s ease-in-out 0.4s infinite;}
+@keyframes orb-comet-pose-skate-blick-5{0%,53%,56.7%,100%{transform:translate(458px,305px) scale(1,1) translate(-458px,-305px)}54.6%,55%{transform:translate(458px,305px) scale(1,0.085) translate(-458px,-305px)}}
+.orb-comet-pose-skate-blick-5{animation:orb-comet-pose-skate-blick-5 6.9s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-skate-blick-6{0%,53%,56.7%,100%{transform:translate(550px,269px) scale(1,1) translate(-550px,-269px)}54.6%,55%{transform:translate(550px,269px) scale(1,0.085) translate(-550px,-269px)}}
+.orb-comet-pose-skate-blick-6{animation:orb-comet-pose-skate-blick-6 6.9s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-skate-stretch-7{50%{transform:translate(597px,303px) rotate(-6.7deg) translate(-597px,-303px)}66%{transform:translate(597px,303px) rotate(2.68deg) translate(-597px,-303px)}0%,33%,81%,100%{transform:translate(597px,303px) rotate(0deg) translate(-597px,-303px)}}
+.orb-comet-pose-skate-stretch-7{animation:orb-comet-pose-skate-stretch-7 5.7s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-skate-leap-8{50%{transform:translate(9px,-16px)}0%,100%{transform:translate(0px,0px)}}
+.orb-comet-pose-skate-leap-8{animation:orb-comet-pose-skate-leap-8 6.7s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-skate-flip-9{50%{transform:translate(642px,642px) rotate(14deg) translate(-642px,-642px)}66%{transform:translate(642px,642px) rotate(-5.6deg) translate(-642px,-642px)}0%,33%,81%,100%{transform:translate(642px,642px) rotate(0deg) translate(-642px,-642px)}}
+.orb-comet-pose-skate-flip-9{animation:orb-comet-pose-skate-flip-9 6.6s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-skate-swoosh-10{50%{transform:translate(6px,1px)}0%,100%{transform:translate(0px,0px)}}
+.orb-comet-pose-skate-swoosh-10{animation:orb-comet-pose-skate-swoosh-10 6.5s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-skate-dot-11{50%{transform:translate(-8px,20px)}0%,100%{transform:translate(0px,0px)}}
+.orb-comet-pose-skate-dot-11{animation:orb-comet-pose-skate-dot-11 6.5s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-skate-spark-12{34%{opacity:0.15}39%{opacity:1}45%{opacity:0.45}0%,24%,52%,100%{opacity:1}}
+.orb-comet-pose-skate-spark-12{animation:orb-comet-pose-skate-spark-12 6.3s ease-in-out 0.8s infinite;}
+}
+@media (prefers-reduced-motion:reduce),print{.orb-comet-pose-skate [class^="orb-comet-"]{animation:none!important}}
+</style>
+<g class="orb-comet-pose-skate-leap-8"><g transform="translate(262 -46) rotate(2) scale(0.89)"><g class="orb-comet-pose-skate-schwanz-3"><g data-part="schwanz" data-pivot="287 499">
+<path fill="#808B9E" d="M309 479C257 463 220 505 181 515C141 524 136 478 173 478Q171 438 118 437Q128 442 128 451C62 442 28 565 120 574C186 582 225 517 292 516Z"/>
+<path fill="#46536A" d="M117 574Q106 546 138 511L151 519Q129 546 136 575Z M164 567Q151 542 164 515L183 514Q170 538 183 561Z"/>
+<path fill="none" stroke="#101D33" stroke-width="12" d="M309 479C257 463 220 505 181 515C141 524 136 478 173 478Q171 438 118 437Q128 442 128 451C62 442 28 565 120 574C186 582 225 517 292 516Z"/>
+</g></g><g class="orb-comet-pose-skate-schal-4"><g data-part="schal-ende" data-pivot="316 416">
+<path fill="#F33E2E" stroke="#101D33" stroke-width="12" d="M407 436C316 404 283 367 239 338Q163 263 72 319Q122 330 143 354Q91 366 66 427C174 356 229 487 376 466Z"/>
+</g></g><g data-part="hinterpfote-rechts" data-pivot="317 579">
+<path fill="#FFFEFA" stroke="#101D33" stroke-width="11" d="M256 610C275 647 308 650 329 622Q355 629 367 580L303 555Z"/>
+<path fill="#101D33" d="M303 639Q326 620 326 603Q337 628 320 635Z"/>
+</g><g data-part="hinterpfote-links" data-pivot="241 585">
+<path fill="#FFFEFA" stroke="#101D33" stroke-width="11" d="M230 563C169 578 103 610 135 655C156 683 202 658 216 626Q243 625 269 602Z"/>
+<path fill="#101D33" d="M132 651Q158 658 172 630Q172 649 149 661Z M202 619Q217 621 240 612L223 631Q210 631 202 619Z"/>
+</g><g data-part="koerper" data-pivot="402 481">
+<path fill="#101D33" stroke="#101D33" stroke-width="11" d="M325 412C288 444 266 484 250 525L220 571C211 627 284 632 320 573C394 596 488 552 533 467C605 433 646 362 669 289L607 269L500 399Z"/>
+</g><g data-part="schal" data-pivot="430 453">
+<path fill="#F33E2E" stroke="#101D33" stroke-width="12" d="M280 384C354 464 512 467 592 349C600 413 514 479 434 488L354 468Q308 445 280 384Z"/>
+</g><g data-part="kopf" data-pivot="459 345">
+<path fill="#808B9E" stroke="#101D33" stroke-width="11" d="M307 404Q282 392 268 369Q277 369 285 366Q251 360 238 335Q259 336 273 325Q247 319 240 295Q259 299 270 289C244 236 247 171 274 162Q297 149 359 192Q379 184 400 193Q382 172 365 165Q383 153 416 169C431 134 440 105 467 121Q506 144 532 195C574 206 597 235 607 270L660 295Q661 332 627 346Q631 352 644 350Q629 386 582 403Q439 489 307 404Z"/>
+<g data-part="ohr-stern" data-pivot="323 223">
+<path fill="#FFF4DF" stroke="#101D33" stroke-width="5" d="M306 193Q303 190 302 196L298 219L281 232Q277 236 284 237L307 241L323 257Q327 261 328 255L331 231L348 217Q354 213 346 212L324 209Z"/>
+</g>
+<g data-part="ohr-rechts" data-pivot="482 185">
+<path fill="#FFF4DF" stroke="#101D33" stroke-width="5" d="M446 190Q445 160 458 140Q479 148 509 191Q478 185 446 190Z"/>
+</g>
+<path fill="#46536A" d="M467 231C457 231 425 219 428 209Q431 198 456 214Q443 196 458 198C473 200 481 232 467 231Z"/>
+<path fill="none" stroke="#101D33" stroke-width="9" d="M353 187Q369 196 379 210M415 169L430 183"/>
+<g data-part="maske">
+<path fill="#101D33" stroke="#101D33" stroke-width="9" d="M317 406Q294 347 365 351C426 361 529 311 590 302Q606 352 575 401C507 467 387 458 317 406Z"/>
+<path fill="#FFF4DF" stroke="#101D33" stroke-width="10" d="M351 342C325 294 371 238 435 243C468 245 475 252 499 230C537 195 596 218 596 275C596 310 577 330 544 330C503 330 473 378 400 371C379 369 360 360 351 342Z"/>
+<path fill="none" stroke="#FFF4DF" stroke-width="10" d="M331 382Q356 371 380 376M346 410Q360 397 385 392"/>
+</g>
+<g data-part="augen">
+<g class="orb-comet-pose-skate-blick-5"><g data-part="auge-links" data-pivot="458 305">
+<path fill="#101D33" d="M422 297C421 263 454 254 478 278C503 305 490 350 457 344Q441 342 433 328L460 306Z"/>
+</g></g>
+<g class="orb-comet-pose-skate-blick-6"><g data-part="auge-rechts" data-pivot="550 269">
+<path fill="#101D33" d="M524 273C512 233 545 220 565 249C588 282 571 326 537 294L550 272Z"/>
+</g></g>
+</g>
+</g><g data-part="pfote-links" data-pivot="393 475">
+<path fill="#FFFEFA" stroke="#101D33" stroke-width="11" d="M349 468C393 439 445 467 441 498Q440 519 417 522Q407 537 383 536Q365 557 340 536C302 521 329 468 349 468Z"/>
+<path fill="#101D33" d="M376 506Q399 517 394 536L381 540Q390 522 376 506Z M406 489Q427 499 424 520L412 525Q418 504 406 489Z"/>
+</g><g class="orb-comet-pose-skate-stretch-7"><g data-part="pfote-rechts" data-pivot="635 282">
+<path fill="#FFFEFA" stroke="#101D33" stroke-width="11" d="M615 248C606 205 632 179 661 181C689 182 693 203 681 216C707 204 732 220 726 242C724 253 714 257 705 258C728 270 720 297 702 303Q686 309 669 297C641 333 576 293 615 248Z"/>
+<path fill="#101D33" d="M686 211Q665 221 659 240Q657 218 679 208Z M715 259Q696 254 678 262Q688 246 712 252Z M663 292L677 294L672 305Z"/>
+</g></g></g></g><g class="orb-comet-pose-skate-flip-9"><g transform="translate(670 655) rotate(-15) scale(1)"><circle cx="-165" cy="81" r="39" fill="#1559E9" stroke="#101D33" stroke-width="11"/><g class="orb-comet-pose-skate-spin-1"><path d="M-177 81h24" fill="none" stroke="#FFFEFA" stroke-width="10"/></g><circle cx="141" cy="81" r="39" fill="#1559E9" stroke="#101D33" stroke-width="11"/><g class="orb-comet-pose-skate-spin-2"><path d="M129 81h24" fill="none" stroke="#FFFEFA" stroke-width="10"/></g><path d="M-282-41Q-247 0-175 0H175Q247 0 282-41L295 0Q239 44 175 44H-175Q-239 44-295 0Z" fill="#F33E2E" stroke="#101D33" stroke-width="11"/><g transform="translate(0 21) rotate(0) scale(0.475)"><path d="M0-40Q4-6 39 0Q5 6 0 40Q-6 6-39 0Q-5-6 0-40Z" fill="#FFF4DF"/></g></g></g><g class="orb-comet-pose-skate-swoosh-10"><g transform="translate(280 614) rotate(-11) scale(1)"><path d="M-5 35Q44 4 91 0M-16 99Q-6 69 43 53" fill="none" stroke="#1559E9" stroke-width="11"/></g></g><g class="orb-comet-pose-skate-dot-11"><circle cx="1031" cy="453" r="42" fill="#1559E9"/></g><g transform="translate(969 154) rotate(0) scale(0.9)"><g class="orb-comet-pose-skate-spark-12"><g transform="translate(0 0) rotate(0) scale(0.95)"><path d="M0-40Q4-6 39 0Q5 6 0 40Q-6 6-39 0Q-5-6 0-40Z" fill="#1559E9"/></g><g transform="translate(61 -54) rotate(0) scale(0.5)"><path d="M0-40Q4-6 39 0Q5 6 0 40Q-6 6-39 0Q-5-6 0-40Z" fill="#F33E2E"/></g></g></g>
+</svg>

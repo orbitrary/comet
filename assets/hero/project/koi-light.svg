@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="The back of a dolphin briefly closes the gap between a wave and a line of stars."><title>Delphinus</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-koi-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-koi-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-koi-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-koi-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-koi-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-koi-light-track{50%{transform:translate(5px,-1px)}}
+.hero-motion [data-orb-hero="project-koi-light"] [data-layer="breath"]{animation:comet-project-koi-light-track 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-koi-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="931" cy="198" r="88" fill="#F33E2E" data-fill="primary"/>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M896 71L1045 93L1133 151L995 140Z M995 140L964 206"/>
+<circle cx="896" cy="71" r="4" fill="#101D33" data-fill="text-primary"/>
+<circle cx="1045" cy="93" r="4" fill="#101D33" data-fill="text-primary"/>
+<circle cx="1133" cy="151" r="3" fill="#101D33" data-fill="text-primary"/>
+<g transform="translate(995 140) rotate(0) scale(10)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<path fill="#BACDE7" d="M0 373Q574 356 789 310Q1003 271 1200 348V440H0Z"/>
+<g data-layer="breath">
+<path fill="#172B46" d="M774 292Q800 228 858 225L890 189L895 223Q941 227 978 269L1005 287Q990 292 973 282Q895 232 812 293Z"/>
+
+
+<path fill="#E9F1F8" d="M873 242Q923 233 965 272Q917 254 873 242Z"/>
+
+
+<circle cx="960" cy="259" r="3" fill="#E9F1F8"/>
+</g>
+
+<path fill="#7294BB" d="M0 383Q520 409 797 280Q811 320 1008 295Q1118 270 1200 268V440H0Z"/>
+<path fill="#E9F1F8" d="M576 364Q748 287 837 279L807 294L876 290L754 326Z"/>
+<path fill="#36577F" d="M0 399Q596 372 923 346T1200 317V440H0Z"/>
+<path fill="#172B46" d="M0 425Q750 338 1200 406V440H0Z"/>
+</g>
+</svg>

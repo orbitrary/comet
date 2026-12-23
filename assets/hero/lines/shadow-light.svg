@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A dark disc leaves only a crescent of sunlight."><title>Umbra</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="lines-shadow-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="lines-shadow-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="lines-shadow-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="lines-shadow-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="lines-shadow-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-lines-shadow-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="lines-shadow-light"] [data-layer="zentrum"]{animation:comet-lines-shadow-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="lines-shadow-light">
+<g data-layer="himmel">
+<rect width="1200" height="440" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="translate(898 220)">
+<g data-layer="sterne">
+<g transform="translate(-191 -104) rotate(0) scale(10)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#794DD7"/></g><circle cx="-234" cy="42" r="2" fill="#101D33" data-fill="text-primary"/><g transform="translate(196 120) rotate(0) scale(12)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#101D33" data-fill="text-primary"/></g><circle cx="219" cy="53" r="3" fill="#F33E2E" data-fill="primary"/><circle cx="256" cy="-19" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="-111" cy="171" r="2" fill="#101D33" data-fill="text-primary"/>
+</g>
+<g data-layer="bahnen">
+<g transform="translate(0 0) rotate(0) scale(1)"><ellipse rx="179" ry="179" fill="none" stroke="#64768C" stroke-width="1.6" stroke-dasharray="0.5 7.5" stroke-linecap="round"/></g><g transform="translate(0 0) rotate(0) scale(1)"><path d="M-197 0H-161" fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(0 0) rotate(90) scale(1)"><path d="M-197 0H-161" fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(0 0) rotate(180) scale(1)"><path d="M-197 0H-161" fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(0 0) rotate(270) scale(1)"><path d="M-197 0H-161" fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(0 0) rotate(-23) scale(1)"><ellipse rx="278" ry="97" fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.45"/><circle cx="134.78" cy="-84.84" r="5" fill="#101D33" data-fill="text-primary"/><circle cx="-255.9" cy="-37.9" r="4" fill="#101D33" data-fill="text-primary"/><circle cx="19.39" cy="96.76" r="4" fill="#101D33" data-fill="text-primary"/></g>
+</g>
+<g data-layer="zentrum">
+<circle cx="-10" cy="0" r="125" fill="#F33E2E" data-fill="primary"/><circle cx="25" cy="2" r="117" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="25" cy="2" r="113" fill="#101D33" data-fill="text-primary"/>
+</g>
+<g data-layer="vordergrund">
+<g transform="translate(68 -103) rotate(0) scale(26)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#FFF9EF" data-fill="background-secondary"/></g><g transform="translate(68 -103) rotate(0) scale(18)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#101D33" data-fill="text-primary"/></g><g transform="translate(0 0) rotate(-23) scale(1)"><circle cx="275.29" cy="13.5" r="25" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="275.29" cy="13.5" r="22" fill="#1559E9" data-fill="accent"/><circle cx="-276.48" cy="10.14" r="10" fill="#101D33" data-fill="text-primary"/><circle cx="-276.48" cy="10.14" r="8" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="-276.48" cy="10.14" r="2.7" fill="#101D33" data-fill="text-primary"/></g>
+</g>
+</g>
+</g>
+</svg>

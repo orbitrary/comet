@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A dark moon draws its own reflection in a violet pool."><title>Nix</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-ink-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-ink-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-ink-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-ink-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-ink-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#FF5041)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-ink-dark-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="project-ink-dark"] [data-layer="breath"]{animation:comet-project-ink-dark-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-ink-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="923" cy="179" r="101" fill="#FF5041" data-fill="primary"/>
+<circle cx="906" cy="187" r="97" fill="#0F0F21"/>
+<g transform="translate(831 82) rotate(0) scale(8)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="750" cy="151" r="3" fill="#FFF9EF" data-fill="text-primary"/>
+<path fill="#3B3159" d="M0 363L600 355L858 276L930 306L1200 223V440H0Z"/>
+<path fill="#2D2446" d="M0 374L663 361L845 289L988 292L1200 319V440H0Z"/>
+<path fill="#C2B6D7" d="M785 308Q963 269 1075 312L1007 325Q850 352 997 407L933 440H715Q798 348 936 343Z"/>
+<path fill="#0F0F21" d="M0 401Q602 280 866 320Q913 334 789 357Q755 375 734 440H0Z M1200 248L1012 286L1100 308Q844 356 1200 396Z"/>
+<g data-layer="breath">
+<path fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M907 304h76M949 309h26M953 316h-39"/>
+
+
+<path fill="#0F0F21" d="M838 296Q899 315 935 314L969 299Z"/>
+</g>
+
+</g>
+</svg>

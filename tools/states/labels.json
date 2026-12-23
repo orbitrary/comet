@@ -1,0 +1,202 @@
+{
+  "404": {
+    "alt": "Comet turns the map while the destination slips away.",
+    "alt_de": "Comet dreht die Karte. Der Zielpunkt wandert weiter."
+  },
+  "empty": {
+    "alt": "Comet rummages through an empty box. The bookmark is right next to it.",
+    "alt_de": "Comet durchwühlt eine leere Schachtel. Das Lesezeichen liegt daneben."
+  },
+  "search": {
+    "alt": "Comet looks through a magnifying glass. The blue dot is on his head.",
+    "alt_de": "Comet inspiziert mit der Lupe das Nichts. Der Punkt sitzt auf seinem Kopf."
+  },
+  "filtered": {
+    "alt": "Comet shakes a funnel, but the dot is stuck at the top.",
+    "alt_de": "Comet rüttelt am Trichter. Der Punkt bleibt oben stecken."
+  },
+  "locked": {
+    "alt": "Comet peeks out from behind a padlock. His scarf gives him away.",
+    "alt_de": "Comet späht hinter einem Vorhängeschloss hervor. Sein Schal verrät ihn."
+  },
+  "offline": {
+    "alt": "Comet holds two unplugged cables. A spark jumps between them.",
+    "alt_de": "Comet hält beide Kabelenden fest. Zwischen den Steckern blitzt es."
+  },
+  "maintenance": {
+    "alt": "Comet tightens a tiny bolt with an oversized wrench.",
+    "alt_de": "Comet zieht mit seinem viel zu großen Schlüssel eine kleine Schraube fest."
+  },
+  "success": {
+    "alt": "Comet winks and high-fives a check mark.",
+    "alt_de": "Comet zwinkert und gibt dem Haken ein High Five."
+  },
+  "loading": {
+    "alt": "Comet sits on a ringed planet, counting three passing dots.",
+    "alt_de": "Comet sitzt auf einem Ringplaneten und zählt drei vorbeiziehende Punkte."
+  },
+  "upload": {
+    "alt": "Comet jumps after a paper rocket.",
+    "alt_de": "Comet springt einer aufsteigenden Dokumentenrakete hinterher."
+  },
+  "files": {
+    "alt": "Comet finds plenty of space inside an empty folder.",
+    "alt_de": "Comet hat im leeren Ordner eindeutig genug Platz."
+  },
+  "messages": {
+    "alt": "Comet runs to deliver a letter with a blue seal.",
+    "alt_de": "Comet trägt einen Brief mit blauem Siegel im Laufschritt aus."
+  },
+  "notifications": {
+    "alt": "Comet listens to music, oblivious to a ringing bell.",
+    "alt_de": "Comet hört Musik. Die kleine Glocke neben ihm klingelt ungehört."
+  },
+  "server-error": {
+    "alt": "Comet types on a laptop as a puff of smoke rises from the screen.",
+    "alt_de": "Comet tippt am Laptop. Über dem Bildschirm steigt eine Rauchwolke auf."
+  },
+  "timeout": {
+    "alt": "Comet sleeps on the moon as the hourglass runs out.",
+    "alt_de": "Comet schläft auf dem Mond, während die Sanduhr läuft."
+  },
+  "sign-in": {
+    "alt": "Comet presents a giant key with the blue dot dangling from the ring.",
+    "alt_de": "Comet präsentiert einen riesigen Schlüssel. Am Ring baumelt der Punkt."
+  },
+  "drafts": {
+    "alt": "Comet sketches an orbit in red pencil.",
+    "alt_de": "Comet führt einen roten Bleistift über das Blatt. Die erste Linie ist eine Umlaufbahn."
+  },
+  "calendar": {
+    "alt": "Comet holds up a calendar. The dot jumps to the next day.",
+    "alt_de": "Comet hält einen Kalender hoch. Der Punkt springt auf das nächste Feld."
+  },
+  "update": {
+    "alt": "Comet dangles from a rope and tries to reverse the circular arrows.",
+    "alt_de": "Comet hängt am Seil und versucht, den Kreispfeil zurückzudrehen."
+  },
+  "comments": {
+    "alt": "Comet whispers behind his paw. Three dots appear in a speech bubble.",
+    "alt_de": "Comet flüstert hinter vorgehaltener Pfote. In der Sprechblase erscheinen drei Punkte."
+  },
+  "download": {
+    "alt": "Comet reaches for a parcel descending by parachute.",
+    "alt_de": "Comet streckt beide Pfoten nach einem Paket am Fallschirm aus."
+  },
+  "trash": {
+    "alt": "Comet peeks out from under a wastebasket. The last paper ball rolls away.",
+    "alt_de": "Comet lugt unter einem umgekippten Papierkorb hervor. Der letzte Papierball rollt weg."
+  },
+  "cart": {
+    "alt": "Comet rides in an empty shopping cart.",
+    "alt_de": "Comet fährt im leeren Einkaufswagen spazieren."
+  },
+  "orders": {
+    "alt": "Comet races away with a parcel while a second one slips away.",
+    "alt_de": "Comet eilt mit einem Paket davon. Ein zweites macht sich selbstständig."
+  },
+  "receipt": {
+    "alt": "Comet unrolls an impossibly long receipt.",
+    "alt_de": "Comet rollt einen viel zu langen Kassenbon ab."
+  },
+  "favorites": {
+    "alt": "Comet hugs a red heart with his eyes closed.",
+    "alt_de": "Comet drückt mit geschlossenen Augen ein rotes Herz an sich."
+  },
+  "history": {
+    "alt": "Comet hangs upside down next to a clock running backwards.",
+    "alt_de": "Comet hängt kopfüber neben einer rückwärts laufenden Uhr."
+  },
+  "photos": {
+    "alt": "Comet peers over a camera as the flash goes off.",
+    "alt_de": "Comet schaut über die Kamera. Der Blitz geht los."
+  },
+  "videos": {
+    "alt": "Comet raises a clapperboard for the first take.",
+    "alt_de": "Comet hebt die Filmklappe für die erste Aufnahme."
+  },
+  "audio": {
+    "alt": "Comet gives a vinyl record a spin.",
+    "alt_de": "Comet dreht eine Schallplatte mit der Pfote."
+  },
+  "microphone": {
+    "alt": "Comet speaks into a muted microphone.",
+    "alt_de": "Comet spricht in ein stummgeschaltetes Mikrofon."
+  },
+  "team": {
+    "alt": "Comet holds a cardboard teammate in each paw.",
+    "alt_de": "Comet hat sich zwei Teammitglieder aus Pappe gebastelt."
+  },
+  "invites": {
+    "alt": "Comet launches a paper plane with an invitation.",
+    "alt_de": "Comet schickt seine Einladung per Papierflieger."
+  },
+  "contacts": {
+    "alt": "Comet opens an address book to the first entry.",
+    "alt_de": "Comet schlägt den ersten Eintrag im Adressbuch auf."
+  },
+  "profile": {
+    "alt": "Comet tries to center his face in a crooked viewfinder.",
+    "alt_de": "Comet versucht, sein Gesicht im schiefen Sucher auszurichten."
+  },
+  "tickets": {
+    "alt": "Comet rushes off with a ticket. The stub flutters away.",
+    "alt_de": "Comet flitzt mit einem Ticket los. Der Abriss flattert davon."
+  },
+  "expired": {
+    "alt": "Comet holds two broken links apart.",
+    "alt_de": "Comet hält die beiden Enden einer gerissenen Kette."
+  },
+  "verify": {
+    "alt": "Comet pulls a confirmation out of an envelope.",
+    "alt_de": "Comet zieht eine Bestätigung aus dem Umschlag."
+  },
+  "blocked": {
+    "alt": "Comet tries to hide behind a stop sign.",
+    "alt_de": "Comet versucht, sich hinter einem Stoppschild zu verstecken."
+  },
+  "sync": {
+    "alt": "Comet naps on a cloud next to a pause sign.",
+    "alt_de": "Comet schläft auf einer Wolke neben dem Pausenzeichen."
+  },
+  "storage": {
+    "alt": "Comet peeks over full drives as one more sheet slips away.",
+    "alt_de": "Comet lugt über volle Laufwerke. Ein Blatt rutscht herunter."
+  },
+  "corrupt": {
+    "alt": "Comet inspects a file torn in half.",
+    "alt_de": "Comet betrachtet die zwei Hälften einer zerrissenen Datei."
+  },
+  "archive": {
+    "alt": "Comet dives into a filing drawer. His back paws stick out.",
+    "alt_de": "Comet taucht in einer Archivschublade ab. Die Hinterpfoten schauen heraus."
+  },
+  "reports": {
+    "alt": "Comet points to a bar chart with a long pointer.",
+    "alt_de": "Comet zeigt mit dem Zeigestab auf ein Balkendiagramm."
+  },
+  "tasks": {
+    "alt": "Comet checks off the last task.",
+    "alt_de": "Comet hakt die letzte Aufgabe ab."
+  },
+  "location": {
+    "alt": "Comet checks a pin hovering over a folded map.",
+    "alt_de": "Comet prüft eine Markierung über der aufgefalteten Karte."
+  },
+  "weather": {
+    "alt": "Comet shelters from the rain under a striped umbrella.",
+    "alt_de": "Comet schützt sich mit einem gestreiften Schirm vor Regen."
+  },
+  "battery": {
+    "alt": "Comet runs out of energy and naps on a battery.",
+    "alt_de": "Comet geht die Energie aus. Er schläft auf einem Akku ein."
+  },
+  "language": {
+    "alt": "Comet puzzles over a globe inside a speech bubble.",
+    "alt_de": "Comet grübelt über einen Globus in einer Sprechblase."
+  },
+  "coming-soon": {
+    "alt": "Comet puts up a striped barrier beside a traffic cone.",
+    "alt_de": "Comet stellt eine gestreifte Absperrung neben einem Leitkegel auf."
+  }
+}

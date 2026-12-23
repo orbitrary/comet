@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small gondola crosses a mountain valley on two cables."><title>Cable car</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="summits-cable-car-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="summits-cable-car-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="summits-cable-car-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="summits-cable-car-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="summits-cable-car-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-summits-cable-car-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="summits-cable-car-light"] [data-layer="gondel"]{animation:comet-summits-cable-car-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="summits-cable-car-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="himmel">
+<circle cx="927" cy="205" r="97" fill="#F33E2E" data-fill="primary"/><g transform="translate(766 99) rotate(0) scale(5)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1049" cy="62" r="2.4" fill="#1559E9" data-fill="accent"/><circle cx="669" cy="208" r="2" fill="#101D33" data-fill="text-primary"/>
+</g>
+<g data-layer="pass">
+<path fill="#BACDE7" d="M0 375L580 348L697 244L729 261L812 186L925 294L987 269L1045 294L1164 148L1200 164V440H0Z"/><path fill="#E9F1F8" d="M812 186L883 254L831 228L811 239L792 229L757 236ZM1164 148L1141 213L1123 198Z"/><path fill="#7294BB" d="M0 379L559 353L702 296L743 328L846 275L928 351L1091 259L1200 185V440H0Z"/>
+</g>
+<g data-layer="gondel">
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M611 309L1203 63M611 316L1203 70"/><path fill="none" stroke="#172B46" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M910 181L936 170M924 178V203"/><rect x="886" y="199" width="76" height="62" rx="14" fill="#172B46"/><rect x="886" y="235" width="76" height="26" rx="10" fill="#1559E9" data-fill="accent"/><rect x="894" y="206" width="27" height="22" rx="6" fill="#E9F1F8"/><rect x="927" y="206" width="27" height="22" rx="6" fill="#E9F1F8"/><path fill="none" stroke="#172B46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M902 259V263M946 259V263"/>
+</g>
+<g data-layer="wald">
+<path fill="#36577F" d="M0 346L580 336L625 301L682 289L820 350L1054 316L1200 219V440H0Z"/><g transform="translate(699 308) rotate(0) scale(0.46)"><path fill="#36577F" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(726 324) rotate(0) scale(0.52)"><path fill="#36577F" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(764 339) rotate(0) scale(0.28)"><path fill="#36577F" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1084 307) rotate(0) scale(0.47)"><path fill="#36577F" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1147 266) rotate(0) scale(0.72)"><path fill="#36577F" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><path fill="#172B46" d="M0 399L415 352L630 374L744 410L998 344L1093 328L1200 280V440H0Z"/><g transform="translate(966 375) rotate(0) scale(0.43)"><path fill="#172B46" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(987 362) rotate(0) scale(0.49)"><path fill="#172B46" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1099 343) rotate(0) scale(0.7)"><path fill="#172B46" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1177 316) rotate(0) scale(0.92)"><path fill="#172B46" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g>
+</g>
+
+</g>
+</svg>

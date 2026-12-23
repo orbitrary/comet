@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small blue satellite marks the hour inside a huge crescent of stone."><title>Perdita</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-pendulum-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-pendulum-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-pendulum-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-pendulum-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-pendulum-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-pendulum-light-swing{50%{transform:rotate(5deg)}}
+.hero-motion [data-orb-hero="project-pendulum-light"] [data-layer="breath"]{transform-box:fill-box;transform-origin:50% 0%;animation:comet-project-pendulum-light-swing 9s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-pendulum-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="937" cy="200" r="93" fill="#F33E2E" data-fill="primary"/>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M674 91Q905 500 1163 92"/>
+<circle cx="733" cy="174" r="5" fill="#101D33" data-fill="text-primary"/>
+<circle cx="1108" cy="171" r="5" fill="#101D33" data-fill="text-primary"/>
+<g transform="translate(881 74) rotate(0) scale(9)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<g data-layer="breath">
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M923 92L937 248"/>
+
+
+<circle cx="937" cy="248" r="19" fill="#1559E9" data-fill="accent"/>
+
+
+<circle cx="931" cy="242" r="6" fill="#F0E9F7"/>
+</g>
+
+<path fill="#CBC0D9" d="M0 350Q738 479 1200 222V440H0Z"/>
+<path fill="#8D80AD" d="M0 421Q534 330 700 393Q998 452 1200 287V440H0Z"/>
+<path fill="#262040" d="M0 434Q588 375 880 419Q648 295 802 107Q853 55 960 73Q706 142 894 293Q1021 357 1151 198Q1060 407 947 411L1200 440H0Z"/>
+<path fill="#534069" d="M698 330Q761 326 737 263Q890 465 1101 293Q974 438 815 409Z"/>
+<path fill="none" stroke="#F0E9F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M920 83L949 74"/>
+</g>
+</svg>

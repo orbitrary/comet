@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A hummingbird reaches the narrow throat of a scarlet flower above a bank of leaves."><title>First sip</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="habitat-hummingbird-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="habitat-hummingbird-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="habitat-hummingbird-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="habitat-hummingbird-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-habitat-hummingbird-dark-sway{50%{transform:rotate(1.7deg)}}
+.hero-motion [data-orb-hero="habitat-hummingbird-dark"] [data-layer="wing"]{transform-box:fill-box;transform-origin:50% 100%;animation:comet-habitat-hummingbird-dark-sway 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="habitat-hummingbird-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="873" cy="198" r="150" fill="#254758"/><path fill="#254758" d="M0 396Q634 283 844 356Q1005 402 1200 209V440H0Z"/><path fill="#163844" d="M0 414Q529 309 821 390Q1058 415 1200 308V440H0Z"/><path fill="#0F273B" d="M0 432Q525 367 1107 394Q988 365 964 294Q1056 290 1121 378Q1088 262 1200 177V440H0Z"/><path fill="none" stroke="#061923" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M1181 440Q1117 254 1067 240"/><path fill="#FF5041" data-fill="primary" d="M1086 264L1021 241L995 276Q977 227 996 211L1009 175L1050 228Z"/><path fill="#FF997E" d="M1009 175L1031 191L1026 206L1050 228L1015 214Z"/><path fill="#061923" d="M936 205L1010 229L935 214Q916 242 896 244L809 286L741 310L843 255Q807 226 816 192L883 200Q911 173 936 205Z"/><path fill="#76B8FF" data-fill="accent" d="M894 231L922 220Q888 286 786 327L817 296Z"/><g data-layer="wing">
+<path fill="#061923" d="M884 211Q803 212 778 101L841 148L800 62Q863 104 884 211Z"/><path fill="#76B8FF" data-fill="accent" d="M875 197L809 82L853 139Z"/><path fill="#97C8D6" d="M845 174L797 126L843 189Z"/>
+</g>
+<circle cx="919" cy="204" r="3" fill="#FFF9EF" data-fill="text-primary"/><path fill="#FF5041" data-fill="primary" d="M912 228L925 219L901 249L881 251Z"/><g transform="translate(715 227) rotate(0) scale(5)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1081" cy="131" r="3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="1063" cy="150" r="1.6" fill="#FFF9EF" data-fill="text-primary"/><path fill="#061923" d="M0 440L358 390L781 440H0Z M958 440Q1030 381 1135 407Q1118 368 1045 355Q1172 307 1181 416L1200 343V440Z"/>
+</g>
+</svg>

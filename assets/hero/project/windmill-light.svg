@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Pale streamers sweep past a star at the tip of a lion’s tail."><title>Denebola</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-windmill-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-windmill-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-windmill-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-windmill-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-windmill-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-windmill-light-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="project-windmill-light"] [data-layer="breath"]{animation:comet-project-windmill-light-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-windmill-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M680 164L737 121L798 167L867 151"/>
+<circle cx="737" cy="121" r="5" fill="#1559E9" data-fill="accent"/>
+<circle cx="680" cy="164" r="3" fill="#101D33" data-fill="text-primary"/>
+<circle cx="798" cy="167" r="4" fill="#101D33" data-fill="text-primary"/>
+<path fill="#C1DFD3" d="M0 414Q670 265 851 273Q1149 262 1200 41Q1168 337 830 325L0 440Z"/>
+<path fill="#70AAA6" d="M0 422Q575 414 785 334T1200 228V440Z"/>
+<path fill="#103B43" d="M0 408Q572 379 664 405Q944 452 1147 251Q1046 432 890 440H0Z"/>
+<path fill="#28655F" d="M0 431Q903 357 1017 211Q1123 86 939 90Q1153 53 1065 217Q969 393 412 440H0Z"/>
+<path fill="#F33E2E" data-fill="primary" d="M968 128Q886 121 914 206Q845 132 811 170Q825 98 881 134Q958 83 968 128Z"/>
+<g data-layer="breath">
+<g transform="translate(886 146) rotate(0) scale(16)"><path fill="#E0F3DC" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+
+
+<path fill="none" stroke="#E0F3DC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M915 341Q1214 181 1048 101"/>
+</g>
+
+</g>
+</svg>

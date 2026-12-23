@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A star shines through a fissure that continues across the frozen ground."><title>Thebe</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-drill-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-drill-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-drill-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-drill-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-drill-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="project-drill-dark"] [data-layer="breath"]{animation:comet-project-drill-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-drill-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="929" cy="176" r="91" fill="#FF5041" data-fill="primary"/>
+<g data-layer="breath">
+<g transform="translate(812 78) rotate(0) scale(13)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<circle cx="728" cy="144" r="3" fill="#FFF9EF" data-fill="text-primary"/>
+<path fill="#293E66" d="M0 344L583 362L961 199L1200 201V440H0Z"/>
+<path fill="#1B3255" d="M0 386L561 334L826 237L890 105L921 258L864 334L933 440H0Z"/>
+<path fill="#0E233E" d="M0 404L591 384L728 322L873 184L890 105L869 323L791 361L884 440H0Z"/>
+<path fill="#071221" d="M1200 61L1022 141L956 114L932 258L1041 369L961 440H1200Z"/>
+<path fill="#A4BFDF" d="M921 257L964 327L912 380L1080 440H923L887 382L937 336L883 302Z"/>
+<path fill="#76B8FF" data-fill="accent" d="M932 265L959 336L907 374L981 440H1018L920 380L966 338Z"/>
+<g data-layer="breath">
+<g transform="translate(927 240) rotate(0) scale(13)"><path fill="#A4BFDF" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+</g>
+</svg>

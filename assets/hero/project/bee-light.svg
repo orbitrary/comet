@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A flying fish leaps out of a dark swell, its arc lost among the stars."><title>Volans</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-bee-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-bee-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-bee-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-bee-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-bee-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-bee-light-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="project-bee-light"] [data-layer="breath"]{animation:comet-project-bee-light-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-bee-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="810" cy="178" r="79" fill="#F33E2E" data-fill="primary"/>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M829 266Q1048 -16 1171 133"/>
+<circle cx="1067" cy="80" r="4" fill="#101D33" data-fill="text-primary"/>
+<g transform="translate(1120 94) rotate(0) scale(13)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="1150" cy="112" r="4" fill="#101D33" data-fill="text-primary"/>
+<path fill="#B7DCD9" d="M0 357Q632 457 877 237Q728 404 1200 260V440H0Z"/>
+<path fill="#73AFB4" d="M0 380Q610 438 874 251L846 309Q1064 235 1200 353V440H0Z"/>
+<path fill="#296073" d="M0 412Q628 377 818 322Q985 264 1200 369V440Z"/>
+<g data-layer="breath">
+<path fill="#101D33" data-fill="text-primary" d="M866 215L900 209Q947 150 1027 160Q1012 190 912 222L902 246Z"/>
+
+
+<path fill="#1559E9" data-fill="accent" d="M914 197L859 121Q946 139 966 180Z"/>
+
+
+<circle cx="1002" cy="168" r="4" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+
+<path fill="#E3F4EF" d="M714 364Q951 272 1078 352Q965 321 714 364Z"/>
+<circle cx="850" cy="250" r="5" fill="#E3F4EF"/>
+<circle cx="882" cy="238" r="3" fill="#E3F4EF"/>
+<path fill="#112E43" d="M0 420Q709 317 912 393T1200 374V440H0Z"/>
+</g>
+</svg>

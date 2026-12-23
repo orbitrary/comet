@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Red light bends around a black hole."><title>Accretion disc</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="cosmos-black-hole-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="cosmos-black-hole-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="cosmos-black-hole-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="cosmos-black-hole-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-cosmos-black-hole-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="cosmos-black-hole-dark"] [data-layer="licht"]{animation:comet-cosmos-black-hole-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="cosmos-black-hole-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g data-layer="raum">
+<circle cx="709" cy="109" r="3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="767" cy="267" r="2.4" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(1074 91) rotate(0) scale(6)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1068" cy="295" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="1145" cy="205" r="2" fill="#76B8FF" data-fill="accent"/><circle cx="917" cy="66" r="2.5" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<g data-layer="licht">
+<g transform="translate(924 202) rotate(-14) scale(1)"><path fill="#FF5041" data-fill="primary" d="M-101 0A101 101 0 0 1 101 0H86A86 86 0 0 0 -86 0ZM-92 0A92 92 0 0 0 92 0H84A84 84 0 0 1 -84 0Z"/><circle cx="0" cy="0" r="79" fill="#161525"/><path fill="#FF5041" data-fill="primary" d="M-218 0C-218 -18 -116 -13 -99 -35L-100 -18C-103 -10 -178 -11 -178 0S178 13 178 0Q174 -8 100 -13L100 -25C127 -14 218 -14 218 0S-218 27 -218 0Z"/><path fill="#FF997E" d="M-215 2Q-22 21 215 2Q8 36 -215 2Z"/><path fill="none" stroke="#A1B6D8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M-101 -41A109 109 0 0 1 77 -77M-66 75A100 100 0 0 0 83 56"/></g>
+</g>
+<g data-layer="rand">
+<path fill="#603648" d="M0 375Q470 344 862 377T1200 353V440H0Z"/><path fill="#442D42" d="M0 384Q550 351 970 400T1200 372V440H0Z"/><path fill="#2D2033" d="M0 406Q558 359 919 413Q1106 433 1200 376V440H0Z"/><path fill="#161525" d="M0 428Q528 375 898 439L1200 409V440H0Z"/>
+</g>
+
+</g>
+</svg>

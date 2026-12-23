@@ -1,0 +1,89 @@
+# Empty states and mascot poses
+
+Use an empty state when the visitor needs to know what happened and what to do next. Comet includes 50 states, each with a neutral illustration, a still mascot and an animated mascot. The page supplies the message and the link independently of the picture.
+
+## Show a state on a page
+
+Create an `empty.md` page. This example shows a search result with Comet and a link back to the home page.
+
+~~~yaml
+---
+title: Search
+orb:
+  show_title: false
+  state: search
+  style: mascot
+  state_title: No matches
+  state_body: Try a shorter search term or browse the home page.
+  state_action: Back to the home page
+  url: /
+---
+~~~
+
+In Admin, open the **Comet** tab and choose **Empty state** and **Style**. The **Comet** style corresponds to `mascot` in the page header. Set `style: illustration` for the neutral picture or omit the field to inherit the theme's `empty_style` setting. The default is `illustration`.
+
+Leave out any custom text fields to use the [state catalog](../catalog/states.json) in the page language. Omit `url` to hide the action. On a multilingual site, put custom text in the corresponding language file, such as `empty.en.md` or `empty.de.md`.
+
+On a dedicated empty page the state title is the main heading. Keep `show_title: false` to prevent a duplicate. On `default.md`, the same state appears below the page content with a secondary heading. A state displays information only. Choosing `404` does not set an HTTP status, and choosing `search` does not run a query.
+
+## Find a state ID
+
+| Situation | IDs |
+| --- | --- |
+| Collections | `empty`, `drafts`, `calendar`, `favorites`, `archive`, `tasks` |
+| Search | `search`, `filtered`, `404`, `location` |
+| Access | `locked`, `sign-in`, `expired`, `verify`, `blocked`, `language` |
+| Connection | `offline`, `maintenance`, `server-error`, `timeout`, `sync`, `weather` |
+| Activity | `success`, `loading`, `update`, `history`, `reports`, `battery`, `coming-soon` |
+| Files | `upload`, `files`, `download`, `trash`, `storage`, `corrupt` |
+| Messages | `messages`, `notifications`, `comments`, `tickets` |
+| Orders | `cart`, `orders`, `receipt` |
+| Media | `photos`, `videos`, `audio`, `microphone` |
+| People | `team`, `invites`, `contacts`, `profile` |
+
+Quote the numeric ID as `state: '404'` when editing YAML by hand.
+
+## Choose a drawing
+
+Each state occupies a 320 × 200 slot. In the catalog, `path` points to the [neutral illustration](../assets/illustrations/comet-states/search.svg), `static` to the [still character](../assets/comet/static/search.svg), and `comet` to the [animated character](../assets/comet/states/search.svg). Paths start at the theme directory.
+
+The global **Enable SVG animations** switch controls the mascot. When it is off, the theme loads the still file. With motion enabled, the animated SVG remains still in print and for visitors who prefer reduced motion. In a custom template, use the helper to honor the switch.
+
+~~~twig
+<div aria-hidden="true">{{ orb_svg('states', 'search', 'comet')|raw }}</div>
+~~~
+
+The built-in layout hides the decorative drawing from assistive technology and exposes the text and action. For a meaningful standalone image, write an alternative that describes the selected picture. The catalog's `alt` and `alt_de` describe the mascot.
+
+## Add a pose without a message
+
+The [pose catalog](../catalog/poses.json) provides 50 independent square drawings. Use a pose sparingly where visitors have room to notice it. A cat whose tail gives away his hiding place works well beside a quiet section of text.
+
+~~~twig
+{{ orb_svg('poses', 'versteck')|raw }}
+~~~
+
+This follows the site motion setting. To request a still file explicitly, use `orb_svg('poses', 'versteck', 'static')`. A pose record uses `path` for animation and `static` for the still.
+
+| Group | Pose IDs |
+| --- | --- |
+| Everyday actions | `code`, `kiste`, `orbit`, `pause`, `post`, `schlaf`, `seil`, `sprung`, `suche`, `versteck`, `wartung`, `winken` |
+| In the field | `telescope`, `landing`, `radio`, `meteor`, `saucer`, `fishing`, `flutter`, `seedling`, `kite`, `compass` |
+| In the studio | `pizza`, `espresso`, `chemistry`, `paint`, `guitar`, `piano`, `magician`, `sewing`, `blueprints`, `sculptor` |
+| Time off | `boat`, `balloon`, `icecream`, `surf`, `skate`, `hammock`, `birthday`, `present`, `campfire`, `read` |
+| Ninja tricks | `tip`, `plant`, `fan`, `smoke`, `star`, `balance`, `decoy`, `trap` |
+
+## Create a state or pose
+
+Follow the [art direction guide](Comet-Designguide.md) for character proportions and motion. For a state, edit [content.json](../tools/states/content.json) for English and German copy, [labels.json](../tools/states/labels.json) for character descriptions and [marks.cjs](../tools/states/marks.cjs) for symbols. The character scenes live in [szenen.cjs](../tools/states/szenen.cjs) and [extra.cjs](../tools/states/extra.cjs), with shared parts in [figur.cjs](../tools/states/figur.cjs). Keep the ID and list order stable because position affects the ornament around each symbol.
+
+For square poses, edit the relevant subject file in [tools/poses/](../tools/poses/). The reusable vector sources are in [originals/](../tools/poses/originals/). A [crop entry](../tools/poses/crop.json) sets the left edge, top edge and side length in stage coordinates. Allow for the moving ears, paws and tail.
+
+Run only the relevant command from the Comet root. Each writes its catalog and all corresponding SVG files.
+
+~~~sh
+node tools/states/build.cjs
+node tools/poses/build.cjs
+~~~
+
+Compare the still and animated drawings in both brightness modes. Check the first and last frames, the full movement range, reduced motion and print. Follow the [editor list instructions](Comet-Designguide.md#refresh-editor-choices) if a selectable state changes.

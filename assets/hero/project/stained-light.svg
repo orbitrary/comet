@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Four stars hover in a cross above a tilted ledge of split glass."><title>Crux</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-stained-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-stained-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-stained-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-stained-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-stained-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-stained-light-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="project-stained-light"] [data-layer="breath"]{animation:comet-project-stained-light-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-stained-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="931" cy="198" r="88" fill="#F33E2E" data-fill="primary"/>
+<circle cx="851" cy="128" r="5" fill="#101D33" data-fill="text-primary"/>
+<g data-layer="breath">
+<g transform="translate(1005 93) rotate(0) scale(16)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<g transform="translate(882 254) rotate(0) scale(9)"><path fill="#E9F1F8" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<g transform="translate(1023 261) rotate(0) scale(7)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M1005 93L880 254M851 128L1023 261"/>
+<path fill="#BACDE7" d="M0 346L691 356L842 245L810 324L1072 266L1200 206V440H0Z"/>
+<path fill="#7294BB" d="M0 406L551 328L751 375L947 308L1200 179V440Z"/>
+<path fill="#E9F1F8" d="M762 440L953 300L992 283L841 417L1150 245L1001 384L1088 363L925 440Z"/>
+<path fill="#36577F" d="M0 421L702 340L745 395L635 440Z M1200 193L994 361L1129 310L931 440H1200Z"/>
+<path fill="#172B46" d="M0 411L524 403L790 352L729 440H0Z M996 440L1200 305V440Z"/>
+</g>
+</svg>

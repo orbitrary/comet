@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A train comes out of a mountain tunnel. The night sky continues its curve."><title>Auriga</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-train-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-train-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-train-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-train-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-train-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-train-light-track{50%{transform:translate(5px,-1px)}}
+.hero-motion [data-orb-hero="project-train-light"] [data-layer="breath"]{animation:comet-project-train-light-track 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-train-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="827" cy="184" r="97" fill="#F33E2E" data-fill="primary"/>
+<path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M650 294Q682 29 1091 81"/>
+<g transform="translate(1021 76) rotate(0) scale(9)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="933" cy="76" r="3" fill="#101D33" data-fill="text-primary"/>
+<path fill="#BACDE7" d="M0 366L448 352L715 224L789 305L884 227L1000 301L1200 240V440H0Z"/>
+<path fill="#7294BB" d="M0 421L550 350L742 315L934 371L1200 270V440H0Z"/>
+<path fill="#36577F" d="M1200 43L1055 133L994 221L926 244L941 374L1200 404Z"/>
+<path fill="#172B46" d="M1200 96L1118 142L1046 221L1000 243L1072 293L1062 365L1200 347Z"/>
+<path fill="#172B46" d="M951 316V265Q951 202 1004 202Q1056 203 1056 271V312Z"/>
+<path fill="none" stroke="#E9F1F8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M964 277Q950 208 1012 213"/>
+<path fill="#172B46" d="M0 406Q522 435 761 286L1199 270V440H0Z"/>
+<g data-layer="breath">
+<path fill="#F33E2E" data-fill="primary" d="M721 288L763 259L1000 254L1010 278Z"/>
+
+
+<path fill="#E9F1F8" d="M744 278L770 265L992 261L993 268Z"/>
+
+
+<path fill="none" stroke="#172B46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M786 261v20M837 260v20M888 259v20M939 258v20"/>
+</g>
+
+<path fill="#E9F1F8" d="M0 426Q496 447 756 289Q524 440 224 440H0Z"/>
+<path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M394 440Q617 390 775 299"/>
+<path fill="#7294BB" d="M622 440L821 337L1200 294V315L847 354Z"/>
+</g>
+</svg>

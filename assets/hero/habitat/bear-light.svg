@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A polar bear looks down where a crack opens onto the reflecting sea."><title>Edge of the floe</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="habitat-bear-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="habitat-bear-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="habitat-bear-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="habitat-bear-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-habitat-bear-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="habitat-bear-light"] [data-layer="glints"]{animation:comet-habitat-bear-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="habitat-bear-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="969" cy="199" r="123" fill="#F33E2E" data-fill="primary"/><g transform="translate(699 107) rotate(0) scale(6)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1033" cy="59" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="1102" cy="147" r="3" fill="#101D33" data-fill="text-primary"/><path fill="#BACDE7" d="M0 365L422 357L595 319L784 285L828 297L1200 255V440H0Z"/><path fill="#7294BB" d="M0 368L622 334L787 294L818 317L1008 302L1119 234L1200 185V440H0Z"/><path fill="#36577F" d="M0 376L843 318L1200 327V440H0Z"/><g data-layer="glints">
+<g transform="translate(927 344) rotate(0) scale(0.86)"><path fill="#F33E2E" data-fill="primary" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(945 356) rotate(0) scale(1.35)"><path fill="#E9F1F8" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(882 378) rotate(0) scale(2.14)"><path fill="#6389B3" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(800 400) rotate(0) scale(1.53)"><path fill="#E9F1F8" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+<path fill="#BACDE7" d="M0 380L783 308L777 361L602 398L626 440H0Z M996 293H1200V440H712L1017 375L980 353Z"/><path fill="#E9F1F8" d="M0 355L523 335L711 285L783 308L555 364L623 390L0 423ZM1200 270L1066 276L993 293L1111 309L987 332L1200 348Z"/><path fill="#1559E9" data-fill="accent" d="M758 315L783 308L777 361L751 367Z M989 335L1034 361L994 356Z"/><path fill="#172B46" d="M1003 288L1092 289L1200 296V302Z"/><path fill="#F6FBFF" d="M1128 233Q1141 220 1132 215Q1130 178 1078 174Q1044 174 1022 187L974 208L948 239L954 248L971 239L982 241L1007 231L999 282L988 291H1018L1039 238L1080 237L1094 286L1085 293H1111L1117 259Z"/><circle cx="983" cy="206" r="7" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="967" cy="226" r="2.4" fill="#172B46"/><circle cx="950" cy="245" r="4" fill="#172B46"/><path fill="#B4CBE5" d="M1043 227L1081 226L1089 243L1069 239L1057 273L1036 273L1043 264Z M1129 214L1130 260L1150 289H1125L1114 266Z"/>
+</g>
+</svg>

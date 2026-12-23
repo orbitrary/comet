@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Long blue shadows divide the boards of a pier. A small pavilion frames the sunset."><title>End of the pier</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="district-pier-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="district-pier-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="district-pier-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="district-pier-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-district-pier-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="district-pier-light"] [data-layer="light"]{animation:comet-district-pier-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="district-pier-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="944" cy="245" r="88" fill="#F33E2E" data-fill="primary"/><circle cx="764" cy="168" r="4" fill="#1559E9" data-fill="accent"/><g transform="translate(1068 88) rotate(0) scale(5)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1090" cy="116" r="2" fill="#101D33" data-fill="text-primary"/><path fill="#BACDE7" d="M0 330Q411 322 696 293L780 280L846 299H1040L1116 268L1200 274V440H0Z"/><path fill="#7294BB" d="M0 350Q404 349 686 317L848 293H1200V440H0Z"/><path fill="#E9F1F8" d="M665 325L932 300L980 307L936 322L1113 372L1033 379L1200 424V440H986L992 416L844 363Z"/><g data-layer="light">
+<g transform="translate(959 317) rotate(0) scale(0.42)"><path fill="#F33E2E" data-fill="primary" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(1037 370) rotate(0) scale(1.02)"><path fill="#FB8B69" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(1101 395) rotate(0) scale(0.93)"><path fill="#FB8B69" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(1160 337) rotate(0) scale(1.02)"><path fill="#E9F1F8" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+<path fill="none" stroke="#172B46" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M886 227V337M1011 228V339M840 297H1045"/><path fill="#172B46" d="M840 230L946 178L1048 230Z M372 440L885 296H958L827 440Z"/><path fill="#36577F" d="M945 178L1048 230H981Z M411 440L887 302H954L777 440Z"/><path fill="#1559E9" data-fill="accent" d="M372 440L885 296H902L419 440Z"/><path fill="none" stroke="#172B46" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M855 311H942M809 325H924M746 345H899M660 369H868M542 403H832"/><path fill="none" stroke="#172B46" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M365 438V370M569 394V334M716 353V306M804 328V291M848 315V280M850 283L365 370"/><path fill="#172B46" d="M0 370L278 376L343 400L435 440H0Z"/>
+</g>
+</svg>

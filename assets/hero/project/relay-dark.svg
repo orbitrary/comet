@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small shuttle relays a signal over the curved limb of a red world."><title>Elara</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-relay-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-relay-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-relay-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-relay-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-relay-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-relay-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-relay-dark-track{50%{transform:translate(5px,-1px)}}
+.hero-motion [data-orb-hero="project-relay-dark"] [data-layer="breath"]{animation:comet-project-relay-dark-track 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-relay-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<path fill="#293E66" d="M0 407Q627 394 1200 50V440H0Z"/>
+<path fill="#FF5041" data-fill="primary" d="M599 440Q946 158 1200 131V440Z"/>
+<path fill="#FF997E" d="M784 305Q1045 164 1200 169V227Q985 199 784 305Z"/>
+<path fill="#0E233E" d="M659 431Q938 232 1200 252V440H659Z"/>
+<path fill="#071221" d="M0 440Q804 268 1200 306V440Z"/>
+<path fill="#1B3255" d="M853 391Q986 315 1200 323V348Q981 343 853 391Z"/>
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M564 319Q744 45 1160 40"/>
+<circle cx="681" cy="197" r="3" fill="#FFF9EF" data-fill="text-primary"/>
+<circle cx="1059" cy="46" r="5" fill="#76B8FF" data-fill="accent"/>
+<g data-layer="breath">
+<path fill="#FFF9EF" data-fill="text-primary" d="M810 99l29 -11l7 21l-28 11ZM849 86l28 -10l8 19l-28 12Z"/>
+
+
+<circle cx="848" cy="104" r="13" fill="#76B8FF" data-fill="accent"/>
+</g>
+
+<path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M875 176q31 0 42 -26M888 189q42 -4 50 -38"/>
+<g transform="translate(1183 364) rotate(0) scale(7)"><path fill="#A4BFDF" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+</svg>

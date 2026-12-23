@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two threads of light pass a branching trail above a flooded valley."><title>Mirach</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-comets-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-comets-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-comets-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-comets-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-comets-light-drift{50%{transform:translate(-5px,3px)}}
+.hero-motion [data-orb-hero="project-comets-light"] [data-layer="breath"]{animation:comet-project-comets-light-drift 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-comets-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="translate(984 75) rotate(0) scale(7)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="831" cy="136" r="3" fill="#101D33" data-fill="text-primary"/>
+<circle cx="679" cy="241" r="3" fill="#101D33" data-fill="text-primary"/>
+<g data-layer="breath">
+<path fill="#F33E2E" data-fill="primary" d="M1161 34Q980 136 879 245Q806 308 822 242Q865 175 1161 34Z"/>
+
+
+<path fill="#FB8B69" d="M1122 67Q926 184 836 255L852 226Z"/>
+
+
+<g transform="translate(852 239) rotate(0) scale(19)"><path fill="#F0E9F7" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+
+
+<path fill="#1559E9" data-fill="accent" d="M1187 147L984 248Q948 265 974 232Z"/>
+
+
+<circle cx="982" cy="239" r="6" fill="#F0E9F7"/>
+</g>
+
+<path fill="#CBC0D9" d="M0 382L493 356L808 298L845 321L936 277L1055 343L1200 295V440H0Z"/>
+<path fill="#8D80AD" d="M0 378L537 352L820 310L925 324L1060 321L1200 393V440H0Z"/>
+<path fill="#262040" d="M0 397L583 346L874 342L774 440H0Z M1026 329L1200 256V440H1108L883 376Z"/>
+<path fill="#F0E9F7" d="M576 440L909 345L865 318L928 344L1031 314L941 353L723 440Z"/>
+<path fill="#FB8B69" d="M690 440L911 358L761 430Z"/>
+</g>
+</svg>

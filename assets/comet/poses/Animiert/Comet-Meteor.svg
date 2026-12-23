@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="93 -115 1110 1110" role="img" aria-label="Comet rides a shooting star. He looks very sure of the steering." class="orb-comet-pose-meteor" stroke-linecap="round" stroke-linejoin="round">
+<style>
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes orb-comet-pose-meteor-schwanz-1{50%{transform:translate(293px,441px) rotate(6deg) translate(-293px,-441px)}66%{transform:translate(293px,441px) rotate(-2.4deg) translate(-293px,-441px)}0%,33%,81%,100%{transform:translate(293px,441px) rotate(0deg) translate(-293px,-441px)}}
+.orb-comet-pose-meteor-schwanz-1{animation:orb-comet-pose-meteor-schwanz-1 5.7s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-meteor-schal-2{50%{transform:translate(303px,378px) rotate(5deg) translate(-303px,-378px)}66%{transform:translate(303px,378px) rotate(-2deg) translate(-303px,-378px)}0%,33%,81%,100%{transform:translate(303px,378px) rotate(0deg) translate(-303px,-378px)}}
+.orb-comet-pose-meteor-schal-2{animation:orb-comet-pose-meteor-schal-2 6.1s ease-in-out 0.4s infinite;}
+@keyframes orb-comet-pose-meteor-blick-3{0%,53%,56.7%,100%{transform:translate(1042px,305px) scale(1,1) translate(-1042px,-305px)}54.6%,55%{transform:translate(1042px,305px) scale(1,0.085) translate(-1042px,-305px)}}
+.orb-comet-pose-meteor-blick-3{animation:orb-comet-pose-meteor-blick-3 6.9s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-meteor-blick-4{0%,53%,56.7%,100%{transform:translate(1156px,274px) scale(1,1) translate(-1156px,-274px)}54.6%,55%{transform:translate(1156px,274px) scale(1,0.085) translate(-1156px,-274px)}}
+.orb-comet-pose-meteor-blick-4{animation:orb-comet-pose-meteor-blick-4 6.9s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-meteor-wave-5{50%{transform:translate(496px,269px) rotate(-9deg) translate(-496px,-269px)}66%{transform:translate(496px,269px) rotate(3.6deg) translate(-496px,-269px)}0%,33%,81%,100%{transform:translate(496px,269px) rotate(0deg) translate(-496px,-269px)}}
+.orb-comet-pose-meteor-wave-5{animation:orb-comet-pose-meteor-wave-5 6.5s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-meteor-flight-6{50%{transform:translate(18px,-12px)}0%,100%{transform:translate(0px,0px)}}
+.orb-comet-pose-meteor-flight-6{animation:orb-comet-pose-meteor-flight-6 6.1s ease-in-out 0s infinite;}
+@keyframes orb-comet-pose-meteor-spark-7{34%{opacity:0.15}39%{opacity:1}45%{opacity:0.45}0%,24%,52%,100%{opacity:1}}
+.orb-comet-pose-meteor-spark-7{animation:orb-comet-pose-meteor-spark-7 6.3s ease-in-out 0.8s infinite;}
+@keyframes orb-comet-pose-meteor-speed-8{50%{transform:translate(-26px,15px)}0%,100%{transform:translate(0px,0px)}}
+.orb-comet-pose-meteor-speed-8{animation:orb-comet-pose-meteor-speed-8 6.5s ease-in-out 0s infinite;}
+}
+@media (prefers-reduced-motion:reduce),print{.orb-comet-pose-meteor [class^="orb-comet-"]{animation:none!important}}
+</style>
+<g class="orb-comet-pose-meteor-flight-6"><g transform="translate(297 45) rotate(-7) scale(1)"><g class="orb-comet-pose-meteor-schwanz-1"><g data-part="schwanz" data-pivot="293 441">
+<path d="M315 409C279 388 255 425 223 452Q163 505 143 455Q133 425 165 422Q145 383 99 405Q110 406 115 412Q81 411 67 441Q80 435 85 441C49 543 185 589 263 507L329 460Z" fill="#808B9E"/>
+<path d="M173 477L193 472Q179 508 207 543L186 550Q162 524 173 477Z M209 462L225 448Q221 495 249 518L233 530Q204 502 209 462Z" fill="#46536A"/>
+<path d="M315 409C279 388 255 425 223 452Q163 505 143 455Q133 425 165 422Q145 383 99 405Q110 406 115 412Q81 411 67 441Q80 435 85 441C49 543 185 589 263 507L329 460Z" fill="none" stroke="#101D33" stroke-width="11"/>
+</g></g><g class="orb-comet-pose-meteor-schal-2"><g data-part="schal-ende" data-pivot="303 378">
+<path d="M323 360C239 350 164 203 48 279Q97 287 123 320Q77 326 53 372C166 313 190 424 344 400Z" fill="#F33E2E" stroke="#101D33" stroke-width="11"/>
+</g></g><g data-part="hinterpfote-rechts" data-pivot="494 420">
+<path d="M487 394C517 370 552 405 569 438Q601 455 579 477Q585 501 559 508Q534 519 508 499L462 436Z" fill="#FFFEFA" stroke="#101D33" stroke-width="11"/>
+<path d="M569 447Q552 449 548 470Q561 454 579 456Z M581 473Q555 475 551 494Q569 481 585 484Z" fill="#101D33"/>
+</g><g data-part="koerper" data-pivot="384 362">
+<path d="M325 322C289 355 254 406 245 461Q225 482 238 499Q259 519 300 489C344 452 414 419 475 430Q524 427 550 366L554 277L508 268C475 336 411 350 325 322Z" fill="#101D33" stroke="#101D33" stroke-width="11"/>
+</g><g data-part="schal" data-pivot="366 358">
+<path d="M245 321Q377 396 486 270Q490 390 327 391Q270 389 245 321Z" fill="#F33E2E" stroke="#101D33" stroke-width="11"/>
+</g><g data-part="kopf" data-pivot="342 325.85">
+<g transform="translate(342 216) rotate(-7) scale(0.845) translate(-1070 -302)">
+<g>
+<path fill="#808B9E" stroke="#101D33" stroke-width="11" d="M957 452C913 436 885 406 878 378Q890 376 893 373Q870 369 860 352Q879 351 890 339Q863 335 858 301Q877 309 898 299Q878 289 874 269Q904 277 917 260C919 212 944 134 967 133Q991 128 1039 186L1043 177Q1056 183 1062 193L1070 184Q1080 186 1086 196Q1093 183 1108 177L1113 186C1136 143 1171 114 1188 128C1211 142 1235 202 1242 251Q1252 272 1281 267Q1278 290 1251 298Q1266 307 1287 302Q1280 337 1251 348Q1263 354 1274 353Q1253 389 1209 418Z"/>
+<g data-part="ohr-stern" data-pivot="977 192">
+<path fill="#FFF4DF" stroke="#101D33" stroke-width="5" d="M965 163Q970 153 976 163L987 180L1008 186Q1017 189 1008 196L988 207L981 225Q978 234 971 224L962 207L943 201Q934 197 943 191L960 181Z"/>
+</g>
+<g data-part="ohr-rechts" data-pivot="1175 192">
+<path fill="#FFF4DF" stroke="#101D33" stroke-width="5" d="M1143 193Q1160 159 1179 149Q1200 170 1207 211Q1175 196 1143 193Z"/>
+</g>
+<path fill="#46536A" d="M1059 204L1070 214L1084 202Q1086 225 1068 236Q1051 222 1059 204Z"/>
+<path fill="none" stroke="#101D33" stroke-width="8" d="M1039 186L1034 204M1112 186L1120 202"/>
+<g data-part="maske">
+<path fill="#101D33" stroke="#101D33" stroke-width="10" d="M918 428C907 418 884 370 950 368L1166 338Q1191 364 1221 362C1214 480 995 516 918 428Z"/>
+<path fill="#FFF4DF" stroke="#101D33" stroke-width="10" d="M928 340C914 271 990 240 1044 247Q1075 253 1098 236C1152 195 1233 236 1225 306C1221 339 1192 359 1145 349C1076 334 1047 399 965 377Q936 369 928 340Z"/>
+<path fill="none" stroke="#FFF4DF" stroke-width="10" d="M923 397Q943 386 966 389M938 421Q953 404 973 403"/>
+</g>
+<g data-part="augen">
+<g class="orb-comet-pose-meteor-blick-3"><g data-part="auge-links" data-pivot="1042 305">
+<path fill="#101D33" d="M1003 309C989 263 1043 243 1077 282L1042 305L1085 310C1090 352 1014 365 1003 309Z"/>
+</g></g>
+<g class="orb-comet-pose-meteor-blick-4"><g data-part="auge-rechts" data-pivot="1156 274">
+<path fill="#101D33" d="M1128 283C1113 241 1168 219 1193 255L1166 272L1200 279C1206 319 1142 327 1128 283Z"/>
+</g></g>
+</g>
+</g>
+</g>
+</g><g class="orb-comet-pose-meteor-wave-5"><g data-part="pfote-rechts" data-pivot="533 277">
+<path d="M501 272C473 230 501 188 536 194Q557 196 552 223C584 187 627 199 619 228Q642 238 624 267Q625 299 587 300Q554 331 526 304Z" fill="#FFFEFA" stroke="#101D33" stroke-width="11"/>
+<path d="M573 245Q594 220 623 224L625 237Q600 230 573 245M585 266Q608 251 629 259L628 271Q610 264 585 266M547 216Q542 226 547 246Q557 224 562 218Z" fill="#101D33"/>
+</g></g><g transform="translate(434 552) rotate(-6) scale(1)"><path d="M-77-15L-472 72L-352 82L-508 193L-324 155L-363 199L-33 86Z" fill="#F33E2E" stroke="#101D33" stroke-width="12"/><path d="M-96 37L-257 77L-203 87L-340 149L-92 86Z" fill="#FFF4DF"/><circle cx="0" cy="0" r="146" fill="#CDDAF3" stroke="#101D33" stroke-width="12"/><ellipse cx="77" cy="-45" rx="27" ry="42" fill="#B5C4DF"/><ellipse cx="39" cy="70" rx="43" ry="29" fill="#B5C4DF"/><circle cx="-92" cy="34" r="27" fill="#B5C4DF"/></g><g data-part="hinterpfote-links" data-pivot="271 482">
+<path d="M250 465Q274 478 297 489Q318 553 276 568Q248 578 232 559Q210 558 216 525Q212 505 232 493Z" fill="#FFFEFA" stroke="#101D33" stroke-width="11"/>
+<path d="M243 523Q232 541 243 567L232 558Q224 534 243 523 M273 529Q263 549 276 569L263 569Q252 547 273 529" fill="#101D33"/>
+</g><g data-part="pfote-links" data-pivot="349 405">
+<path d="M325 400C277 453 359 503 389 454Q417 457 420 435C449 408 364 363 325 400Z" fill="#FFFEFA" stroke="#101D33" stroke-width="11"/>
+<path d="M355 433Q378 439 378 471L389 462Q385 434 355 433M386 416Q414 435 405 454L418 446Q419 428 386 416" fill="#101D33"/>
+</g></g></g><g transform="translate(1051 206) rotate(0) scale(0.93)"><g class="orb-comet-pose-meteor-spark-7"><g transform="translate(0 0) rotate(0) scale(0.95)"><path d="M0-40Q4-6 39 0Q5 6 0 40Q-6 6-39 0Q-5-6 0-40Z" fill="#1559E9"/></g><g transform="translate(61 -54) rotate(0) scale(0.5)"><path d="M0-40Q4-6 39 0Q5 6 0 40Q-6 6-39 0Q-5-6 0-40Z" fill="#F33E2E"/></g></g></g><g class="orb-comet-pose-meteor-speed-8"><path d="M237 460L310 426M203 530L355 459" fill="none" stroke="#1559E9" stroke-width="12"/></g>
+</svg>

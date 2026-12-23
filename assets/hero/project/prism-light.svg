@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A red star splits into a fan of colour in a translucent ice ridge."><title>Alnair</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-prism-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-prism-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-prism-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-prism-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-prism-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-prism-light-drift{50%{transform:translate(-5px,3px)}}
+.hero-motion [data-orb-hero="project-prism-light"] [data-layer="breath"]{animation:comet-project-prism-light-drift 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-prism-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="breath">
+<g transform="translate(733 182) rotate(0) scale(38)"><path fill="#F33E2E" data-fill="primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<circle cx="733" cy="182" r="11" fill="#F33E2E" data-fill="primary"/>
+<circle cx="705" cy="112" r="3" fill="#101D33" data-fill="text-primary"/>
+<circle cx="1012" cy="90" r="2" fill="#101D33" data-fill="text-primary"/>
+<path fill="none" stroke="#F33E2E" data-stroke="primary" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M733 182L916 213"/>
+<path fill="#B7DCD9" d="M0 355L476 381L828 297L941 92L1039 249L1200 352V440H0Z"/>
+<path fill="#E3F4EF" d="M941 92L912 267L941 315L832 312Z"/>
+<path fill="#296073" d="M941 92L1104 342L944 309L912 267Z"/>
+<path fill="#F33E2E" data-fill="primary" d="M837 198L955 210L1200 110V136L959 219L837 205Z"/>
+<path fill="#FB8B69" d="M959 219L1200 162V183L965 228Z"/>
+<path fill="#1559E9" data-fill="accent" d="M965 228L1200 207V240Z"/>
+<path fill="#73AFB4" d="M0 368L496 393L902 327L1005 354L1200 284V440H0Z"/>
+<path fill="#112E43" d="M0 434L429 385L666 395L1008 307L876 374L1200 336V440H0Z"/>
+</g>
+</svg>

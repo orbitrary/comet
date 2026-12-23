@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="The shadow of a solitary stone stretches across the time marks cut into a dune."><title>Horologium</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-sundial-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-sundial-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-sundial-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-sundial-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-sundial-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-sundial-light-drift{50%{transform:translate(-5px,3px)}}
+.hero-motion [data-orb-hero="project-sundial-light"] [data-layer="breath"]{animation:comet-project-sundial-light-drift 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-sundial-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="1044" cy="149" r="80" fill="#F33E2E" data-fill="primary"/>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M646 204Q890 -75 1168 113"/>
+<g data-layer="breath">
+<g transform="translate(824 76) rotate(0) scale(9)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<circle cx="667" cy="181" r="3" fill="#101D33" data-fill="text-primary"/>
+<circle cx="1144" cy="101" r="3" fill="#101D33" data-fill="text-primary"/>
+<path fill="#E3C6AE" d="M0 380Q411 311 678 337Q812 337 1034 233L1200 210V440H0Z"/>
+<path fill="#BB8271" d="M0 439L0 393Q613 406 848 293Q992 234 1200 319V440Z"/>
+<path fill="#76495B" d="M0 422Q591 401 777 326Q879 273 1200 352V440H0Z"/>
+<path fill="#FFF0D7" d="M843 311L920 127L901 310Z"/>
+<path fill="#312438" d="M920 127L943 309L901 310Z"/>
+<path fill="#312438" d="M843 311L943 309L588 408L479 417Z"/>
+<path fill="none" stroke="#FFF0D7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M699 364l-16 -8M778 377l-6 -15M870 388v-18M985 390l7 -21M1093 380l15 -17"/>
+<path fill="#FB8B69" d="M947 312L1200 322L1200 332Z"/>
+</g>
+</svg>

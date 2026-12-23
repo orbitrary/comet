@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A many-sided moon grazes the edge of a widening blue signal."><title>Proteus</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-radar-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-radar-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-radar-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-radar-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-radar-light-turn{50%{transform:rotate(3deg)}}
+.hero-motion [data-orb-hero="project-radar-light"] [data-layer="breath"]{transform-box:fill-box;transform-origin:50% 50%;animation:comet-project-radar-light-turn 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-radar-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<path fill="#F33E2E" data-fill="primary" d="M871 99L981 63L1072 142L1046 241L947 285L837 209Z"/>
+<path fill="#FB8B69" d="M871 99L963 99L981 63L1072 142L940 131L837 209Z"/>
+<path fill="#546282" d="M837 209L946 142L1016 217L947 285Z"/>
+<path fill="#24304E" d="M947 285L1016 217L1072 142L1046 241Z"/>
+<path fill="#D3D7E2" d="M0 415Q372 400 828 295L1200 386V440H0Z"/>
+<path fill="#8A9EBB" d="M0 397L456 370L626 326L730 386L992 339L1200 399V440Z"/>
+<path fill="#24304E" d="M0 440L467 361L651 354L748 274L871 346L970 421L1200 365V440Z"/>
+<g data-layer="breath">
+<path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M770 166Q857 238 837 302M800 120Q908 215 886 316M829 84Q942 196 926 308"/>
+</g>
+
+<circle cx="755" cy="276" r="7" fill="#1559E9" data-fill="accent"/>
+<path fill="none" stroke="#F2F4FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M755 276L727 318M755 276L792 322"/>
+</g>
+</svg>

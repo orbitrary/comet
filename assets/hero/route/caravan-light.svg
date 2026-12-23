@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A camper van follows a hairpin bend along the red walls of a canyon."><title>The sandstone bend</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="route-caravan-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="route-caravan-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="route-caravan-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="route-caravan-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-route-caravan-light-drift{50%{transform:translate(-5px,3px)}}
+.hero-motion [data-orb-hero="route-caravan-light"] [data-layer="dust"]{animation:comet-route-caravan-light-drift 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="route-caravan-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="868" cy="214" r="99" fill="#F33E2E" data-fill="primary"/><circle cx="678" cy="161" r="4" fill="#1559E9" data-fill="accent"/><circle cx="790" cy="119" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="985" cy="78" r="3" fill="#1559E9" data-fill="accent"/><path fill="#E3C6AE" d="M0 381L598 359L713 304L753 237L831 235L845 266L945 281L995 235L1034 131L1167 120L1200 201V440H0Z"/><path fill="#BB8271" d="M0 390L584 363L661 277L753 277L767 315L982 302L1024 234L1110 227L1134 113L1200 88V440H0Z"/><path fill="#76495B" d="M0 408L494 361L697 349L812 388L915 387L1200 266V440H0Z"/><path fill="#FFF0D7" d="M771 440Q601 363 898 318Q1197 295 1024 232Q1265 283 1027 340Q797 389 935 440Z"/><g data-layer="dust">
+<circle cx="980" cy="311" r="14" fill="#E3C6AE"/><circle cx="1010" cy="302" r="13" fill="#E3C6AE"/><circle cx="1027" cy="304" r="6" fill="#FFF0D7"/>
+</g>
+<g transform="translate(917 336) rotate(-8) scale(0.83)"><rect x="-59" y="-81" width="122" height="56" rx="9" fill="#FFF9EF" data-fill="background-secondary"/><path fill="#F33E2E" data-fill="primary" d="M-79 -68H58V-7H-100V-35Z"/><rect x="-48" y="-62" width="43" height="29" rx="4" fill="#312438"/><rect x="3" y="-62" width="42" height="29" rx="4" fill="#312438"/><path fill="#312438" d="M-76 -62H-59V-33H-91Z"/><rect x="-98" y="-25" width="159" height="7" rx="0" fill="#1559E9" data-fill="accent"/><circle cx="-63" cy="-8" r="15" fill="#312438"/><circle cx="-63" cy="-8" r="6" fill="#FFF0D7"/><circle cx="30" cy="-8" r="15" fill="#312438"/><circle cx="30" cy="-8" r="6" fill="#FFF0D7"/><rect x="-43" y="-94" width="77" height="14" rx="5" fill="#312438"/></g><path fill="#312438" d="M0 405L601 366L700 388L530 440H0Z M1027 440L1128 310L1154 204L1200 179V440Z"/>
+</g>
+</svg>

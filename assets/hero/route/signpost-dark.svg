@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Blue and red arrows point down two paths that part around a hill."><title>A choice of valleys</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="route-signpost-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="route-signpost-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="route-signpost-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="route-signpost-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-route-signpost-dark-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="route-signpost-dark"] [data-layer="fireflies"]{animation:comet-route-signpost-dark-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="route-signpost-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="760" cy="229" r="44" fill="#FF5041" data-fill="primary"/><path fill="#284B4C" d="M0 390L551 326L674 239L736 288L865 264L954 208L1063 270L1200 169V440H0Z"/><path fill="#1B3B40" d="M0 380L550 337L720 286L861 325L1011 268L1064 281L1200 246V440H0Z"/><path fill="#0D2B33" d="M0 410Q475 386 856 325L1055 297L1200 330V440H0Z"/><path fill="#ABCFAE" d="M689 440Q797 419 881 378Q896 347 743 323L782 324Q924 342 943 365Q978 343 1130 296L1151 294Q1013 365 978 392L924 440Z"/><path fill="#07191F" d="M0 403L562 364L727 394L671 440H0Z M1090 440L1200 345V440Z"/><g transform="translate(616 399) rotate(0) scale(1.23)"><path fill="#07191F" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(666 387) rotate(0) scale(1.73)"><path fill="#07191F" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(701 395) rotate(0) scale(1.37)"><path fill="#07191F" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1174 364) rotate(0) scale(1.51)"><path fill="#07191F" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1190 365) rotate(0) scale(2.03)"><path fill="#07191F" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><rect x="935" y="139" width="14" height="231" rx="0" fill="#07191F"/><rect x="942" y="139" width="7" height="231" rx="0" fill="#1B3B40"/><path fill="#76B8FF" data-fill="accent" d="M963 164H818L788 182L818 200H963Z"/><path fill="#FF5041" data-fill="primary" d="M919 222H1054L1082 238L1054 256H919Z"/><circle cx="942" cy="182" r="4" fill="#FFF9EF" data-fill="text-primary"/><circle cx="942" cy="239" r="4" fill="#FFF9EF" data-fill="text-primary"/><g data-layer="fireflies">
+<g transform="translate(769 132) rotate(0) scale(5)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="831" cy="257" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="1096" cy="126" r="4" fill="#76B8FF" data-fill="accent"/><circle cx="1043" cy="181" r="2" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+
+</g>
+</svg>

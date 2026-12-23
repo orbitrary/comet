@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Twin ski tracks weave around a stand of fir trees and disappear into the pass."><title>Blue run</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="route-snowshoe-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="route-snowshoe-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="route-snowshoe-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#76B8FF)}
+[data-orb-hero="route-snowshoe-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="route-snowshoe-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-route-snowshoe-dark-drift{50%{transform:translate(-5px,3px)}}
+.hero-motion [data-orb-hero="route-snowshoe-dark"] [data-layer="snow"]{animation:comet-route-snowshoe-dark-drift 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="route-snowshoe-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="979" cy="193" r="85" fill="#FF5041" data-fill="primary"/><path fill="#293E66" d="M0 380L425 363L605 290L697 138L786 224L864 168L972 274L1096 215L1200 98V440H0Z"/><path fill="#A4BFDF" d="M639 233L697 138L768 208L711 179L700 201L681 183Z M795 220L864 168L896 200L860 190L832 213Z M1110 203L1200 98L1200 148L1174 146L1156 180L1141 172Z"/><path fill="#1B3255" d="M0 390L584 323L762 248L882 281L926 256L1000 279L1200 195V440H0Z"/><path fill="#6A91BD" d="M0 357Q420 403 701 323Q836 285 906 286Q1054 266 1200 324V440H0Z"/><path fill="#293E66" d="M0 400L604 363Q705 341 813 344Q633 375 460 440H0Z M1096 440L1200 377V440Z"/><path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M971 278C1200 326 818 290 836 338C857 379 1241 315 979 445M982 278C1212 332 842 300 859 334C878 366 1297 321 1037 445"/><g transform="translate(723 351) rotate(0) scale(0.79)"><path fill="#0E233E" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(756 338) rotate(0) scale(1.26)"><path fill="#0E233E" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(792 333) rotate(0) scale(0.7)"><path fill="#0E233E" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1144 373) rotate(0) scale(1.17)"><path fill="#0E233E" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1190 354) rotate(0) scale(1.74)"><path fill="#0E233E" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><path fill="#1B3255" d="M0 421Q501 445 742 339L653 408L583 440H0Z"/><g transform="translate(656 421) rotate(0) scale(1.44)"><path fill="#071221" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(600 472) rotate(0) scale(1.8)"><path fill="#071221" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1162 434) rotate(0) scale(1.62)"><path fill="#071221" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1190 441) rotate(0) scale(2.1)"><path fill="#071221" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g data-layer="snow">
+<circle cx="752" cy="99" r="4" fill="#76B8FF" data-fill="accent"/><circle cx="777" cy="92" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="873" cy="63" r="2" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(958 77) rotate(0) scale(5)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="826" cy="121" r="3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="722" cy="40" r="1.8" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+
+</g>
+</svg>

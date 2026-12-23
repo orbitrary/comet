@@ -1,0 +1,15 @@
+enabled: true
+streams:
+  schemes:
+    theme:
+      type: ReadOnlyStream
+      prefixes:
+        '': ['user://themes/comet', 'user://themes/aurora']
+brand: Orbitrary
+palette: comet
+tailwind4:
+  input: css/site.css
+  output: build/css/site.css
+  sources: ['../aurora/templates', '../aurora/js', '../aurora/blueprints', templates, blueprints, 'user://pages', 'user://config', plugin-templates]
+  safelist_files: ['../aurora/available-classes.md','available-classes.md']
+default_art: quiet-orbit

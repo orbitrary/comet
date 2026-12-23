@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A crane follows a line of stars over the red wetlands."><title>Grus</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-crane-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-crane-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-crane-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-crane-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-crane-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-crane-light-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="project-crane-light"] [data-layer="breath"]{animation:comet-project-crane-light-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-crane-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="861" cy="168" r="104" fill="#F33E2E" data-fill="primary"/>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M888 156L1023 131L1102 85L1184 62"/>
+<circle cx="1023" cy="131" r="4" fill="#101D33" data-fill="text-primary"/>
+<g transform="translate(1102 85) rotate(0) scale(10)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="1184" cy="62" r="3" fill="#101D33" data-fill="text-primary"/>
+<g data-layer="breath">
+<path fill="#312438" d="M669 210L807 166L744 99Q815 116 851 154Q923 159 954 136L975 138L928 161L871 169L848 250L825 176Z"/>
+</g>
+
+<path fill="#E3C6AE" d="M0 374L451 367L816 239L918 284L1070 257L1200 294V440H0Z"/>
+<path fill="#BB8271" d="M0 394L600 322L1113 279L1200 316V440Z"/>
+<path fill="#FFF0D7" d="M499 440L913 297L861 323L1045 308L809 366L883 382Z"/>
+<path fill="#76495B" d="M0 398L612 335L856 292L696 354L782 357L541 440H0Z"/>
+<path fill="#312438" d="M0 411L525 399L660 422L518 440H0Z M1020 440L1119 275L1090 405L1193 305L1153 390L1200 373V440Z"/>
+</g>
+</svg>

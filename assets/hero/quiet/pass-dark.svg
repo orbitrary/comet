@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A winding trail leads between blue ridges towards the red sunrise."><title>Mountain pass</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="quiet-pass-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="quiet-pass-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="quiet-pass-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-quiet-pass-dark-rise{50%{transform:translateY(-3px)}}
+.hero-motion [data-orb-hero="quiet-pass-dark"] [data-layer="himmelspunkte"]{animation:comet-quiet-pass-dark-rise 24s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="quiet-pass-dark">
+
+<g data-layer="himmel">
+<rect width="1200" height="440" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g data-layer="himmelspunkte">
+<circle cx="891" cy="255" r="73" fill="#FF5041" data-fill="primary"/><circle cx="761" cy="169" r="3.8" fill="#76B8FF" data-fill="accent"/><g transform="translate(1092 116) rotate(0) scale(7)"><path fill="#C1CEE4" d="M-1 0Q-.08 -.08 0 -1Q.08 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Z"/></g>
+</g>
+<g data-layer="berg">
+<path fill="#283B60" d="M0 380L248 393L432 344L584 327L666 297L756 236L844 291L924 304L1060 230L1197 284L1200 288V440H0Z"/><path fill="#1D3050" d="M0 355L274 395L451 373L665 338L771 272L888 315L1012 268L1121 186L1200 250V440H0Z"/><path fill="#496287" d="M1008 271L1121 186L1173 228L1125 206L1096 246L1092 226ZM726 277L756 236L793 259L761 247Z"/>
+</g>
+<g data-layer="kamm">
+<path fill="#152646" d="M0 406L244 373L423 393L621 332L723 322L881 356L994 305L1102 262L1200 246V440H0Z"/>
+</g>
+<g data-layer="bahn">
+<path fill="#829CC3" d="M435 440C597 382 1031 385 902 330Q868 315 884 306Q874 316 918 331C1093 384 713 400 622 440Z"/><path fill="#152646" d="M504 440C654 384 1030 387 909 331Q901 328 893 322L919 333C1044 387 709 393 571 440Z"/><circle cx="889" cy="309" r="6" fill="#101D33" data-fill="background-secondary"/><circle cx="889" cy="309" r="3.6" fill="#76B8FF" data-fill="accent"/>
+</g>
+<g data-layer="hang">
+<path fill="#071221" d="M0 400L260 394L400 404L520 400L689 380L472 434L458 440H0Z"/>
+</g>
+<g data-layer="fels">
+<path fill="#071221" d="M734 440L917 396L972 352L1004 352L1041 330L1090 325L1200 270V440Z"/>
+</g>
+
+</g>
+</svg>

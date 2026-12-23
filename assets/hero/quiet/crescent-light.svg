@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A red crescent casts a narrow light over violet dunes."><title>Crescent</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="quiet-crescent-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="quiet-crescent-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="quiet-crescent-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-quiet-crescent-light-rise{50%{transform:translateY(-3px)}}
+.hero-motion [data-orb-hero="quiet-crescent-light"] [data-layer="finsternis"]{animation:comet-quiet-crescent-light-rise 24s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="quiet-crescent-light">
+
+<g data-layer="himmel">
+<rect width="1200" height="440" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="bahn">
+<path fill="none" stroke="#374D70" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M597 337C698 217 993 159 1183 241Q1215 255 1245 274"/><circle cx="680" cy="272.23" r="9" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="680" cy="272.23" r="6" fill="#1559E9" data-fill="accent"/><circle cx="1124" cy="125" r="2.5" fill="#23385A"/>
+</g>
+<g data-layer="finsternis">
+<circle cx="921" cy="205" r="85" fill="#F33E2E" data-fill="primary"/><circle cx="942" cy="190" r="78" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="942" cy="190" r="75" fill="#172440"/><g transform="translate(996 138) rotate(0) scale(10)"><path fill="#FFF9EF" data-fill="background-secondary" d="M-1 0Q-.08 -.08 0 -1Q.08 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Z"/></g><g transform="translate(996 138) rotate(0) scale(7)"><path fill="#23385A" d="M-1 0Q-.08 -.08 0 -1Q.08 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Z"/></g>
+</g>
+<g data-layer="duenen">
+<path fill="#CCBBD6" d="M0 361C127 355 317 377 509 362C724 352 745 302 868 309C973 315 1009 358 1200 272V440H0Z"/><path fill="#8F77AA" d="M0 407C163 391 389 384 525 350C744 297 733 396 1009 323C1095 299 1158 275 1200 275V440H0Z"/><path fill="#493865" d="M0 393C249 420 309 354 504 382C707 414 779 348 887 353C1027 358 1088 416 1200 344V440H0Z"/><path fill="#24203C" d="M0 414C228 422 391 382 609 415C838 449 1011 343 1200 349V440H0Z"/>
+</g>
+
+</g>
+</svg>

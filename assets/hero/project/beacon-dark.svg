@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A red star opens a dark corridor in a fan of interstellar dust."><title>Sadr</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-beacon-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-beacon-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-beacon-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-beacon-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-beacon-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="project-beacon-dark"] [data-layer="breath"]{animation:comet-project-beacon-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-beacon-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<path fill="#3B3159" d="M0 397Q569 428 811 229T1200 39V440H0Z"/>
+<path fill="#2D2446" d="M0 421Q870 409 889 166Q923 34 1200 14Q848 157 995 244L1200 277V440Z"/>
+<path fill="#1B1630" d="M0 411Q814 412 929 192Q1003 63 1200 55Q930 181 1200 312V440H0Z"/>
+<path fill="#0F0F21" d="M0 439Q938 319 952 196Q1000 383 1200 346V440Z"/>
+<circle cx="947" cy="191" r="69" fill="#FF5041" data-fill="primary"/>
+<g data-layer="breath">
+<g transform="translate(947 191) rotate(0) scale(53)"><path fill="#C2B6D7" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<circle cx="947" cy="191" r="7" fill="#C2B6D7"/>
+<g transform="translate(723 239) rotate(0) scale(14)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="783" cy="198" r="3" fill="#FFF9EF" data-fill="text-primary"/>
+<path fill="none" stroke="#C2B6D7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M662 383Q939 294 976 142Q1010 63 1156 33M949 191Q988 303 1128 327"/>
+</g>
+</svg>

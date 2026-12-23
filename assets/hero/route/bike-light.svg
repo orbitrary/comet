@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A cyclist climbs a narrow road. The white edge runs right up to the tyres."><title>The headland road</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="route-bike-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="route-bike-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="route-bike-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1559E9)}
+[data-orb-hero="route-bike-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="route-bike-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-route-bike-light-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="route-bike-light"] [data-layer="birds"]{animation:comet-route-bike-light-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="route-bike-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="803" cy="211" r="79" fill="#F33E2E" data-fill="primary"/><path fill="#B7DCD9" d="M0 364L669 338L798 283L915 317L1200 303V440H0Z"/><path fill="#73AFB4" d="M0 375Q458 335 746 345H1200V440H0Z"/><g transform="translate(639 366) rotate(0) scale(1.47)"><path fill="#E3F4EF" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(561 386) rotate(0) scale(2.01)"><path fill="#B7DCD9" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><path fill="#296073" d="M0 418L555 393L490 423L923 328L1120 285L1200 302V440H0Z"/><path fill="#112E43" d="M0 422Q446 482 847 327Q1072 260 1200 277V440H0Z"/><path fill="#B7DCD9" d="M364 440Q617 390 866 313Q1075 266 1200 268V314Q950 294 641 440Z"/><path fill="none" stroke="#E3F4EF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M631 406Q999 272 1200 303"/><g transform="translate(968 301) rotate(-12) scale(0.87)"><circle cx="-61" cy="-34" r="33" fill="none" stroke="#112E43" stroke-width="5"/><circle cx="58" cy="-34" r="33" fill="none" stroke="#112E43" stroke-width="5"/><path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M-61 -34L-25 -78L-8 -34H-61L-8 -34L35 -78H-25M58 -34L31 -94"/><path fill="none" stroke="#112E43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M-30 -90L-26 -80M-42 -90H-20M24 -94H44Q57 -93 44 -82"/><path fill="none" stroke="#112E43" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M-28 -90L1 -67L-12 -35M-25 -90L-7 -61L-20 -17M14 -125L10 -120L14 -96L38 -91"/><path fill="#F33E2E" data-fill="primary" d="M-36 -95Q-14 -142 15 -126L9 -104L-14 -82Z"/><circle cx="15" cy="-135" r="12" fill="#112E43"/><path fill="#1559E9" data-fill="accent" d="M0 -140Q8 -160 30 -140Z"/><rect x="-92" y="-77" width="28" height="30" rx="4" fill="#112E43"/></g><g data-layer="birds">
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M696 226Q703 225 711 230Q718 220 723 222M736 203Q745 203 746 207Q751 201 758 201"/>
+</g>
+<path fill="#296073" d="M814 440L1200 348V440Z"/>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small probe hovers on the line between two celestial bodies."><title>Lagrange point</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="cosmos-libration-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="cosmos-libration-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="cosmos-libration-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="cosmos-libration-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="cosmos-libration-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-cosmos-libration-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="cosmos-libration-light"] [data-layer="sonde"]{animation:comet-cosmos-libration-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="cosmos-libration-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="raum">
+<circle cx="686" cy="139" r="3" fill="#101D33" data-fill="text-primary"/><g transform="translate(912 94) rotate(0) scale(5)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1092" cy="118" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="891" cy="268" r="2.8" fill="#1559E9" data-fill="accent"/><path fill="none" stroke="#465778" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M652 313L1156 135" stroke-dasharray="4 7"/><g transform="translate(775 270) rotate(23) scale(1)"><circle cx="0" cy="0" r="83" fill="#F33E2E" data-fill="primary"/><path fill="#FB8B69" d="M-41 -72Q-96 -5 -40 72A83 83 0 0 1 -41 -72Z"/></g><circle cx="1100" cy="155" r="40" fill="#1559E9" data-fill="accent"/><circle cx="1115" cy="143" r="10" fill="#E3F4EF"/><circle cx="1105" cy="170" r="4" fill="#E3F4EF"/>
+</g>
+<g data-layer="sonde">
+<g transform="translate(981 196) rotate(-20) scale(1)"><ellipse rx="25" ry="61" stroke="#465778" stroke-width="2" fill="none"/></g><g transform="translate(981 196) rotate(-20) scale(1)"><rect x="-36" y="-12" width="72" height="24" rx="3" fill="#101D33" data-fill="text-primary"/><rect x="-18" y="-13" width="36" height="26" rx="0" fill="#FFF9EF" data-fill="background-secondary"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M-26 0H26"/><circle cx="0" cy="0" r="12" fill="#101D33" data-fill="text-primary"/><circle cx="0" cy="0" r="5" fill="#FFF9EF" data-fill="background-secondary"/></g>
+</g>
+<g data-layer="felsen">
+<path fill="#B7DCD9" d="M0 422L536 390L680 363L782 371L919 337L1012 319L1200 271V440H0Z"/><path fill="#73AFB4" d="M0 427L537 390L740 401L814 376L972 368L1101 293L1200 280V440H0Z"/><path fill="#296073" d="M0 418L388 349L724 399L929 422L1200 323V440H0Z"/><path fill="#112E43" d="M0 440L394 376L883 440L1200 365V440Z"/>
+</g>
+
+</g>
+</svg>

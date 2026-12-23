@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A scarlet poppy rises above ripening seed heads."><title>Poppy field</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="wilds-poppy-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="wilds-poppy-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="wilds-poppy-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="wilds-poppy-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="wilds-poppy-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-wilds-poppy-light-sway{50%{transform:rotate(1.7deg)}}
+.hero-motion [data-orb-hero="wilds-poppy-light"] [data-layer="blumen"]{transform-box:fill-box;transform-origin:50% 100%;animation:comet-wilds-poppy-light-sway 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="wilds-poppy-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="licht">
+<g transform="translate(816 123) rotate(0) scale(6)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="724" cy="237" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="1063" cy="127" r="2" fill="#101D33" data-fill="text-primary"/>
+</g>
+<g data-layer="wiesen">
+<path fill="#C1DFD3" d="M0 368C353 381 489 320 696 330S1034 284 1200 270V440H0Z"/><path fill="#70AAA6" d="M0 366C344 300 555 402 813 345Q1034 294 1200 353V440H0Z"/><path fill="#28655F" d="M0 406Q508 414 878 354Q1096 319 1200 364V440H0Z"/>
+</g>
+<g data-layer="blumen">
+<g transform="translate(1021 245) rotate(10) scale(0.95)"><path fill="#101D33" data-fill="text-primary" d="M-18 0Q-6 7 -10 14Q-19 31 0 42Q20 31 9 14Q7 7 19 0Z"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M0 42Q-8 96 4 168"/><path fill="none" stroke="#465778" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M2 14Q7 28 0 35"/></g><g transform="translate(817 273) rotate(-10) scale(0.79)"><path fill="#101D33" data-fill="text-primary" d="M-18 0Q-6 7 -10 14Q-19 31 0 42Q20 31 9 14Q7 7 19 0Z"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M0 42Q-8 96 4 168"/><path fill="none" stroke="#465778" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M2 14Q7 28 0 35"/></g><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M916 207Q915 301 953 414"/><path fill="#F33E2E" data-fill="primary" d="M916 233C874 234 812 202 834 144Q852 122 888 151Q931 116 963 146Q1029 123 992 192Q978 227 916 233Z"/><path fill="#FB8B69" d="M835 144Q883 114 916 204Q953 126 992 139Q960 169 950 207Q931 231 903 216Q879 167 835 144Z"/><ellipse cx="919" cy="200" rx="23" ry="9" fill="#103B43"/><path fill="#F33E2E" data-fill="primary" d="M849 198Q924 176 979 206Q931 265 849 198Z"/><path fill="#103B43" d="M0 427Q375 362 717 382Q1027 408 1200 342V440H0Z"/><g transform="translate(903 402) rotate(-33) scale(0.97)"><path fill="#103B43" d="M-2 0Q-16 -46 0 -95Q-4 -46 2 0Z"/></g><g transform="translate(944 409) rotate(12) scale(0.87)"><path fill="#103B43" d="M-2 0Q-16 -46 0 -95Q-4 -46 2 0Z"/></g><g transform="translate(978 407) rotate(-7) scale(0.6)"><path fill="#103B43" d="M-2 0Q-16 -46 0 -95Q-4 -46 2 0Z"/></g>
+</g>
+
+</g>
+</svg>

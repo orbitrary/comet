@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A blue satellite arcs past the rim of a cratered moon. A smaller red world hangs over the lunar plain."><title>The far side</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="beyond-lunar-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="beyond-lunar-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="beyond-lunar-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="beyond-lunar-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="beyond-lunar-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#76B8FF)}
+[data-orb-hero="beyond-lunar-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-beyond-lunar-dark-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="beyond-lunar-dark"] [data-layer="satellite"]{animation:comet-beyond-lunar-dark-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="beyond-lunar-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="763" cy="100" r="49" fill="#FF5041" data-fill="primary"/><g transform="translate(663 143) rotate(0) scale(6)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="844" cy="87" r="1.5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="1148" cy="81" r="3" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(947 184) rotate(-25) scale(1)"><ellipse rx="255" ry="76" stroke="#76B8FF" data-stroke="accent" stroke-width="2" fill="none"/></g><circle cx="959" cy="211" r="128" fill="#475882"/><path fill="#273757" d="M836 248A128 128 0 0 1 1035 108Q902 86 836 248Z"/><path fill="#11223D" d="M858 289Q1025 342 1030 106A128 128 0 0 1 858 289Z"/><circle cx="955" cy="177" r="20" fill="#11223D"/><circle cx="960" cy="175" r="16" fill="#1C2A48"/><circle cx="902" cy="220" r="12" fill="#11223D"/><circle cx="915" cy="237" r="6" fill="#11223D"/><g transform="translate(947 184) rotate(-25) scale(1)"><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M-255 0A255 76 0 0 0 255 0"/></g><g data-layer="satellite">
+<g transform="translate(879 291) rotate(-13) scale(1)"><rect x="-48" y="-8" width="96" height="16" rx="0" fill="#76B8FF" data-fill="accent"/><rect x="-13" y="-13" width="26" height="26" rx="0" fill="#B8C8EB"/><rect x="-6" y="-12" width="12" height="23" rx="0" fill="#FF5041" data-fill="primary"/></g>
+</g>
+<path fill="#1C2A48" d="M0 364Q329 330 577 374Q877 412 1200 296V440H0Z"/><path fill="#273757" d="M0 367Q429 374 579 404Q930 409 1200 336V440H0Z"/><g transform="translate(1007 402) rotate(-6) scale(1.32)"><ellipse cx="0" cy="0" rx="59" ry="15" fill="#B8C8EB"/><ellipse cx="0" cy="-4" rx="52" ry="10" fill="#11223D"/><ellipse cx="7" cy="-4" rx="41" ry="8" fill="#070F22"/></g><g transform="translate(829 405) rotate(-6) scale(0.59)"><ellipse cx="0" cy="0" rx="59" ry="15" fill="#B8C8EB"/><ellipse cx="0" cy="-4" rx="52" ry="10" fill="#11223D"/><ellipse cx="7" cy="-4" rx="41" ry="8" fill="#070F22"/></g><g transform="translate(1142 361) rotate(-6) scale(0.33)"><ellipse cx="0" cy="0" rx="59" ry="15" fill="#B8C8EB"/><ellipse cx="0" cy="-4" rx="52" ry="10" fill="#11223D"/><ellipse cx="7" cy="-4" rx="41" ry="8" fill="#070F22"/></g><path fill="#070F22" d="M0 391L390 397L740 440H0Z M1122 440L1200 387V440Z"/>
+</g>
+</svg>

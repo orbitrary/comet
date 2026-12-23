@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A stepped observatory frames a small blue star through its stone slit."><title>Caelum</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-astrolabe-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-astrolabe-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-astrolabe-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-astrolabe-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-astrolabe-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-astrolabe-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="project-astrolabe-light"] [data-layer="breath"]{animation:comet-project-astrolabe-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-astrolabe-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="943" cy="209" r="117" fill="#F33E2E" data-fill="primary"/>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M702 127L807 82L933 115L1085 47"/>
+<circle cx="702" cy="127" r="4" fill="#101D33" data-fill="text-primary"/>
+<circle cx="807" cy="82" r="3" fill="#101D33" data-fill="text-primary"/>
+<circle cx="1085" cy="47" r="5" fill="#1559E9" data-fill="accent"/>
+<path fill="#D3D7E2" d="M0 384L495 341L746 300L985 329L1200 283V440H0Z"/>
+<path fill="#8A9EBB" d="M0 411L435 363L600 371L741 330L1200 396V440H0Z"/>
+<path fill="#546282" d="M532 440L667 360H712V335H754V307H800V270H838V205L921 157V319L815 440Z"/>
+<path fill="#24304E" d="M978 144L1078 203V254H1108V291H1130V341H1170V369H1200V440H948L978 319Z"/>
+<path fill="#F2F4FF" d="M921 319L978 319L948 440H690Z"/>
+<path fill="none" stroke="#97B1D7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M861 350L972 350M818 369H965M777 391H958M733 416H954"/>
+<path fill="#24304E" d="M0 406L437 389L759 353L598 440H0Z"/>
+<g data-layer="breath">
+<g transform="translate(947 221) rotate(0) scale(19)"><path fill="#F2F4FF" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<circle cx="947" cy="221" r="6" fill="#1559E9" data-fill="accent"/>
+</g>
+</svg>

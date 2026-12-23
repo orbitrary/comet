@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three ripples in a still lake echo the red sun."><title>Tides</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="quiet-tides-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="quiet-tides-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="quiet-tides-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="quiet-tides-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-quiet-tides-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="quiet-tides-light"] [data-layer="wellen"]{animation:comet-quiet-tides-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="quiet-tides-light">
+
+<g data-layer="himmel">
+<rect width="1200" height="440" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="abend">
+<circle cx="934" cy="277" r="80" fill="#F33E2E" data-fill="primary"/><g transform="translate(780 176) rotate(0) scale(6)"><path fill="#23385A" d="M-1 0Q-.08 -.08 0 -1Q.08 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Z"/></g><circle cx="1044" cy="133" r="2.5" fill="#1559E9" data-fill="accent"/>
+</g>
+<g data-layer="ufer">
+<path fill="#BBB9D4" d="M0 356L240 359L418 344L574 327L656 312L720 314L795 322L841 332H1200V440H0ZM986 332L1070 310L1097 313L1164 281L1200 266V371H986Z"/><path fill="#757BA7" d="M0 365L253 357L443 340L574 339L649 316L702 321L775 340L935 348L1036 328L1120 285L1156 288L1200 273V440H0Z"/>
+</g>
+<g data-layer="wasser">
+<path fill="#E6E7F1" d="M0 349L270 352L460 339L648 330L830 327H1200V440H0Z"/>
+</g>
+<g data-layer="wellen">
+<g transform="translate(934 318) rotate(0) scale(1)"><path fill="#E6E7F1" d="M-153 5C-113 8 -103 10 -62 0C-26 -9 5 -19 61 -2C103 10 151 0 223 0V34H-246Z"/></g><g transform="translate(934 319) rotate(0) scale(1)"><path fill="none" stroke="#23385A" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M-153 5C-113 8 -103 10 -62 0C-26 -9 5 -19 61 -2C103 10 151 0 223 0"/></g><g transform="translate(934 330) rotate(0) scale(0.86)"><path fill="none" stroke="#6A7EAD" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M-153 5C-113 8 -103 10 -62 0C-26 -9 5 -19 61 -2C103 10 151 0 223 0"/></g><g transform="translate(934 341) rotate(0) scale(0.77)"><path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M-153 5C-113 8 -103 10 -62 0C-26 -9 5 -19 61 -2C103 10 151 0 223 0"/></g><path fill="#FA7668" d="M894 351L982 349L957 354L943 354L925 358L962 361L894 366L932 361L900 358L915 354ZM928 376L960 373L942 377L909 380Z"/>
+</g>
+<g data-layer="felsufer">
+<path fill="#252F57" d="M1200 303L1150 312L1103 342L1022 355L1160 358L1092 366L1200 362ZM0 360L234 367L374 362L562 345L636 341L682 361L625 367L713 377L603 377L648 385L411 403L336 440H0Z"/>
+</g>
+<g data-layer="steg">
+<path fill="#172B46" d="M586 329H765V335H586ZM684 335H690V354H684ZM745 335H751V360H745ZM597 335H603V362H597Z"/><path fill="#757BA7" d="M729 362H758L749 365H699ZM682 354H696L684 356H673Z"/>
+</g>
+<g data-layer="vorne">
+<path fill="#172B46" d="M0 361L321 390L585 338L638 329L657 342L625 354L667 361L554 371L449 405L206 440H0ZM876 440L1010 413L1109 406L1200 377V440Z"/>
+</g>
+
+</g>
+</svg>

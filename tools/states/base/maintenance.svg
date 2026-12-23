@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Wartungsarbeiten">
+  <g data-layer="bahn">
+    <path d="M138 62C87 72 26 113 44 135Q52 146 84 144Q112 143 122 139M205 119Q242 103 255 83" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round"/>
+    <circle cx="84" cy="144" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    <path d="M71 53m0-8q1 7 8 8-7 1-8 8-1-7-8-8 7-1 8-8Z" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    <circle cx="228" cy="150" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
+  </g>
+  <g data-layer="zeichen" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))">
+    <path fill-rule="evenodd" d="M174 115 128 161a17 17 0 0 1-24-24l46-46a36 36 0 0 1 42-46l-23 23 5 18 18 5 23-23a36 36 0 0 1-41 47Zm-58 27a7 7 0 1 0 0 14 7 7 0 1 0 0-14Z"/>
+  </g>
+  <g data-layer="satellit">
+    <path d="M261 73Q272 53 239 48" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-dasharray=".6 7"/>
+    <circle cx="239" cy="48" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="An oblique orbit slips behind a dark moon and skims a ridge."><title>Ananke</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-lathe-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-lathe-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-lathe-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-lathe-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-lathe-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-lathe-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-lathe-light-turn{50%{transform:rotate(3deg)}}
+.hero-motion [data-orb-hero="project-lathe-light"] [data-layer="breath"]{transform-box:fill-box;transform-origin:50% 50%;animation:comet-project-lathe-light-turn 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-lathe-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M633 352Q1120 25 1162 64Q1200 100 931 228"/>
+<circle cx="908" cy="208" r="133" fill="#F33E2E" data-fill="primary"/>
+<circle cx="899" cy="233" r="125" fill="#262040"/>
+<path fill="#FB8B69" d="M777 223Q853 162 986 139Q886 166 778 246Z"/>
+<path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M653 331Q741 368 1103 130"/>
+<g data-layer="breath">
+<g transform="translate(1096 134) rotate(0) scale(14)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<circle cx="910" cy="263" r="5" fill="#F0E9F7"/>
+<circle cx="691" cy="164" r="3" fill="#101D33" data-fill="text-primary"/>
+<path fill="#CBC0D9" d="M0 356L665 335L866 292L912 355L1200 270V440H0Z"/>
+<path fill="#8D80AD" d="M0 388L594 326L827 368L981 314L1193 310L1200 440H0Z"/>
+<path fill="#262040" d="M0 421L538 385L711 392L814 357L956 387L1200 312V440H0Z"/>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="The line between two colours divides a moon and its reflection."><title>Helene</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-equinox-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-equinox-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-equinox-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-equinox-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-equinox-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-equinox-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="project-equinox-light"] [data-layer="breath"]{animation:comet-project-equinox-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-equinox-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="940" cy="158" r="93" fill="#F33E2E" data-fill="primary"/>
+<path fill="#1559E9" data-fill="accent" d="M940 65A93 93 0 0 1 940 251Z"/>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M639 158H1191"/>
+<circle cx="706" cy="158" r="4" fill="#101D33" data-fill="text-primary"/>
+<circle cx="1132" cy="158" r="3" fill="#101D33" data-fill="text-primary"/>
+<path fill="#E3C6AE" d="M0 367L645 354L819 231L935 286L1069 219L1200 255V440H0Z"/>
+<path fill="#BB8271" d="M0 392L788 325L940 265L1198 328L1200 440H0Z"/>
+<path fill="#FFF0D7" d="M636 440L940 265L1181 440Z"/>
+<g data-layer="breath">
+<path fill="#F33E2E" data-fill="primary" d="M895 301H940V323L863 318Z M844 341L940 335V361Z M887 381L940 370V392Z"/>
+
+
+<path fill="#1559E9" data-fill="accent" d="M940 301H978L999 327L940 323Z M940 335L1014 341L940 361Z M940 370L969 377L940 392Z"/>
+</g>
+
+<path fill="#312438" d="M0 386Q649 303 857 295L724 377L872 440H0Z M1027 301L1200 271V440H1024L1121 391Z"/>
+</g>
+</svg>

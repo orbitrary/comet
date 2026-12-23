@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A red star hangs inside a natural harp strung from a windswept arch."><title>Lyra</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-gramophone-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-gramophone-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-gramophone-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-gramophone-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-gramophone-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-gramophone-dark-sway{50%{transform:rotate(1.7deg)}}
+.hero-motion [data-orb-hero="project-gramophone-dark"] [data-layer="breath"]{transform-box:fill-box;transform-origin:50% 100%;animation:comet-project-gramophone-dark-sway 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-gramophone-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="903" cy="193" r="71" fill="#FF5041" data-fill="primary"/>
+<path fill="#603648" d="M0 373Q677 369 867 274L1200 198V440H0Z"/>
+<path fill="#442D42" d="M0 397Q533 386 738 337Q954 276 1200 306V440H0Z"/>
+<path fill="#2D2033" d="M0 416L565 362L690 331L917 339L1200 313V440H0Z"/>
+<path fill="#161525" d="M0 438L645 374L736 326Q726 65 958 89L1122 166Q986 111 889 125Q768 147 781 322L870 347L727 405L612 440H0Z"/>
+<path fill="#161525" d="M1200 196L1080 140Q1087 275 965 340L835 332L894 366L1200 412Z"/>
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M838 133L856 337M875 124L893 347M912 115L930 350M949 116L967 350M986 126L1004 333M1023 134L1041 291"/>
+<g data-layer="breath">
+<g transform="translate(970 176) rotate(0) scale(9)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<path fill="none" stroke="#E8BBA4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M703 359L764 339M950 102l76 22"/>
+<circle cx="739" cy="85" r="3" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+</svg>

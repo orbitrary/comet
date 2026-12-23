@@ -1,0 +1,74 @@
+# Panoramas
+
+Select a panorama in the **Comet** tab of a standard page, blog, post, modular page or hero module. The 152 entries in the [panorama catalog](../catalog/hero.json) each include a light and a dark drawing. The page switches between them automatically.
+
+## Add a panorama
+
+Use the catalog ID in `hero.art`. Keep `hero` at the top level of the page header. Here is a complete example for a standard page.
+
+~~~yaml
+---
+title: Below the surface
+hero:
+  art: tidal-manta
+  kicker: Field notes
+  body: A closer look at the reef after sunset.
+  action: See all observations
+  url: /observations
+---
+~~~
+
+The heading uses the page title unless you supply `hero.title`. A button needs both `action` and `url`. Point it at a destination that exists on your site.
+
+| Setting | Result |
+| --- | --- |
+| `hero.art: quiet-orbit` | Display a named scene. Use the same ID in either brightness mode. |
+| `hero.art: -off` | Hide the entire banner, including its text. |
+| `hero.art: -text` | Show the heading and any introductory text without a picture. |
+| `hero.art: -media` | Use the file in `hero.image` from the current page. If it is unavailable, the banner displays text only. |
+| No explicit selection | On the home page, `home_hero` supplies the scene when configured. A banner requested by a heading, introduction or eyebrow falls back to `default_art` when no scene resolves. |
+
+A plain standard page with no banner fields and no home panorama has no banner. Set the theme's **Home panorama** to give the home page a scene without editing its content.
+
+### Use a page image
+
+Upload the file to the page and use its filename, including the extension. Set `alt` to an empty string for a decorative image. This example conveys information in the picture.
+
+~~~yaml
+hero:
+  art: -media
+  image: crossing.webp
+  alt: The eastern path closes at the bridge. The western ramp remains open.
+~~~
+
+Page images are rendered with an image element. The site cannot control the internal motion of files loaded this way. Choose a still image when the site must be able to disable movement.
+
+## Pick a composition
+
+| Scene | Light | Dark | Good fit |
+| --- | --- | --- | --- |
+| `quiet-tides` | [Lake](../assets/hero/quiet/tides-light.svg) | [Lake](../assets/hero/quiet/tides-dark.svg) | A short introduction with ample open space |
+| `tidal-strait` | [Bridge](../assets/hero/tidal/strait-light.svg) | [Bridge](../assets/hero/tidal/strait-dark.svg) | A crossing or a change of perspective |
+| `tidal-manta` | [Manta](../assets/hero/tidal/manta-light.svg) | [Manta](../assets/hero/tidal/manta-dark.svg) | A strong diagonal beneath the heading |
+| `project-azimuth` | [Pyxis](../assets/hero/project/azimuth-light.svg) | [Pyxis](../assets/hero/project/azimuth-dark.svg) | A scene with a [matching illustration](IDENTITIES.md) |
+
+Keep the heading in HTML. The 1200 × 440 drawings leave the upper left area through (580, 315) quiet. For a custom narrow layout, keep the subject on the right in view or move the heading above the drawing. Center cropping can place the focal point behind the text.
+
+## Motion and custom templates
+
+Each panorama includes a subtle loop. Enable it once in **Themes → Comet → Identity → Enable SVG animations** or set `svg_motion: true` in `user/config/themes/comet.yaml`. The default is off. Printed pages and screens requesting reduced motion show a still scene.
+
+Use the built-in hero partial for the complete banner. For a custom decorative placement inside a theme template, keep both variants together.
+
+~~~twig
+<div aria-hidden="true">
+  <div class="orb-day">{{ orb_svg('hero', 'tidal-strait')|raw }}</div>
+  <div class="orb-night">{{ orb_svg('hero', 'tidal-strait', 'dark')|raw }}</div>
+</div>
+~~~
+
+The helper looks in Comet first, then Aurora. To select a parent drawing explicitly, use `orb_svg('aurora:hero', 'veil-lagoon')`. Use the raw filter only with the trusted catalog helper. Uploaded files belong in page media.
+
+Outside Grav, `path` and `dark` in the catalog are relative to the Comet directory. An external image uses the embedded fallback colors and stays still. To animate a trusted inline panorama, add `hero-motion` to an ancestor and preserve the SVG stylesheet and data attributes. The stylesheet respects reduced motion and print. Describe informative images in the page language using `alt` or `alt_de` as a starting point.
+
+For drawing sources, single-scene exports and loop checks, see [Art direction](Comet-Designguide.md).

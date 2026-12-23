@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="The setting sun shines through the curved ribs of a glasshouse and the leaves of a tall palm."><title>Winter garden</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="district-skylight-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="district-skylight-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="district-skylight-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="district-skylight-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-district-skylight-light-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="district-skylight-light"] [data-layer="gleam"]{animation:comet-district-skylight-light-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="district-skylight-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<path fill="#C1DFD3" d="M0 363L607 335L731 285L831 340L1074 262L1200 119V440H0Z"/><path fill="#70AAA6" d="M0 415L609 344L813 315L1200 239V440H0Z"/><path fill="#C1DFD3" d="M699 346V282Q699 111 918 108Q1112 106 1112 254V339Z"/><circle cx="904" cy="212" r="83" fill="#F33E2E" data-fill="primary"/><path fill="#28655F" d="M663 344L736 315L858 321Q843 296 821 279L873 307L864 241L901 308L952 257L927 311L1118 284L1200 341V440H601Z"/><path fill="none" stroke="#103B43" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M1019 342Q1017 240 972 200"/><g transform="translate(972 201) rotate(0) scale(1)"><path fill="#103B43" d="M0 0Q15 -48 88 -32L44 -17L50 -8Z"/></g><g transform="translate(972 201) rotate(70) scale(1)"><path fill="#103B43" d="M0 0Q15 -48 88 -32L44 -17L50 -8Z"/></g><g transform="translate(972 201) rotate(140) scale(1)"><path fill="#103B43" d="M0 0Q15 -48 88 -32L44 -17L50 -8Z"/></g><g transform="translate(972 201) rotate(210) scale(1)"><path fill="#103B43" d="M0 0Q15 -48 88 -32L44 -17L50 -8Z"/></g><g transform="translate(972 201) rotate(280) scale(1)"><path fill="#103B43" d="M0 0Q15 -48 88 -32L44 -17L50 -8Z"/></g><g data-layer="gleam">
+<g opacity="0.38"><path fill="#E0F3DC" d="M778 143L696 312L697 276Q696 188 778 143M861 113L735 329H764L893 111Z"/></g>
+</g>
+<path fill="none" stroke="#103B43" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M695 352V282Q695 110 918 108Q1112 106 1112 254V339M697 269H1111M774 337V266Q774 129 918 108Q1061 115 1061 264V339M918 85V349M748 166L1079 166"/><path fill="none" stroke="#103B43" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M852 342Q837 123 917 108Q989 113 997 349M715 209H1100"/><path fill="#103B43" d="M0 419Q584 363 692 339H1108L1200 272V440H0Z"/><path fill="#70AAA6" d="M724 440L880 345H947L1035 440Z"/><path fill="#1559E9" data-fill="accent" d="M764 440L896 345H913L846 440Z"/><circle cx="626" cy="218" r="2" fill="#101D33" data-fill="text-primary"/><g transform="translate(765 88) rotate(0) scale(5)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A seedling emerges from a narrow crack in sunlit rock."><title>Germination</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="wilds-sprout-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="wilds-sprout-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="wilds-sprout-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="wilds-sprout-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-wilds-sprout-light-sway{50%{transform:rotate(1.7deg)}}
+.hero-motion [data-orb-hero="wilds-sprout-light"] [data-layer="keim"]{transform-box:fill-box;transform-origin:50% 100%;animation:comet-wilds-sprout-light-sway 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="wilds-sprout-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="himmel">
+<circle cx="912" cy="212" r="90" fill="#F33E2E" data-fill="primary"/><g transform="translate(683 161) rotate(0) scale(7)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="813" cy="118" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="1094" cy="173" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="1011" cy="79" r="3" fill="#101D33" data-fill="text-primary"/>
+</g>
+<g data-layer="stein">
+<path fill="#B7DCD9" d="M0 392L477 329L740 346L859 310L969 325L1200 295V440H0Z"/><path fill="#73AFB4" d="M0 344L584 363L803 314L970 349L1200 334V440H0Z"/><path fill="#296073" d="M0 397L732 360L849 305L985 313L1200 372V440H0Z"/>
+</g>
+<g data-layer="keim">
+<path fill="#112E43" d="M912 271Q827 275 791 201Q889 190 912 271ZM913 233Q901 153 1015 156Q999 228 913 233Z"/><path fill="none" stroke="#112E43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M925 363Q895 239 936 206M917 288L877 233"/><path fill="none" stroke="#E3F4EF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M898 255L825 216M921 222L982 173"/><path fill="#112E43" d="M0 405L587 376L748 379L865 325L927 325L946 340L925 353L950 382L947 440H0ZM949 328L1005 339L1084 389L1200 372V440H956L960 377L943 353L960 341Z"/><path fill="#1559E9" data-fill="accent" d="M807 374L840 365L861 377L828 379Z"/>
+</g>
+
+</g>
+</svg>
