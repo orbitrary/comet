@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="One bright crater looks out over the edge of a shadowed world."><title>Umbriel</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-archive-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-archive-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-archive-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-archive-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-archive-light-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="project-archive-light"] [data-layer="breath"]{animation:comet-project-archive-light-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-archive-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="1033" cy="170" r="112" fill="#F33E2E" data-fill="primary"/>
+<g transform="translate(825 166) rotate(0) scale(10)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="744" cy="123" r="3" fill="#101D33" data-fill="text-primary"/>
+<path fill="#E3C6AE" d="M0 394Q660 378 1200 137V440H0Z"/>
+<path fill="#76495B" d="M0 412Q652 377 1200 170V440H0Z"/>
+<path fill="#312438" d="M0 421Q731 364 1200 212V440H0Z"/>
+<path fill="#BB8271" d="M688 349Q766 268 941 291Q1010 301 927 339Q774 394 688 349Z"/>
+<g data-layer="breath">
+<path fill="#FFF0D7" d="M689 349Q793 260 948 294Q828 282 689 349Z"/>
+</g>
+
+<path fill="#312438" d="M735 345Q834 283 937 310Q890 349 735 345Z"/>
+<path fill="none" stroke="#FB8B69" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M938 316Q904 353 802 358"/>
+</g>
+</svg>

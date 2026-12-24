@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A manta glides beneath the sun, where its rays break through the surface."><title>Beneath the swell</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="tidal-manta-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="tidal-manta-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="tidal-manta-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="tidal-manta-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-tidal-manta-dark-rise{50%{transform:translateY(-3px)}}
+.hero-motion [data-orb-hero="tidal-manta-dark"] [data-layer="bubbles"]{animation:comet-tidal-manta-dark-rise 24s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="tidal-manta-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g data-layer="break">
+<circle cx="1016" cy="145" r="91" fill="#FF5041" data-fill="primary"/><circle cx="829" cy="77" r="2" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(1121 71) rotate(0) scale(5)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(767 153) rotate(0) scale(5)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="876" cy="113" r="1.6" fill="#FFF9EF" data-fill="text-primary"/><path fill="#347589" d="M0 375C312 377 504 346 658 267C794 197 865 143 1005 167C1104 184 1145 138 1200 106V440H0Z"/><path fill="#265469" d="M0 390C295 396 515 364 697 276C846 204 915 160 1052 180Q1136 182 1200 123V440H0Z"/><path fill="#97C8D6" d="M512 327Q624 294 762 222Q891 149 989 170Q899 162 777 227L838 199Q677 288 512 327Z M1026 175Q1127 178 1200 116Q1136 181 1026 175Z"/><path fill="#FF997E" d="M936 165L999 165L1027 169L971 169L991 173L950 172L968 169Z M1007 174L1058 171L1041 176Z"/>
+</g>
+<g data-layer="refraction">
+<path fill="#347589" d="M953 180L983 178L686 419L606 426Z M998 179L1008 180L830 361Z M1035 181L1077 178L971 344Z"/><path fill="#4494A0" d="M1102 173L1114 168L1025 335Z M914 190L934 185L676 359Z"/>
+</g>
+<path fill="#143C53" d="M0 395C282 401 523 358 724 312Q491 433 0 441Z M581 440Q739 403 974 396Q1130 395 1200 260V440Z"/><path fill="#061923" d="M0 416Q290 413 513 373Q438 400 288 415Q460 409 550 388Q490 419 411 440H0Z M819 440Q954 417 1051 398Q1142 372 1200 321V440Z"/><g transform="translate(1094 261) rotate(-25) scale(0.94)"><path fill="#347589" d="M-23 0Q-8 -7 0 0Q-7 6 -23 0L-31 4V-5Z"/></g><g transform="translate(1130 232) rotate(-25) scale(0.7)"><path fill="#347589" d="M-23 0Q-8 -7 0 0Q-7 6 -23 0L-31 4V-5Z"/></g><g transform="translate(1136 252) rotate(-25) scale(0.54)"><path fill="#347589" d="M-23 0Q-8 -7 0 0Q-7 6 -23 0L-31 4V-5Z"/></g><g data-layer="ray">
+<path fill="none" stroke="#08162B" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" d="M906 296C865 349 802 345 748 374Q716 389 723 397"/><path fill="#08162B" d="M905 316C860 292 805 297 695 336Q745 274 846 255Q892 243 913 219Q928 207 942 211Q958 211 977 196Q974 211 962 222L982 239Q998 238 1014 221Q1008 243 992 252Q990 269 975 281Q969 304 995 347Q1009 369 1029 385C966 381 940 343 905 316Z"/><path fill="#143C53" d="M702 332Q773 271 864 256Q809 270 784 287L823 278Q769 298 702 332Z M963 318Q982 359 1016 379Q983 368 963 345Z"/><path fill="#94E3DD" d="M849 259Q888 248 910 231L889 253L929 241Q906 260 885 259L877 266Z M963 274L976 262Q967 285 956 309L955 291L947 303Z"/><path fill="#76B8FF" data-fill="accent" d="M810 295L892 266L860 281Z M919 303Q953 347 980 363Q938 347 919 303Z"/><circle cx="938" cy="218" r="2.3" fill="#97C8D6"/><circle cx="982" cy="251" r="2.2" fill="#97C8D6"/><circle cx="902" cy="279" r="3" fill="#347589"/><circle cx="888" cy="282" r="1.7" fill="#347589"/><circle cx="926" cy="286" r="2.2" fill="#347589"/>
+</g>
+<g data-layer="bubbles">
+<path fill="none" stroke="#94E3DD" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M1027 224a4 4 0 1 1 8 0a4 4 0 1 1 -8 0M1040 209a2 2 0 1 1 4 0a2 2 0 1 1 -4 0"/><circle cx="1027" cy="234" r="1.6" fill="#94E3DD"/><circle cx="1034" cy="197" r="1.6" fill="#94E3DD"/>
+</g>
+
+</g>
+</svg>

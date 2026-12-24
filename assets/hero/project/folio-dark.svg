@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two orbital paths touch where a compass opens over a curved horizon."><title>Circinus</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-folio-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-folio-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-folio-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-folio-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-folio-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-folio-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-folio-dark-turn{50%{transform:rotate(3deg)}}
+.hero-motion [data-orb-hero="project-folio-dark"] [data-layer="breath"]{transform-box:fill-box;transform-origin:50% 50%;animation:comet-project-folio-dark-turn 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-folio-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="930" cy="142" r="68" fill="#FF5041" data-fill="primary"/>
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M566 349A280 280 0 0 1 1126 349M758 342A250 250 0 0 1 1200 160"/>
+<path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M773 309L932 142L1116 244"/>
+<circle cx="932" cy="142" r="10" fill="#A4BFDF"/>
+<circle cx="932" cy="142" r="6" fill="#76B8FF" data-fill="accent"/>
+<g data-layer="breath">
+<g transform="translate(756 151) rotate(0) scale(12)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<path fill="#293E66" d="M0 412Q625 444 1200 181V440H0Z"/>
+<path fill="#1B3255" d="M0 414Q641 413 1200 218V440H0Z"/>
+<path fill="#0E233E" d="M0 412Q867 386 1200 269V440H0Z"/>
+<path fill="#071221" d="M0 420Q802 387 1200 316V440Z"/>
+<path fill="none" stroke="#A4BFDF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M674 371Q867 367 1020 318"/>
+<circle cx="1116" cy="244" r="6" fill="#76B8FF" data-fill="accent"/>
+<circle cx="773" cy="309" r="6" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+</svg>

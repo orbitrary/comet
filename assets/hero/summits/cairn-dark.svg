@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three flat stones mark the path above a sea of clouds."><title>Trail marker</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="summits-cairn-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="summits-cairn-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="summits-cairn-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="summits-cairn-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-summits-cairn-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="summits-cairn-dark"] [data-layer="nebel"]{animation:comet-summits-cairn-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="summits-cairn-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g data-layer="himmel">
+<circle cx="994" cy="236" r="91" fill="#FF5041" data-fill="primary"/><circle cx="737" cy="102" r="2" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(968 89) rotate(0) scale(6)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1140" cy="155" r="2" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<g data-layer="berge">
+<path fill="#603648" d="M0 356L561 337L735 244L768 261L839 202L1004 331L1200 250V440H0Z"/><path fill="#442D42" d="M0 397L375 376L601 330L722 295L848 329L908 292L990 359L1200 301V440H0Z"/>
+</g>
+<g data-layer="nebel">
+<path fill="#E8BBA4" d="M0 406Q255 344 635 359T987 334Q1090 292 1200 296V440H0ZM880 280L960 275L1022 281ZM1043 259L1109 257L1133 261Z"/>
+</g>
+<g data-layer="weg">
+<path fill="#2D2033" d="M0 393L494 372L754 311L998 343L1200 367V440H0Z"/><path fill="#161525" d="M0 429L496 393L825 288L978 296L1000 325L951 331L911 389L1128 440H0Z"/><path fill="#161525" d="M832 295L837 270L875 253L932 263L948 299ZM852 263L854 243L894 227L923 244L909 261ZM868 231L881 207L900 209L906 230Z"/><path fill="none" stroke="#FF997E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M857 260L883 255L914 260M876 229L901 231"/><path fill="#76B8FF" data-fill="accent" d="M935 314L974 318L948 327Z"/>
+</g>
+
+</g>
+</svg>

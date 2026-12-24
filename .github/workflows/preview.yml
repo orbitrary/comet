@@ -1,0 +1,54 @@
+name: Preview checks
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  standalone:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+      - name: Check entry points and artwork
+        run: |
+          php -l comet.php
+          find src -name '*.php' -exec php -l {} +
+          node --check tools/atlas/atlas.js
+          for set in hero illustrations identities poses states; do
+            node "tools/$set/build.cjs" --check
+          done
+          node tools/hero/check.cjs
+
+  archive:
+    needs: standalone
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          path: comet
+          persist-credentials: false
+      - name: Check out the latest Aurora preview
+        id: aurora
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: orbitrary/aurora
+          ref: refs/heads/preview
+          path: aurora
+          persist-credentials: false
+      - name: Record the Aurora revision
+        env:
+          SHA: ${{ steps.aurora.outputs.commit }}
+        run: echo "[Aurora ${SHA}](https://github.com/orbitrary/aurora/commit/${SHA})" >> "$GITHUB_STEP_SUMMARY"
+      - uses: ./aurora/.github/actions/preview
+        with:
+          php: '8.5'
+          grav: '2.2.48'
+          child: 'true'

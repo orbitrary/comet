@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A red kite with a blue tail dances above the dunes."><title>High winds</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-kite-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="flight-kite-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="flight-kite-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="flight-kite-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="flight-kite-dark"] [data-stroke="background-secondary"]{stroke:var(--orb-background-secondary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-flight-kite-dark-lift{50%{transform:translateY(-5px)}}
+.hero-motion [data-orb-hero="flight-kite-dark"] [data-layer="drachen"]{animation:comet-flight-kite-dark-lift 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-kite-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g data-layer="himmel">
+<g transform="translate(691 158) rotate(0) scale(5)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="839" cy="111" r="2" fill="#76B8FF" data-fill="accent"/><circle cx="1081" cy="225" r="2.5" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<g data-layer="drachen">
+<path fill="none" stroke="#A1B6D8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M702 393Q822 367 975 145M935 229C836 239 901 350 721 295"/><g transform="translate(889 254) rotate(45) scale(1)"><path fill="#76B8FF" data-fill="accent" d="M-12 -7L0 -2L12 -7L10 8L0 2L-10 8Z"/></g><g transform="translate(839 302) rotate(68) scale(1)"><path fill="#76B8FF" data-fill="accent" d="M-12 -7L0 -2L12 -7L10 8L0 2L-10 8Z"/></g><g transform="translate(763 304) rotate(100) scale(1)"><path fill="#76B8FF" data-fill="accent" d="M-12 -7L0 -2L12 -7L10 8L0 2L-10 8Z"/></g><g transform="translate(975 145) rotate(25) scale(1)"><path fill="#FF5041" data-fill="primary" d="M0 -63L61 0L0 94L-61 0Z"/><path fill="#FF997E" d="M-61 0L0 0V94ZM0 0V-63L61 0Z"/><path fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M0 -63V94M-61 0H61"/></g>
+</g>
+<g data-layer="duenen">
+<path fill="#284B4C" d="M0 356Q387 329 619 351C902 393 1053 247 1200 261V440H0Z"/><path fill="#1B3B40" d="M0 379Q401 398 744 350Q930 329 1200 361V440H0Z"/><path fill="#0D2B33" d="M0 419Q459 309 675 391C956 497 1002 272 1200 327V440H0Z"/><path fill="#07191F" d="M0 429Q507 372 670 412Q1031 476 1200 364V440H0Z"/>
+</g>
+
+</g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A blue satellite picks up radio waves above a red disc."><title>Radio waves</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="lines-signal-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="lines-signal-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="lines-signal-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="lines-signal-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="lines-signal-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-lines-signal-light-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="lines-signal-light"] [data-layer="sterne"]{animation:comet-lines-signal-light-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="lines-signal-light">
+<g data-layer="himmel">
+<rect width="1200" height="440" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="translate(898 220)">
+<g data-layer="sterne">
+<g transform="translate(-229 -105) rotate(0) scale(10)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#1559E9" data-fill="accent"/></g><circle cx="-131" cy="-166" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="-269" cy="33" r="2" fill="#101D33" data-fill="text-primary"/><g transform="translate(182 132) rotate(0) scale(11)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#101D33" data-fill="text-primary"/></g><circle cx="43" cy="-97" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="71" cy="183" r="2.4" fill="#F33E2E" data-fill="primary"/><circle cx="234" cy="-25" r="2" fill="#101D33" data-fill="text-primary"/>
+</g>
+<g data-layer="bahnen">
+<g transform="translate(0 0) rotate(-26) scale(1)"><ellipse rx="294" ry="106" fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.9"/><circle cx="105.36" cy="-98.96" r="5" fill="#101D33" data-fill="text-primary"/><circle cx="-192.88" cy="80" r="5" fill="#101D33" data-fill="text-primary"/><circle cx="-151.42" cy="-90.86" r="3" fill="#101D33" data-fill="text-primary"/></g><g transform="translate(0 0) rotate(19) scale(1)"><ellipse rx="283" ry="147" fill="none" stroke="#64768C" stroke-width="1.1" stroke-dasharray="0.5 7.5" stroke-linecap="round"/><circle cx="280.25" cy="20.46" r="5" fill="#64768C"/><circle cx="-193.01" cy="-107.51" r="4" fill="#64768C"/></g>
+</g>
+<g data-layer="zentrum">
+<circle cx="-36" cy="4" r="128" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="-36" cy="4" r="125" fill="#F33E2E" data-fill="primary"/><g transform="translate(-16 3) rotate(-15) scale(1)"><path d="M15.37 -23.2C33.06 -13.92 33.06 13.92 15.37 23.2C29.29 11.89 29.29 -11.89 15.37 -23.2" fill="#FFF9EF" data-fill="background-secondary"/><path d="M31.8 -48C68.4 -28.8 68.4 28.8 31.8 48C60.6 24.6 60.6 -24.6 31.8 -48" fill="#FFF9EF" data-fill="background-secondary"/><path d="M48.23 -72.8C103.74 -43.68 103.74 43.68 48.23 72.8C91.91 37.31 91.91 -37.31 48.23 -72.8" fill="#FFF9EF" data-fill="background-secondary"/><path d="M71.55 -108C153.9 -64.8 153.9 64.8 71.55 108C136.35 55.35 136.35 -55.35 71.55 -108" fill="#F33E2E" data-fill="primary"/><circle cx="0" cy="0" r="6" fill="#FFF9EF" data-fill="background-secondary"/></g>
+</g>
+<g data-layer="vordergrund">
+<g transform="translate(0 0) rotate(-26) scale(1)"><path d="M-294 0A294 106 0 0 0 121 96.61" fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-192.88" cy="80" r="11" fill="#101D33" data-fill="text-primary"/><circle cx="-192.88" cy="80" r="9" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="-192.88" cy="80" r="3" fill="#101D33" data-fill="text-primary"/><circle cx="282.61" cy="29.22" r="24" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="282.61" cy="29.22" r="21" fill="#1559E9" data-fill="accent"/></g>
+</g>
+</g>
+</g>
+</svg>

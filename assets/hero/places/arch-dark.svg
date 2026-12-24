@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A narrow staircase climbs through an arch into the setting sun."><title>Sun gate</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="places-arch-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="places-arch-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="places-arch-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="places-arch-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-places-arch-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="places-arch-dark"] [data-layer="weite"]{animation:comet-places-arch-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="places-arch-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g data-layer="himmel">
+<circle cx="929" cy="204" r="82" fill="#FF5041" data-fill="primary"/><g transform="translate(739 147) rotate(0) scale(6)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1101" cy="105" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="1052" cy="182" r="2.4" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<g data-layer="weite">
+<path fill="#603648" d="M0 371L592 333L797 264L919 298L1044 247L1200 206V440H0Z"/><path fill="#442D42" d="M0 376L503 388L744 318L878 297L1016 322L1200 278V440H0Z"/>
+</g>
+<g data-layer="tor">
+<path fill="#2D2033" d="M819 311V198A99 99 0 0 1 1017 198V311H985V198A67 67 0 0 0 851 198V311Z"/><path fill="#161525" d="M831 311V198A99 99 0 0 1 1029 198V311H997V198A67 67 0 0 0 863 198V311Z"/><path fill="#2D2033" d="M0 411L493 362L702 335L790 298H1057L1200 345V440H0Z"/><path fill="#161525" d="M0 407L515 382L813 315H1033L1200 362V440H0Z"/>
+</g>
+<g data-layer="stufen">
+<path fill="#E8BBA4" d="M866 307h125l3 5H863Z"/><path fill="#E8BBA4" d="M863.37 315.82h130.26l3 5H860.37Z"/><path fill="#E8BBA4" d="M859.48 326.28h138.04l3 5H856.48Z"/><path fill="#E8BBA4" d="M854.33 338.38h148.34l3 5H851.33Z"/><path fill="#E8BBA4" d="M847.92 352.12h161.16l3 5H844.92Z"/><path fill="#E8BBA4" d="M840.25 367.5h176.5l3 5H837.25Z"/><path fill="#E8BBA4" d="M831.32 384.52h194.36l3 5H828.32Z"/><path fill="#E8BBA4" d="M821.13 403.18h214.74l3 5H818.13Z"/><path fill="#E8BBA4" d="M809.68 423.48h237.64l3 5H806.68Z"/>
+</g>
+
+</g>
+</svg>

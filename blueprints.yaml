@@ -1,0 +1,18 @@
+name: Comet
+slug: comet
+type: theme
+version: 0.1.0
+description: Orbitrary visual identity for Aurora.
+icon: rocket
+author:
+  name: Orbitrary
+keywords: grav, tailwind4, documentation, blog
+license: MIT
+compatibility:
+  grav: ["2.0"]
+dependencies:
+  - { name: grav, version: ">=2.2.43 <3.0.0" }
+  - { name: aurora, version: ">=0.1.0 <0.2.0" }
+extends@:
+  type: settings
+  context: themes://comet/forms

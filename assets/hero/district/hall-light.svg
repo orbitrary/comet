@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Sunlight projects the arches of a gallery across a tiled walk beside the bay."><title>The colonnade</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="district-hall-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="district-hall-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="district-hall-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="district-hall-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-district-hall-light-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="district-hall-light"] [data-layer="spark"]{animation:comet-district-hall-light-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="district-hall-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="972" cy="186" r="69" fill="#F33E2E" data-fill="primary"/><path fill="#E3C6AE" d="M0 374L589 340L764 291L918 252L1200 189V440H0Z"/><path fill="#FFF0D7" d="M0 396L728 312L1200 243V440H0Z"/><path fill="#BB8271" d="M0 413L623 349L1200 283V440H0Z"/><path fill="#E3C6AE" d="M702 440L793 328L853 320L809 440Z M942 440L919 314L1068 298L1200 418V440Z M487 440L698 343L743 338L612 440Z"/><path fill="none" stroke="#76495B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M340 418L1200 347M612 367L1200 309M749 440L826 324M1009 440L950 312"/><path fill="#312438" d="M574 345L628 201L858 39L947 0H1200V291H1100V146A112 112 0 0 0 876 146V317H842V224A69 69 0 0 0 704 224V340H684V275A35 35 0 0 0 614 275V351Z"/><path fill="#76495B" d="M1100 149V300L1147 321V147Q1135 24 993 27Q1097 47 1100 149Z M842 326V217Q834 166 784 155Q857 157 863 221V335Z M684 344V274H692V347Z"/><path fill="#312438" d="M0 432L645 341L407 440H0Z"/><g data-layer="spark">
+<g transform="translate(956 274) rotate(0) scale(6)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(1004 265) rotate(0) scale(0.54)"><path fill="#FB8B69" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(619 175) rotate(0) scale(4)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+</g>
+</svg>

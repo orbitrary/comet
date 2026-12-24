@@ -1,0 +1,170 @@
+[
+  {
+    "id": "relais",
+    "source": "berge",
+    "line": [
+      "signal",
+      "Funkwellen",
+      "Rote Scheibe mit Funkwellen und blauem Satelliten"
+    ],
+    "horizon": [
+      "array",
+      "Antennenfeld",
+      "Zwei Radioteleskope in einer felsigen Wüste"
+    ]
+  },
+  {
+    "id": "start",
+    "source": "berge",
+    "line": [
+      "ascent",
+      "Aufstieg",
+      "Ein blauer Pfeil über einer roten Scheibe"
+    ],
+    "horizon": [
+      "liftoff",
+      "Startfenster",
+      "Eine Raumfähre hebt vom Startplatz ab"
+    ]
+  },
+  {
+    "id": "gezeiten",
+    "source": "meer",
+    "line": [
+      "waveform",
+      "Wellenlinie",
+      "Wellen vor zwei farbigen Himmelskörpern"
+    ],
+    "horizon": [
+      "twins",
+      "Zwillingsmonde",
+      "Zwei Monde über einem Segelboot im Abendlicht"
+    ]
+  },
+  {
+    "id": "ring",
+    "source": "welten",
+    "line": [
+      "annulus",
+      "Ringbahn",
+      "Ein segmentierter roter Ring mit kreuzenden Bahnen"
+    ],
+    "horizon": [
+      "station",
+      "Raumstation",
+      "Ringförmige Raumstation über einem blauen Planeten"
+    ]
+  },
+  {
+    "id": "pass",
+    "source": "berge",
+    "line": [
+      "tracks",
+      "Spurwechsel",
+      "Gebogene Gleise vor einer roten Scheibe"
+    ],
+    "horizon": [
+      "viaduct",
+      "Hochbahn",
+      "Ein rot-weißer Zug überquert ein Viadukt im Hochgebirge"
+    ]
+  },
+  {
+    "id": "garten",
+    "source": "welten",
+    "line": [
+      "petal",
+      "Blütenbahn",
+      "Eine Blüte aus geschwungenen Bahnen mit roter Mitte"
+    ],
+    "horizon": [
+      "biosphere",
+      "Biosphäre",
+      "Tropische Pflanzen in einer gläsernen Kuppel"
+    ]
+  },
+  {
+    "id": "archiv",
+    "source": "berge",
+    "line": [
+      "stack",
+      "Schichten",
+      "Drei rote Scheiben an einer gemeinsamen Achse"
+    ],
+    "horizon": [
+      "archive",
+      "Felsenarchiv",
+      "Terrassenförmiges Archiv mit Bogenfenstern und Zypressen"
+    ]
+  },
+  {
+    "id": "leuchtfeuer",
+    "source": "meer",
+    "line": [
+      "beam",
+      "Lichtkegel",
+      "Ein Lichtkegel aus einem roten Kreis weist auf einen blauen Stern"
+    ],
+    "horizon": [
+      "lighthouse",
+      "Leuchtturm",
+      "Gestreifter Leuchtturm auf einer Klippe über dem Meer"
+    ]
+  },
+  {
+    "id": "sturm",
+    "source": "welten",
+    "line": [
+      "radiant",
+      "Meteorspur",
+      "Vier farbige Meteore auf parallelen Bahnen"
+    ],
+    "horizon": [
+      "meteors",
+      "Sternfall",
+      "Ein Mensch im Raumanzug beobachtet einen Meteorschauer"
+    ]
+  },
+  {
+    "id": "eis",
+    "source": "meer",
+    "line": [
+      "prism",
+      "Eiskristall",
+      "Ein facettierter Kristall vor einem roten Kreis"
+    ],
+    "horizon": [
+      "rover",
+      "Polarexpedition",
+      "Ein rotes Forschungsfahrzeug fährt an Eistürmen vorbei"
+    ]
+  },
+  {
+    "id": "hafen",
+    "source": "meer",
+    "line": [
+      "docking",
+      "Andocken",
+      "Drei parallele Flugbahnen mit versetzten Andockpunkten"
+    ],
+    "horizon": [
+      "port",
+      "Raumhafen",
+      "Küstenstadt mit Raumhafen und zwei anfliegenden Schiffen"
+    ]
+  },
+  {
+    "id": "dunkelstern",
+    "source": "welten",
+    "line": [
+      "shadow",
+      "Kernschatten",
+      "Dunkle Scheibe vor einer roten Sonnensichel"
+    ],
+    "horizon": [
+      "eclipse",
+      "Finsternis",
+      "Ein Raumschiff vor einer Sonnenfinsternis über schwebenden Felsen"
+    ]
+  }
+]

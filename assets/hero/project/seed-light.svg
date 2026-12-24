@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small rust-red moon is about to disappear behind the lip of a mineral basin."><title>Carme</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-seed-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-seed-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-seed-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-seed-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-seed-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-seed-light-drift{50%{transform:translate(-5px,3px)}}
+.hero-motion [data-orb-hero="project-seed-light"] [data-layer="breath"]{animation:comet-project-seed-light-drift 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-seed-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M587 287Q785 64 1185 89"/>
+<circle cx="706" cy="185" r="4" fill="#101D33" data-fill="text-primary"/>
+<g data-layer="breath">
+<circle cx="937" cy="123" r="67" fill="#F33E2E" data-fill="primary"/>
+
+
+<path fill="#FB8B69" d="M885 82Q946 109 986 79Q960 133 885 82Z"/>
+</g>
+
+<g transform="translate(1082 141) rotate(0) scale(11)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<path fill="#E3C6AE" d="M0 346L507 371L842 215L863 222L936 182L996 209L1200 142V440H0Z"/>
+<path fill="#BB8271" d="M0 391L590 344L742 277L882 229L1011 307L1200 249V440H0Z"/>
+<path fill="#76495B" d="M0 406L513 366L734 327Q903 239 1200 279V440H0Z"/>
+<path fill="#FFF0D7" d="M662 382Q889 253 1200 284L1200 315Q958 258 662 382Z"/>
+<path fill="#312438" d="M0 407Q478 358 895 411Q964 421 1200 317V440H0Z"/>
+<path fill="none" stroke="#FB8B69" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M906 337L1012 319L1095 323M802 368L912 346"/>
+</g>
+</svg>

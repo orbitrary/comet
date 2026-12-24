@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A blue paraglider rides the last light between two snowy peaks."><title>Updraft</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="summits-paraglider-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="summits-paraglider-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="summits-paraglider-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="summits-paraglider-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="summits-paraglider-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-summits-paraglider-dark-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="summits-paraglider-dark"] [data-layer="flug"]{animation:comet-summits-paraglider-dark-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="summits-paraglider-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g data-layer="licht">
+<circle cx="865" cy="258" r="92" fill="#FF5041" data-fill="primary"/><g transform="translate(689 142) rotate(0) scale(6)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="873" cy="79" r="2.5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="1126" cy="181" r="2" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<g data-layer="grat">
+<path fill="#273757" d="M0 368L540 341L735 241L842 326L888 302L933 327L1099 234L1200 287V440H0Z"/><path fill="#B8C8EB" d="M735 241L787 283L749 274L751 297L723 264L680 269ZM1099 234L1155 263L1107 255L1113 270L1082 249L1023 277Z"/><path fill="#1C2A48" d="M0 391L531 373L808 332L953 360L1200 265V440H0Z"/>
+</g>
+<g data-layer="flug">
+<g transform="translate(988 172) rotate(-14) scale(1)"><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M-63 -16L-5 53L8 -49M-35 -39L-5 53L60 -18"/><path fill="#76B8FF" data-fill="accent" d="M-71 1C-68 -72 48 -94 66 0C48 -39 -40 -37 -71 1Z"/><circle cx="-1" cy="50" r="5" fill="#FFF9EF" data-fill="text-primary"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M-2 57L-6 69L4 73L7 81"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M-6 60L-15 47"/></g>
+</g>
+<g data-layer="tal">
+<path fill="#11223D" d="M0 396L458 359L651 309L745 346L899 373L1200 289V440H0Z"/><path fill="#070F22" d="M0 426L380 370L679 396L996 362L1200 299V440H0Z"/>
+</g>
+
+</g>
+</svg>

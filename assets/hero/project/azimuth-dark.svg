@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A four-point star lies directly above a narrow passage between sea cliffs."><title>Pyxis</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-azimuth-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-azimuth-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-azimuth-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-azimuth-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-azimuth-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-azimuth-dark"] [data-stroke="background-secondary"]{stroke:var(--orb-background-secondary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-azimuth-dark-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="project-azimuth-dark"] [data-layer="breath"]{animation:comet-project-azimuth-dark-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-azimuth-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="933" cy="233" r="83" fill="#FF5041" data-fill="primary"/>
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M683 221Q871 -52 1136 144"/>
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M756 145l8 9M841 98l4 14M1024 98l-4 14M1105 131l-7 11"/>
+<g data-layer="breath">
+<g transform="translate(933 83) rotate(0) scale(21)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<circle cx="681" cy="222" r="3" fill="#FFF9EF" data-fill="text-primary"/>
+<circle cx="1135" cy="144" r="3" fill="#FFF9EF" data-fill="text-primary"/>
+<path fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M933 185V275"/>
+<path fill="#254758" d="M0 355L480 322L715 264L813 279L869 258L992 283L1200 217V440H0Z"/>
+<path fill="#163844" d="M0 359L617 323L805 297L1016 294L1200 276V440H0Z"/>
+<path fill="#97C8D6" d="M913 294L957 294L927 311L948 314L897 341L925 345L809 440H645L883 350L856 348L916 318L901 314Z"/>
+<path fill="#0F273B" d="M0 366L484 341L678 287L760 198L817 239L844 316L789 324L839 334L439 408L0 418Z"/>
+<path fill="#061923" d="M0 391L581 340L760 198L711 315L742 344L576 366L620 379L402 440H0Z"/>
+<path fill="#061923" d="M1200 122L1037 235L986 318L1093 355L984 366L1200 423Z"/>
+<path fill="#0F273B" d="M1200 122L1117 249L986 318L1037 235Z"/>
+<g data-layer="breath">
+<path fill="none" stroke="#FF997E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M901 309h41M865 336h55M813 369h46"/>
+</g>
+
+</g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A blue pennant marks an iceberg beneath the red polar sun."><title>Drift ice</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="coasts-ice-floe-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="coasts-ice-floe-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="coasts-ice-floe-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="coasts-ice-floe-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="coasts-ice-floe-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-coasts-ice-floe-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="coasts-ice-floe-light"] [data-layer="scholle"]{animation:comet-coasts-ice-floe-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="coasts-ice-floe-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="dunst">
+<circle cx="869" cy="213" r="74" fill="#F33E2E" data-fill="primary"/><rect x="727" y="209" width="94" height="4" rx="2" fill="#FFF9EF" data-fill="background-secondary"/><rect x="910" y="234" width="86" height="3" rx="1.5" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="1017" cy="80" r="2.4" fill="#101D33" data-fill="text-primary"/><g transform="translate(1113 192) rotate(0) scale(6)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+<g data-layer="meer">
+<path fill="#D3D7E2" d="M0 390L414 350L633 320L767 274L853 277L930 246L1092 269L1200 243V440H0Z"/><path fill="#8A9EBB" d="M0 394L526 341L905 278H1200V440H0Z"/><path fill="#546282" d="M0 424L642 333L975 342L1131 325L1200 339V440H0Z"/>
+</g>
+<g data-layer="scholle">
+<path fill="#F2F4FF" d="M698 314L813 292L977 295L1021 278L1115 295L997 320L849 332Z"/><path fill="#546282" d="M698 314L850 332L997 320L1115 295L1043 338L933 356L758 341Z"/><path fill="#97B1D7" d="M849 332L997 320L973 347L857 349Z"/><path fill="#24304E" d="M997 320L1115 295L1075 353L963 377Z"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M979 298V187"/><path fill="#1559E9" data-fill="accent" d="M980 184V213L1044 197Z"/><circle cx="978" cy="184" r="4.2" fill="#1559E9" data-fill="accent"/>
+</g>
+<g data-layer="strom">
+<path fill="#8A9EBB" d="M0 352L295 365L531 356L729 343L770 337L792 342L1012 337L1102 321L1200 312V440H0Z"/><path fill="#546282" d="M0 386L221 382L520 395L679 358L944 374L1142 342L1200 362V440H0Z"/><g transform="translate(818 344) rotate(0) scale(0.95)"><path fill="#F2F4FF" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(1008 350) rotate(0) scale(1.37)"><path fill="#F2F4FF" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><path fill="#24304E" d="M0 358L282 391L574 373L774 440H0ZM837 440L1003 388L1104 391L1200 356V440Z"/>
+</g>
+
+</g>
+</svg>

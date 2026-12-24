@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A blue satellite arcs over forested hills and a red sun."><title>Orbit</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="quiet-orbit-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="quiet-orbit-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="quiet-orbit-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="quiet-orbit-dark"] [data-stroke="background-secondary"]{stroke:var(--orb-background-secondary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-quiet-orbit-dark-track{50%{transform:translate(5px,-1px)}}
+.hero-motion [data-orb-hero="quiet-orbit-dark"] [data-layer="satellit"]{animation:comet-quiet-orbit-dark-track 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="quiet-orbit-dark">
+
+<g data-layer="himmel">
+<rect width="1200" height="440" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g data-layer="abend">
+<circle cx="954" cy="293" r="76" fill="#FF5041" data-fill="primary"/><g transform="translate(1093 111) rotate(0) scale(6)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.08 -.08 0 -1Q.08 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Z"/></g><circle cx="777" cy="225" r="2.4" fill="#C1CEE4"/><circle cx="970" cy="85" r="1.9" fill="#C1CEE4"/>
+</g>
+<g data-layer="umlaufbahn">
+<path fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M589 345C635 77 1034 45 983 327"/><path fill="none" stroke="#9FB3D4" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" d="M589 345C635 77 1034 45 983 327"/>
+</g>
+<g data-layer="satellit">
+<g transform="translate(790 134.16) rotate(-11.77) scale(1)"><path fill="#101D33" data-fill="background-secondary" d="M-40 -8H40V8H-40Z"/><circle cx="0" cy="0" r="13" fill="#101D33" data-fill="background-secondary"/><circle cx="0" cy="0" r="9.5" fill="#76B8FF" data-fill="accent"/><path fill="#76B8FF" data-fill="accent" d="M-36 -4H-15V4H-36ZM15 -4H36V4H15Z"/></g>
+</g>
+<g data-layer="ferne">
+<path fill="#293E66" d="M0 383C177 392 310 390 445 370C590 348 690 287 746 287C823 287 884 341 980 317Q1077 294 1200 327V440H0Z"/>
+</g>
+<g data-layer="ruecken">
+<path fill="#1B3255" d="M0 368C209 374 308 399 464 378C604 360 659 307 766 319C887 336 916 319 1020 298Q1139 270 1200 286V440H0Z"/>
+</g>
+<g data-layer="hang">
+<path fill="#0E233E" d="M0 397C160 433 340 353 520 350C684 349 726 391 884 364C1011 346 1114 300 1200 301L1200 440H0Z"/>
+</g>
+<g data-layer="kiefern">
+<g transform="translate(1060 342) rotate(0) scale(0.5)"><path fill="#071221" d="M-2.5 0V-12H-22L-12 -38L-18 -36L-9 -61L-12 -59L0 -100L12 -59L9 -61L18 -36L12 -38L22 -12H2.5V0Z"/></g><g transform="translate(1139 321) rotate(0) scale(0.83)"><path fill="#071221" d="M-2.5 0V-12H-22L-12 -38L-18 -36L-9 -61L-12 -59L0 -100L12 -59L9 -61L18 -36L12 -38L22 -12H2.5V0Z"/></g><g transform="translate(1167 315) rotate(0) scale(0.57)"><path fill="#071221" d="M-2.5 0V-12H-22L-12 -38L-18 -36L-9 -61L-12 -59L0 -100L12 -59L9 -61L18 -36L12 -38L22 -12H2.5V0Z"/></g>
+</g>
+<g data-layer="vordergrund">
+<path fill="#071221" d="M0 410C257 399 383 439 614 416C783 398 903 367 1026 338Q1122 305 1200 307V440H0Z"/>
+</g>
+
+</g>
+</svg>

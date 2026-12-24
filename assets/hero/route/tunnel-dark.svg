@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two rails curve out of a dark tunnel. Its mouth frames the sun above the snowfields."><title>Light at the bend</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="route-tunnel-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="route-tunnel-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="route-tunnel-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#76B8FF)}
+[data-orb-hero="route-tunnel-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="route-tunnel-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-route-tunnel-dark-drift{50%{transform:translate(-5px,3px)}}
+.hero-motion [data-orb-hero="route-tunnel-dark"] [data-layer="snow"]{animation:comet-route-tunnel-dark-drift 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="route-tunnel-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<path fill="#11223D" d="M0 390L513 361L667 310L739 175L930 48L1035 30L1130 81L1200 82V440H0Z"/><path fill="#070F22" d="M0 392L534 368L758 276Q847 44 1082 79L1200 95V440H0Z"/><path fill="#101D33" data-fill="background-secondary" d="M814 357V268A148 148 0 0 1 1110 268V357Z"/><circle cx="965" cy="245" r="69" fill="#FF5041" data-fill="primary"/><path fill="#273757" d="M814 303L874 228L952 298L1030 230L1110 274V355H814Z"/><path fill="#B8C8EB" d="M838 273L874 228L922 272L876 248L858 268L866 245Z M991 265L1030 230L1083 260L1034 244Z"/><path fill="#1C2A48" d="M814 331L872 291L940 331L990 298L1060 338L1110 287V361H814Z"/><path fill="#11223D" d="M478 440Q991 359 994 321L1200 440Z"/><path fill="none" stroke="#475882" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" d="M418 447Q958 371 990 323M906 447Q1057 337 990 323"/><path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M418 447Q958 371 990 323M906 447Q1057 337 990 323"/><path fill="none" stroke="#B8C8EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M785 340V267A177 177 0 0 1 1139 267V314"/><g data-layer="snow">
+<circle cx="729" cy="115" r="3" fill="#76B8FF" data-fill="accent"/><g transform="translate(752 105) rotate(0) scale(6)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="985" cy="156" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="932" cy="182" r="2" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+
+</g>
+</svg>

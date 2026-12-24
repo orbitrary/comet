@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A dragonfly hovers over a red water lily."><title>Water lily</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="wilds-bloom-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="wilds-bloom-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="wilds-bloom-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="wilds-bloom-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="wilds-bloom-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-wilds-bloom-dark-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="wilds-bloom-dark"] [data-layer="libelle"]{animation:comet-wilds-bloom-dark-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="wilds-bloom-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g data-layer="tag">
+<g transform="translate(765 177) rotate(0) scale(6)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="969" cy="120" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="1140" cy="196" r="2.5" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<g data-layer="teich">
+<path fill="#254758" d="M0 371Q400 369 627 320C832 269 951 373 1200 236V440H0Z"/><path fill="#163844" d="M0 374L508 363L796 299L1011 317L1200 281V440H0Z"/><path fill="#97C8D6" d="M0 379L1200 296V440H0Z"/><g transform="translate(784 353) rotate(0) scale(0.58)"><path fill="#235570" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(1077 363) rotate(0) scale(0.91)"><path fill="#163844" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><path fill="#0F273B" d="M0 375L553 342L840 326L1011 328L670 369L741 381L519 440H0Z"/><path fill="#061923" d="M0 419L484 371L655 408L598 440H0ZM930 440L1011 394L1200 372V440Z"/>
+</g>
+<g data-layer="bluete">
+<ellipse cx="963" cy="344" rx="119" ry="15" fill="#0F273B"/><path fill="#97C8D6" d="M1066 332L1019 345L1089 344Z"/><g transform="translate(937 341) rotate(0) scale(1.13)"><path fill="#FF5041" data-fill="primary" d="M0 0Q-55 -41 0 -120Q55 -39 0 0Z"/></g><g transform="translate(937 341) rotate(-30) scale(1)"><path fill="#FF997E" d="M0 0Q-55 -41 0 -120Q55 -39 0 0Z"/></g><g transform="translate(937 341) rotate(30) scale(1)"><path fill="#FF997E" d="M0 0Q-55 -41 0 -120Q55 -39 0 0Z"/></g><g transform="translate(937 341) rotate(-64) scale(0.96)"><path fill="#FF5041" data-fill="primary" d="M0 0Q-55 -41 0 -120Q55 -39 0 0Z"/></g><g transform="translate(937 341) rotate(64) scale(0.96)"><path fill="#FF5041" data-fill="primary" d="M0 0Q-55 -41 0 -120Q55 -39 0 0Z"/></g><g transform="translate(937 341) rotate(0) scale(0.62)"><path fill="#FF5041" data-fill="primary" d="M0 0Q-55 -41 0 -120Q55 -39 0 0Z"/></g><g transform="translate(924 364) rotate(0) scale(0.91)"><path fill="#235570" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(964 380) rotate(0) scale(0.54)"><path fill="#163844" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+<g data-layer="libelle">
+<g transform="translate(864 212) rotate(18) scale(1)"><ellipse cx="-17" cy="-8" rx="17" ry="5" fill="#76B8FF" data-fill="accent"/><ellipse cx="16" cy="-8" rx="16" ry="5" fill="#76B8FF" data-fill="accent"/><ellipse cx="-13" cy="4" rx="14" ry="4" fill="#76B8FF" data-fill="accent"/><ellipse cx="13" cy="4" rx="14" ry="4" fill="#76B8FF" data-fill="accent"/><circle cx="0" cy="-13" r="4" fill="#FFF9EF" data-fill="text-primary"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M0 -12V25"/></g>
+</g>
+
+</g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A parachute traces the curve of a red moon as the capsule descends."><title>Despina</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-capsule-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-capsule-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-capsule-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-capsule-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-capsule-light-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="project-capsule-light"] [data-layer="breath"]{animation:comet-project-capsule-light-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-capsule-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="995" cy="148" r="105" fill="#F33E2E" data-fill="primary"/>
+<path fill="#FB8B69" d="M891 172Q985 133 1095 184L1081 211Q994 159 904 198Z"/>
+<path fill="#E3C6AE" d="M0 401Q461 334 669 366Q794 360 990 290L1200 318V440H0Z"/>
+<path fill="#BB8271" d="M0 409Q477 363 606 400Q1091 218 1200 271V440H0Z"/>
+<path fill="#76495B" d="M0 405Q581 384 839 322Q927 292 1200 364V440Z"/>
+<path fill="#312438" d="M0 420Q640 343 960 418L1200 371V440Z"/>
+<g data-layer="breath">
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M781 186L862 286L931 169M821 178L862 286L897 171"/>
+
+
+<path fill="#1559E9" data-fill="accent" d="M781 187Q788 102 853 102Q926 107 931 171Q850 148 781 187Z"/>
+
+
+<path fill="#FFF0D7" d="M808 175Q821 112 854 102Q839 142 842 168Z"/>
+
+
+<path fill="#312438" d="M848 281L872 278L881 302L842 305Z"/>
+
+
+<path fill="#F33E2E" data-fill="primary" d="M844 296L878 292L883 304L841 308Z"/>
+</g>
+
+</g>
+</svg>

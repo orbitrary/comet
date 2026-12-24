@@ -1,0 +1,1610 @@
+[
+  {
+    "id": "cosmos-saturn",
+    "title": "Ringed planet",
+    "title_de": "Ringplanet",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/saturn.svg"
+  },
+  {
+    "id": "cosmos-lunar",
+    "title": "Crescent moon",
+    "title_de": "Sichelmond",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/lunar.svg"
+  },
+  {
+    "id": "cosmos-meteor",
+    "title": "Shooting star",
+    "title_de": "Sternschnuppe",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/meteor.svg"
+  },
+  {
+    "id": "cosmos-whirlpool",
+    "title": "Spiral galaxy",
+    "title_de": "Spiralgalaxie",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/whirlpool.svg"
+  },
+  {
+    "id": "cosmos-eclipse",
+    "title": "Solar eclipse",
+    "title_de": "Sonnenfinsternis",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/eclipse.svg"
+  },
+  {
+    "id": "cosmos-craters",
+    "title": "Craters",
+    "title_de": "Kraterlandschaft",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/craters.svg"
+  },
+  {
+    "id": "cosmos-constellation",
+    "title": "Constellation",
+    "title_de": "Sternbild",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/constellation.svg"
+  },
+  {
+    "id": "cosmos-asteroid",
+    "title": "Asteroid belt",
+    "title_de": "Asteroidengürtel",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/asteroid.svg"
+  },
+  {
+    "id": "cosmos-orrery",
+    "title": "Planetary orbits",
+    "title_de": "Planetenbahnen",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/orrery.svg"
+  },
+  {
+    "id": "cosmos-black-hole",
+    "title": "Black hole",
+    "title_de": "Schwarzes Loch",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/black-hole.svg"
+  },
+  {
+    "id": "cosmos-binary",
+    "title": "Binary stars",
+    "title_de": "Doppelstern",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/binary.svg"
+  },
+  {
+    "id": "cosmos-aurora",
+    "title": "Northern lights",
+    "title_de": "Polarlicht",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/aurora.svg"
+  },
+  {
+    "id": "flight-rocket",
+    "title": "Rocket launch",
+    "title_de": "Raketenstart",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/rocket.svg"
+  },
+  {
+    "id": "flight-satellite",
+    "title": "Satellite",
+    "title_de": "Satellit",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/satellite.svg"
+  },
+  {
+    "id": "flight-dome",
+    "title": "Observatory",
+    "title_de": "Sternwarte",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/dome.svg"
+  },
+  {
+    "id": "flight-array",
+    "title": "Radio telescope",
+    "title_de": "Radioteleskop",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/array.svg"
+  },
+  {
+    "id": "flight-capsule",
+    "title": "Return to Earth",
+    "title_de": "Rückkehr zur Erde",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/capsule.svg"
+  },
+  {
+    "id": "flight-visor",
+    "title": "Space helmet",
+    "title_de": "Raumhelm",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/visor.svg"
+  },
+  {
+    "id": "flight-rover",
+    "title": "Lunar rover",
+    "title_de": "Mondfahrzeug",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/rover.svg"
+  },
+  {
+    "id": "flight-shuttle",
+    "title": "Space shuttle",
+    "title_de": "Raumgleiter",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/shuttle.svg"
+  },
+  {
+    "id": "flight-station",
+    "title": "Orbital station",
+    "title_de": "Orbitalstation",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/station.svg"
+  },
+  {
+    "id": "flight-lander",
+    "title": "Landing module",
+    "title_de": "Landemodul",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/lander.svg"
+  },
+  {
+    "id": "flight-balloon",
+    "title": "High-altitude balloon",
+    "title_de": "Höhenballon",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/balloon.svg"
+  },
+  {
+    "id": "flight-saucer",
+    "title": "Flying saucer",
+    "title_de": "Fliegende Untertasse",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/saucer.svg"
+  },
+  {
+    "id": "horizons-ridge",
+    "title": "Mountain ridge",
+    "title_de": "Gipfelgrat",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/ridge.svg"
+  },
+  {
+    "id": "horizons-lighthouse",
+    "title": "Lighthouse",
+    "title_de": "Leuchtturm",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/lighthouse.svg"
+  },
+  {
+    "id": "horizons-forest",
+    "title": "Pine forest",
+    "title_de": "Kiefernwald",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/forest.svg"
+  },
+  {
+    "id": "horizons-sailboat",
+    "title": "Sailboat",
+    "title_de": "Segelboot",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/sailboat.svg"
+  },
+  {
+    "id": "horizons-surf",
+    "title": "Breaking wave",
+    "title_de": "Brandung",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/surf.svg"
+  },
+  {
+    "id": "horizons-map",
+    "title": "Map",
+    "title_de": "Landkarte",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/map.svg"
+  },
+  {
+    "id": "horizons-camp",
+    "title": "Stargazing tent",
+    "title_de": "Sternenzelt",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/camp.svg"
+  },
+  {
+    "id": "horizons-bridge",
+    "title": "Suspension bridge",
+    "title_de": "Hängebrücke",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/bridge.svg"
+  },
+  {
+    "id": "horizons-crossroads",
+    "title": "Signpost",
+    "title_de": "Wegweiser",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/crossroads.svg"
+  },
+  {
+    "id": "horizons-volcano",
+    "title": "Volcano",
+    "title_de": "Vulkan",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/volcano.svg"
+  },
+  {
+    "id": "horizons-iceberg",
+    "title": "Iceberg",
+    "title_de": "Eisberg",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/iceberg.svg"
+  },
+  {
+    "id": "horizons-trail",
+    "title": "Winding road",
+    "title_de": "Serpentinen",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/trail.svg"
+  },
+  {
+    "id": "media-camera",
+    "title": "Camera",
+    "title_de": "Kamera",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/camera.svg"
+  },
+  {
+    "id": "media-video",
+    "title": "Video camera",
+    "title_de": "Videokamera",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/video.svg"
+  },
+  {
+    "id": "media-headphones",
+    "title": "Headphones",
+    "title_de": "Kopfhörer",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/headphones.svg"
+  },
+  {
+    "id": "media-microphone",
+    "title": "Microphone",
+    "title_de": "Mikrofon",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/microphone.svg"
+  },
+  {
+    "id": "media-record",
+    "title": "Vinyl record",
+    "title_de": "Schallplatte",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/record.svg"
+  },
+  {
+    "id": "media-melody",
+    "title": "Melody",
+    "title_de": "Melodie",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/melody.svg"
+  },
+  {
+    "id": "media-radio",
+    "title": "Transistor radio",
+    "title_de": "Transistorradio",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/radio.svg"
+  },
+  {
+    "id": "media-slate",
+    "title": "Clapperboard",
+    "title_de": "Filmklappe",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/slate.svg"
+  },
+  {
+    "id": "media-gamepad",
+    "title": "Game controller",
+    "title_de": "Spielcontroller",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/gamepad.svg"
+  },
+  {
+    "id": "media-reel",
+    "title": "Film reel",
+    "title_de": "Filmrolle",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/reel.svg"
+  },
+  {
+    "id": "media-print",
+    "title": "Photo print",
+    "title_de": "Fotodruck",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/print.svg"
+  },
+  {
+    "id": "media-speaker",
+    "title": "Speaker",
+    "title_de": "Lautsprecher",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/speaker.svg"
+  },
+  {
+    "id": "technology-terminal",
+    "title": "Command line",
+    "title_de": "Befehlszeile",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/terminal.svg"
+  },
+  {
+    "id": "technology-source",
+    "title": "Source code",
+    "title_de": "Quellcode",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/source.svg"
+  },
+  {
+    "id": "technology-laptop",
+    "title": "Laptop",
+    "title_de": "Notebook",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/laptop.svg"
+  },
+  {
+    "id": "technology-chip",
+    "title": "Microprocessor",
+    "title_de": "Mikroprozessor",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/chip.svg"
+  },
+  {
+    "id": "technology-branch",
+    "title": "Version branch",
+    "title_de": "Versionszweig",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/branch.svg"
+  },
+  {
+    "id": "technology-experiment",
+    "title": "Test run",
+    "title_de": "Testlauf",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/experiment.svg"
+  },
+  {
+    "id": "technology-bug",
+    "title": "Debugging",
+    "title_de": "Fehlersuche im Code",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/bug.svg"
+  },
+  {
+    "id": "technology-database",
+    "title": "Database",
+    "title_de": "Datenbank",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/database.svg"
+  },
+  {
+    "id": "technology-network",
+    "title": "Network",
+    "title_de": "Netzwerk",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/network.svg"
+  },
+  {
+    "id": "technology-cube",
+    "title": "Software package",
+    "title_de": "Softwarepaket",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/cube.svg"
+  },
+  {
+    "id": "technology-bot",
+    "title": "Automation",
+    "title_de": "Automatisierung",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/bot.svg"
+  },
+  {
+    "id": "technology-pulse",
+    "title": "System diagnostics",
+    "title_de": "Systemdiagnose",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/pulse.svg"
+  },
+  {
+    "id": "library-journal",
+    "title": "Notebook",
+    "title_de": "Notizbuch",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/journal.svg"
+  },
+  {
+    "id": "library-pages",
+    "title": "Open book",
+    "title_de": "Offenes Buch",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/pages.svg"
+  },
+  {
+    "id": "library-quill",
+    "title": "Quill",
+    "title_de": "Schreibfeder",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/quill.svg"
+  },
+  {
+    "id": "library-nib",
+    "title": "Fountain pen",
+    "title_de": "Füllhalter",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/nib.svg"
+  },
+  {
+    "id": "library-clipboard",
+    "title": "Checklist",
+    "title_de": "Prüfliste",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/clipboard.svg"
+  },
+  {
+    "id": "library-scroll",
+    "title": "Parchment scroll",
+    "title_de": "Schriftrolle",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/scroll.svg"
+  },
+  {
+    "id": "library-graduation",
+    "title": "Graduation",
+    "title_de": "Abschluss",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/graduation.svg"
+  },
+  {
+    "id": "library-newspaper",
+    "title": "Newspaper",
+    "title_de": "Nachrichtenblatt",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/newspaper.svg"
+  },
+  {
+    "id": "library-drawer",
+    "title": "Card file",
+    "title_de": "Karteikasten",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/drawer.svg"
+  },
+  {
+    "id": "library-shelf",
+    "title": "Library",
+    "title_de": "Bibliothek",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/shelf.svg"
+  },
+  {
+    "id": "library-atom",
+    "title": "Atomic model",
+    "title_de": "Atommodell",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/atom.svg"
+  },
+  {
+    "id": "library-typewriter",
+    "title": "Typewriter",
+    "title_de": "Schreibmaschine",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/typewriter.svg"
+  },
+  {
+    "id": "messages-envelope",
+    "title": "Letter",
+    "title_de": "Brief",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/envelope.svg"
+  },
+  {
+    "id": "messages-conversation",
+    "title": "Conversation",
+    "title_de": "Gespräch",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/conversation.svg"
+  },
+  {
+    "id": "messages-team",
+    "title": "Team",
+    "title_de": "Team",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/team.svg"
+  },
+  {
+    "id": "messages-megaphone",
+    "title": "Announcement",
+    "title_de": "Durchsage",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/megaphone.svg"
+  },
+  {
+    "id": "messages-bell",
+    "title": "Notification",
+    "title_de": "Benachrichtigung",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/bell.svg"
+  },
+  {
+    "id": "messages-translation",
+    "title": "Translation",
+    "title_de": "Übersetzung",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/translation.svg"
+  },
+  {
+    "id": "messages-plane",
+    "title": "Paper plane",
+    "title_de": "Papierflieger",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/plane.svg"
+  },
+  {
+    "id": "messages-support",
+    "title": "Support",
+    "title_de": "Unterstützung",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/support.svg"
+  },
+  {
+    "id": "messages-presentation",
+    "title": "Presentation",
+    "title_de": "Präsentation",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/presentation.svg"
+  },
+  {
+    "id": "messages-wave",
+    "title": "Greeting",
+    "title_de": "Gruß",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/wave.svg"
+  },
+  {
+    "id": "messages-location",
+    "title": "Meeting point",
+    "title_de": "Treffpunkt",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/location.svg"
+  },
+  {
+    "id": "messages-mailbox",
+    "title": "Mailbox",
+    "title_de": "Briefkasten",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/mailbox.svg"
+  },
+  {
+    "id": "security-shield",
+    "title": "Protected",
+    "title_de": "Geschützt",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/shield.svg"
+  },
+  {
+    "id": "security-key",
+    "title": "Key",
+    "title_de": "Schlüssel",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/key.svg"
+  },
+  {
+    "id": "security-fingerprint",
+    "title": "Fingerprint",
+    "title_de": "Fingerabdruck",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/fingerprint.svg"
+  },
+  {
+    "id": "security-safe",
+    "title": "Safe",
+    "title_de": "Tresor",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/safe.svg"
+  },
+  {
+    "id": "security-incognito",
+    "title": "Incognito",
+    "title_de": "Inkognito",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/incognito.svg"
+  },
+  {
+    "id": "security-otp",
+    "title": "One-time passcode",
+    "title_de": "Einmalcode",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/otp.svg"
+  },
+  {
+    "id": "security-seal",
+    "title": "Verified",
+    "title_de": "Geprüft",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/seal.svg"
+  },
+  {
+    "id": "security-identity",
+    "title": "Staff pass",
+    "title_de": "Dienstausweis",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/identity.svg"
+  },
+  {
+    "id": "security-umbrella",
+    "title": "Umbrella",
+    "title_de": "Regenschirm",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/umbrella.svg"
+  },
+  {
+    "id": "security-buoy",
+    "title": "Life buoy",
+    "title_de": "Rettungsring",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/buoy.svg"
+  },
+  {
+    "id": "security-gate",
+    "title": "Entrance",
+    "title_de": "Eingang",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/gate.svg"
+  },
+  {
+    "id": "security-ticket",
+    "title": "Ticket",
+    "title_de": "Eintrittskarte",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/ticket.svg"
+  },
+  {
+    "id": "studio-ruler",
+    "title": "Set square",
+    "title_de": "Geodreieck",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/ruler.svg"
+  },
+  {
+    "id": "studio-palette",
+    "title": "Paint palette",
+    "title_de": "Mischpalette",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/palette.svg"
+  },
+  {
+    "id": "studio-brush",
+    "title": "Paintbrush",
+    "title_de": "Pinsel",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/brush.svg"
+  },
+  {
+    "id": "studio-compass",
+    "title": "Drafting compass",
+    "title_de": "Zirkel",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/compass.svg"
+  },
+  {
+    "id": "studio-layers",
+    "title": "Layers",
+    "title_de": "Ebenen",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/layers.svg"
+  },
+  {
+    "id": "studio-bezier",
+    "title": "Bézier curve",
+    "title_de": "Bézierkurve",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/bezier.svg"
+  },
+  {
+    "id": "studio-wand",
+    "title": "Magic wand",
+    "title_de": "Zauberstab",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/wand.svg"
+  },
+  {
+    "id": "studio-stamp",
+    "title": "Stamp",
+    "title_de": "Stempel",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/stamp.svg"
+  },
+  {
+    "id": "studio-origami",
+    "title": "Paper crane",
+    "title_de": "Papierkranich",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/origami.svg"
+  },
+  {
+    "id": "studio-swatches",
+    "title": "Color swatches",
+    "title_de": "Farbfächer",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/swatches.svg"
+  },
+  {
+    "id": "studio-scissors",
+    "title": "Scissors",
+    "title_de": "Schere",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/scissors.svg"
+  },
+  {
+    "id": "studio-roller",
+    "title": "Paint roller",
+    "title_de": "Farbroller",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/roller.svg"
+  },
+  {
+    "id": "planning-flag",
+    "title": "Milestone",
+    "title_de": "Meilenstein",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/flag.svg"
+  },
+  {
+    "id": "planning-hourglass",
+    "title": "Waiting time",
+    "title_de": "Wartezeit",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/hourglass.svg"
+  },
+  {
+    "id": "planning-alarm",
+    "title": "Alarm clock",
+    "title_de": "Wecker",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/alarm.svg"
+  },
+  {
+    "id": "planning-calendar",
+    "title": "Appointment",
+    "title_de": "Termin",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/calendar.svg"
+  },
+  {
+    "id": "planning-tools",
+    "title": "Toolbox",
+    "title_de": "Werkzeugkoffer",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/tools.svg"
+  },
+  {
+    "id": "planning-battery",
+    "title": "Energy reserve",
+    "title_de": "Energievorrat",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/battery.svg"
+  },
+  {
+    "id": "planning-pinwheel",
+    "title": "Brainstorming",
+    "title_de": "Ideenfindung",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/pinwheel.svg"
+  },
+  {
+    "id": "planning-target",
+    "title": "Target",
+    "title_de": "Ziel",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/target.svg"
+  },
+  {
+    "id": "planning-medal",
+    "title": "Award",
+    "title_de": "Auszeichnung",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/medal.svg"
+  },
+  {
+    "id": "planning-cup",
+    "title": "Success",
+    "title_de": "Erfolg",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/cup.svg"
+  },
+  {
+    "id": "planning-chart",
+    "title": "Growth",
+    "title_de": "Entwicklung",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/chart.svg"
+  },
+  {
+    "id": "planning-timer",
+    "title": "Stopwatch",
+    "title_de": "Stoppuhr",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/timer.svg"
+  },
+  {
+    "id": "nature-rain",
+    "title": "Rain",
+    "title_de": "Regen",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/rain.svg"
+  },
+  {
+    "id": "nature-rainbow",
+    "title": "Rainbow",
+    "title_de": "Regenbogen",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/rainbow.svg"
+  },
+  {
+    "id": "nature-bolt",
+    "title": "Thunderstorm",
+    "title_de": "Gewitter",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/bolt.svg"
+  },
+  {
+    "id": "nature-temperature",
+    "title": "Temperature",
+    "title_de": "Temperatur",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/temperature.svg"
+  },
+  {
+    "id": "nature-snow",
+    "title": "Snow crystal",
+    "title_de": "Schneekristall",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/snow.svg"
+  },
+  {
+    "id": "nature-wind",
+    "title": "Wind",
+    "title_de": "Wind",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/wind.svg"
+  },
+  {
+    "id": "nature-flower",
+    "title": "Blossom",
+    "title_de": "Blüte",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/flower.svg"
+  },
+  {
+    "id": "nature-sprout",
+    "title": "Seedling",
+    "title_de": "Keimling",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/sprout.svg"
+  },
+  {
+    "id": "nature-leaf",
+    "title": "Leaf",
+    "title_de": "Blatt",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/leaf.svg"
+  },
+  {
+    "id": "nature-cactus",
+    "title": "Cactus",
+    "title_de": "Kaktus",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/cactus.svg"
+  },
+  {
+    "id": "nature-butterfly",
+    "title": "Butterfly",
+    "title_de": "Schmetterling",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/butterfly.svg"
+  },
+  {
+    "id": "nature-shell",
+    "title": "Seashell",
+    "title_de": "Muschel",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/shell.svg"
+  },
+  {
+    "id": "everyday-coffee",
+    "title": "Coffee break",
+    "title_de": "Kaffeepause",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/coffee.svg"
+  },
+  {
+    "id": "everyday-teapot",
+    "title": "Teapot",
+    "title_de": "Teekanne",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/teapot.svg"
+  },
+  {
+    "id": "everyday-pizza",
+    "title": "Pizza slice",
+    "title_de": "Pizzastück",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/pizza.svg"
+  },
+  {
+    "id": "everyday-cake",
+    "title": "Birthday",
+    "title_de": "Geburtstag",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/cake.svg"
+  },
+  {
+    "id": "everyday-picnic",
+    "title": "Picnic basket",
+    "title_de": "Picknickkorb",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/picnic.svg"
+  },
+  {
+    "id": "everyday-sock",
+    "title": "Sock",
+    "title_de": "Socke",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/sock.svg"
+  },
+  {
+    "id": "everyday-tennis",
+    "title": "Tennis",
+    "title_de": "Tennis",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/tennis.svg"
+  },
+  {
+    "id": "everyday-bicycle",
+    "title": "Bicycle",
+    "title_de": "Fahrrad",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/bicycle.svg"
+  },
+  {
+    "id": "everyday-dice",
+    "title": "Dice",
+    "title_de": "Würfel",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/dice.svg"
+  },
+  {
+    "id": "everyday-knight",
+    "title": "Chess knight",
+    "title_de": "Springer",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/knight.svg"
+  },
+  {
+    "id": "everyday-cards",
+    "title": "Card game",
+    "title_de": "Kartenspiel",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/cards.svg"
+  },
+  {
+    "id": "everyday-lamp",
+    "title": "Reading lamp",
+    "title_de": "Leselampe",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/lamp.svg"
+  },
+  {
+    "id": "project-azimuth",
+    "title": "Pyxis",
+    "title_de": "Pyxis",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/azimuth.svg"
+  },
+  {
+    "id": "project-sounder",
+    "title": "Nereid",
+    "title_de": "Nereid",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/sounder.svg"
+  },
+  {
+    "id": "project-sundial",
+    "title": "Horologium",
+    "title_de": "Horologium",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/sundial.svg"
+  },
+  {
+    "id": "project-astrolabe",
+    "title": "Caelum",
+    "title_de": "Caelum",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/astrolabe.svg"
+  },
+  {
+    "id": "project-needle",
+    "title": "Merak",
+    "title_de": "Merak",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/needle.svg"
+  },
+  {
+    "id": "project-relay",
+    "title": "Elara",
+    "title_de": "Elara",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/relay.svg"
+  },
+  {
+    "id": "project-tuning",
+    "title": "Errai",
+    "title_de": "Errai",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/tuning.svg"
+  },
+  {
+    "id": "project-gramophone",
+    "title": "Lyra",
+    "title_de": "Lyra",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/gramophone.svg"
+  },
+  {
+    "id": "project-cassette",
+    "title": "Vela",
+    "title_de": "Vela",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/cassette.svg"
+  },
+  {
+    "id": "project-chime",
+    "title": "Alcyone",
+    "title_de": "Alcyone",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/chime.svg"
+  },
+  {
+    "id": "project-keyframe",
+    "title": "Daphnis",
+    "title_de": "Daphnis",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/keyframe.svg"
+  },
+  {
+    "id": "project-lantern",
+    "title": "Mira",
+    "title_de": "Mira",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/lantern.svg"
+  },
+  {
+    "id": "project-stained",
+    "title": "Crux",
+    "title_de": "Crux",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/stained.svg"
+  },
+  {
+    "id": "project-scope",
+    "title": "Alcor",
+    "title_de": "Alcor",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/scope.svg"
+  },
+  {
+    "id": "project-prism",
+    "title": "Alnair",
+    "title_de": "Alnair",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/prism.svg"
+  },
+  {
+    "id": "project-press",
+    "title": "Tethys",
+    "title_de": "Tethys",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/press.svg"
+  },
+  {
+    "id": "project-scroll",
+    "title": "Ersa",
+    "title_de": "Ersa",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/scroll.svg"
+  },
+  {
+    "id": "project-folio",
+    "title": "Circinus",
+    "title_de": "Circinus",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/folio.svg"
+  },
+  {
+    "id": "project-ink",
+    "title": "Nix",
+    "title_de": "Nix",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/ink.svg"
+  },
+  {
+    "id": "project-archive",
+    "title": "Umbriel",
+    "title_de": "Umbriel",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/archive.svg"
+  },
+  {
+    "id": "project-seed",
+    "title": "Carme",
+    "title_de": "Carme",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/seed.svg"
+  },
+  {
+    "id": "project-fern",
+    "title": "Aludra",
+    "title_de": "Aludra",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/fern.svg"
+  },
+  {
+    "id": "project-mushroom",
+    "title": "Anthe",
+    "title_de": "Anthe",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/mushroom.svg"
+  },
+  {
+    "id": "project-bee",
+    "title": "Volans",
+    "title_de": "Volans",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/bee.svg"
+  },
+  {
+    "id": "project-koi",
+    "title": "Delphinus",
+    "title_de": "Delphinus",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/koi.svg"
+  },
+  {
+    "id": "project-crane",
+    "title": "Grus",
+    "title_de": "Grus",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/crane.svg"
+  },
+  {
+    "id": "project-gear",
+    "title": "Janus",
+    "title_de": "Janus",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/gear.svg"
+  },
+  {
+    "id": "project-anvil",
+    "title": "Fornax",
+    "title_de": "Fornax",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/anvil.svg"
+  },
+  {
+    "id": "project-drill",
+    "title": "Thebe",
+    "title_de": "Thebe",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/drill.svg"
+  },
+  {
+    "id": "project-lathe",
+    "title": "Ananke",
+    "title_de": "Ananke",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/lathe.svg"
+  },
+  {
+    "id": "project-station",
+    "title": "Telesto",
+    "title_de": "Telesto",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/station.svg"
+  },
+  {
+    "id": "project-train",
+    "title": "Auriga",
+    "title_de": "Auriga",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/train.svg"
+  },
+  {
+    "id": "project-canoe",
+    "title": "Carina",
+    "title_de": "Carina",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/canoe.svg"
+  },
+  {
+    "id": "project-bridge",
+    "title": "Halimede",
+    "title_de": "Halimede",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/bridge.svg"
+  },
+  {
+    "id": "project-boots",
+    "title": "Rasalas",
+    "title_de": "Rasalas",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/boots.svg"
+  },
+  {
+    "id": "project-tent",
+    "title": "Pavo",
+    "title_de": "Pavo",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/tent.svg"
+  },
+  {
+    "id": "project-igloo",
+    "title": "Pallene",
+    "title_de": "Pallene",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/igloo.svg"
+  },
+  {
+    "id": "project-well",
+    "title": "Thalassa",
+    "title_de": "Thalassa",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/well.svg"
+  },
+  {
+    "id": "project-windmill",
+    "title": "Denebola",
+    "title_de": "Denebola",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/windmill.svg"
+  },
+  {
+    "id": "project-harbor",
+    "title": "Portia",
+    "title_de": "Portia",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/harbor.svg"
+  },
+  {
+    "id": "project-beacon",
+    "title": "Sadr",
+    "title_de": "Sadr",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/beacon.svg"
+  },
+  {
+    "id": "project-radar",
+    "title": "Proteus",
+    "title_de": "Proteus",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/radar.svg"
+  },
+  {
+    "id": "project-kite",
+    "title": "Aquila",
+    "title_de": "Aquila",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/kite.svg"
+  },
+  {
+    "id": "project-capsule",
+    "title": "Despina",
+    "title_de": "Despina",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/capsule.svg"
+  },
+  {
+    "id": "project-comets",
+    "title": "Mirach",
+    "title_de": "Mirach",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/comets.svg"
+  },
+  {
+    "id": "project-meteorite",
+    "title": "Helike",
+    "title_de": "Helike",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/meteorite.svg"
+  },
+  {
+    "id": "project-moonrise",
+    "title": "Dione",
+    "title_de": "Dione",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/moonrise.svg"
+  },
+  {
+    "id": "project-gravity",
+    "title": "Metis",
+    "title_de": "Metis",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/gravity.svg"
+  },
+  {
+    "id": "project-equinox",
+    "title": "Helene",
+    "title_de": "Helene",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/equinox.svg"
+  },
+  {
+    "id": "project-pendulum",
+    "title": "Perdita",
+    "title_de": "Perdita",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/pendulum.svg"
+  },
+  {
+    "id": "project-asterism",
+    "title": "Asterism",
+    "title_de": "Asterism",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/asterism.svg"
+  },
+  {
+    "id": "afterhours-controller",
+    "title": "Arcade cabinet",
+    "title_de": "Spielautomat",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/controller.svg"
+  },
+  {
+    "id": "afterhours-ukulele",
+    "title": "Ukulele",
+    "title_de": "Ukulele",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/ukulele.svg"
+  },
+  {
+    "id": "afterhours-ball",
+    "title": "Basketball",
+    "title_de": "Basketball",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/ball.svg"
+  },
+  {
+    "id": "afterhours-cinema",
+    "title": "Cinema seats",
+    "title_de": "Kinosessel",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/cinema.svg"
+  },
+  {
+    "id": "afterhours-treat",
+    "title": "Ice cream cone",
+    "title_de": "Eiswaffel",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/treat.svg"
+  },
+  {
+    "id": "afterhours-puzzle",
+    "title": "Puzzle piece",
+    "title_de": "Puzzleteil",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/puzzle.svg"
+  }
+]

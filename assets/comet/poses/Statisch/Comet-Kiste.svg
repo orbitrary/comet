@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-label="Comet is upside down in a box. The blue dot has already escaped.">
+<g class="komet-kiste" stroke-linecap="round" stroke-linejoin="round">
+<g stroke-linejoin="round" stroke-linecap="round" transform="translate(-1420 7)">
+<g class="komet-kiste-kiste-hinten" data-pivot="1733 474">
+<path fill="#F1DDBB" stroke="#101D33" stroke-width="12" d="M1570 408L1713 366L1954 406L1855 566L1624 560Z"/>
+</g>
+<g class="komet-kiste-schwanz" data-pivot="1779 327">
+<path fill="#808B9E" d="M1738 319C1825 240 1660 208 1736 119Q1776 74 1838 88Q1848 77 1829 60Q1885 61 1880 117Q1891 112 1895 96C1941 159 1858 210 1840 170C1824 145 1778 153 1799 205Q1836 287 1798 333Z"/>
+<path fill="#46536A" d="M1717 189Q1753 163 1786 174L1789 190Q1750 182 1722 209Z M1731 221Q1758 198 1796 205L1802 222Q1770 217 1745 240Z"/>
+<path fill="none" stroke="#101D33" stroke-width="12" d="M1738 319C1825 240 1660 208 1736 119Q1776 74 1838 88Q1848 77 1829 60Q1885 61 1880 117Q1891 112 1895 96C1941 159 1858 210 1840 170C1824 145 1778 153 1799 205Q1836 287 1798 333Z"/>
+</g>
+<g class="komet-kiste-schal-ende" data-pivot="1822 417">
+<path fill="#F33E2E" stroke="#101D33" stroke-width="12" d="M1730 468C1788 390 1874 377 1918 244Q1946 183 2013 174Q1996 195 1994 227Q2041 194 2096 208Q2061 234 2040 298C2023 349 1977 340 1936 382Q1896 424 1844 445Z"/>
+</g>
+<g class="komet-kiste-hinterpfote-links" data-pivot="1682 336">
+<path fill="#FFFEFA" stroke="#101D33" stroke-width="11" d="M1656 370L1628 316C1569 324 1554 271 1594 232C1622 203 1673 208 1690 250L1729 334Z"/>
+<path fill="#101D33" d="M1601 277Q1604 305 1632 303Q1647 299 1654 290Q1628 287 1626 257Q1640 285 1667 284Q1654 316 1624 317Q1597 308 1601 277Z"/>
+</g>
+<g class="komet-kiste-hinterpfote-rechts" data-pivot="1835 337">
+<path fill="#FFFEFA" stroke="#101D33" stroke-width="11" d="M1801 339L1836 262C1863 219 1939 258 1942 291Q1948 340 1892 330L1850 383Z"/>
+<path fill="#101D33" d="M1854 307Q1879 323 1893 282Q1896 309 1872 319Q1904 333 1918 299Q1918 322 1904 332Q1869 336 1854 307Z"/>
+</g>
+<g class="komet-kiste-koerper" data-pivot="1739 420">
+<path fill="#101D33" stroke="#101D33" stroke-width="11" d="M1619 422C1622 290 1777 266 1866 360C1837 395 1799 413 1735 459Z"/>
+</g>
+<g class="komet-kiste-kiste" data-pivot="1737 452">
+<path fill="#F1DDBB" stroke="#101D33" stroke-width="12" d="M1559 470H1955V624L1735 693L1559 630Z"/>
+<path fill="#FFF2D8" stroke="#101D33" stroke-width="12" d="M1736 457H1954V625L1736 692Z"/>
+<path fill="#FFF2D8" stroke="#101D33" stroke-width="12" d="M1570 406L1737 454L1675 558L1501 508Z M1737 454L1954 406L2020 490L1796 558Z"/>
+</g>
+<g class="komet-kiste-satellit" data-pivot="2026 621">
+<circle cx="2026" cy="621" r="34" fill="#1559E9"/>
+<path fill="none" stroke="#101D33" stroke-width="19" d="M2051 567L2073 531M2075 584L2106 552"/>
+</g>
+</g>
+</g>
+</svg>

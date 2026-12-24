@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A red world fills the gap in the open dome of a summit observatory."><title>Telesto</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-station-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-station-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-station-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-station-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-station-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-station-light-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="project-station-light"] [data-layer="breath"]{animation:comet-project-station-light-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-station-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="979" cy="135" r="81" fill="#F33E2E" data-fill="primary"/>
+<circle cx="635" cy="118" r="3" fill="#101D33" data-fill="text-primary"/>
+<g transform="translate(768 87) rotate(0) scale(11)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M661 218Q861 -54 1150 142"/>
+<path fill="#D3D7E2" d="M0 368L578 337L702 214L810 332L923 268L1063 303L1200 203V440H0Z"/>
+<path fill="#8A9EBB" d="M0 373L416 397L708 267L963 391L1200 270V440Z"/>
+<path fill="#546282" d="M796 283Q795 157 904 145L914 258L959 257L1005 175Q1041 202 1037 275Z"/>
+<path fill="#24304E" d="M786 262L1048 252V317H783Z"/>
+<path fill="none" stroke="#F2F4FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M803 277L1042 269"/>
+<g data-layer="breath">
+<path fill="#1559E9" data-fill="accent" d="M850 285h58v11h-58Z"/>
+</g>
+
+<path fill="#24304E" d="M0 409L515 368L658 365L816 303L1064 289L1200 344V440H0Z"/>
+<path fill="#546282" d="M804 310L843 310L803 350L721 371L802 412L730 440H660L760 410L677 372Z"/>
+<path fill="#F2F4FF" d="M694 224L702 214L738 258L716 247L707 254L705 234L660 277Z"/>
+</g>
+</svg>

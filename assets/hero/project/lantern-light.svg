@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A pale variable star shines through a red paper-thin shell."><title>Mira</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-lantern-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-lantern-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-lantern-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-lantern-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="project-lantern-light"] [data-layer="breath"]{animation:comet-project-lantern-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-lantern-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<path fill="#CBC0D9" d="M0 402Q662 408 762 209Q810 23 1044 58Q742 -50 683 300L0 402Z"/>
+<path fill="#8D80AD" d="M0 420Q617 390 746 264Q818 139 831 136Q728 360 1200 106V440H0Z"/>
+<path fill="#F33E2E" data-fill="primary" d="M827 197Q842 60 961 57Q1084 62 1088 167Q1083 243 966 325Q848 292 827 197Z"/>
+<path fill="#FB8B69" d="M855 165Q936 281 1065 124Q1016 251 967 303Q914 262 855 165Z"/>
+<g data-layer="breath">
+<g transform="translate(947 184) rotate(0) scale(52)"><path fill="#F0E9F7" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+
+
+<circle cx="947" cy="184" r="11" fill="#F0E9F7"/>
+</g>
+
+<g transform="translate(1122 84) rotate(0) scale(9)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<path fill="#534069" d="M0 407Q627 367 875 344Q1137 319 1200 176V440Z"/>
+<path fill="#262040" d="M0 428Q613 397 921 364Q1080 341 1200 277V440H0Z"/>
+<path fill="none" stroke="#F0E9F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M773 350Q894 348 1020 299"/>
+</g>
+</svg>

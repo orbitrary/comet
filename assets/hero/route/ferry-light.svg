@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small car ferry leaves a forked wake in the strait between two dark headlands."><title>Between islands</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="route-ferry-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="route-ferry-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="route-ferry-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="route-ferry-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-route-ferry-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="route-ferry-light"] [data-layer="wake"]{animation:comet-route-ferry-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="route-ferry-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="790" cy="247" r="89" fill="#F33E2E" data-fill="primary"/><circle cx="611" cy="264" r="3" fill="#1559E9" data-fill="accent"/><circle cx="696" cy="171" r="2" fill="#101D33" data-fill="text-primary"/><g transform="translate(901 183) rotate(0) scale(5)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><path fill="#D3D7E2" d="M0 336L431 358L637 259L727 314L812 318L1004 257L1073 271L1200 193V440H0Z"/><path fill="#8A9EBB" d="M0 361L481 324L680 290L790 324L987 311L1064 289L1200 258V440H0Z"/><path fill="#97B1D7" d="M463 440L659 325H1196V440Z"/><path fill="#F2F4FF" d="M700 327L912 326L773 334L842 341L706 355L798 363L650 383Z"/><path fill="#546282" d="M0 349L569 318L644 313L734 345L545 356L0 418Z M978 306L1200 223V341Z"/><g data-layer="wake">
+<path fill="#F2F4FF" d="M840 354L1091 377L1043 361L1200 358V378L1133 374L1200 403Z"/><g transform="translate(719 381) rotate(0) scale(1.07)"><path fill="#FB8B69" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(842 404) rotate(0) scale(0.58)"><path fill="#F2F4FF" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+<path fill="#24304E" d="M794 327H1024L1009 352H830Z"/><path fill="#F33E2E" data-fill="primary" d="M807 340H1016L1008 350H830Z"/><rect x="843" y="294" width="134" height="33" rx="0" fill="#FFF9EF" data-fill="background-secondary"/><rect x="853" y="274" width="48" height="21" rx="0" fill="#FFF9EF" data-fill="background-secondary"/><rect x="885" y="248" width="5" height="35" rx="0" fill="#24304E"/><rect x="846" y="277" width="51" height="11" rx="0" fill="#24304E"/><rect x="914" y="270" width="24" height="24" rx="0" fill="#1559E9" data-fill="accent"/><rect x="914" y="264" width="24" height="7" rx="0" fill="#24304E"/><path fill="none" stroke="#24304E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M851 308H966" stroke-dasharray="10 8"/><path fill="#24304E" d="M0 387L424 336L547 364L700 440H0Z M1022 440L1200 388V440Z"/>
+</g>
+</svg>

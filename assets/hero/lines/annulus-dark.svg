@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two orbits intersect a segmented ring."><title>Ring road</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="lines-annulus-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="lines-annulus-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="lines-annulus-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="lines-annulus-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="lines-annulus-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="lines-annulus-dark"] [data-stroke="background-secondary"]{stroke:var(--orb-background-secondary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-lines-annulus-dark-turn{50%{transform:rotate(3deg)}}
+.hero-motion [data-orb-hero="lines-annulus-dark"] [data-layer="zentrum"]{transform-box:fill-box;transform-origin:50% 50%;animation:comet-lines-annulus-dark-turn 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="lines-annulus-dark">
+<g data-layer="himmel">
+<rect width="1200" height="440" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="translate(898 220)">
+<g data-layer="sterne">
+<g transform="translate(-185 -123) rotate(0) scale(11)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#FF5041" data-fill="primary"/></g><circle cx="-229" cy="35" r="3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="-126" cy="154" r="2" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(221 74) rotate(0) scale(8)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#76B8FF" data-fill="accent"/></g><circle cx="158" cy="141" r="3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="107" cy="-154" r="2" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<g data-layer="bahnen">
+<g transform="translate(0 0) rotate(22) scale(1)"><ellipse rx="286" ry="118" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.5"/><circle cx="-252.52" cy="55.4" r="6" fill="#FFF9EF" data-fill="text-primary"/><circle cx="-19.95" cy="-117.71" r="5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="107.14" cy="-109.41" r="4" fill="#FFF9EF" data-fill="text-primary"/></g><g transform="translate(0 0) rotate(-27) scale(1)"><ellipse rx="271" ry="140" fill="none" stroke="#97A9C6" stroke-width="1.18" stroke-dasharray="0.5 7.5" stroke-linecap="round"/><circle cx="-253" cy="-50.17" r="5" fill="#97A9C6"/><circle cx="181.33" cy="104.04" r="4" fill="#97A9C6"/></g>
+</g>
+<g data-layer="zentrum">
+<circle cx="0" cy="0" r="123" fill="#FF5041" data-fill="primary"/><circle cx="0" cy="0" r="79" fill="#101D33" data-fill="background-secondary"/><g transform="translate(0 0) rotate(0) scale(1)"><ellipse rx="96" ry="96" fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="1.7"/><circle cx="-83.14" cy="48" r="5" fill="#101D33" data-fill="background-secondary"/><circle cx="83.14" cy="-48" r="6" fill="#101D33" data-fill="background-secondary"/></g><g transform="translate(0 0) rotate(-30) scale(1)"><path d="M-123 0H-79" fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(0 0) rotate(60) scale(1)"><path d="M-123 0H-79" fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(0 0) rotate(150) scale(1)"><path d="M-123 0H-79" fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(0 0) rotate(240) scale(1)"><path d="M-123 0H-79" fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g data-layer="vordergrund">
+<g transform="translate(0 0) rotate(-30) scale(1)"><g transform="translate(0 0) rotate(0) scale(1)"><ellipse rx="282" ry="48" fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="8"/></g><g transform="translate(0 0) rotate(0) scale(1)"><ellipse rx="282" ry="48" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2"/><circle cx="-279.26" cy="-6.68" r="4" fill="#FFF9EF" data-fill="text-primary"/><circle cx="199.4" cy="-33.94" r="4" fill="#FFF9EF" data-fill="text-primary"/></g><circle cx="-261.47" cy="17.98" r="9" fill="#FFF9EF" data-fill="text-primary"/><circle cx="-261.47" cy="17.98" r="7" fill="#101D33" data-fill="background-secondary"/><circle cx="-261.47" cy="17.98" r="2.4" fill="#FFF9EF" data-fill="text-primary"/><circle cx="185.01" cy="36.23" r="26" fill="#101D33" data-fill="background-secondary"/><circle cx="185.01" cy="36.23" r="23" fill="#76B8FF" data-fill="accent"/><g transform="translate(0 0) rotate(0) scale(19)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#FFF9EF" data-fill="text-primary"/></g></g>
+</g>
+</g>
+</g>
+</svg>

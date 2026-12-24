@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Six lights cluster around a red star in the dark split of a glacier."><title>Alcyone</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-chime-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-chime-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-chime-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-chime-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-chime-dark-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="project-chime-dark"] [data-layer="breath"]{animation:comet-project-chime-dark-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-chime-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="927" cy="174" r="53" fill="#FF5041" data-fill="primary"/>
+<g transform="translate(834 132) rotate(0) scale(10)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<g transform="translate(933 70) rotate(0) scale(7)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<g data-layer="breath">
+<g transform="translate(998 125) rotate(0) scale(15)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<g transform="translate(980 214) rotate(0) scale(7)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<g transform="translate(846 236) rotate(0) scale(8)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<g transform="translate(905 264) rotate(0) scale(6)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<path fill="#3B3159" d="M0 330Q428 412 822 285L934 344L1109 241L1200 251V440H0Z"/>
+<path fill="#2D2446" d="M0 379L587 327L717 186L775 311L931 374L1072 293L1178 120L1200 161V440H0Z"/>
+<path fill="#1B1630" d="M0 408L584 363L752 326L711 271L855 330L908 404L1162 305L1200 311V440H0Z"/>
+<path fill="#C2B6D7" d="M744 237L718 193L608 323L714 238L713 262Z M1072 293L1178 120L1151 237L1142 208Z M852 326L931 370L1038 311L925 385Z"/>
+<path fill="#0F0F21" d="M0 435L651 369L871 408L925 440H0Z M1020 440L1200 319V440Z"/>
+</g>
+</svg>

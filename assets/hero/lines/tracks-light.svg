@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Curved tracks pass in front of a red disc."><title>Changing tracks</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="lines-tracks-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="lines-tracks-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="lines-tracks-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="lines-tracks-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="lines-tracks-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="lines-tracks-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-lines-tracks-light-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="lines-tracks-light"] [data-layer="sterne"]{animation:comet-lines-tracks-light-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="lines-tracks-light">
+<g data-layer="himmel">
+<rect width="1200" height="440" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="translate(898 220)">
+<g data-layer="sterne">
+<g transform="translate(-202 -120) rotate(0) scale(12)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#1559E9" data-fill="accent"/></g><circle cx="-263" cy="12" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="-116" cy="-150" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="162" cy="-146" r="2.5" fill="#101D33" data-fill="text-primary"/><g transform="translate(210 109) rotate(0) scale(10)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#101D33" data-fill="text-primary"/></g><circle cx="120" cy="158" r="3" fill="#F33E2E" data-fill="primary"/>
+</g>
+<g data-layer="bahnen">
+<g transform="translate(0 0) rotate(-30) scale(1)"><ellipse rx="298" ry="112" fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.7"/><circle cx="10.4" cy="-111.93" r="5" fill="#101D33" data-fill="text-primary"/><circle cx="72.09" cy="108.67" r="4" fill="#101D33" data-fill="text-primary"/><circle cx="-265.52" cy="-50.85" r="5" fill="#101D33" data-fill="text-primary"/></g><g transform="translate(0 0) rotate(26) scale(1)"><ellipse rx="254" ry="113" fill="none" stroke="#64768C" stroke-width="1.25" stroke-dasharray="0.5 7.5" stroke-linecap="round"/><circle cx="217.72" cy="58.2" r="4" fill="#64768C"/><circle cx="-244.16" cy="-31.15" r="4" fill="#64768C"/></g>
+</g>
+<g data-layer="zentrum">
+<path d="M91 -109C83 -147 43 -156 19 -111M98 -106C89 -151 40 -162 14 -113" fill="none" stroke="#F33E2E" data-stroke="primary" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="0" cy="0" r="127" fill="#F33E2E" data-fill="primary"/><path d="M-310 239C-226 67 126 16 91 -109L98 -106C126 8 -161 67 -163 239Z" fill="#FFF9EF" data-fill="background-secondary"/><path d="M-310 239C-226 67 126 16 91 -109M-163 239C-161 67 126 8 98 -106" fill="none" stroke="#F33E2E" data-stroke="primary" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g data-layer="vordergrund">
+<path d="M-282.07 239L-190.93 239L-184.11 206.91L-265.5 206.97Z" fill="#F33E2E" data-fill="primary"/><path d="M-256.71 194.29L-179.35 194.18L-164.7 166.6L-233.08 166.9Z" fill="#F33E2E" data-fill="primary"/><path d="M-221.86 156.01L-157.16 155.62L-137.27 131.75L-193.82 132.38Z" fill="#F33E2E" data-fill="primary"/><path d="M-181.21 122.94L-127.97 122.19L-105.06 101.31L-151.03 102.31Z" fill="#F33E2E" data-fill="primary"/><path d="M-137.93 94.01L-94.89 92.9L-70.82 74.39L-107.48 75.73Z" fill="#1559E9" data-fill="accent"/><path d="M-94.63 68.31L-60.51 66.89L-36.82 50.26L-65.46 51.85Z" fill="#F33E2E" data-fill="primary"/><path d="M-53.44 45.11L-26.95 43.47L-4.85 28.3L-26.75 30.02Z" fill="#F33E2E" data-fill="primary"/><path d="M-15.99 23.8L4.13 22.06L23.74 8.04L7.35 9.76Z" fill="#F33E2E" data-fill="primary"/><path d="M16.53 3.93L31.5 2.23L48.01 -10.87L35.96 -9.29Z" fill="#F33E2E" data-fill="primary"/><path d="M43.39 -14.81L54.35 -16.32L67.42 -28.64L58.64 -27.35Z" fill="#F33E2E" data-fill="primary"/><path d="M64.27 -32.59L72.27 -33.77L81.84 -45.36L75.35 -44.49Z" fill="#F33E2E" data-fill="primary"/><path d="M79.23 -49.45L85.2 -50.17L91.44 -60.99L86.41 -60.64Z" fill="#F33E2E" data-fill="primary"/><path d="M88.72 -65.27L93.45 -65.45L96.76 -75.35L92.49 -75.59Z" fill="#F33E2E" data-fill="primary"/><path d="M93.49 -79.78L97.64 -79.36L98.64 -88.08L94.61 -88.93Z" fill="#F33E2E" data-fill="primary"/><path d="M94.66 -92.53L98.69 -91.51L98.19 -98.6L94.08 -100Z" fill="#F33E2E" data-fill="primary"/><path d="M93.64 -102.72L97.81 -101.17L96.89 -105.68L92.58 -107.48Z" fill="#F33E2E" data-fill="primary"/><g transform="translate(0 0) rotate(-30) scale(1)"><circle cx="297.59" cy="5.86" r="26" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="297.59" cy="5.86" r="23" fill="#1559E9" data-fill="accent"/><circle cx="-280.03" cy="-38.31" r="11" fill="#101D33" data-fill="text-primary"/><circle cx="-280.03" cy="-38.31" r="9" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="-280.03" cy="-38.31" r="3" fill="#101D33" data-fill="text-primary"/></g>
+</g>
+</g>
+</g>
+</svg>

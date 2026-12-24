@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three parallel flight paths meet staggered docking points."><title>Docking</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="lines-docking-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="lines-docking-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="lines-docking-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="lines-docking-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="lines-docking-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="lines-docking-dark"] [data-stroke="background-secondary"]{stroke:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="lines-docking-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#FF5041)}
+[data-orb-hero="lines-docking-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-lines-docking-dark-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="lines-docking-dark"] [data-layer="sterne"]{animation:comet-lines-docking-dark-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="lines-docking-dark">
+<g data-layer="himmel">
+<rect width="1200" height="440" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="translate(898 220)">
+<g data-layer="sterne">
+<g transform="translate(-216 -91) rotate(0) scale(12)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#FFF9EF" data-fill="text-primary"/></g><circle cx="-143" cy="-146" r="2.5" fill="#76B8FF" data-fill="accent"/><circle cx="-265" cy="32" r="2.3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="65" cy="-146" r="3" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(213 142) rotate(0) scale(10)"><path d="M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 -.13 0 -1Z" fill="#76B8FF" data-fill="accent"/></g><circle cx="274" cy="55" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="36" cy="191" r="2.5" fill="#FF5041" data-fill="primary"/>
+</g>
+<g data-layer="bahnen">
+<g transform="translate(0 0) rotate(-13) scale(1)"><ellipse rx="280" ry="97" fill="none" stroke="#97A9C6" stroke-width="1.2" stroke-dasharray="0.5 7.5" stroke-linecap="round"/><circle cx="237.45" cy="51.4" r="4" fill="#97A9C6"/><circle cx="-237.45" cy="-51.4" r="5" fill="#97A9C6"/></g><g transform="translate(0 0) rotate(22) scale(1)"><ellipse rx="229" ry="161" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.6"/><circle cx="51.51" cy="156.87" r="5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="11.98" cy="-160.78" r="5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="194.2" cy="85.32" r="4" fill="#FFF9EF" data-fill="text-primary"/></g>
+</g>
+<g data-layer="zentrum">
+<circle cx="32" cy="2" r="121" fill="#FF5041" data-fill="primary"/>
+</g>
+<g data-layer="vordergrund">
+<g transform="translate(32 2) rotate(-23) scale(1)"><path d="M-315 -43H39" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-110 -43H39" fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><circle cx="39" cy="-43" r="10" fill="#101D33" data-fill="background-secondary"/><circle cx="39" cy="-43" r="4" fill="#FFF9EF" data-fill="text-primary"/><path d="M-165 -43h36" fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M-315 0H39" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-110 0H39" fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><circle cx="39" cy="0" r="10" fill="#101D33" data-fill="background-secondary"/><circle cx="39" cy="0" r="4" fill="#FFF9EF" data-fill="text-primary"/><path d="M-79 0h36" fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M-315 43H39" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-110 43H39" fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><circle cx="39" cy="43" r="10" fill="#101D33" data-fill="background-secondary"/><circle cx="39" cy="43" r="4" fill="#FFF9EF" data-fill="text-primary"/><path d="M-208 43h36" fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="224" cy="0" r="21" fill="#76B8FF" data-fill="accent"/><path d="M172 0H196M252 0H322" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</g>
+</g>
+</svg>

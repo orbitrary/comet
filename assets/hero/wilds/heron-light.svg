@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A heron waits in sunlit shallows."><title>Shallows</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="wilds-heron-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="wilds-heron-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="wilds-heron-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="wilds-heron-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-wilds-heron-light-rise{50%{transform:translateY(-3px)}}
+.hero-motion [data-orb-hero="wilds-heron-light"] [data-layer="licht"]{animation:comet-wilds-heron-light-rise 24s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="wilds-heron-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="licht">
+<circle cx="927" cy="230" r="98" fill="#F33E2E" data-fill="primary"/><g transform="translate(738 184) rotate(0) scale(6)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="875" cy="95" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="1094" cy="117" r="3" fill="#101D33" data-fill="text-primary"/>
+</g>
+<g data-layer="teich">
+<path fill="#E3C6AE" d="M0 371Q400 369 627 320C832 269 951 373 1200 236V440H0Z"/><path fill="#BB8271" d="M0 374L508 363L796 299L1011 317L1200 281V440H0Z"/><path fill="#FFF0D7" d="M0 379L1200 296V440H0Z"/><g transform="translate(784 353) rotate(0) scale(0.58)"><path fill="#DE9977" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(1077 363) rotate(0) scale(0.91)"><path fill="#BB8271" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><path fill="#76495B" d="M0 375L553 342L840 326L1011 328L670 369L741 381L519 440H0Z"/><path fill="#312438" d="M0 419L484 371L655 408L598 440H0ZM930 440L1011 394L1200 372V440Z"/>
+</g>
+<g data-layer="reiher">
+<path fill="none" stroke="#312438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M949 257L954 296L964 363M965 260L979 292L977 362"/><path fill="#312438" d="M1030 282Q976 254 953 219C937 196 920 208 905 196Q897 187 916 168Q937 144 901 140Q885 139 875 151L820 165L884 160Q893 167 901 161C879 192 881 211 905 228Q934 278 981 272Z"/><circle cx="894" cy="149" r="2.7" fill="#FFF0D7"/><path fill="none" stroke="#FFF0D7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M931 224Q951 253 984 262"/><g transform="translate(961 361) rotate(0) scale(0.78)"><path fill="#BB8271" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(963 376) rotate(0) scale(0.43)"><path fill="#DE9977" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(1064 421) rotate(14) scale(1.24)"><path fill="#312438" d="M-2 0Q-16 -46 0 -95Q-4 -46 2 0Z"/></g><g transform="translate(1105 417) rotate(-14) scale(1.04)"><path fill="#312438" d="M-2 0Q-16 -46 0 -95Q-4 -46 2 0Z"/></g><g transform="translate(1122 429) rotate(22) scale(1.5)"><path fill="#312438" d="M-2 0Q-16 -46 0 -95Q-4 -46 2 0Z"/></g>
+</g>
+
+</g>
+</svg>

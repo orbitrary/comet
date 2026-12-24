@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A spiral current winds down from the moon to the mouth of a blue sinkhole."><title>Thalassa</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-well-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-well-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-well-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-well-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-well-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="project-well-light"] [data-layer="breath"]{animation:comet-project-well-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-well-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="999" cy="158" r="90" fill="#F33E2E" data-fill="primary"/>
+<path fill="#FB8B69" d="M918 194L1086 136L1087 171L955 221Z"/>
+<g transform="translate(737 166) rotate(0) scale(10)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="804" cy="103" r="3" fill="#101D33" data-fill="text-primary"/>
+<path fill="#B7DCD9" d="M0 361L733 303L851 249L1073 245L1200 213V440H0Z"/>
+<path fill="#73AFB4" d="M0 386Q651 291 1200 249V440H0Z"/>
+<path fill="#E3F4EF" d="M976 245Q1086 268 849 306Q1053 291 1127 352Q909 293 775 331Q619 372 884 412Q387 388 744 318Q1011 268 976 245Z"/>
+<path fill="#296073" d="M0 440L0 389Q636 344 689 371Q951 456 1200 335V440Z"/>
+<ellipse cx="912" cy="358" rx="135" ry="24" fill="#112E43"/>
+<ellipse cx="911" cy="362" rx="83" ry="11" fill="#1559E9" data-fill="accent"/>
+<g data-layer="breath">
+<path fill="#E3F4EF" d="M732 356Q816 263 1113 348Q887 307 732 356Z"/>
+
+
+<path fill="#E3F4EF" d="M823 382Q1068 386 1031 347Q1127 394 823 382Z"/>
+</g>
+
+</g>
+</svg>

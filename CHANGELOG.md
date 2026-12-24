@@ -1,0 +1,34 @@
+# Changelog
+
+## [Unreleased]
+
+### Added
+
+- Introduced the Orbitrary identity for Grav 2.x with a red and blue palette, light and dark variants, logos, wordmarks, favicons and profile images.
+- Added 153 panoramas and 201 illustrations. The collection includes 51 matching pairs for celestial identities such as Asterism.
+- Added 50 empty states with neutral illustrations and optional Comet artwork, plus 50 standalone mascot poses. Both mascot collections include still and animated variants.
+- Supplied English and German artwork descriptions, drawing tools, an offline preview atlas, validation checks and design guidelines.
+- Added a preview manifest recording the Aurora and Comet revisions and a guide for updating and rolling back the pair.
+- Added automatic integration checks against the latest commit on Aurora's preview branch.
+
+### Changed
+
+- Exposed Aurora’s inherited page visibility controls and optional sharing metadata in Comet’s editor.
+- Updated the generated forms and compiled styles for Aurora's navigation, documentation, API references, journals, galleries and courses.
+- Converted Comet into an Aurora child theme. Aurora supplies shared layouts, plugin integrations, editor labels and artwork discovery.
+- Combined Comet and Aurora artwork in the editor while keeping brand assets, palette defaults and mascot artwork in Comet.
+- Refined panoramic scenes and animation loops. The mascot now keeps the same fur, suit and scarf colours in both modes.
+- Separated the generated settings form from Comet's version and Aurora dependency constraint. Comet owns its build profile and editor defaults.
+- Aligned the Grav requirement with Aurora at 2.2.43 or later in the 2.x series.
+- Standardised the palette ID on `comet` and the empty state style on `mascot`.
+- Reused the original still poses for shared parts across the mascot scenes, removing twelve duplicate source files.
+
+### Fixed
+
+- Kept the mobile menu links visible while Alpine is unavailable.
+- Aligned the child stylesheet imports with the parent build so Comet needs no separate Tailwind installation.
+- Assigned explicit IDs to the six panoramas in the *Quiet horizons* series so reordering them preserves saved selections.
+- Kept the IDs and paths of all 34 frontier panoramas stable when inserting or moving drawings.
+- Matched atlas profile names by file ID and isolated SVGs with local IDs in repeated previews.
+- Updated Git ignore rules to include the compiled stylesheet that supplies the Comet palette.
+- Removed the hardcoded release number from the offline atlas.

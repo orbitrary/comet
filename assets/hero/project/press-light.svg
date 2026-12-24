@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A broad red arc is broken by the ice on the far side of the rift."><title>Tethys</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-press-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-press-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-press-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-press-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-press-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="project-press-light"] [data-layer="breath"]{animation:comet-project-press-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-press-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<path fill="#F33E2E" data-fill="primary" d="M615 210Q936 -75 1200 102V127Q937 -38 615 210Z"/>
+<g transform="translate(724 182) rotate(0) scale(8)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="1067" cy="152" r="3" fill="#101D33" data-fill="text-primary"/>
+<path fill="#D3D7E2" d="M0 355L623 329L749 262L849 224L918 313L979 250L1120 147L1200 204V440H0Z"/>
+<path fill="#F2F4FF" d="M847 223L918 309L857 284L817 352L817 272L739 272Z M1120 147L1199 205L1120 184L990 288Z"/>
+<path fill="#8A9EBB" d="M0 358L692 335L874 297L941 342L1027 293L1200 230V440H0Z"/>
+<path fill="#546282" d="M0 414L529 352L893 315L815 379L920 440H0Z M1200 215L999 310L965 344L1133 440H1200Z"/>
+<path fill="#F2F4FF" d="M930 315L984 399L1097 440H869L967 404Z"/>
+<g data-layer="breath">
+<path fill="#1559E9" data-fill="accent" d="M930 315L945 374L973 396L919 440H944L989 399Z"/>
+</g>
+
+<path fill="#24304E" d="M0 418L697 367L643 413L842 440H0Z M1200 323L1049 369L1200 416Z"/>
+</g>
+</svg>

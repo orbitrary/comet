@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="An arc of stars fans out from the last illuminated tent."><title>Pavo</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-tent-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-tent-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-tent-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-tent-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-tent-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-tent-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="project-tent-light"] [data-layer="breath"]{animation:comet-project-tent-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-tent-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="935" cy="231" r="78" fill="#F33E2E" data-fill="primary"/>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M929 314Q899 99 701 127M929 314Q948 79 835 47M929 314Q980 90 1071 79M929 314Q1037 126 1164 201"/>
+<g transform="translate(701 127) rotate(0) scale(7)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<g transform="translate(835 47) rotate(0) scale(12)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<g transform="translate(1071 79) rotate(0) scale(8)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<g transform="translate(1164 201) rotate(0) scale(10)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<path fill="#CBC0D9" d="M0 399L583 321L698 242L816 333L1071 215L1200 242V440H0Z"/>
+<path fill="#8D80AD" d="M0 391L497 375L868 322L1113 302L1200 276V440H0Z"/>
+<path fill="#534069" d="M0 367Q418 348 715 387L1034 335L1200 382V440H0Z"/>
+<path fill="#262040" d="M0 404L543 397L844 346L970 353L1200 297V440H0Z"/>
+<path fill="#F33E2E" data-fill="primary" d="M828 353L918 286L976 351L905 368Z"/>
+<g data-layer="breath">
+<path fill="#F0E9F7" d="M916 297L903 347L952 352Z"/>
+</g>
+
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M919 285L1016 361M916 284L864 371"/>
+<path fill="#FB8B69" d="M903 348L952 351L1082 422L1049 419Z"/>
+</g>
+</svg>

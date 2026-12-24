@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small boat crosses a ray of sunlight beneath a stone arch."><title>Sea arch</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="coasts-sea-stack-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="coasts-sea-stack-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="coasts-sea-stack-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="coasts-sea-stack-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-coasts-sea-stack-light-sail{50%{transform:translateX(-8px)}}
+.hero-motion [data-orb-hero="coasts-sea-stack-light"] [data-layer="kahn"]{animation:comet-coasts-sea-stack-light-sail 24s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="coasts-sea-stack-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="abend">
+<circle cx="933" cy="258" r="64" fill="#F33E2E" data-fill="primary"/><g transform="translate(819 127) rotate(0) scale(6)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1023" cy="99" r="2.4" fill="#101D33" data-fill="text-primary"/><circle cx="698" cy="228" r="2" fill="#1559E9" data-fill="accent"/>
+</g>
+<g data-layer="meer">
+<path fill="#E3C6AE" d="M0 348L334 371L561 334L826 291H1200V440H0Z"/><path fill="#BB8271" d="M0 358L469 372L619 351L810 332H1200V440H0Z"/><g transform="translate(922 302) rotate(0) scale(1.05)"><path fill="#FB8B69" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(932 315) rotate(0) scale(0.77)"><path fill="#FB8B69" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(927 327) rotate(0) scale(1.38)"><path fill="#F33E2E" data-fill="primary" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(906 345) rotate(0) scale(0.93)"><path fill="#FB8B69" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+<g data-layer="tor">
+<path fill="#76495B" d="M636 329L751 286L793 208L840 182L910 166L929 168L987 145L1060 182L1094 237L1200 252V325L989 316L1015 253L987 214L921 199L868 224L851 294L886 314Z"/><path fill="#312438" d="M711 326L769 290L803 231L874 199L976 181L1011 211L968 198L913 207L879 236L863 291L892 315ZM1011 208L1050 237L1069 302L1113 290L1200 191V326L982 317L1008 259Z"/>
+</g>
+<g data-layer="kahn">
+<path fill="#312438" d="M847 350H925L910 358H862Z"/><path fill="#1559E9" data-fill="accent" d="M863 343L890 316V343Z"/><path fill="none" stroke="#312438" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M893 348V315"/><g transform="translate(880 362) rotate(0) scale(0.97)"><path fill="#FFF0D7" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+<g data-layer="strand">
+<path fill="#76495B" d="M0 348L264 342L433 351L655 354L524 366L617 371L401 386L0 405Z"/><path fill="#312438" d="M0 393L247 373L486 392L705 440H0ZM731 440L1036 366L1100 368L1200 339V440Z"/>
+</g>
+
+</g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A suspension bridge spans a deep ravine."><title>Rope bridge</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="summits-span-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="summits-span-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="summits-span-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="summits-span-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="summits-span-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-summits-span-light-rise{50%{transform:translateY(-3px)}}
+.hero-motion [data-orb-hero="summits-span-light"] [data-layer="licht"]{animation:comet-summits-span-light-rise 24s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="summits-span-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="licht">
+<circle cx="867" cy="258" r="84" fill="#F33E2E" data-fill="primary"/><circle cx="727" cy="193" r="2" fill="#101D33" data-fill="text-primary"/><g transform="translate(1008 104) rotate(0) scale(8)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1087" cy="134" r="2" fill="#101D33" data-fill="text-primary"/>
+</g>
+<g data-layer="tal">
+<path fill="#B7DCD9" d="M0 390L580 354L786 282L858 360L967 282L1090 327L1200 205V440H0Z"/><path fill="#73AFB4" d="M0 413L589 356L778 347L890 394L997 313L1200 263V440H0Z"/><path fill="#296073" d="M0 386L709 321L874 416L1011 298L1200 272V440H0Z"/>
+</g>
+<g data-layer="bruecke">
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M670 227Q881 322 1093 195M670 265Q881 361 1093 233"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M670 265v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M691.15 274.03999999999996v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M712.3 281.96000000000004v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M733.45 288.76v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M754.6 294.44000000000005v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M775.75 299v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M796.9 302.44v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M818.05 304.76v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M839.2 305.96v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M860.35 306.04v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M881.5 305v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M902.65 302.84000000000003v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M923.8 299.56v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M944.95 295.15999999999997v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M966.0999999999999 289.64v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M987.25 283v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M1008.4000000000001 275.24v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M1029.55 266.36v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M1050.7 256.36v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M1071.85 245.24v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M1093 233v-38"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M670 221V275M1093 187V257"/>
+</g>
+<g data-layer="fels">
+<path fill="#112E43" d="M0 375L556 367L646 264L696 265L765 375L752 394L792 440H0ZM1200 202L1112 233H1067L1021 344L1030 351L980 440H1200Z"/><g transform="translate(1123 242) rotate(0) scale(0.9)"><path fill="#112E43" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1157 235) rotate(0) scale(1.31)"><path fill="#112E43" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(645 278) rotate(0) scale(0.6)"><path fill="#112E43" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g>
+</g>
+
+</g>
+</svg>

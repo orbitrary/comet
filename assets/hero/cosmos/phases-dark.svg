@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Five lunar phases span a jagged skyline."><title>Lunation</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="cosmos-phases-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="cosmos-phases-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="cosmos-phases-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="cosmos-phases-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-cosmos-phases-dark-lift{50%{transform:translateY(-5px)}}
+.hero-motion [data-orb-hero="cosmos-phases-dark"] [data-layer="monde"]{animation:comet-cosmos-phases-dark-lift 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="cosmos-phases-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g data-layer="himmel">
+<circle cx="776" cy="249" r="2" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(894 91) rotate(0) scale(5)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1038" cy="103" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="935" cy="278" r="3" fill="#76B8FF" data-fill="accent"/>
+</g>
+<g data-layer="monde">
+<circle cx="700" cy="221" r="31" fill="#A1B6D8"/><circle cx="700" cy="221" r="29" fill="#070F22"/><g transform="translate(801 178) rotate(0) scale(1)"><circle cx="0" cy="0" r="30" fill="#FF5041" data-fill="primary"/><path fill="#070F22" d="M0 -30A30 30 0 0 0 0 30Q34 0 0 -30Z"/></g><g transform="translate(902 158) rotate(0) scale(1)"><circle cx="0" cy="0" r="31" fill="#FF5041" data-fill="primary"/><path fill="#070F22" d="M0 -31A31 31 0 0 0 0 31Z"/></g><g transform="translate(1003 178) rotate(0) scale(1)"><circle cx="0" cy="0" r="30" fill="#FF5041" data-fill="primary"/><path fill="#070F22" d="M0 -30A30 30 0 0 0 0 30Q-34 0 0 -30Z"/></g><circle cx="1104" cy="221" r="31" fill="#FF5041" data-fill="primary"/>
+</g>
+<g data-layer="grat">
+<path fill="#273757" d="M0 371L591 333L703 267L754 300L779 289L888 352L1004 257L1093 310L1200 260V440H0Z"/><path fill="#1C2A48" d="M0 358L625 353L751 319L784 336L815 326L910 367L1083 317L1200 315V440H0Z"/><path fill="#11223D" d="M0 404L476 372L798 390L1026 331L1200 356V440H0Z"/><path fill="#070F22" d="M0 423L533 402L642 364L938 398L1200 373V440H0Z"/>
+</g>
+
+</g>
+</svg>

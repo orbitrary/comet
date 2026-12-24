@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A stream leads to a limestone arch where a flock of bats emerges against the sunset."><title>Twilight flight</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="habitat-cave-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="habitat-cave-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="habitat-cave-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="habitat-cave-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-habitat-cave-dark-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="habitat-cave-dark"] [data-layer="flight"]{animation:comet-habitat-cave-dark-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="habitat-cave-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="897" cy="234" r="103" fill="#FF5041" data-fill="primary"/><path fill="#293E66" d="M0 387L556 373L781 257L886 315L1044 222L1200 271V440H0Z"/><path fill="#1B3255" d="M0 406L669 346L834 307L994 323L1200 254V440H0Z"/><path fill="#A4BFDF" d="M782 440L973 369L882 349L938 324H984L920 347L1081 372L984 440Z"/><path fill="#0E233E" d="M585 385L691 234L715 116L925 27L1200 19V440H978L1080 363L1131 208L1062 116L937 82L775 154L749 262L832 353Z"/><path fill="#071221" d="M0 427L600 371L678 241L685 142L735 86L998 0H1200V440H1067L1154 311L1170 212L1103 95L1031 68L1009 124L986 59L884 63L834 104L814 161L793 121L718 203L772 355L863 378L669 440H0Z"/><g data-layer="flight">
+<g transform="translate(910 214) rotate(11) scale(0.9)"><path fill="#071221" d="M0 -7L6 -16L5 -6Q24 -22 55 -27Q37 -9 36 4Q22 -1 17 10Q7 6 0 17Q-5 5 -19 11Q-24 0 -35 5Q-39 -11 -56 -22Q-22 -19 -5 -5L-6 -15Z"/></g><g transform="translate(823 260) rotate(-12) scale(0.48)"><path fill="#071221" d="M0 -7L6 -16L5 -6Q24 -22 55 -27Q37 -9 36 4Q22 -1 17 10Q7 6 0 17Q-5 5 -19 11Q-24 0 -35 5Q-39 -11 -56 -22Q-22 -19 -5 -5L-6 -15Z"/></g><g transform="translate(1005 173) rotate(31) scale(0.34)"><path fill="#FFF9EF" data-fill="text-primary" d="M0 -7L6 -16L5 -6Q24 -22 55 -27Q37 -9 36 4Q22 -1 17 10Q7 6 0 17Q-5 5 -19 11Q-24 0 -35 5Q-39 -11 -56 -22Q-22 -19 -5 -5L-6 -15Z"/></g><g transform="translate(1060 195) rotate(-3) scale(0.21)"><path fill="#FFF9EF" data-fill="text-primary" d="M0 -7L6 -16L5 -6Q24 -22 55 -27Q37 -9 36 4Q22 -1 17 10Q7 6 0 17Q-5 5 -19 11Q-24 0 -35 5Q-39 -11 -56 -22Q-22 -19 -5 -5L-6 -15Z"/></g>
+</g>
+<g transform="translate(946 382) rotate(0) scale(0.89)"><path fill="#76B8FF" data-fill="accent" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(839 411) rotate(0) scale(1.1)"><path fill="#293E66" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(650 211) rotate(0) scale(4)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+</svg>

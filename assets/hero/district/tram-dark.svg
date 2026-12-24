@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A scarlet tram follows two tracks downhill. Its pantograph meets the overhead line."><title>Down the avenue</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="district-tram-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="district-tram-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="district-tram-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="district-tram-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="district-tram-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-district-tram-dark-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="district-tram-dark"] [data-layer="lamps"]{animation:comet-district-tram-dark-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="district-tram-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<path fill="#293E66" d="M0 391L647 295V256H702V289H821V196L930 145V356H1200V440H0Z"/><path fill="#1B3255" d="M0 420L708 287L815 326V162L852 137L890 167V322H1018V240L1117 172L1200 189V440H0Z"/><path fill="#0E233E" d="M963 340V197L1027 154V327H1064V120L1191 66L1200 74V440Z"/><rect x="1090" y="158" width="9" height="24" rx="0" fill="#A4BFDF"/><rect x="1090" y="210" width="9" height="24" rx="0" fill="#76B8FF" data-fill="accent"/><rect x="1116" y="158" width="9" height="24" rx="0" fill="#A4BFDF"/><rect x="1116" y="210" width="9" height="24" rx="0" fill="#76B8FF" data-fill="accent"/><rect x="1142" y="158" width="9" height="24" rx="0" fill="#A4BFDF"/><rect x="1142" y="210" width="9" height="24" rx="0" fill="#76B8FF" data-fill="accent"/><rect x="1168" y="158" width="9" height="24" rx="0" fill="#A4BFDF"/><rect x="1168" y="210" width="9" height="24" rx="0" fill="#76B8FF" data-fill="accent"/><path fill="#071221" d="M0 400L483 392L771 296L1200 370V440H0Z"/><path fill="#1B3255" d="M446 440L768 296L1244 440Z"/><path fill="none" stroke="#A4BFDF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M850 440L768 296L1180 440M0 420L275 413"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M595 213L979 106L1200 20M652 163L1158 84"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M703 321V149H819M883 196L840 156L896 129L941 158Z"/><path fill="#0E233E" d="M780 319L780 216L872 179V364Z"/><path fill="#FF5041" data-fill="primary" d="M780 287L872 296V344L780 314Z"/><rect x="868" y="184" width="134" height="189" rx="19" fill="#071221"/><rect x="864" y="178" width="142" height="176" rx="15" fill="#FF5041" data-fill="primary"/><rect x="873" y="196" width="124" height="80" rx="7" fill="#071221"/><rect x="881" y="204" width="107" height="64" rx="0" fill="#1B3255"/><path fill="#A4BFDF" d="M887 257V204H961L907 257Z"/><path fill="none" stroke="#071221" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M934 195V271M805 211V284M838 196V293"/><rect x="867" y="278" width="136" height="9" rx="0" fill="#FFF9EF" data-fill="text-primary"/><rect x="904" y="337" width="64" height="10" rx="0" fill="#071221"/><g data-layer="lamps">
+<circle cx="887" cy="313" r="10" fill="#FFF9EF" data-fill="text-primary"/><circle cx="983" cy="313" r="10" fill="#FFF9EF" data-fill="text-primary"/><rect x="911" y="184" width="46" height="6" rx="0" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<path fill="#0E233E" d="M0 416L450 395L282 440H0Z M1126 388L1200 403V440H1054Z"/>
+</g>
+</svg>

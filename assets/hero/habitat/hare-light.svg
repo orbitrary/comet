@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two rows of tracks break off at a drift. A mountain hare jumps over the blue shadow."><title>First tracks</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="habitat-hare-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="habitat-hare-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="habitat-hare-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="habitat-hare-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-habitat-hare-light-drift{50%{transform:translate(-5px,3px)}}
+.hero-motion [data-orb-hero="habitat-hare-light"] [data-layer="frost"]{animation:comet-habitat-hare-light-drift 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="habitat-hare-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="909" cy="178" r="129" fill="#F33E2E" data-fill="primary"/><g transform="translate(774 86) rotate(0) scale(6)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1152" cy="131" r="2" fill="#101D33" data-fill="text-primary"/><path fill="#BACDE7" d="M0 383L444 342L611 315L665 245L699 264L755 212L824 291L955 270L1184 175L1200 181V440H0Z"/><path fill="#7294BB" d="M0 411Q379 407 750 296Q1063 323 1200 181V440H0Z"/><path fill="#E9F1F8" d="M0 364Q297 421 634 314Q723 287 806 288L730 386Q1091 259 1200 284V440H0Z"/><path fill="#6389B3" d="M0 387Q379 468 806 288Q784 338 693 371Q829 314 979 321L504 440H0Z"/><path fill="#FFF9EF" data-fill="background-secondary" d="M822 229Q821 208 835 205Q889 178 956 190Q937 172 924 129Q943 134 974 174Q973 146 955 112Q992 138 995 174Q1014 185 1021 208L1009 214L977 210L955 221L1004 239L1006 249L914 237L864 243L790 268L770 263L835 231Z"/><circle cx="825" cy="201" r="14" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="1002" cy="195" r="3" fill="#172B46"/><circle cx="1020" cy="207" r="3" fill="#172B46"/><path fill="#9EBAD8" d="M859 208Q880 210 869 227L805 256L852 229Z M984 177L971 143L987 168Z"/><g data-layer="frost">
+<circle cx="817" cy="268" r="3" fill="#1559E9" data-fill="accent"/><circle cx="823" cy="279" r="2" fill="#1559E9" data-fill="accent"/><circle cx="837" cy="254" r="1.5" fill="#1559E9" data-fill="accent"/><circle cx="794" cy="246" r="3" fill="#1559E9" data-fill="accent"/>
+</g>
+<path fill="#36577F" d="M1200 359Q1058 338 865 440H1200Z"/><ellipse cx="746" cy="302" rx="10" ry="2" fill="#36577F"/><ellipse cx="761" cy="311" rx="9" ry="2" fill="#36577F"/><ellipse cx="680" cy="331" rx="14" ry="3" fill="#36577F"/><ellipse cx="695" cy="341" rx="13" ry="3" fill="#36577F"/><ellipse cx="574" cy="368" rx="18" ry="4" fill="#36577F"/><ellipse cx="589" cy="379" rx="17" ry="4" fill="#36577F"/><ellipse cx="436" cy="407" rx="22" ry="5" fill="#36577F"/><ellipse cx="451" cy="419" rx="21" ry="5" fill="#36577F"/>
+</g>
+</svg>

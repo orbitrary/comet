@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="An arc of debris curls between a pale moon and a swollen red horizon."><title>Metis</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-gravity-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-gravity-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-gravity-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-gravity-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-gravity-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-gravity-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="project-gravity-dark"] [data-layer="breath"]{animation:comet-project-gravity-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-gravity-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<path fill="#FF5041" data-fill="primary" d="M0 440Q881 367 1200 50V440Z"/>
+<path fill="#FF997E" d="M516 380Q884 303 1200 129V153Q924 292 516 380Z"/>
+<path fill="#11223D" d="M0 440Q688 390 1200 240V440H0Z"/>
+<path fill="#070F22" d="M0 440Q824 352 1200 304V440Z"/>
+<circle cx="859" cy="148" r="80" fill="#273757"/>
+<path fill="#B8C8EB" d="M781 132Q884 213 933 118Q885 291 781 132Z"/>
+<path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M618 352Q1122 -64 1115 108Q1097 224 779 244"/>
+<circle cx="1081" cy="55" r="6" fill="#76B8FF" data-fill="accent"/>
+<circle cx="666" cy="314" r="4" fill="#FFF9EF" data-fill="text-primary"/>
+<g data-layer="breath">
+<path fill="#FFF9EF" data-fill="text-primary" d="M752 330L817 255L798 297Z M853 276L882 246L912 239L885 267Z M1020 230L1047 204L1059 211Z"/>
+
+
+<g transform="translate(1005 256) rotate(0) scale(9)"><path fill="#B8C8EB" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+</g>
+</svg>

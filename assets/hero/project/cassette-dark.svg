@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A sail catches a current of stars just above the crest of a wave."><title>Vela</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-cassette-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-cassette-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-cassette-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-cassette-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-cassette-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-cassette-dark-sail{50%{transform:translateX(-8px)}}
+.hero-motion [data-orb-hero="project-cassette-dark"] [data-layer="breath"]{animation:comet-project-cassette-dark-sail 24s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-cassette-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="1061" cy="166" r="75" fill="#FF5041" data-fill="primary"/>
+<circle cx="1027" cy="142" r="60" fill="#101D33" data-fill="background-secondary"/>
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M634 177Q797 37 1155 101"/>
+<circle cx="720" cy="125" r="3" fill="#FFF9EF" data-fill="text-primary"/>
+<g transform="translate(789 98) rotate(0) scale(9)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="1135" cy="97" r="3" fill="#FFF9EF" data-fill="text-primary"/>
+<path fill="#254758" d="M0 394Q506 438 801 253Q994 152 1200 246V440H0Z"/>
+<path fill="#163844" d="M0 385Q489 325 695 348Q825 392 1200 188V440H0Z"/>
+<g data-layer="breath">
+<path fill="#061923" d="M806 278L969 256L906 286L838 289Z"/>
+
+
+<path fill="#76B8FF" data-fill="accent" d="M826 266Q889 200 894 123L902 254Z"/>
+
+
+<path fill="#97C8D6" d="M908 253L900 141Q922 214 969 246Z"/>
+</g>
+
+<path fill="#0F273B" d="M0 422Q700 386 876 288Q1003 229 1200 280V440H0Z"/>
+<path fill="#97C8D6" d="M586 370Q944 272 1003 270Q973 265 926 269Q863 278 586 370Z"/>
+<path fill="#061923" d="M0 404Q354 349 744 419Q935 453 1200 333V440H0Z"/>
+</g>
+</svg>

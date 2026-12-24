@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A drop at the tip of a frond holds the inverted moon."><title>Ersa</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-scroll-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-scroll-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-scroll-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-scroll-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-scroll-dark-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="project-scroll-dark"] [data-layer="breath"]{animation:comet-project-scroll-dark-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-scroll-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="1026" cy="117" r="69" fill="#FF5041" data-fill="primary"/>
+<circle cx="1007" cy="96" r="62" fill="#101D33" data-fill="background-secondary"/>
+<g transform="translate(1121 228) rotate(0) scale(6)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="1135" cy="202" r="3" fill="#FFF9EF" data-fill="text-primary"/>
+<path fill="#284B4C" d="M0 393Q638 288 894 333T1200 223V440H0Z"/>
+<path fill="#1B3B40" d="M0 412Q580 337 830 392Q998 422 1200 334V440H0Z"/>
+<path fill="#2E605A" d="M0 385Q313 446 665 338Q730 279 775 167Q787 273 722 328L784 291Q819 195 874 184L817 279Q892 212 999 244Q818 291 726 386L604 440H0Z"/>
+<path fill="#07191F" d="M0 430Q759 385 902 236Q820 369 775 401Q971 321 1115 354Q925 353 836 440H0Z"/>
+<path fill="#76B8FF" data-fill="accent" d="M999 244Q945 321 999 321Q1050 321 999 244Z"/>
+<circle cx="993" cy="293" r="12" fill="#ABCFAE"/>
+<path fill="#FF5041" data-fill="primary" d="M982 291Q996 282 1004 297Q995 276 982 291Z"/>
+<g data-layer="breath">
+<g transform="translate(1013 300) rotate(0) scale(7)"><path fill="#ABCFAE" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+</g>
+</svg>

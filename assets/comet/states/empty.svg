@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 1280 800" role="img" aria-label="Comet rummages through an empty box. The bookmark is right next to it." class="orb-comet-empty" stroke-linecap="round" stroke-linejoin="round">
+<style>
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes orb-comet-empty-schwanz-1{50%{transform:translate(1779px,327px) rotate(-8deg) translate(-1779px,-327px)}66%{transform:translate(1779px,327px) rotate(3.2deg) translate(-1779px,-327px)}0%,33%,81%,100%{transform:translate(1779px,327px) rotate(0deg) translate(-1779px,-327px)}}
+.orb-comet-empty-schwanz-1{animation:orb-comet-empty-schwanz-1 5.7s ease-in-out 0s infinite;}
+@keyframes orb-comet-empty-schal-2{50%{transform:translate(1822px,417px) rotate(-4deg) translate(-1822px,-417px)}66%{transform:translate(1822px,417px) rotate(1.6deg) translate(-1822px,-417px)}0%,33%,81%,100%{transform:translate(1822px,417px) rotate(0deg) translate(-1822px,-417px)}}
+.orb-comet-empty-schal-2{animation:orb-comet-empty-schal-2 6.1s ease-in-out 0.4s infinite;}
+@keyframes orb-comet-empty-strampeln-l-3{50%{transform:translate(1682px,336px) rotate(7deg) translate(-1682px,-336px)}66%{transform:translate(1682px,336px) rotate(-2.8deg) translate(-1682px,-336px)}0%,33%,81%,100%{transform:translate(1682px,336px) rotate(0deg) translate(-1682px,-336px)}}
+.orb-comet-empty-strampeln-l-3{animation:orb-comet-empty-strampeln-l-3 4.4s ease-in-out 0s infinite;}
+@keyframes orb-comet-empty-strampeln-r-4{50%{transform:translate(1835px,337px) rotate(-9deg) translate(-1835px,-337px)}66%{transform:translate(1835px,337px) rotate(3.6deg) translate(-1835px,-337px)}0%,33%,81%,100%{transform:translate(1835px,337px) rotate(0deg) translate(-1835px,-337px)}}
+.orb-comet-empty-strampeln-r-4{animation:orb-comet-empty-strampeln-r-4 4.4s ease-in-out 0.4s infinite;}
+@keyframes orb-comet-empty-lesezeichen-5{50%{transform:translate(-14px,21px)}0%,100%{transform:translate(0px,0px)}}
+.orb-comet-empty-lesezeichen-5{animation:orb-comet-empty-lesezeichen-5 6s ease-in-out 0s infinite;}
+@keyframes orb-comet-empty-alarm-6{34%{opacity:0.15}39%{opacity:1}45%{opacity:0.45}0%,24%,52%,100%{opacity:1}}
+.orb-comet-empty-alarm-6{animation:orb-comet-empty-alarm-6 5.8s ease-in-out 0s infinite;}
+}
+@media (prefers-reduced-motion:reduce),print{.orb-comet-empty [class^="orb-comet-"]{animation:none!important}}
+</style>
+<g transform="translate(-1206 20) rotate(0) scale(1)"><g data-part="kiste-hinten" data-pivot="1733 474">
+<path fill="#F1DDBB" stroke="#101D33" stroke-width="12" d="M1570 408L1713 366L1954 406L1855 566L1624 560Z"/>
+</g><g class="orb-comet-empty-schwanz-1"><g data-part="schwanz" data-pivot="1779 327">
+<path fill="#808B9E" d="M1738 319C1825 240 1660 208 1736 119Q1776 74 1838 88Q1848 77 1829 60Q1885 61 1880 117Q1891 112 1895 96C1941 159 1858 210 1840 170C1824 145 1778 153 1799 205Q1836 287 1798 333Z"/>
+<path fill="#46536A" d="M1717 189Q1753 163 1786 174L1789 190Q1750 182 1722 209Z M1731 221Q1758 198 1796 205L1802 222Q1770 217 1745 240Z"/>
+<path fill="none" stroke="#101D33" stroke-width="12" d="M1738 319C1825 240 1660 208 1736 119Q1776 74 1838 88Q1848 77 1829 60Q1885 61 1880 117Q1891 112 1895 96C1941 159 1858 210 1840 170C1824 145 1778 153 1799 205Q1836 287 1798 333Z"/>
+</g></g><g class="orb-comet-empty-schal-2"><g data-part="schal-ende" data-pivot="1822 417">
+<path fill="#F33E2E" stroke="#101D33" stroke-width="12" d="M1730 468C1788 390 1874 377 1918 244Q1946 183 2013 174Q1996 195 1994 227Q2041 194 2096 208Q2061 234 2040 298C2023 349 1977 340 1936 382Q1896 424 1844 445Z"/>
+</g></g><g class="orb-comet-empty-strampeln-l-3"><g data-part="hinterpfote-links" data-pivot="1682 336">
+<path fill="#FFFEFA" stroke="#101D33" stroke-width="11" d="M1656 370L1628 316C1569 324 1554 271 1594 232C1622 203 1673 208 1690 250L1729 334Z"/>
+<path fill="#101D33" d="M1601 277Q1604 305 1632 303Q1647 299 1654 290Q1628 287 1626 257Q1640 285 1667 284Q1654 316 1624 317Q1597 308 1601 277Z"/>
+</g></g><g class="orb-comet-empty-strampeln-r-4"><g data-part="hinterpfote-rechts" data-pivot="1835 337">
+<path fill="#FFFEFA" stroke="#101D33" stroke-width="11" d="M1801 339L1836 262C1863 219 1939 258 1942 291Q1948 340 1892 330L1850 383Z"/>
+<path fill="#101D33" d="M1854 307Q1879 323 1893 282Q1896 309 1872 319Q1904 333 1918 299Q1918 322 1904 332Q1869 336 1854 307Z"/>
+</g></g><g data-part="koerper" data-pivot="1739 420">
+<path fill="#101D33" stroke="#101D33" stroke-width="11" d="M1619 422C1622 290 1777 266 1866 360C1837 395 1799 413 1735 459Z"/>
+</g><g data-part="kiste" data-pivot="1737 452">
+<path fill="#F1DDBB" stroke="#101D33" stroke-width="12" d="M1559 470H1955V624L1735 693L1559 630Z"/>
+<path fill="#FFF2D8" stroke="#101D33" stroke-width="12" d="M1736 457H1954V625L1736 692Z"/>
+<path fill="#FFF2D8" stroke="#101D33" stroke-width="12" d="M1570 406L1737 454L1675 558L1501 508Z M1737 454L1954 406L2020 490L1796 558Z"/>
+</g></g><g class="orb-comet-empty-lesezeichen-5"><g transform="translate(953 509) rotate(13) scale(1)"><path d="M-65 101V-83Q-65-104-44-104H44Q65-104 65-83V101L0 58Z" fill="#F33E2E" stroke="#101D33" stroke-width="11"/><path d="M-29-67H29" fill="none" stroke="#FFFEFA" stroke-width="9"/></g></g><g class="orb-comet-empty-alarm-6"><path d="M974 354L986 319M1014 381L1042 350" fill="none" stroke="#1559E9" stroke-width="14"/></g><circle cx="829" cy="673" r="30" fill="#1559E9"/>
+</svg>

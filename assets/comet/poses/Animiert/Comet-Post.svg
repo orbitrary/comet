@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-label="Comet delivers a letter with a blue seal.">
+<style>
+@keyframes komet-post-aktiv-schal-ende-loop {
+  0% { transform: translate(355px,359px) rotate(0deg) translate(-355px,-359px); }
+  11% { transform: translate(355px,359px) rotate(3.8deg) translate(-355px,-359px); }
+  22% { transform: translate(355px,359px) rotate(-2deg) translate(-355px,-359px); }
+  32% { transform: translate(355px,359px) rotate(2.3deg) translate(-355px,-359px); }
+  46% { transform: translate(355px,359px) rotate(0deg) translate(-355px,-359px); }
+  100% { transform: translate(355px,359px) rotate(0deg) translate(-355px,-359px); }
+}
+@keyframes komet-post-aktiv-schwanz-loop {
+  0% { transform: translate(287px,487px) rotate(0deg) translate(-287px,-487px); }
+  12% { transform: translate(287px,487px) rotate(-3deg) translate(-287px,-487px); }
+  25% { transform: translate(287px,487px) rotate(2deg) translate(-287px,-487px); }
+  49% { transform: translate(287px,487px) rotate(0deg) translate(-287px,-487px); }
+  100% { transform: translate(287px,487px) rotate(0deg) translate(-287px,-487px); }
+}
+@keyframes komet-post-aktiv-hinterpfote-links-loop {
+  0% { transform: translate(189px,554px) rotate(0deg) translate(-189px,-554px); }
+  13% { transform: translate(189px,554px) rotate(5deg) translate(-189px,-554px); }
+  28% { transform: translate(189px,554px) rotate(0deg) translate(-189px,-554px); }
+  100% { transform: translate(189px,554px) rotate(0deg) translate(-189px,-554px); }
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  .komet-post-aktiv-schal-ende { transform-origin: 0 0; transform-box: view-box; animation: komet-post-aktiv-schal-ende-loop 5.8s ease-in-out infinite; }
+  .komet-post-aktiv-schwanz { transform-origin: 0 0; transform-box: view-box; animation: komet-post-aktiv-schwanz-loop 5.8s ease-in-out infinite; }
+  .komet-post-aktiv-hinterpfote-links { transform-origin: 0 0; transform-box: view-box; animation: komet-post-aktiv-hinterpfote-links-loop 5.8s ease-in-out infinite; }
+}
+</style>
+<g class="komet-post-aktiv" stroke-linecap="round" stroke-linejoin="round">
+<g class="komet-post-aktiv-schwanz" data-pivot="287 487">
+<path fill="#808B9E" d="M310 467C227 421 181 474 143 444C116 419 156 402 171 418Q182 360 118 352L128 365Q86 358 67 400L81 397C34 475 137 519 199 504Q239 493 286 528Z"/>
+<path fill="#46536A" d="M143 503Q118 477 128 437L145 446Q141 481 165 506Z M186 506Q163 480 166 453L189 453Q189 480 208 501Z"/>
+<path fill="none" stroke="#101D33" stroke-width="11" d="M310 467C227 421 181 474 143 444C116 419 156 402 171 418Q182 360 118 352L128 365Q86 358 67 400L81 397C34 475 137 519 199 504Q239 493 286 528Z"/>
+</g>
+<g class="komet-post-aktiv-schal-ende" data-pivot="355 359">
+<path fill="#F33E2E" stroke="#101D33" stroke-width="12" d="M385 360C294 323 217 161 55 235Q118 241 146 267Q116 274 81 306C198 272 226 402 343 401Z"/>
+</g>
+<g class="komet-post-aktiv-hinterpfote-links" data-pivot="189 554">
+<path fill="#FFFEFA" stroke="#101D33" stroke-width="11" d="M211 548C159 548 138 502 98 521C71 534 43 590 72 606C98 625 111 586 129 586Q163 614 211 602Z"/>
+<path fill="#101D33" d="M70 603Q87 571 111 573Q92 581 85 608Z"/>
+</g>
+<g class="komet-post-aktiv-hinterpfote-rechts" data-pivot="398 610">
+<path fill="#FFFEFA" stroke="#101D33" stroke-width="11" d="M351 623L411 687Q428 699 467 683C526 663 571 609 536 577C497 547 445 600 414 612Z"/>
+<path fill="#101D33" d="M519 617Q534 626 536 637L526 647Q529 632 519 617Z M497 640Q506 643 512 661L501 667Q502 651 497 640Z"/>
+</g>
+<g class="komet-post-aktiv-koerper" data-pivot="308 466">
+<path fill="#101D33" stroke="#101D33" stroke-width="11" d="M339 355L548 352Q459 480 434 547L430 601Q407 646 367 643L288 571Q265 613 198 607L177 545Q220 492 258 475Q279 404 339 355Z"/>
+</g>
+<g class="komet-post-aktiv-schal" data-pivot="392 380">
+<path fill="#F33E2E" stroke="#101D33" stroke-width="12" d="M300 310Q285 388 394 431Q457 423 543 366L528 318Z"/>
+</g>
+<g transform="translate(469 250) rotate(9) translate(-440 -300)">
+<g class="komet-post-aktiv-kopf" data-pivot="459 345">
+
+<path fill="#808B9E" stroke="#101D33" stroke-width="11" d="M307 404Q282 392 268 369Q277 369 285 366Q251 360 238 335Q259 336 273 325Q247 319 240 295Q259 299 270 289C244 236 247 171 274 162Q297 149 359 192Q379 184 400 193Q382 172 365 165Q383 153 416 169C431 134 440 105 467 121Q506 144 532 195C574 206 597 235 607 270Q628 280 648 269Q642 296 620 302Q634 313 654 307Q650 333 622 344Q635 354 651 350Q629 386 582 403Q439 489 307 404Z"/>
+<g class="komet-post-aktiv-ohr-stern" data-pivot="323 223">
+<path fill="#FFF4DF" stroke="#101D33" stroke-width="5" d="M306 193Q303 190 302 196L298 219L281 232Q277 236 284 237L307 241L323 257Q327 261 328 255L331 231L348 217Q354 213 346 212L324 209Z"/>
+</g>
+<g class="komet-post-aktiv-ohr-rechts" data-pivot="482 185">
+<path fill="#FFF4DF" stroke="#101D33" stroke-width="5" d="M446 190Q445 160 458 140Q479 148 509 191Q478 185 446 190Z"/>
+</g>
+<path fill="#46536A" d="M467 231C457 231 425 219 428 209Q431 198 456 214Q443 196 458 198C473 200 481 232 467 231Z"/>
+<path fill="none" stroke="#101D33" stroke-width="9" d="M353 187Q369 196 379 210M415 169L430 183"/>
+<g class="komet-post-aktiv-maske">
+<path fill="#101D33" stroke="#101D33" stroke-width="9" d="M317 406Q294 347 365 351C426 361 529 311 590 302Q606 352 575 401C507 467 387 458 317 406Z"/>
+<path fill="#FFF4DF" stroke="#101D33" stroke-width="10" d="M351 342C325 294 371 238 435 243C468 245 475 252 499 230C537 195 596 218 596 275C596 310 577 330 544 330C503 330 473 378 400 371C379 369 360 360 351 342Z"/>
+<path fill="none" stroke="#FFF4DF" stroke-width="10" d="M331 382Q356 371 380 376M346 410Q360 397 385 392"/>
+</g>
+<g class="komet-post-aktiv-augen" data-pivot="500 291">
+<g class="komet-post-aktiv-auge-links" data-pivot="461 305">
+<path fill="#101D33" d="M411 317C410 293 427 269 444 266C463 264 488 284 490 302C492 315 480 320 472 310Q447 281 431 318C425 330 413 328 411 317Z"/>
+</g>
+<g class="komet-post-aktiv-auge-rechts" data-pivot="554 270">
+<path fill="#101D33" d="M522 278C522 254 536 235 552 235C570 235 585 256 584 272C581 283 574 283 567 274Q551 247 539 280C533 292 521 289 522 278Z"/>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(390 373) rotate(-8 150 100)">
+<g class="komet-post-aktiv-brief" data-pivot="150 100">
+<path fill="#FFF4DF" stroke="#101D33" stroke-width="11" d="M20 0H280Q300 0 300 20V180Q300 200 280 200H20Q0 200 0 180V20Q0 0 20 0Z"/>
+<path fill="none" stroke="#101D33" stroke-width="8" d="M7 192L117 104M294 192L182 104"/>
+<path fill="#F33E2E" stroke="#101D33" stroke-width="10" d="M0 21Q0 0 20 0H280Q300 0 300 21L160 119Q151 124 140 119Z"/>
+</g>
+<g class="komet-post-aktiv-siegel" data-pivot="150 110">
+<circle cx="150" cy="110" r="37" fill="#FFF4DF"/></g>
+<g class="komet-post-aktiv-satellit" data-pivot="150 110">
+<circle cx="150" cy="110" r="30" fill="#1559E9"/>
+</g>
+</g>
+<g class="komet-post-aktiv-pfote-links" data-pivot="370 493">
+<path fill="#FFFEFA" stroke="#101D33" stroke-width="11" d="M346 469C374 429 433 445 444 462Q456 487 437 498Q440 524 409 528C364 556 311 522 346 469Z"/>
+<path fill="#101D33" d="M391 488Q413 498 414 529L401 533Q405 506 391 488Z M412 472Q438 474 442 499L430 508Q433 488 412 472Z"/>
+</g>
+<g class="komet-post-aktiv-pfote-rechts" data-pivot="672 443">
+<path fill="#FFFEFA" stroke="#101D33" stroke-width="11" d="M702 421Q674 396 644 416Q628 432 640 448Q623 476 649 488Q663 506 690 487Q724 453 702 421Z"/>
+<path fill="#101D33" d="M635 451Q639 439 660 447Q645 450 638 461Z M635 476Q650 461 668 466Q650 470 641 483Z"/>
+</g>
+
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Seven birds cross marshland and river channels in formation."><title>Migration</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-formation-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="flight-formation-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="flight-formation-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="flight-formation-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-flight-formation-dark-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="flight-formation-dark"] [data-layer="zug"]{animation:comet-flight-formation-dark-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-formation-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g data-layer="licht">
+<circle cx="950" cy="233" r="88" fill="#FF5041" data-fill="primary"/><g transform="translate(711 113) rotate(0) scale(6)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="828" cy="126" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="1103" cy="146" r="2" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<g data-layer="zug">
+<g transform="translate(703 233) rotate(5) scale(0.55)"><path fill="#FFF9EF" data-fill="text-primary" d="M-32 -9Q-14 -12 0 2Q16 -12 32 -9Q12 -4 0 11Q-14 -5 -32 -9Z"/></g><g transform="translate(767 205) rotate(3) scale(0.73)"><path fill="#FFF9EF" data-fill="text-primary" d="M-32 -9Q-14 -12 0 2Q16 -12 32 -9Q12 -4 0 11Q-14 -5 -32 -9Z"/></g><g transform="translate(843 186) rotate(8) scale(0.96)"><path fill="#FFF9EF" data-fill="text-primary" d="M-32 -9Q-14 -12 0 2Q16 -12 32 -9Q12 -4 0 11Q-14 -5 -32 -9Z"/></g><g transform="translate(904 159) rotate(-8) scale(0.78)"><path fill="#FFF9EF" data-fill="text-primary" d="M-32 -9Q-14 -12 0 2Q16 -12 32 -9Q12 -4 0 11Q-14 -5 -32 -9Z"/></g><g transform="translate(967 180) rotate(-5) scale(0.96)"><path fill="#FFF9EF" data-fill="text-primary" d="M-32 -9Q-14 -12 0 2Q16 -12 32 -9Q12 -4 0 11Q-14 -5 -32 -9Z"/></g><g transform="translate(1037 208) rotate(9) scale(0.76)"><path fill="#FFF9EF" data-fill="text-primary" d="M-32 -9Q-14 -12 0 2Q16 -12 32 -9Q12 -4 0 11Q-14 -5 -32 -9Z"/></g><g transform="translate(1095 228) rotate(0) scale(0.48)"><path fill="#FFF9EF" data-fill="text-primary" d="M-32 -9Q-14 -12 0 2Q16 -12 32 -9Q12 -4 0 11Q-14 -5 -32 -9Z"/></g>
+</g>
+<g data-layer="delta">
+<path fill="#293E66" d="M0 375L475 349L681 312L810 326L1200 301V440H0Z"/><path fill="#1B3255" d="M0 372Q631 381 839 325L1200 321V440H0Z"/><path fill="#0E233E" d="M0 387L532 364L940 343L1200 312V440H0Z"/><path fill="#071221" d="M0 411L680 382L1200 360V440H0Z"/><path fill="#A4BFDF" d="M984 312C538 378 1141 321 782 440H955C1061 331 714 365 984 312Z"/><g transform="translate(865 343) rotate(0) scale(0.39)"><path fill="#FF997E" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(901 366) rotate(0) scale(0.44)"><path fill="#FF997E" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+
+</g>
+</svg>

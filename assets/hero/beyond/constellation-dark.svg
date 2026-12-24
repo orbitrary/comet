@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="The two end stars of the Dipper point beyond the ridge to a bright pole star."><title>True north</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="beyond-constellation-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="beyond-constellation-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="beyond-constellation-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#76B8FF)}
+[data-orb-hero="beyond-constellation-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="beyond-constellation-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="beyond-constellation-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-beyond-constellation-dark-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="beyond-constellation-dark"] [data-layer="north"]{animation:comet-beyond-constellation-dark-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="beyond-constellation-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<path fill="none" stroke="#254758" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M743 27A315 315 0 0 0 1144 363M801 40A251 251 0 0 0 1164 308M877 20A175 175 0 0 0 1120 237"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M630 208L712 183L753 196L787 221L824 281L911 265L902 205L787 221"/><path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M911 265L879 54" stroke-dasharray="4 6"/><g transform="translate(630 208) rotate(0) scale(5)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(712 183) rotate(0) scale(6)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(753 196) rotate(0) scale(5)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(787 221) rotate(0) scale(6)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(824 281) rotate(0) scale(6)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(911 265) rotate(0) scale(8)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(902 205) rotate(0) scale(8)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1080" cy="225" r="2" fill="#76B8FF" data-fill="accent"/><circle cx="687" cy="111" r="3" fill="#76B8FF" data-fill="accent"/><g data-layer="north">
+<circle cx="879" cy="54" r="10" fill="#FF5041" data-fill="primary"/><g transform="translate(879 54) rotate(0) scale(37)"><path fill="#FF5041" data-fill="primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(879 54) rotate(0) scale(11)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+<path fill="#254758" d="M0 381L610 322L749 353L834 307L901 338L1031 162L1200 343V440H0Z"/><path fill="#97C8D6" d="M966 247L1031 162L1121 259L1047 210L1026 237L1016 211Z"/><path fill="#163844" d="M0 405L587 345L767 383L991 306L1200 275V440H0Z"/><path fill="#0F273B" d="M0 408L652 387L1087 358L1200 332V440H0Z"/><g transform="translate(658 405) rotate(0) scale(1.09)"><path fill="#061923" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(707 411) rotate(0) scale(1.28)"><path fill="#061923" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(739 408) rotate(0) scale(0.87)"><path fill="#061923" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1062 394) rotate(0) scale(0.66)"><path fill="#061923" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1124 423) rotate(0) scale(0.97)"><path fill="#061923" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1190 431) rotate(0) scale(1.51)"><path fill="#061923" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><path fill="#061923" d="M0 424L525 403L741 388L989 421L1200 387V440H0Z"/>
+</g>
+</svg>

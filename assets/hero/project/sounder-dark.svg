@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Moonlight runs down a curl of water into the wake of a sounding buoy."><title>Nereid</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-sounder-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-sounder-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-sounder-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-sounder-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-sounder-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-sounder-dark-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="project-sounder-dark"] [data-layer="breath"]{animation:comet-project-sounder-dark-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-sounder-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="1007" cy="137" r="90" fill="#FF5041" data-fill="primary"/>
+<circle cx="1035" cy="108" r="78" fill="#101D33" data-fill="background-secondary"/>
+<g transform="translate(1099 191) rotate(0) scale(6)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="776" cy="158" r="2" fill="#FFF9EF" data-fill="text-primary"/>
+<g transform="translate(838 89) rotate(0) scale(9)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<path fill="#293E66" d="M0 346Q583 402 872 252Q1074 155 1200 271V440H0Z"/>
+<path fill="#1B3255" d="M0 386Q358 322 649 363T1200 226V440H0Z"/>
+<path fill="#A4BFDF" d="M1199 248Q1037 403 707 368Q993 358 1144 228L1120 271Z"/>
+<path fill="#0E233E" d="M0 373Q577 346 779 382Q1027 432 1200 281V440H0Z"/>
+<g data-layer="breath">
+<path fill="#395988" d="M1200 338Q1104 395 875 406Q1044 425 1200 338Z"/>
+</g>
+
+<path fill="#071221" d="M0 402Q277 443 662 378Q896 350 913 419Q858 397 775 418L667 440H0Z"/>
+<g data-layer="breath">
+<path fill="none" stroke="#A4BFDF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M842 347q65 12 128 -8M928 360l37 -5M808 355l52 3"/>
+</g>
+
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M891 330L904 267L919 326ZM905 269L901 238"/>
+<circle cx="900" cy="238" r="8" fill="#76B8FF" data-fill="accent"/>
+<path fill="#FF5041" data-fill="primary" d="M871 323L934 317L924 338L888 342Z"/>
+<path fill="none" stroke="#A4BFDF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M890 329l32 -3"/>
+</g>
+</svg>

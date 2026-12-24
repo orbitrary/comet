@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A weather balloon carries a blue sensor pod above the clouds."><title>Sounding balloon</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-aerostat-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="flight-aerostat-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="flight-aerostat-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="flight-aerostat-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="flight-aerostat-light"] [data-stroke="background-secondary"]{stroke:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="flight-aerostat-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-flight-aerostat-light-lift{50%{transform:translateY(-5px)}}
+.hero-motion [data-orb-hero="flight-aerostat-light"] [data-layer="flug"]{animation:comet-flight-aerostat-light-lift 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-aerostat-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="himmel">
+<g transform="translate(719 126) rotate(0) scale(6)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="801" cy="174" r="2.4" fill="#101D33" data-fill="text-primary"/><circle cx="1074" cy="80" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="1145" cy="176" r="3.8" fill="#101D33" data-fill="text-primary"/>
+</g>
+<g data-layer="flug">
+<path fill="none" stroke="#465778" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M915 199L940 257L966 200M940 279Q938 316 814 304Q703 293 605 337" stroke-dasharray="4 7"/><path fill="#F33E2E" data-fill="primary" d="M865 144A76 76 0 0 1 1017 144Q1017 195 947 229H935Q865 195 865 144Z"/><path fill="#FB8B69" d="M941 68C901 95 900 196 941 229C869 174 888 90 941 68Z"/><path fill="none" stroke="#FFF9EF" data-stroke="background-secondary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M960 79Q1029 142 949 215"/><rect x="928" y="225" width="26" height="6" rx="3" fill="#24304E"/><rect x="923" y="254" width="35" height="25" rx="5" fill="#1559E9" data-fill="accent"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M940 278V286"/>
+</g>
+<g data-layer="wolken">
+<path fill="#D3D7E2" d="M0 364Q400 400 614 340Q636 292 702 313Q775 270 864 348Q984 321 1025 347Q1043 304 1096 322Q1122 239 1200 247V440H0Z"/><g transform="translate(741 250) rotate(0) scale(0.62)"><path fill="#D3D7E2" d="M-86 0Q-85 -5 -52 -6Q-39 -25 -19 -15Q4 -55 38 -12Q63 -17 71 -5L106 0Z"/></g><g transform="translate(1060 197) rotate(0) scale(0.45)"><path fill="#D3D7E2" d="M-86 0Q-85 -5 -52 -6Q-39 -25 -19 -15Q4 -55 38 -12Q63 -17 71 -5L106 0Z"/></g><path fill="#8A9EBB" d="M0 381Q418 319 718 383Q754 331 839 366Q895 322 1016 361Q1132 272 1200 329V440H0Z"/><path fill="#546282" d="M0 429Q287 348 513 379Q762 346 910 423Q1041 350 1200 369V440H0Z"/>
+</g>
+
+</g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Floating ice mirrors the broken ring of a low moon."><title>Pallene</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-igloo-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-igloo-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-igloo-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-igloo-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-igloo-dark-drift{50%{transform:translate(-5px,3px)}}
+.hero-motion [data-orb-hero="project-igloo-dark"] [data-layer="breath"]{animation:comet-project-igloo-dark-drift 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-igloo-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="911" cy="207" r="117" fill="#FF5041" data-fill="primary"/>
+<circle cx="920" cy="205" r="91" fill="#101D33" data-fill="background-secondary"/>
+<g transform="translate(929 164) rotate(0) scale(12)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="1065" cy="70" r="3" fill="#FFF9EF" data-fill="text-primary"/>
+<circle cx="712" cy="149" r="2" fill="#FFF9EF" data-fill="text-primary"/>
+<path fill="#293E66" d="M0 354L648 334L787 280L973 312L1200 201V440H0Z"/>
+<path fill="#1B3255" d="M0 364L788 331L978 313L1200 279V440H0Z"/>
+<path fill="#A4BFDF" d="M562 384L784 319L961 323L875 345L767 348Z M968 316L1026 277L1153 271L1022 321Z"/>
+<path fill="#0E233E" d="M562 384L766 348L875 345L818 368L622 401Z M1022 321L1153 271L1127 307L1035 332Z"/>
+<g data-layer="breath">
+<path fill="#FF997E" d="M775 385L913 338L1001 343L931 350L864 383Z"/>
+</g>
+
+<path fill="#071221" d="M0 418L680 382L737 399L695 429L992 403L1200 340V440H0Z"/>
+<path fill="#A4BFDF" d="M0 417L593 371L774 385L679 410Z"/>
+</g>
+</svg>

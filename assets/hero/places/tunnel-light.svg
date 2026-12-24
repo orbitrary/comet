@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A rounded window frames a red sun and a long river valley."><title>Tunnel vision</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="places-tunnel-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="places-tunnel-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="places-tunnel-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="places-tunnel-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-places-tunnel-light-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="places-tunnel-light"] [data-layer="fenster"]{animation:comet-places-tunnel-light-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="places-tunnel-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="himmel">
+<g transform="translate(732 97) rotate(0) scale(5)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1095" cy="108" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="690" cy="155" r="2" fill="#101D33" data-fill="text-primary"/>
+</g>
+<g data-layer="fenster">
+<rect x="728" y="134" width="407" height="246" rx="86" fill="#172B46"/><rect x="746" y="152" width="371" height="216" rx="71" fill="#6389B3"/><rect x="756" y="162" width="351" height="196" rx="64" fill="#FFF9EF" data-fill="background-secondary"/><circle cx="982" cy="236" r="64" fill="#F33E2E" data-fill="primary"/><path fill="#BACDE7" d="M756 236L786 231L834 253L888 217L955 264L1066 225L1107 242V303H756Z"/><path fill="#7294BB" d="M756 244L824 298L945 264L1016 272L1107 251V308H756Z"/><path fill="#36577F" d="M756 267L817 300L986 287L1107 271V330H756Z"/><path fill="#E9F1F8" d="M980 287C901 298 1048 303 879 328H936C1056 292 908 299 980 287Z"/>
+</g>
+<g data-layer="sims">
+<path fill="#36577F" d="M0 374L589 338L1165 301L1200 319V440H0Z"/><path fill="#172B46" d="M0 419L484 371L930 312L1200 293V440H0Z"/><rect x="900" y="347" width="70" height="6" rx="3" fill="#1559E9" data-fill="accent"/>
+</g>
+
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A ray descends through a red reflection. A school of fish splits around the tips of its wings."><title>Midnight dive</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="habitat-manta-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="habitat-manta-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="habitat-manta-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-habitat-manta-dark-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="habitat-manta-dark"] [data-layer="shoal"]{animation:comet-habitat-manta-dark-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="habitat-manta-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="808" cy="163" r="74" fill="#FF5041" data-fill="primary"/><path fill="#254758" d="M0 377Q392 413 665 217Q852 78 1200 234V440H0Z"/><path fill="#4CA0A3" d="M0 388Q493 406 692 211Q855 116 1200 254V440H0Z"/><path fill="#163844" d="M0 398Q429 445 764 193Q945 183 1200 274V440H0Z"/><path fill="#0F273B" d="M350 440Q642 369 734 352Q946 303 1200 436V440Z"/><path fill="#FF997E" d="M747 173L817 157L880 155H921L820 165L852 169L773 183L790 174Z"/><path fill="none" stroke="#97C8D6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M974 166Q1090 185 1165 221M754 185L778 179"/><path fill="#235570" d="M821 186L893 176L1105 417Z M904 173L930 178L1004 268Z"/><g data-layer="shoal">
+<g transform="translate(735 292) rotate(136) scale(0.9)"><path fill="#97C8D6" d="M0 0Q-10 -8 -20 0L-26 -5V5L-20 0Q-10 8 0 0"/></g><g transform="translate(696 301) rotate(155) scale(0.72)"><path fill="#97C8D6" d="M0 0Q-10 -8 -20 0L-26 -5V5L-20 0Q-10 8 0 0"/></g><g transform="translate(779 303) rotate(132) scale(0.57)"><path fill="#97C8D6" d="M0 0Q-10 -8 -20 0L-26 -5V5L-20 0Q-10 8 0 0"/></g><g transform="translate(748 323) rotate(131) scale(0.7)"><path fill="#97C8D6" d="M0 0Q-10 -8 -20 0L-26 -5V5L-20 0Q-10 8 0 0"/></g><g transform="translate(1121 332) rotate(-43) scale(0.8)"><path fill="#97C8D6" d="M0 0Q-10 -8 -20 0L-26 -5V5L-20 0Q-10 8 0 0"/></g><g transform="translate(1159 339) rotate(-57) scale(0.48)"><path fill="#97C8D6" d="M0 0Q-10 -8 -20 0L-26 -5V5L-20 0Q-10 8 0 0"/></g><g transform="translate(1153 303) rotate(-31) scale(0.63)"><path fill="#97C8D6" d="M0 0Q-10 -8 -20 0L-26 -5V5L-20 0Q-10 8 0 0"/></g>
+</g>
+<g transform="translate(919 297) rotate(18) scale(1)"><path fill="none" stroke="#061923" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M-7 -26Q23 -65 86 -71T213 -150"/><path fill="#061923" d="M-165 -78Q-58 -31 -7 -36Q49 -25 157 -60Q121 1 32 19L27 36L9 51L14 32H-12L-7 54L-30 38L-37 13Q-120 -11 -165 -78Z"/><path fill="#76B8FF" data-fill="accent" d="M-154 -71Q-93 -43 -47 -36L-98 -39Z M148 -56L81 -18L45 -22Z"/><path fill="#97C8D6" d="M-89 -28L-48 -20L-18 7L-46 -7Z M42 5L61 -16L94 -21Z"/><circle cx="-35" cy="17" r="2" fill="#97C8D6"/><circle cx="29" cy="21" r="2" fill="#97C8D6"/><circle cx="-17" cy="-14" r="2" fill="#97C8D6"/></g><path fill="#061923" d="M0 419Q430 446 711 388L806 440H0Z M1070 440L1200 355V440Z"/>
+</g>
+</svg>

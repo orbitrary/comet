@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="An airborne seed swings through the crescent of a shepherd moon."><title>Anthe</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-mushroom-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-mushroom-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-mushroom-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-mushroom-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-mushroom-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-mushroom-dark-rise{50%{transform:translateY(-3px)}}
+.hero-motion [data-orb-hero="project-mushroom-dark"] [data-layer="breath"]{animation:comet-project-mushroom-dark-rise 24s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-mushroom-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<circle cx="995" cy="142" r="89" fill="#FF5041" data-fill="primary"/>
+<circle cx="1021" cy="120" r="82" fill="#101D33" data-fill="background-secondary"/>
+<g transform="translate(848 102) rotate(0) scale(7)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="1073" cy="204" r="2" fill="#FFF9EF" data-fill="text-primary"/>
+<g transform="translate(1106 84) rotate(0) scale(8)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<path fill="#284B4C" d="M0 372L503 334Q851 476 1200 203V440H0Z"/>
+<path fill="#1B3B40" d="M0 423Q578 307 774 366Q941 432 1200 284V440H0Z"/>
+<path fill="#0D2B33" d="M0 386Q481 342 732 419Q848 461 1200 330V440H0Z"/>
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M588 401Q727 207 872 230M713 272L736 223M745 258Q818 221 911 201"/>
+<path fill="#07191F" d="M0 418L467 397Q718 326 737 221Q758 323 655 373Q843 296 903 351L742 370L589 440H0Z"/>
+<g data-layer="breath">
+<path fill="#76B8FF" data-fill="accent" d="M1021 124Q1015 176 977 165Q990 160 1021 124Z"/>
+
+
+<circle cx="979" cy="163" r="6" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M889 209Q991 207 1019 145"/>
+</g>
+</svg>

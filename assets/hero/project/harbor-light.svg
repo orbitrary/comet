@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two harbour lights line up with a tiny moon between the piers."><title>Portia</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-harbor-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-harbor-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-harbor-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-harbor-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-harbor-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-harbor-light-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="project-harbor-light"] [data-layer="breath"]{animation:comet-project-harbor-light-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-harbor-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="962" cy="165" r="38" fill="#F33E2E" data-fill="primary"/>
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M682 82Q927 240 1153 108"/>
+<g transform="translate(740 117) rotate(0) scale(8)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="1084" cy="132" r="4" fill="#101D33" data-fill="text-primary"/>
+<path fill="#D3D7E2" d="M0 340L607 331L753 244L889 277L1001 258L1119 202L1200 248V440H0Z"/>
+<path fill="#8A9EBB" d="M0 370L897 277L1200 265V440H0Z"/>
+<path fill="#F2F4FF" d="M939 298L980 273L952 299L1011 323L961 332L1033 362L878 440H776L985 360L909 330L980 324Z"/>
+<path fill="#546282" d="M0 381L813 279L913 299L718 354L834 365L633 440H0Z"/>
+<path fill="#24304E" d="M0 403L871 293L884 318L684 386L741 417L608 440H0Z M1200 279L1038 299L1023 316L1200 370Z"/>
+<path fill="#24304E" d="M847 305L859 228H873L885 309Z M1053 314L1060 250H1070L1081 316Z"/>
+<g data-layer="breath">
+<circle cx="866" cy="226" r="9" fill="#F33E2E" data-fill="primary"/>
+
+
+<circle cx="1066" cy="248" r="7" fill="#1559E9" data-fill="accent"/>
+</g>
+
+<path fill="none" stroke="#F2F4FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M841 325l46 -9M1050 332l57 11"/>
+</g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A red astronomical clock rises over the rooftops."><title>Sidereal time</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="places-timepiece-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="places-timepiece-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="places-timepiece-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="places-timepiece-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-places-timepiece-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="places-timepiece-light"] [data-layer="uhr"]{animation:comet-places-timepiece-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="places-timepiece-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="himmel">
+<g transform="translate(780 178) rotate(0) scale(6)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="825" cy="105" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="1110" cy="93" r="3" fill="#101D33" data-fill="text-primary"/><circle cx="1080" cy="225" r="2.2" fill="#1559E9" data-fill="accent"/>
+</g>
+<g data-layer="stadt">
+<path fill="#CBC0D9" d="M0 390L544 336L612 348V298H671V343H703V277L749 255L795 277V305H886V248H1052V302H1077V281H1146V244L1200 216V440H0Z"/><path fill="#8D80AD" d="M0 392L571 379V340H647V326H738V296H768V314H925V330H1066V313H1101V342H1150V305H1200V440H0Z"/>
+</g>
+<g data-layer="uhr">
+<rect x="859" y="165" width="146" height="224" rx="0" fill="#534069"/><rect x="878" y="165" width="130" height="224" rx="0" fill="#262040"/><rect x="852" y="153" width="163" height="14" rx="4" fill="#262040"/><circle cx="934" cy="188" r="82" fill="#262040"/><circle cx="934" cy="188" r="65" fill="#F33E2E" data-fill="primary"/><g transform="translate(934 188) rotate(0) scale(1)"><path fill="none" stroke="#F0E9F7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M0 -49V-56"/></g><g transform="translate(934 188) rotate(30) scale(1)"><path fill="none" stroke="#F0E9F7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M0 -49V-56"/></g><g transform="translate(934 188) rotate(60) scale(1)"><path fill="none" stroke="#F0E9F7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M0 -49V-56"/></g><g transform="translate(934 188) rotate(90) scale(1)"><path fill="none" stroke="#F0E9F7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M0 -49V-56"/></g><g transform="translate(934 188) rotate(120) scale(1)"><path fill="none" stroke="#F0E9F7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M0 -49V-56"/></g><g transform="translate(934 188) rotate(150) scale(1)"><path fill="none" stroke="#F0E9F7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M0 -49V-56"/></g><g transform="translate(934 188) rotate(180) scale(1)"><path fill="none" stroke="#F0E9F7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M0 -49V-56"/></g><g transform="translate(934 188) rotate(210) scale(1)"><path fill="none" stroke="#F0E9F7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M0 -49V-56"/></g><g transform="translate(934 188) rotate(240) scale(1)"><path fill="none" stroke="#F0E9F7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M0 -49V-56"/></g><g transform="translate(934 188) rotate(270) scale(1)"><path fill="none" stroke="#F0E9F7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M0 -49V-56"/></g><g transform="translate(934 188) rotate(300) scale(1)"><path fill="none" stroke="#F0E9F7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M0 -49V-56"/></g><g transform="translate(934 188) rotate(330) scale(1)"><path fill="none" stroke="#F0E9F7" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M0 -49V-56"/></g><path fill="none" stroke="#262040" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M905 170L934 188L963 154"/><circle cx="934" cy="188" r="6" fill="#F0E9F7"/><rect x="906" y="285" width="8" height="27" rx="4" fill="#F0E9F7"/><rect x="930" y="285" width="8" height="27" rx="4" fill="#F0E9F7"/><rect x="954" y="285" width="8" height="27" rx="4" fill="#F0E9F7"/>
+</g>
+<g data-layer="dach">
+<path fill="#534069" d="M0 386L524 352L830 361V329H923V367H1062V322L1113 285L1200 343V440H0Z"/><path fill="#262040" d="M0 424L683 386V367L759 330L823 368V397H1094V356L1200 305V440H0Z"/>
+</g>
+
+</g>
+</svg>

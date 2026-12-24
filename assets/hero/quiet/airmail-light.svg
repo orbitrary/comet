@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A blue paper plane traces an arc over green hills."><title>Air mail</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="quiet-airmail-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="quiet-airmail-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="quiet-airmail-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-quiet-airmail-light-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="quiet-airmail-light"] [data-layer="papierflieger"]{animation:comet-quiet-airmail-light-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="quiet-airmail-light">
+
+<g data-layer="himmel">
+<rect width="1200" height="440" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="sonne">
+<circle cx="867" cy="328" r="58" fill="#F33E2E" data-fill="primary"/><circle cx="1016" cy="80" r="2.3" fill="#23385A"/><g transform="translate(1136 157) rotate(0) scale(6)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.08 -.08 0 -1Q.08 -.08 1 0Q.08 .08 0 1Q-.08 .08 -1 0Z"/></g>
+</g>
+<g data-layer="flugbahn">
+<path fill="none" stroke="#374D70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M580 357C713 219 889 326 1026 156"/>
+</g>
+<g data-layer="papierflieger">
+<g transform="translate(1084 116) rotate(-6) scale(0.9)"><path fill="#1559E9" data-fill="accent" d="M0 0L-91 15L-60 29L-57 52L-40 41L-24 53Z"/><path fill="#FFF9EF" data-fill="background-secondary" d="M-60 29L-8 5L-51 34L-56 49Z"/><path fill="#23385A" d="M-51 34L-40 41L-56 50Z"/></g>
+</g>
+<g data-layer="ferne">
+<path fill="#A0C9C4" d="M0 391C302 429 377 309 603 349C700 367 814 387 909 341C1029 286 1126 269 1200 283V440H0Z"/>
+</g>
+<g data-layer="huegel">
+<path fill="#538F90" d="M0 384C246 408 407 331 621 331C785 331 938 412 1200 366V440H0Z"/><path fill="#245963" d="M0 409C300 431 353 359 530 374C745 393 848 437 1033 362Q1133 326 1200 329L1200 440H0Z"/>
+</g>
+<g data-layer="nah">
+<path fill="#123341" d="M0 439Q127 391 238 397C391 403 431 449 736 427C928 412 1092 339 1200 372V440H0Z"/>
+</g>
+
+</g>
+</svg>

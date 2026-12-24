@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Fine rings spread from a blue buoy in a still bay."><title>Echo sounding</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="coasts-buoy-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="coasts-buoy-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="coasts-buoy-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="coasts-buoy-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="coasts-buoy-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="coasts-buoy-dark"] [data-stroke="background-secondary"]{stroke:var(--orb-background-secondary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-coasts-buoy-dark-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="coasts-buoy-dark"] [data-layer="echo"]{animation:comet-coasts-buoy-dark-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="coasts-buoy-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g data-layer="abend">
+<circle cx="980" cy="254" r="64" fill="#FF5041" data-fill="primary"/><g transform="translate(719 182) rotate(0) scale(6)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1104" cy="94" r="2.4" fill="#FFF9EF" data-fill="text-primary"/><circle cx="802" cy="226" r="2" fill="#76B8FF" data-fill="accent"/>
+</g>
+<g data-layer="bucht">
+<path fill="#254758" d="M0 369L378 363L607 327L717 295L761 293L833 303L1005 293L1054 266L1096 270L1200 212V440H0Z"/><path fill="#163844" d="M0 386L300 394L603 336L745 306L807 301L791 311L848 316L1021 305L1094 289L1200 252V440H0Z"/><path fill="#97C8D6" d="M0 377L415 352L672 325L832 300L1200 294V440H0Z"/>
+</g>
+<g data-layer="echo">
+<ellipse cx="903" cy="324" rx="37" ry="7" stroke="#A1B6D8" fill="none" stroke-width="1.8"/><ellipse cx="903" cy="324" rx="77" ry="14" stroke="#A1B6D8" fill="none" stroke-width="1.8"/><ellipse cx="903" cy="324" rx="127" ry="23" stroke="#A1B6D8" fill="none" stroke-width="1.8"/><ellipse cx="903" cy="324" rx="185" ry="34" stroke="#A1B6D8" fill="none" stroke-width="1.8"/><path fill="#76B8FF" data-fill="accent" d="M893 283H913L917 309H926Q925 325 912 325H894Q881 325 880 309H889Z"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M903 283V266"/><circle cx="903" cy="264" r="5" fill="#76B8FF" data-fill="accent"/><path fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M892 299H914"/>
+</g>
+<g data-layer="vorgebirge">
+<path fill="#0F273B" d="M0 345L272 365L544 335L706 316L657 333L670 337L449 374L589 375L0 440ZM1200 265L1098 293L1035 298L1200 302Z"/><path fill="#061923" d="M0 377L351 378L533 349L455 382L573 385L375 440H0ZM670 440L885 396L956 393L1200 327V440Z"/><g transform="translate(800 370) rotate(0) scale(1.02)"><path fill="#235570" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(1072 360) rotate(0) scale(0.87)"><path fill="#163844" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+
+</g>
+</svg>

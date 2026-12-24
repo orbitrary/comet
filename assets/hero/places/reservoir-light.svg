@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A water tower on slender legs rises over a cottage by the forest."><title>Water tower</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="places-reservoir-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="places-reservoir-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="places-reservoir-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="places-reservoir-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="places-reservoir-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-places-reservoir-light-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="places-reservoir-light"] [data-layer="turm"]{animation:comet-places-reservoir-light-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="places-reservoir-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="himmel">
+<g transform="translate(763 110) rotate(0) scale(7)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="1099" cy="190" r="3" fill="#101D33" data-fill="text-primary"/><circle cx="841" cy="195" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="1008" cy="76" r="2" fill="#101D33" data-fill="text-primary"/>
+</g>
+<g data-layer="wald">
+<path fill="#B7DCD9" d="M0 352L462 362L697 304L830 331L1007 285L1200 251V440H0Z"/><path fill="#73AFB4" d="M0 396L410 345L672 364L799 315L1014 352L1200 297V440H0Z"/><g transform="translate(1028 365) rotate(0) scale(0.86)"><path fill="#73AFB4" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1052 365) rotate(0) scale(0.48)"><path fill="#73AFB4" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(809 335) rotate(0) scale(0.52)"><path fill="#73AFB4" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(767 346) rotate(0) scale(0.75)"><path fill="#73AFB4" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(741 347) rotate(0) scale(0.37)"><path fill="#73AFB4" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g>
+</g>
+<g data-layer="turm">
+<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M888 228L874 356M965 228L981 356M926 228V356"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M877 343L965 233M888 233L979 343"/><path fill="#F33E2E" data-fill="primary" d="M864 148H989V213L949 241H904L864 213Z"/><path fill="#FB8B69" d="M864 148H902V213L917 241H904L864 213Z"/><path fill="#101D33" data-fill="text-primary" d="M849 150L926 102L1004 150Z"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M857 211H996M926 102V89"/><circle cx="926" cy="88" r="5" fill="#1559E9" data-fill="accent"/><path fill="none" stroke="#E3F4EF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M864 189H988"/>
+</g>
+<g data-layer="dorf">
+<path fill="#296073" d="M0 367Q580 376 771 345Q1095 315 1200 336V440H0Z"/><path fill="#112E43" d="M0 393Q494 331 761 386Q947 395 1200 342V440H0ZM1026 379V325L1066 290L1106 325V379Z"/><rect x="1051" y="327" width="16" height="19" rx="1" fill="#E3F4EF"/><g transform="translate(1169 380) rotate(0) scale(1.28)"><path fill="#112E43" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1136 364) rotate(0) scale(0.82)"><path fill="#112E43" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(754 392) rotate(0) scale(0.46)"><path fill="#112E43" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g>
+</g>
+
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Access restricted">
+  <g data-layer="bahn">
+    <path d="M135 65C77 79 21 117 45 136Q59 147 92 144Q112 142 122 138M194 67Q245 56 262 73Q269 80 265 90" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round"/>
+    <circle cx="92" cy="144" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    <path d="M72 56m0-8q1 7 8 8-7 1-8 8-1-7-8-8 7-1 8-8Z" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    <circle cx="221" cy="162" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
+  </g>
+  <g data-layer="zeichen" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))">
+    <path d="M126 89V67a34 34 0 0 1 68 0v22h-13V67a21 21 0 0 0-42 0v22Z"/>
+    <path fill-rule="evenodd" d="M126 81h68q14 0 14 14v45q0 14-14 14h-68q-14 0-14-14V95q0-14 14-14Zm28 39-2 14h16l-2-14a11 11 0 1 0-12 0Z"/>
+  </g>
+  <g data-layer="satellit">
+    <path d="M217 126Q244 115 253 106" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-dasharray=".6 7"/>
+    <circle cx="253" cy="106" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
+  </g>
+</svg>

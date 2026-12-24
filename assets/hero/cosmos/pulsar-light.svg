@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two rays and curved field lines surround a red neutron star."><title>Pulsar</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="cosmos-pulsar-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="cosmos-pulsar-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="cosmos-pulsar-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="cosmos-pulsar-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-cosmos-pulsar-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="cosmos-pulsar-light"] [data-layer="feld"]{animation:comet-cosmos-pulsar-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="cosmos-pulsar-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g data-layer="himmel">
+<g transform="translate(745 103) rotate(0) scale(6)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="813" cy="256" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="1058" cy="82" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="1095" cy="196" r="3" fill="#1559E9" data-fill="accent"/><circle cx="732" cy="270" r="2.4" fill="#1559E9" data-fill="accent"/>
+</g>
+<g data-layer="feld">
+<g transform="translate(912 190) rotate(41) scale(1)"><g transform="translate(25 0) rotate(0) scale(1)"><ellipse rx="31" ry="43" stroke="#465778" stroke-width="2" fill="none"/></g><g transform="translate(-25 0) rotate(0) scale(1)"><ellipse rx="31" ry="43" stroke="#465778" stroke-width="2" fill="none"/></g><g transform="translate(35 0) rotate(0) scale(1)"><ellipse rx="43" ry="56" stroke="#465778" stroke-width="2" fill="none"/></g><g transform="translate(-35 0) rotate(0) scale(1)"><ellipse rx="43" ry="56" stroke="#465778" stroke-width="2" fill="none"/></g><g transform="translate(45 0) rotate(0) scale(1)"><ellipse rx="55" ry="69" stroke="#465778" stroke-width="2" fill="none"/></g><g transform="translate(-45 0) rotate(0) scale(1)"><ellipse rx="55" ry="69" stroke="#465778" stroke-width="2" fill="none"/></g><path fill="#1559E9" data-fill="accent" d="M0 0L-14 -165H14L0 0L14 165H-14Z"/><circle cx="0" cy="0" r="36" fill="#F33E2E" data-fill="primary"/><path fill="none" stroke="#FB8B69" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M-23 -4Q-20 -21 -7 -23"/></g>
+</g>
+<g data-layer="rand">
+<path fill="#CBC0D9" d="M0 423Q504 376 835 330T1200 320V440H0Z"/><path fill="#8D80AD" d="M0 423Q641 349 931 348T1200 328V440H0Z"/><path fill="#534069" d="M0 426Q433 322 795 382T1200 342V440H0Z"/><path fill="#262040" d="M0 417Q351 365 742 419T1200 379V440H0Z"/>
+</g>
+
+</g>
+</svg>

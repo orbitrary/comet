@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A stag pauses in a gap in the pines. Its antlers cross the low sun."><title>The forest clearing</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="habitat-deer-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="habitat-deer-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="habitat-deer-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="habitat-deer-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-habitat-deer-light-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="habitat-deer-light"] [data-layer="motes"]{animation:comet-habitat-deer-light-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="habitat-deer-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<circle cx="1011" cy="183" r="102" fill="#F33E2E" data-fill="primary"/><path fill="#E3C6AE" d="M0 376L382 351L585 322L740 252L882 283L1200 176V440H0Z"/><g transform="translate(703 321) rotate(0) scale(1.23)"><path fill="#BB8271" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(752 329) rotate(0) scale(1.97)"><path fill="#BB8271" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(798 314) rotate(0) scale(1.35)"><path fill="#BB8271" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(830 328) rotate(0) scale(1.12)"><path fill="#BB8271" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1102 320) rotate(0) scale(1.19)"><path fill="#BB8271" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1143 318) rotate(0) scale(1.94)"><path fill="#BB8271" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><path fill="#BB8271" d="M0 410Q499 325 792 305Q1016 339 1200 238V440H0Z"/><path fill="#76495B" d="M0 380Q443 337 825 357Q987 357 1200 275V440H0Z"/><g transform="translate(653 377) rotate(0) scale(1.28)"><path fill="#312438" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(685 371) rotate(0) scale(1.8)"><path fill="#312438" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1167 313) rotate(0) scale(1.89)"><path fill="#312438" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(1196 312) rotate(0) scale(2.52)"><path fill="#312438" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><path fill="#312438" d="M0 412Q591 399 745 354Q864 331 988 344L1126 290L1200 284V440H0Z"/><path fill="#312438" d="M870 347L884 298L874 269L862 251L882 260Q898 249 944 256Q964 255 978 207L961 193L986 198L1002 196L1029 211L1024 219L997 216Q995 252 970 276L989 344H982L957 288L947 346H939L943 286H906L915 345H909L894 292L878 347Z"/><path fill="none" stroke="#312438" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M992 200Q977 187 968 148M983 186L956 175L945 147M976 172L960 153M995 199L1007 174L1004 141M1008 172L1028 147L1027 134M1019 156L1017 138"/><circle cx="1004" cy="205" r="2" fill="#FFF0D7"/><g data-layer="motes">
+<g transform="translate(817 177) rotate(0) scale(6)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="872" cy="144" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="795" cy="87" r="1.5" fill="#101D33" data-fill="text-primary"/><circle cx="743" cy="100" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="1092" cy="69" r="4" fill="#101D33" data-fill="text-primary"/>
+</g>
+
+</g>
+</svg>
