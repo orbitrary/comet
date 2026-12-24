@@ -1,11 +1,11 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/header-dark.svg">
+  <img src="docs/images/header-light.svg" alt="Comet. The Orbitrary child theme for Aurora." width="1200">
+</picture>
+
 # Comet
 
 Comet is a Grav 2 theme for publishing with the Orbitrary visual identity. A red orbit, blue accents and quiet panoramic scenes frame the page. A small ninja cat can appear in selected empty states.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero/tidal/strait-dark.svg">
-  <img src="assets/hero/tidal/strait-light.svg" alt="A sailboat follows a ribbon of sunlight beneath a suspension bridge.">
-</picture>
 
 ## Install Comet
 
