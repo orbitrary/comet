@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A crescent lights the red tip of a dial above its blue shadow."><title>Courtyard of the moondial</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="district-moondial-court-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="district-moondial-court-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="district-moondial-court-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="district-moondial-court-dark"] [data-fill="text-secondary"]{fill:var(--orb-text-secondary,#B5C4DF)}
+[data-orb-hero="district-moondial-court-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="district-moondial-court-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#FF5041)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-district-moondial-court-dark-light{50%{opacity:.52}}
+.hero-motion [data-orb-hero="district-moondial-court-dark"] [data-layer="light"]{animation:comet-district-moondial-court-dark-light 8s ease-in-out infinite}
+@keyframes comet-district-moondial-court-dark-motion{50%{opacity:.61}}
+.hero-motion [data-orb-hero="district-moondial-court-dark"] [data-layer="motion"]{animation:comet-district-moondial-court-dark-motion 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="district-moondial-court-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<path fill="#FFE5A6" d="M390 21A47 47 0 1 0 431 86A49 49 0 0 1 390 21Z"/><g data-layer="light">
+<path fill="#FFF9EF" data-fill="text-primary" d="M333 84.2q0 3.8 3.8 3.8q-3.8 0 -3.8 3.8q0 -3.8 -3.8 -3.8q3.8 0 3.8 -3.8Z"/><path fill="#76B8FF" data-fill="accent" d="M488 27q0 3 3 3q-3 0 -3 3q0 -3 -3 -3q3 0 3 -3Z"/><ellipse cx="550" cy="60" rx="1.3" ry="1.3" fill="#B5C4DF" data-fill="text-secondary"/><ellipse cx="429" cy="31" rx="1" ry="1" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<path fill="#3B3159" d="M0 197L267 174 353 116 385 131 426 114 453 128 538 86 600 95V220H0Z"/><path fill="#2D2446" d="M0 211L310 177 392 151 439 127 518 117 600 79V220H0Z"/><path fill="#1B1630" d="M240 220L435 143 600 137V220Z"/><path fill="#0F0F21" d="M277 220L324 195V150L458 113V160L448 162V142C448 125 429 129 429 143V165L422 168V149C422 130 399 135 399 153V176L390 179V157C390 137 363 145 363 164V188L353 192V167C353 152 338 153 338 173V198Z"/><path fill="#2D2446" d="M321 151L326 145 459 109 458 115Z"/><path fill="#0F0F21" d="M558 156V115L600 102V166L593 164V131C593 113 568 119 568 136V154Z"/><path fill="#C2B6D7" d="M295 220L431 164 535 147 600 156V220Z"/><path fill="#484B84" d="M319 220L426 177 570 159 600 171V220Z"/><path fill="#1B1630" d="M340 220L447 191 456 205 411 220ZM464 220L513 194 600 197V220Z"/><path fill="#0F0F21" d="M386 220L452 197 559 193 600 206V220Z"/><path fill="#2D2446" d="M404 173H581V192C581 224 404 225 404 192Z"/><path fill="#1B1630" d="M478 189L580 174V193Q565 213 478 215Z"/><ellipse cx="492" cy="173" rx="89" ry="25" fill="#C2B6D7"/><ellipse cx="492" cy="171" rx="83" ry="22" fill="#0F0F21"/><ellipse cx="492" cy="170" rx="75" ry="18" fill="#484B84"/><ellipse cx="492" cy="169" rx="61" ry="14" fill="#C2B6D7"/><path fill="none" stroke="#0F0F21" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" d="M567.0 170.0L550.0 170.0M564.4 174.7L556.7 174.1M557.0 179.0L550.0 178.0M545.0 182.7L533.0 179.2M529.5 185.6L525.5 183.9M511.4 187.4L509.3 185.5M492.0 188.0L492.0 183.0M472.6 187.4L474.7 185.5M454.5 185.6L458.5 183.9M439.0 182.7L451.0 179.2M427.0 179.0L434.0 178.0M419.6 174.7L427.3 174.1M417.0 170.0L434.0 170.0M419.6 165.3L427.3 165.9M427.0 161.0L434.0 162.0M439.0 157.3L451.0 160.8M454.5 154.4L458.5 156.1M472.6 152.6L474.7 154.5M492.0 152.0L492.0 157.0M511.4 152.6L509.3 154.5M529.5 154.4L525.5 156.1M545.0 157.3L533.0 160.8M557.0 161.0L550.0 162.0M564.4 165.3L556.7 165.9"/><path fill="#76B8FF" data-fill="accent" d="M462 169L502 163 586 188 536 185Z"/><path fill="#1B1630" d="M456 170C493 152 503 103 467 75L479 71Q552 123 499 167L517 172 512 176 450 175Z"/><path fill="#0F0F21" d="M450 169C495 152 494 115 467 75Q548 120 483 168L507 172 447 172Z"/><path fill="#FF5041" data-fill="primary" d="M465 77C527 89 533 144 492 164C519 157 559 108 477 58L486 44 435 46 460 87Z"/><path fill="#FF9C79" d="M435 46L486 44 467 57 460 87Z"/><path fill="#9C2740" d="M468 60Q519 82 524 116Q509 82 466 73Z"/><g data-layer="motion">
+<path fill="#FFFCF5" d="M463 51q0 6 6 6q-6 0 -6 6q0 -6 -6 -6q6 0 6 -6Z"/>
+</g>
+<ellipse fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="2.4" cx="492" cy="169" rx="26" ry="5"/>
+</g>
+</g>
+</svg>

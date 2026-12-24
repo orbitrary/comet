@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Orbital frame stitch">
+  <g data-layer="bahn">
+    <g transform="translate(320 0) scale(-1 1)">
+    <path d="M53 109C27 71 106 54 169 78C220 97 265 134 245 151" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="99" cy="66" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    <g transform="translate(66 148) scale(0.8)">
+    <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    </g>
+    <circle cx="255" cy="72" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
+    <circle cx="53" cy="109" r="2.6" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    </g>
+  </g>
+  <g data-layer="zeichen">
+    <g transform="translate(160 100) scale(0.922)">
+    <g transform="rotate(0 0 0)">
+    <g transform="translate(-60 -60)">
+    <g transform="translate(-1.5 -3.5)">
+    <g transform="rotate(-8 60 60)">
+    <rect x="3" y="10" width="78" height="78" rx="5" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <rect x="12" y="19" width="60" height="54" rx="1" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <path d="M13 68L30 49L40 58L54 40L70 67Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <circle cx="30" cy="34" r="8" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <rect x="34" y="33" width="86" height="84" rx="8" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <rect x="39" y="38" width="77" height="74" rx="5" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <rect x="48" y="47" width="59" height="48" rx="1" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <path d="M47 93L65 67L77 80L92 59L109 93Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <circle cx="64" cy="60" r="6" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M36 47h12M36 62h12M36 77h12" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    </g>
+    </g>
+    </g>
+    </g>
+  </g>
+  <g data-layer="satellit">
+    <g transform="translate(320 0) scale(-1 1)">
+    <path d="M245 151Q237 157 218 154" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".6 7"/>
+    <circle cx="218" cy="154" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
+    </g>
+  </g>
+</svg>

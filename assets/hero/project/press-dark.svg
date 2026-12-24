@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A broad red arc is broken by the ice on the far side of the rift."><title>Tethys</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A broad red arc spans a blue fissure between icy peaks."><title>Tethys</title>
 <style>
 @supports (color: var(--orb-test)) {
 [data-orb-hero="project-press-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}

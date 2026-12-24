@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Quarantine bay">
+  <g data-layer="bahn">
+    <g transform="translate(320 0) scale(-1 1)">
+    <path d="M160 100C106 84 54 115 45 136C33 164 112 149 161 122Q207 97 229 76" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="45" cy="136" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    <g transform="translate(83 62) scale(0.8)">
+    <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    </g>
+    <circle cx="243" cy="119" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
+    </g>
+  </g>
+  <g data-layer="zeichen">
+    <g transform="translate(160 100) scale(0.942)">
+    <g transform="rotate(0 0 0)">
+    <g transform="translate(-60 -60)">
+    <g transform="translate(0 1.5)">
+    <g transform="rotate(-8 60 60)">
+    <rect x="5" y="6" width="110" height="105" rx="14" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <rect x="15" y="35" width="90" height="66" rx="8" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <path d="M23 51H36L50 68 36 85H23L37 68Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <g transform="translate(22 0)">
+    <path d="M23 51H36L50 68 36 85H23L37 68Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    </g>
+    <g transform="translate(44 0)">
+    <path d="M23 51H36L50 68 36 85H23L37 68Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    </g>
+    <path d="M42 20H78" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="24" cy="20" r="4" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <circle cx="96" cy="20" r="4" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    </g>
+    </g>
+    </g>
+    </g>
+    </g>
+  </g>
+  <g data-layer="satellit">
+    <g transform="translate(320 0) scale(-1 1)">
+    <path d="M229 76C274 25 218 30 242 61Q259 79 277 42" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".6 7"/>
+    <circle cx="277" cy="42" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
+    </g>
+  </g>
+</svg>

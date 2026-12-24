@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Mission board">
+  <g data-layer="bahn">
+    <path d="M160 100Q103 70 78 82C-5 122 73 156 168 124Q231 104 253 78" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="78" cy="82" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    <g transform="translate(64 39) scale(0.8)">
+    <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    </g>
+    <circle cx="254" cy="145" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
+  </g>
+  <g data-layer="zeichen">
+    <g transform="translate(160 100) scale(1.033)">
+    <g transform="rotate(0 0 0)">
+    <g transform="translate(-60 -60)">
+    <g transform="translate(1 0.5)">
+    <g transform="rotate(-7 60 60)">
+    <path d="M59 4V108M31 111L46 85M89 111L74 85" fill="none" stroke="#F33E2E" style="stroke:var(--orb-primary,var(--color-primary,#F33E2E))" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="2" y="14" width="116" height="76" rx="8" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M12 32H108M42 32V80M78 32V80" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="13" y="43" width="19" height="16" rx="3" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <rect x="50" y="59" width="19" height="15" rx="3" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <path d="M85 48L91 54 102 42" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    </g>
+    </g>
+    </g>
+    </g>
+  </g>
+  <g data-layer="satellit">
+    <path d="M253 78Q272 56 251 43" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".6 7"/>
+    <circle cx="251" cy="43" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
+  </g>
+</svg>

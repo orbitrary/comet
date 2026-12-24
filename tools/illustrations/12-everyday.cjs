@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,p,l,dot,disc,oval,ring,box,g,tr,rep,star}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,oval,ring,box,transform,g,tr,rep,star}=require('./primitives.cjs')
 module.exports=['Everyday life and leisure','Alltag und Freizeit',[
   ['coffee','Coffee break','Kaffeepause',22,
     p('M11 40H93Q95 97 66 97H38Q9 97 11 40Z')+l('M93 48Q114 44 114 61Q114 80 82 80',7,R)+
@@ -33,5 +33,66 @@ module.exports=['Everyday life and leisure','Alltag und Freizeit',[
     p('M74 81C33 55 68 40 74 55C81 40 116 55 74 81Z',W)+dot(53,29,4)+dot(96,97,4),74,63)],
   ['lamp','Reading lamp','Leselampe',12,
     p('M38 5H82L106 68H14Z')+l('M60 60V108M29 109H91M88 68V88',7,R)+disc(88,89,6)+
-    l('M47 19 35 51',5)+star(15,86,8,R)]
+    l('M47 19 35 51',5)+star(15,86,8,R)],
+  ['airdry-line','Air-dry line','Wäscheleine',4,
+    tr(2.5,7.5,g(-4,l('M-3 19Q60 39 124 12',5,R)+p('M23 27L5 38 14 56 24 52 21 96Q43 102 64 96L61 52 72 56 80 37 61 27Z')+
+      l('M33 31Q42 47 52 30M29 87Q42 91 56 88',4)+box(24,18,6,14,2)+box(54,19,6,14,2)+
+      p('M85 22L108 18 115 56Q119 76 101 80L85 84C71 87 67 65 81 62L91 60Z')+l('M85 35L109 31M103 60Q102 70 115 68',4)+
+      g(-8,box(90,11,6,16,2),90,18))),0,0.962],
+  ['bento-tray','Orbital bento tray','Bentobox in der Umlaufbahn',14,
+    tr(0,0.5,g(-11,box(5,15,110,89,15)+l('M57 16V103M58 62H114',5)+box(18,30,26,57,12,W)+box(16,54,30,15,2)+
+      rep(3,i=>dot(70+15*i,39,6))+l('M71 78h24M78 88h22',5))),0,0.967],
+  ['coffee-pouch','Astronaut coffee pouch','Kaffeebeutel für Raumfahrer',17,
+    tr(-1,1.5,g(-8,p('M18 29H99L95 45Q106 72 98 99L102 111Q62 121 15 111L19 99Q11 75 20 45Z')+
+      l('M74 32V13Q74 9 78 9H104',7,R)+box(64,20,20,16,5)+l('M24 40H93M25 101Q52 106 92 101',4)+g(36,oval(57,71,16,23,W)+
+      l('M57 47C37 67 78 75 57 94',4,R),57,71))),0,1.026],
+  ['crew-slumber','Crew sleep mask','Schlafmaske der Besatzung',1,
+    tr(1,7.5,g(-8,l('M8 68C-9-16 125-16 112 68',9,R)+
+      p('M5 52Q6 35 27 35Q60 43 93 35Q114 35 115 52V74C115 104 83 107 69 84Q60 68 51 84C37 107 5 104 5 74Z')+
+      l('M20 59Q31 72 43 59M77 59Q89 72 100 59M25 64l-4 5M95 64l4 5',4.5))),0,0.983],
+  ['deck-plant-pot','Deck plant pot','Blumentopf an Deck',11,
+    tr(-8,1.5,g(7,box(18,62,86,14,4)+p('M25 80H97L90 109Q88 116 81 116H41Q33 116 32 109Z')+
+      l('M60 67Q62 31 27 22M60 59Q67 33 90 23',6,R)+
+      p('M53 46Q16 49 10 5C37 6 55 18 53 46ZM69 40C64 8 85 1 112 0Q105 44 69 40Z')+
+      l('M29 23L46 39M77 33L92 19M41 88l3 15',4.3))),0,0.958],
+  ['gravity-slippers','Gravity slippers','Hausschuhe mit Bodenhaftung',11,
+    tr(4,1.5,g(-14,g(-10,tr(4,17,p('M6 48C-7-10 45-14 48 24C51 52 38 57 40 77C45 116 4 118 6 81Q9 60 6 48Z')+
+      p('M11 45Q26 34 41 44Q31 60 34 80C36 105 10 102 13 81Q16 62 11 45Z',W)+star(25,23,11)),28,65)+
+      g(8,transform('translate(117 -4) scale(-1 1)',p('M6 48C-7-10 45-14 48 24C51 52 38 57 40 77C45 116 4 118 6 81Q9 60 6 48Z')+
+      p('M11 45Q26 34 41 44Q31 60 34 80C36 105 10 102 13 81Q16 62 11 45Z',W)+star(25,23,11)),93,48))),0,0.887],
+  ['hammock-shift','Habitat hammock','Hängematte im Habitat',5,
+    tr(4,10.5,g(-6,l('M0 13V38M120 13V38M1 22L25 56M119 22L95 56',6,R)+p('M9 35Q55 74 111 35C95 114 28 116 9 35Z')+
+      l('M23 57Q59 80 97 57M36 77Q60 90 82 77',4)+g(14,box(31,35,34,19,6),46,45)+l('M28 46Q48 54 67 52',3.5))),0,1.016],
+  ['magnetic-tray','Magnetic parts tray','Magnetische Kleinteileschale',6,
+    tr(0,-1,g(-4,p('M3 62L61 42 117 62V82Q117 87 110 89L56 108 7 87Q3 85 3 82Z')+l('M4 63L56 83 116 63M56 84V106',4)+
+      p('M10 62L60 46 107 62 56 79Z',W)+g(-32,box(27,27,15,45,2)+box(18,16,33,15,3)+
+      l('M23 31H48M29 45L39 41M29 56L39 52',4),34,43)+p('M59 44L76 35 93 44 93 59 76 68 59 59Z')+dot(76,51,7))),0,0.94],
+  ['observation-stool','Observation stool','Beobachtungshocker',15,
+    tr(1,1.5,g(-5,l('M60 62V101M34 65L21 111M86 65L99 111',10,R)+l('M29 92Q61 106 91 92',5,R)+
+      p('M11 48Q8 62 22 67C50 77 94 74 105 64Q112 59 109 48Z')+oval(60,47,51,17,W)+oval(60,46,48,13)+
+      l('M28 47V12H91V44',7,R)+box(20,0,80,23))),0,0.95],
+  ['sample-souvenir','Sample souvenir','Gesteinsprobe als Andenken',17,
+    tr(-2,0,g(-6,p('M25 83A47 47 0 1 1 95 83Z')+p('M31 77A38 38 0 1 1 89 77Z',W)+
+      p('M25 73L42 57 51 61 65 36 83 46 92 69 99 80H22Z')+l('M64 46L70 57 64 68',3.5)+star(43,38,10,R)+box(13,88,94,23,6)+
+      l('M44 100H76',5))),0,1.036],
+  ['seed-supper','Seed supper','Abendessen mit Saaten',4,
+    tr(0,2,p('M2 57H118Q114 94 78 104H42Q10 96 2 57Z')+box(33,108,54,8,4)+oval(60,55,58,14)+oval(60,55,50,9,W)+
+      g(24,oval(25,53,7,5),25,53)+g(-20,oval(39,57,7,5),39,53)+g(24,oval(53,53,7,5),53,53)+g(-20,oval(67,57,7,5),67,53)+
+      g(24,oval(81,53,7,5),81,53)+g(-20,oval(95,57,7,5),95,53)+
+      l('M65 35Q51 26 59 13Q64 7 61 2M36 34Q24 24 34 10M84 34Q75 22 87 13',5,R)+l('M20 74Q26 84 39 87',4))],
+  ['shoe-brush','Regolith shoe brush','Schuhbürste für Mondstaub',19,
+    tr(-1,-10.5,g(-18,p('M5 56Q6 39 19 36L45 31Q56 28 76 31L105 36Q116 40 116 57V64H5Z')+p('M8 69h10l2 23h-11Z')+
+      p('M23 69h10l2 23h-11Z')+p('M38 69h10l2 23h-11Z')+p('M53 69h10l2 23h-11Z')+p('M68 69h10l2 23h-11Z')+
+      p('M83 69h10l2 23h-11Z')+p('M98 69h10l2 23h-11Z')+l('M21 49Q57 37 91 48',4)+dot(104,53,4)+disc(17,103,4)+
+      disc(31,107,2.6))),0,1.089],
+  ['station-mug','Station mug and lid','Stationsbecher mit Deckel',3,
+    tr(0,2.5,g(-9,l('M82 40H98C121 40 118 83 85 85',9,R)+p('M15 35H88L83 98Q82 109 72 109H31Q21 109 20 98Z')+
+      box(8,19,87,12,5)+box(20,10,63,14,4)+box(64,4,14,9,3)+star(52,68,21)+l('M34 98H68',4))),0,0.965],
+  ['suit-patches','Suit patch kit','Flickzeug für den Raumanzug',1,
+    tr(1.5,-1,g(-2,g(20,p('M52 11H112V46Q108 71 82 82Q56 72 52 46Z')+star(87,39,16),82,44)+g(-12,box(2,34,79,79,16,W)+
+      box(7,39,69,69,11)+l('M18 85L37 60 48 75 55 66 66 85ZM26 96H58',4)+dot(57,53,4),41,76))),0,0.984],
+  ['vacuum-kettle','Vacuum kettle','Vakuumkocher',13,
+    tr(-9.5,4.5,g(-4,l('M24 58C-7-16 118-10 95 56',8,R)+box(31,34,57,10,5)+box(52,26,16,14,5)+
+      p('M32 48H85Q92 63 107 58L117 53 110 70 99 78C108 94 99 105 92 108H25Q3 98 16 73Z')+p('M88 61L116 48 127 49 100 83Z')+
+      l('M38 60Q24 73 26 85M31 95H89',4.5))),0,0.965]
 ]]

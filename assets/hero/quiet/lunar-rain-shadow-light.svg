@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Slanting rain falls behind the ridge below an arc in the sky."><title>The rain shadow</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="quiet-lunar-rain-shadow-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="quiet-lunar-rain-shadow-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="quiet-lunar-rain-shadow-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="quiet-lunar-rain-shadow-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-quiet-lunar-rain-shadow-light-rain{50%{transform:translate(-3px,1px)}}
+.hero-motion [data-orb-hero="quiet-lunar-rain-shadow-light"] [data-layer="rain"]{animation:comet-quiet-lunar-rain-shadow-light-rain 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="quiet-lunar-rain-shadow-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="395" cy="93" rx="47" ry="47" fill="#F33E2E" data-fill="primary"/><g transform="translate(339 51) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><path fill="#D3D7E2" d="M323 181Q430 3 600 39V59Q456 28 323 181Z"/><path fill="#8A9EBB" d="M365 154Q477 31 600 66V87Q468 66 365 154Z"/><path fill="#D3D7E2" d="M0 201L277 177 389 145 441 158 600 121V220H0Z"/><path fill="#546282" d="M67 220L381 159 465 163 600 117V220Z"/><g data-layer="rain">
+<g transform="translate(484 77)"><path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 0l-28 79"/></g><g transform="translate(492 76.37)"><path fill="none" stroke="#97B1D7" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 0l-28 79"/></g><g transform="translate(500 74.57)"><path fill="none" stroke="#97B1D7" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 0l-28 79"/></g><g transform="translate(508 71.9)"><path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 0l-28 79"/></g><g transform="translate(516 68.77)"><path fill="none" stroke="#97B1D7" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 0l-28 79"/></g><g transform="translate(524 65.67)"><path fill="none" stroke="#97B1D7" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 0l-28 79"/></g><g transform="translate(532 63.1)"><path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 0l-28 79"/></g><g transform="translate(540 61.46)"><path fill="none" stroke="#97B1D7" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 0l-28 79"/></g><g transform="translate(548 61.01)"><path fill="none" stroke="#97B1D7" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 0l-28 79"/></g><g transform="translate(556 61.83)"><path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 0l-28 79"/></g><g transform="translate(564 63.77)"><path fill="none" stroke="#97B1D7" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 0l-28 79"/></g><g transform="translate(572 66.54)"><path fill="none" stroke="#97B1D7" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 0l-28 79"/></g><g transform="translate(580 69.7)"><path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 0l-28 79"/></g><g transform="translate(588 72.75)"><path fill="none" stroke="#97B1D7" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 0l-28 79"/></g><g transform="translate(596 75.2)"><path fill="none" stroke="#97B1D7" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M0 0l-28 79"/></g>
+</g>
+<path fill="#24304E" d="M100 220L342 156 401 102 475 171 532 170 600 149V220Z"/><path fill="#97B1D7" d="M206 220L371 140 401 102 437 137 402 118 348 185Z"/><path fill="#1559E9" data-fill="accent" d="M441 167L460 160 484 178 452 176Z"/>
+</g>
+</g>
+</svg>

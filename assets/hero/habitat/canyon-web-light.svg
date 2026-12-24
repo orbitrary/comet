@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A red spider waits at the centre of a web spanning two cliffs."><title>Web across a canyon</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="habitat-canyon-web-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="habitat-canyon-web-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="habitat-canyon-web-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="habitat-canyon-web-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-habitat-canyon-web-light-dew{50%{opacity:.62}}
+.hero-motion [data-orb-hero="habitat-canyon-web-light"] [data-layer="dew"]{animation:comet-habitat-canyon-web-light-dew 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="habitat-canyon-web-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="454" cy="116" rx="74" ry="74" fill="#F33E2E" data-fill="primary"/><ellipse cx="375" cy="38" rx="1.5" ry="1.5" fill="#101D33" data-fill="text-primary"/><ellipse cx="524" cy="61" rx="1" ry="1" fill="#101D33" data-fill="text-primary"/><g transform="translate(357 80) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><path fill="#E3C6AE" d="M0 208L297 175 376 135 420 150 477 175 566 98 600 94V220H0Z"/><path fill="#BB8271" d="M53 220L309 189 397 159 461 211 600 126V220Z"/><path fill="#312438" d="M50 220L309 178 328 118 348 119 365 83 399 91 382 143 402 163 389 174 424 220ZM495 220L538 144 556 112 549 94 570 71 567 52 600 32V220Z"/><path fill="#76495B" d="M296 204L360 178 377 138 370 179 404 220H241ZM547 177L570 130 565 99 592 67 584 110 600 98 598 132Z"/><path fill="none" stroke="#111F37" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M388 100Q467 98 573 58"/><path fill="none" stroke="#111F37" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round" d="M392 175Q467 153 537 150M377 120L467 153 558 95M419 215L467 153 462 91M467 153L498 217M467 153L389 97M467 153L525 75M467 153L512 192"/><path fill="none" stroke="#FFF7E6" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M397 104Q423 126 404 132Q429 142 413 169Q448 168 436 194Q462 181 486 195Q488 166 499 182Q495 158 527 152Q503 142 532 112Q491 117 513 92Q480 123 463 106Q451 136 397 104ZM428 125Q445 145 428 140Q443 152 432 162Q453 160 450 177Q462 166 478 177Q484 161 485 168Q483 154 503 152Q490 143 510 126Q485 132 497 113Q476 132 464 126Q452 142 428 125Z"/><path fill="none" stroke="#111F37" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M462 148l-19-9-18-28m35 40-24 2-17-10m42 10-19 10-7 13m26-21-9 14 2 17m15-37 12-18 17-11m-26 31 16-9 18-2m-33 13 12 7 14 18m-29-24 5 18-4 13"/><ellipse cx="469" cy="148" rx="11" ry="10" fill="#111F37"/><ellipse cx="460" cy="155" rx="5.7" ry="5.7" fill="#111F37"/><ellipse cx="469" cy="147" rx="8" ry="7" fill="#F33E2E" data-fill="primary"/><path fill="#1559E9" data-fill="accent" d="M462 148L468 143 476 145 470 151Z"/><ellipse cx="469" cy="145" rx="1.4" ry="1.4" fill="#FFF7E6"/><g data-layer="dew">
+<ellipse cx="462" cy="92" rx="2.2" ry="2.2" fill="#FFF7E6"/><ellipse cx="404" cy="132" rx="2.4" ry="2.4" fill="#FFF7E6"/><ellipse cx="450" cy="177" rx="1.9" ry="1.9" fill="#FFF7E6"/><ellipse cx="505" cy="116" rx="2.2" ry="2.2" fill="#FFF7E6"/><ellipse cx="490" cy="155" rx="1.2" ry="1.2" fill="#FFF7E6"/><g transform="translate(527 152) rotate(0) scale(5)"><path fill="#FFF7E6" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+</g>
+</g>
+</svg>

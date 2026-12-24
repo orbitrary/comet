@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two streams join a tilted accretion disc. A small blue companion travels just outside the fork."><title>Accretion streams</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="cosmos-accretion-fork-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="cosmos-accretion-fork-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="cosmos-accretion-fork-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#F33E2E)}
+[data-orb-hero="cosmos-accretion-fork-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="cosmos-accretion-fork-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-cosmos-accretion-fork-light-light{50%{opacity:.65}}
+.hero-motion [data-orb-hero="cosmos-accretion-fork-light"] [data-layer="light"]{animation:comet-cosmos-accretion-fork-light-light 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="cosmos-accretion-fork-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="346" cy="101" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="419" cy="48" r="1.3" fill="#101D33" data-fill="text-primary"/><circle cx="552" cy="97" r="1.3" fill="#101D33" data-fill="text-primary"/><circle cx="502" cy="140" r="1.6" fill="#101D33" data-fill="text-primary"/><circle cx="379" cy="153" r="1" fill="#101D33" data-fill="text-primary"/><g transform="translate(466 100) rotate(-15) scale(1)"><path fill="#E3C6AE" d="M-140-63Q-117-13-28-15L-22-9C-93-8-134-16-140-63M-150 27Q-88-32 19 23Q-86-8-150 27"/><path fill="none" stroke="#F33E2E" data-stroke="primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M-124-38Q-96-16-54-20M-135 22Q-83-8-9 12"/><g transform="translate(0 0) rotate(0) scale(1)"><ellipse rx="96" ry="19" fill="none" stroke="#DE9977" stroke-width="0.8"/></g><g transform="translate(0 0) rotate(0) scale(1)"><ellipse cx="0" cy="0" rx="73" ry="14" fill="#F33E2E" data-fill="primary"/></g><circle cx="0" cy="0" r="40" fill="#312438"/><path fill="#FB8B69" d="M-47-5A47 47 0 0 1 43-19Q-2-75-47-5M-26 34Q8 52 35 25Q5 61-26 34"/><path fill="#F33E2E" data-fill="primary" d="M-93 0Q-49-9-33-17C-85 0-81 4 0 4S97 0 44-10Q89-6 97 1C76 17-70 19-93 0"/><path fill="none" stroke="#FFBF91" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-75 7Q-8 19 52 11"/><g data-layer="light">
+<circle cx="-101" cy="5" r="9" fill="#1559E9" data-fill="accent"/><g transform="translate(-102 3) rotate(0) scale(4)"><path fill="#FFFEF8" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(64 -27) rotate(0) scale(4)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+</g><path fill="#E3C6AE" d="M0 220Q222 173 417 190Q493 199 600 148V220Z"/><path fill="#BB8271" d="M95 220Q289 192 425 199L600 166V220Z"/><path fill="#312438" d="M285 220L449 210 558 185 600 181V220Z"/>
+</g>
+</g>
+</svg>

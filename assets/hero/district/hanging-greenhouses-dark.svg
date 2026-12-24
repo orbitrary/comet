@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two suspended glass gardens grow red blooms along a steep cliff."><title>Hanging greenhouses</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="district-hanging-greenhouses-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="district-hanging-greenhouses-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="district-hanging-greenhouses-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="district-hanging-greenhouses-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="district-hanging-greenhouses-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-district-hanging-greenhouses-dark-glass{50%{opacity:.61}}
+.hero-motion [data-orb-hero="district-hanging-greenhouses-dark"] [data-layer="glass"]{animation:comet-district-hanging-greenhouses-dark-glass 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="district-hanging-greenhouses-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="424" cy="103" r="41" fill="#FF5041" data-fill="primary"/><circle cx="480" cy="36" r="1" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(372 53) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><path fill="#284B4C" d="M0 191l257-9 113-29 89-62 141-22v151H0Z"/><path fill="#1B3B40" d="M0 215l349-32 89-42 162-56v135Z"/><path fill="#07191F" d="M313 220l85-45 49-21 42-46 34-57 77-37v206Z"/><path fill="#0D2B33" d="M405 176l52-23 33-47 33-55 77-37v18l-66 36-27 67-46 39Z"/><path fill="#1B3B40" d="M517 75l17-26 66-32v12l-60 32-16 31Z"/><path fill="none" stroke="#07191F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M304 220l39-61L600 23"/><path fill="none" stroke="#ABCFAE" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M365 149l235-124"/><g transform="translate(403 185) scale(0.76)"><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M-26-55v-7m52 7v-35"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M-26-41v-16m52 0v16"/><path fill="#07191F" d="M-34-2v-32l16-16h36l16 16v32Z"/><path fill="#ABCFAE" d="M-30-6v-27l14-13h32l14 13v27Z"/><path fill="#2E605A" d="M-27-8v-22h54v22Z"/><path fill="#2D517A" d="M-22-8q-8-10 1-13l9 9 2-17 7 11 4-5 4 12q2-9 13-9l-4 12Z"/><path fill="#FF5041" data-fill="primary" d="M-15-9q-13-15-2-12l5 4q6-9 12-6l-9 14Zm21-10q-11-8-6-12l5 3 6-4 3 6Z"/><path fill="none" stroke="#ABCFAE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-11-25l10-17m9-1 16 11M-25-27l-3 6"/><path fill="none" stroke="#07191F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M-33-34h67m-38 0v30m18-30v30"/><path fill="#0D2B33" d="M-38-6h76l-6 10h-64Z"/><path fill="#76B8FF" data-fill="accent" d="M-21-2h10v3h-10Z"/></g><g transform="translate(533 154)"><path fill="none" stroke="#ABCFAE" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M-26-41v-41m52 41v-68"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M-26-41v-16m52 0v16"/><path fill="#07191F" d="M-34-2v-32l16-16h36l16 16v32Z"/><path fill="#ABCFAE" d="M-30-6v-27l14-13h32l14 13v27Z"/><path fill="#2E605A" d="M-27-8v-22h54v22Z"/><path fill="#2D517A" d="M-22-8q-8-10 1-13l9 9 2-17 7 11 4-5 4 12q2-9 13-9l-4 12Z"/><path fill="#FF5041" data-fill="primary" d="M-15-9q-13-15-2-12l5 4q6-9 12-6l-9 14Zm21-10q-11-8-6-12l5 3 6-4 3 6Z"/><path fill="none" stroke="#ABCFAE" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-11-25l10-17m9-1 16 11M-25-27l-3 6"/><path fill="none" stroke="#07191F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M-33-34h67m-38 0v30m18-30v30"/><path fill="#0D2B33" d="M-38-6h76l-6 10h-64Z"/><path fill="#76B8FF" data-fill="accent" d="M-21-2h10v3h-10Z"/></g><g data-layer="glass">
+<g transform="translate(553 118) rotate(0) scale(4)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(391 164) rotate(0) scale(3)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+<g transform="translate(592 132) rotate(0) scale(0.66)"><path fill="#07191F" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(580 120) rotate(0) scale(0.31)"><path fill="#07191F" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g>
+</g>
+</g>
+</svg>

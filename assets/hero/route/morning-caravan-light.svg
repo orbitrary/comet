@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two rovers travel nose to tail as the sun rises above a ridge."><title>Caravan at first light</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="route-morning-caravan-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="route-morning-caravan-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="route-morning-caravan-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="route-morning-caravan-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="route-morning-caravan-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-route-morning-caravan-light-dust{50%{transform:translate(3px,-1px)}}
+.hero-motion [data-orb-hero="route-morning-caravan-light"] [data-layer="dust"]{animation:comet-route-morning-caravan-light-dust 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="route-morning-caravan-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<g transform="translate(-55 -9)"><circle cx="548" cy="89" r="47" fill="#F33E2E" data-fill="primary"/></g><path fill="#D3D7E2" d="M0 183L248 183 359 153 468 137 536 146 600 120V220H0Z"/><path fill="#8A9EBB" d="M0 204l284-15 115-19 66-19 61 10 74-25v84Z"/><g transform="translate(387 85) rotate(0) scale(3)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="576" cy="57" r="1" fill="#1559E9" data-fill="accent"/><path fill="#24304E" d="M156 220l283-37 161-55v92Z"/><g transform="translate(464 178) rotate(-13)"><path fill="#8A9EBB" d="M-225-5H190v30H-225Z"/><path fill="none" stroke="#F2F4FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M-180 1H192"/><path fill="#24304E" d="M-100 1H99l-61 7-65 4Z"/><g transform="translate(18 0)"><path fill="#071523" d="M0-10h67v-15l-17-10H23L0-27Z"/><path fill="#F33E2E" data-fill="primary" d="M-3-12v-13l18-7h34l18 10v10Z"/><path fill="#11233D" d="M24-32l8-8h13l13 14H24Z"/><path fill="#C9DEFA" d="M27-29l7-9h10l10 9Z"/><path fill="#1559E9" data-fill="accent" d="M26-28h29v4H26Z"/><rect x="0" y="-11" width="64" height="4" rx="0" fill="#82A5D1"/><circle cx="8" cy="-9" r="9" fill="#071523"/><circle cx="8" cy="-9" r="5" fill="#82A5D1"/><circle cx="8" cy="-9" r="2" fill="#11233D"/><circle cx="24" cy="-9" r="9" fill="#071523"/><circle cx="24" cy="-9" r="5" fill="#82A5D1"/><circle cx="24" cy="-9" r="2" fill="#11233D"/><circle cx="52" cy="-9" r="9" fill="#071523"/><circle cx="52" cy="-9" r="5" fill="#82A5D1"/><circle cx="52" cy="-9" r="2" fill="#11233D"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M3-27v-19m8 2v15"/><circle cx="3" cy="-46" r="2" fill="#F33E2E" data-fill="primary"/><path fill="none" stroke="#FB8B69" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M5-23h13m-13 4h11"/><g transform="translate(64 -19) rotate(0) scale(3)"><path fill="#FFFCF5" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g></g><g transform="translate(-65 0) scale(0.85)"><path fill="#071523" d="M0-10h67v-15l-17-10H23L0-27Z"/><path fill="#F33E2E" data-fill="primary" d="M-3-12v-13l18-7h34l18 10v10Z"/><path fill="#11233D" d="M24-32l8-8h13l13 14H24Z"/><path fill="#C9DEFA" d="M27-29l7-9h10l10 9Z"/><path fill="#1559E9" data-fill="accent" d="M26-28h29v4H26Z"/><rect x="0" y="-11" width="64" height="4" rx="0" fill="#82A5D1"/><circle cx="8" cy="-9" r="9" fill="#071523"/><circle cx="8" cy="-9" r="5" fill="#82A5D1"/><circle cx="8" cy="-9" r="2" fill="#11233D"/><circle cx="24" cy="-9" r="9" fill="#071523"/><circle cx="24" cy="-9" r="5" fill="#82A5D1"/><circle cx="24" cy="-9" r="2" fill="#11233D"/><circle cx="52" cy="-9" r="9" fill="#071523"/><circle cx="52" cy="-9" r="5" fill="#82A5D1"/><circle cx="52" cy="-9" r="2" fill="#11233D"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M3-27v-19m8 2v15"/><circle cx="3" cy="-46" r="2" fill="#F33E2E" data-fill="primary"/><path fill="none" stroke="#FB8B69" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M5-23h13m-13 4h11"/><g transform="translate(64 -19) rotate(0) scale(3)"><path fill="#FFFCF5" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g></g></g><g data-layer="dust">
+<path fill="#97B1D7" d="M335 205l25-13 23 1 7-7 36 6-28 4Z"/><g transform="translate(391 193) rotate(0) scale(0.35)"><path fill="#F2F4FF" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><circle cx="361" cy="185" r="2" fill="#F2F4FF"/>
+</g>
+
+</g>
+</g>
+</svg>

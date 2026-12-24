@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Solar wind divides around a planet and pinches its magnetic field into a long tail."><title>The magnetic tail</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="beyond-magnetic-tail-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="beyond-magnetic-tail-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="beyond-magnetic-tail-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1559E9)}
+[data-orb-hero="beyond-magnetic-tail-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="beyond-magnetic-tail-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#F33E2E)}
+[data-orb-hero="beyond-magnetic-tail-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-beyond-magnetic-tail-light-light{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="beyond-magnetic-tail-light"] [data-layer="light"]{animation:comet-beyond-magnetic-tail-light-light 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="beyond-magnetic-tail-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="368" cy="53" r="1.5" fill="#101D33" data-fill="text-primary"/><circle cx="525" cy="159" r="1.2" fill="#101D33" data-fill="text-primary"/><circle cx="499" cy="172" r="3" fill="#101D33" data-fill="text-primary"/><circle cx="563" cy="124" r="1.5" fill="#101D33" data-fill="text-primary"/><circle cx="435" cy="189" r="1.3" fill="#101D33" data-fill="text-primary"/><g transform="translate(435 108) rotate(-16) scale(1)"><path fill="#C1DFD3" d="M165-71C69 1 5-120-67-49C-120 12-61 106 36 61Q101 33 165 49C81 12 4 91-50 47C-130-19-38-94 24-57Q98-6 165-71"/><path fill="none" stroke="#70AAA6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M-127-10Q-86-9-67-40C-14-115 81-4 165-50M-120 2Q-77-4-62 29C-9 102 84-6 165 35M-102 21L-78 27M-125-30L-97-32"/><path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-7-32C-65-84-83 70-6 33M-12-36C52-88 77 48 165 3M-14 40C43 84 78-36 165-3"/><circle cx="0" cy="0" r="43" fill="#F33E2E" data-fill="primary"/><path fill="#103B43" d="M0-43A43 43 0 0 1 0 43Q33 0 0-43"/><path fill="#FB8B69" d="M-41 2Q-38-30-10-32L-27-17L-23-15Z"/><path fill="#28655F" d="M11-28L27-17L20-10L29 3L22 23L14 12L18 3L14-9Z"/><g data-layer="light">
+<path fill="none" stroke="#F33E2E" data-stroke="primary" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M-118 6H-93M-98-17H-76M-114-5H-85"/><g transform="translate(115 0) rotate(0) scale(5)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+</g>
+</g>
+</g>
+</svg>

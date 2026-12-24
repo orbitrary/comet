@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small red glider rides a spiralling updraft above a rocky shelf."><title>The thermal ladder</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-thermal-ladder-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="flight-thermal-ladder-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="flight-thermal-ladder-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="flight-thermal-ladder-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="flight-thermal-ladder-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-flight-thermal-ladder-dark-glider{50%{transform:translate(3px,-1px)}}
+.hero-motion [data-orb-hero="flight-thermal-ladder-dark"] [data-layer="glider"]{animation:comet-flight-thermal-ladder-dark-glider 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-thermal-ladder-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="533" cy="111" r="47" fill="#FF5041" data-fill="primary"/><circle cx="337" cy="84" r="1" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(368 57) rotate(0) scale(3)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="563" cy="35" r="1" fill="#FFF9EF" data-fill="text-primary"/><path fill="#603648" d="M0 203l272-9 152-27 42-51 64 14 70-35v125H0Z"/><path fill="#2D2033" d="M216 220l178-31 42-47 37-4 54 9 73-37v110Z"/><path fill="#161525" d="M401 220l61-75 72 21 66-34v88Z"/><path fill="#864F61" d="M337 220l104-39 26-35 45 12-37-4-23 35Zm129-100 35 9-25-3-22 14Z"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M353 189Q330 146 433 151Q505 139 451 124Q367 132 363 107Q361 88 437 93Q480 99 462 74L472 65" stroke-dasharray="3 4"/><g transform="translate(469 53) rotate(-15)"><g data-layer="glider">
+<path fill="#FFF9EF" data-fill="text-primary" d="M-74 0l55-11 38 1L83 9 45 5 4 1-18 4Z"/><path fill="#FF5041" data-fill="primary" d="M-74 0l58-17 36 6L84 9 9-4Z"/><path fill="#76B8FF" data-fill="accent" d="M-20-6l17-4 31 8-25 1Z"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-21 0l18 19L13 1"/><path fill="#FFF9EF" data-fill="text-primary" d="M-19 20l22-3 8 4-30 3Z"/><circle cx="2" cy="15" r="3" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+</g><g transform="translate(569 192) rotate(0) scale(0.4)"><path fill="#161525" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(589 197) rotate(0) scale(0.79)"><path fill="#161525" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g>
+</g>
+</g>
+</svg>

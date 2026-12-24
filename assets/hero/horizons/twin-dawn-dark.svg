@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A pair of rising suns casts diverging shadows from the survey cairn."><title>Light from two suns</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="horizons-twin-dawn-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="horizons-twin-dawn-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="horizons-twin-dawn-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="horizons-twin-dawn-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="horizons-twin-dawn-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-horizons-twin-dawn-dark-detail1{50%{opacity:.61}}
+.hero-motion [data-orb-hero="horizons-twin-dawn-dark"] [data-layer="detail1"]{animation:comet-horizons-twin-dawn-dark-detail1 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="horizons-twin-dawn-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="442" cy="103" r="34" fill="#FF5041" data-fill="primary"/><circle cx="533" cy="86" r="46" fill="#FF997E"/><g transform="translate(349 87) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="434" cy="34" r="1" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(490 60) rotate(0) scale(3)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="310" cy="132" r="1" fill="#FFF9EF" data-fill="text-primary"/><path fill="#603648" d="M0 179Q213 181 322 169Q404 128 470 142Q538 128 600 117V220H0Z"/><path fill="#442D42" d="M0 195Q218 191 331 178Q396 152 472 162Q516 147 600 140V220H0Z"/><path fill="#2D2033" d="M0 220l329-32 81-20 65 9 68-16 57 5v54Z"/><path fill="#2D2033" d="M0 220l337-28 37-29 28-36 17 4 38 29 40-4 77-54 26 8v110Z"/><path fill="#E8BBA4" d="M366 173l36-46 17 4 38 29-34-14-10 4-10-13Zm159-36 49-35-9 14-13 3Z"/><path fill="#161525" d="M348 220l71-35 33 8 24-4 64 11 60-16v36Z"/><path fill="#773F4D" d="M321 220l82-37 117-6 80 32v11Z"/><path fill="#040D1B" d="M480 185l-7-11-40 7-96 39h35Z"/><path fill="#43253A" d="M467 184l20-4 70 40h-39Z"/><path fill="#161525" d="M431 186l6-9 18-6 28 1 24 6 8 7-36 5Z"/><path fill="#442D42" d="M437 177l19-6 31 2-10 9-27 1Z"/><path fill="#161525" d="M448 169l6-8 27-1 17 5 4 7-33 3-17-2Z"/><path fill="#FF9973" d="M448 169l6-8 20 1-5 8-16 2Z"/><path fill="#161525" d="M452 160l7-9 22-3 11 9-3 4Z"/><path fill="#442D42" d="M459 151l21-3-7 9-20 1Z"/><path fill="#161525" d="M461 149l3-7 9-3 10 5-1 4Z"/><path fill="none" stroke="#040D1B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M471 147V102"/><path fill="#76B8FF" data-fill="accent" d="M472 106l34 4-10 7 7 7-31-3Z"/><g data-layer="detail1">
+<path fill="#FFE5A6" d="M498 108q0 4 4 4q-4 0 -4 4q0 -4 -4 -4q4 0 4 -4Z"/>
+</g>
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M516 77h20m-10 5h20m-142 15h19"/><path fill="none" stroke="#E8BBA4" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M461 166l4-1m20 6 10-1m-47 8h7"/><path fill="none" stroke="#E8BBA4" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M483 144l-1 4m7 9-5 3m5 5 7 3m-17 13 4-2"/><path fill="#161525" d="M411 198l11-8 16 5Zm89-34 13-9 9 10Zm19 17 6-4 11 5Z"/>
+</g>
+</g>
+</svg>

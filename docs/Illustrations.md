@@ -75,7 +75,7 @@ An external image uses its embedded light colors. When loading an SVG with an im
 
 Compare two drawings in the same series before sketching. Follow the [shape and color guidance](Comet-Designguide.md#small-illustrations) and use [the celestial objects source](../tools/illustrations/01-cosmos.cjs) as a structural example.
 
-1. Choose a numbered series file under [tools/illustrations/](../tools/illustrations/). Each entry contains a slug, English and German titles, orbit number 0–23, drawing, optional rotation and optional scale.
+1. Choose a numbered series file under [tools/illustrations/](../tools/illustrations/). Each entry contains a slug, English and German titles, orbit number 0–23, drawing, optional rotation and optional scale. A final placement object can set the subject's center (`x` and `y`, default 160 and 100) and the solid orbit (`path`) in canvas coordinates. Keep the orbit aligned with the waypoint and dotted trail.
 2. Draw the subject in local coordinates on a 120 × 120 stage using [the shared primitives](../tools/illustrations/primitives.cjs). Keep the silhouette recognizable on its own. The [orbit renderer](../tools/illustrations/orbits.cjs) places the subject on the larger canvas.
 3. Build from the Comet root. The first command updates changed drawings and the catalog. The second compares them without writing.
 

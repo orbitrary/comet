@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two oscillations reinforce and cancel across a red field between a pair of measuring points."><title>Interference fringes</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="lines-interferogram-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="lines-interferogram-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="lines-interferogram-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="lines-interferogram-dark"] [data-stroke="background-secondary"]{stroke:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="lines-interferogram-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#76B8FF)}
+[data-orb-hero="lines-interferogram-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="lines-interferogram-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-lines-interferogram-dark-light{50%{opacity:.65}}
+.hero-motion [data-orb-hero="lines-interferogram-dark"] [data-layer="light"]{animation:comet-lines-interferogram-dark-light 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="lines-interferogram-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<g transform="translate(458 108) rotate(0) scale(1)"><g transform="translate(0 0) rotate(0) scale(1)"><g transform="translate(0 0) rotate(-19) scale(1)"><ellipse rx="120" ry="47" fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="0.8"/></g><g transform="translate(0 0) rotate(23.75) scale(1)"><ellipse rx="112" ry="64" fill="none" stroke="#A1B6D8" stroke-width="0.78" stroke-dasharray="1 3.2"/></g></g><circle cx="0" cy="0" r="61" fill="#FF5041" data-fill="primary"/><g transform="translate(0 0) rotate(-12) scale(1)"><path fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M-61 0H61M0-61V61"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-135 0H135" stroke-dasharray="3 4"/><path fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" d="M-121 0C-98-60-65-60-41 0S17 60 41 0S98-60 121 0"/><path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" d="M-121 0C-98-60-65-60-41 0S17 60 41 0S98-60 121 0"/><path fill="none" stroke="#101D33" data-stroke="background-secondary" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M-121 0Q-81 56-41 0T41 0T121 0"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M-121 0Q-81 56-41 0T41 0T121 0"/><circle cx="-121" cy="0" r="5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="-121" cy="0" r="3" fill="#101D33" data-fill="background-secondary"/><circle cx="-41" cy="0" r="5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="-41" cy="0" r="3" fill="#101D33" data-fill="background-secondary"/><circle cx="41" cy="0" r="5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="41" cy="0" r="3" fill="#101D33" data-fill="background-secondary"/><circle cx="121" cy="0" r="5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="121" cy="0" r="3" fill="#101D33" data-fill="background-secondary"/><g data-layer="light">
+<g transform="translate(-85 41) rotate(0) scale(6)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(74 -54) rotate(0) scale(5)"><path fill="#FF5041" data-fill="primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(93 35) rotate(0) scale(6)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+</g></g>
+</g>
+</g>
+</svg>

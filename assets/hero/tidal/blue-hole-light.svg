@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A swimmer dives along the current towards a deep blue sinkhole."><title>Blue hole</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="tidal-blue-hole-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="tidal-blue-hole-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="tidal-blue-hole-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="tidal-blue-hole-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-tidal-blue-hole-light-bubbles{50%{transform:translate(1px,-4px)}}
+.hero-motion [data-orb-hero="tidal-blue-hole-light"] [data-layer="bubbles"]{animation:comet-tidal-blue-hole-light-bubbles 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="tidal-blue-hole-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="483" cy="86" rx="55" ry="55" fill="#F33E2E" data-fill="primary"/><g transform="translate(338 83) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="364" cy="65" rx="1.4" ry="1.4" fill="#101D33" data-fill="text-primary"/><path fill="#B7DCD9" d="M0 183Q276 182 360 112Q415 62 520 75Q575 83 600 42V220H0Z"/><path fill="#73AFB4" d="M0 199Q214 209 363 117Q423 70 499 80Q576 88 600 54V220H0Z"/><path fill="#80BFD0" d="M382 106L403 95 324 203 261 219ZM431 84L453 81 373 189ZM463 81L491 81 426 173Z"/><path fill="#FB8B69" d="M440 75L471 71 518 76 480 76 465 78Z"/><path fill="#296073" d="M100 220C279 208 381 117 482 133Q553 142 600 94V220Z"/><path fill="#1559E9" data-fill="accent" d="M324 220Q433 114 588 140L600 151 540 220Z"/><path fill="#112E43" d="M359 220C411 168 495 132 600 151V220Z"/><path fill="none" stroke="#E3F4EF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M383 185Q445 145 522 140M361 188Q409 152 465 140"/><g transform="translate(461 130) rotate(20) scale(0.7)"><path fill="#111F37" d="M-99 -4L-74 -9 -47 -3 -20 -10 -3 -8 2 -1 -6 6 -33 7 -67 29 -94 27 -92 21 -70 20 -51 6 -74 -2 -94 1Z"/><path fill="#F33E2E" data-fill="primary" d="M-40 1Q-20 -17 -7 -8L-11 0 -33 7Z"/><path fill="none" stroke="#111F37" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M-12 -4L14 -13 38 -7M-19 1L-29 17 -11 23"/><ellipse cx="2" cy="-3" rx="8" ry="8" fill="#111F37"/><path fill="#1559E9" data-fill="accent" d="M3 -10L13 -6 9 -2 0 -4ZM-92 -10L-90 1 -115 9 -111 1 -113 -8ZM-89 20L-90 29 -115 31 -109 23Z"/></g><g data-layer="bubbles">
+<path fill="none" stroke="#FFF7E6" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M464 101a2 2 0 1 1 .1 0M471 100a3 3 0 1 1 .1 0"/><ellipse cx="464" cy="94" rx="1.5" ry="1.5" fill="#FFF7E6"/><ellipse cx="474" cy="87" rx="1" ry="1" fill="#FFF7E6"/>
+</g>
+
+</g>
+</g>
+</svg>

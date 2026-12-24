@@ -14,6 +14,8 @@ Comet is a Grav 2.x child theme. It brings the Orbitrary identity to a site runn
 
 With both checkouts present, an alternative to the Grav CSS compiler is to run `npm ci` and `npm run build:child` from Aurora. The parent provides the build dependencies. Verify inherited documentation, courses, galleries and editor choices against the parent checkout's `docs/QA.md` with Comet active.
 
+When checking a new Aurora revision, run both `npm run build` and `npm run build:child` from Aurora. Both builds scan the parent checkout, so even artwork labels can affect the compiled CSS. Review `build/css/site.css` in each repository before packaging.
+
 ## Draw for the collection
 
 Read the [art direction guide](docs/Comet-Designguide.md). Compare `tidal-strait` and `tidal-manta` before drawing. Design the whole scene individually with a clear relationship between subject, horizon and light. Leave room for live text. Match neighbouring illustrations in silhouette, orbit weight and scale. Preserve the orbit O, warm red and blue accent. Keep celestial pairs free of product labels.

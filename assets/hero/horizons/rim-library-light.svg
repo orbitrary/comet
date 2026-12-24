@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Steps lead from the ridge to a library whose illuminated shelves overlook the valley."><title>Library at the rim</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="horizons-rim-library-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="horizons-rim-library-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="horizons-rim-library-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-horizons-rim-library-light-detail1{50%{opacity:.61}}
+.hero-motion [data-orb-hero="horizons-rim-library-light"] [data-layer="detail1"]{animation:comet-horizons-rim-library-light-detail1 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="horizons-rim-library-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="449" cy="92" r="69" fill="#F33E2E" data-fill="primary"/><path fill="#CBC0D9" d="M0 192q164 1 322-26l100-38 80-27 98-18v137Z"/><path fill="#8D80AD" d="M0 213l276-17 111-28 55-29 71-22 87-20v123Z"/><path fill="#262040" d="M259 220l127-40 65-32 84-19 65-20v111Z"/><g transform="translate(373 183) rotate(0) scale(0.32)"><path fill="#262040" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(392 182) rotate(0) scale(0.55)"><path fill="#262040" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(401 180) rotate(0) scale(0.33)"><path fill="#262040" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><path fill="#534069" d="M351 220l86-46 93-30 70-18v22l-59 13-84 36-51 23Z"/><path fill="#948CC3" d="M365 218l105-38 130-32v12l-133 41-42 19Z"/><g transform="translate(416 115)"><path fill="#11233D" d="M0 62V0l61-36 104 9v80l-103 18Z"/><path fill="#948CC3" d="M63-33l98 9v75L63 70Z"/><path fill="#F33E2E" data-fill="primary" d="M-9 1l65-49 111 11 9 14-113-8-69 41Z"/><path fill="#FB8B69" d="M-9 1l65-49 110 11-104-3Z"/><path fill="#FFCA91" d="M11 55V16l39-21v63Z"/><path fill="#1559E9" data-fill="accent" d="M22 61V29l19-9v43Z"/><path fill="none" stroke="#11233D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M75-13h75v51l-75 13Z"/><path fill="#11233D" d="M75-13h75v51l-75 13Z"/><path fill="none" stroke="#FFCA91" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M80-7v10m9-10V3m8-11 2 11m6-11V2m9-9V2m7-8v7m9-9V1m10-8-3 8M81 13v10m8-10v8m9-8v8m8-9v7m10-7v7m10-7v7m11-8v7m8-9v8M83 31v10m8-11 2 9m11-11v8m8-9v8m11-10v8m10-9v8m9-10v8"/><path fill="none" stroke="#FFFCF5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M77 9l69-5m-69 25 69-9"/><path fill="none" stroke="#F0E9F7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M83 7V45m18-38v34m24-33v27"/><path fill="none" stroke="#534069" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M78 57l77-14m-77 19 77-14"/><path fill="none" stroke="#FFCA91" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M47 7v44m-32-30v29"/><path fill="#534069" d="M110-40v-13h8v13Z"/><path fill="#262040" d="M108-54h12v3h-12Z"/></g><path fill="#CBC0D9" d="M427 174l36 3-36 43h-98Z"/><path fill="none" stroke="#534069" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M347 212h85m-67-9h75m-55-9h63m-44-9h51"/><g data-layer="detail1">
+<path fill="#FFCA91" d="M431 126q0 5 5 5q-5 0 -5 5q0 -5 -5 -5q5 0 5 -5Z"/>
+</g>
+<path fill="#534069" d="M494 220l71-41 35-2v43Z"/><path fill="none" stroke="#948CC3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M356 197l68-33v15m-51 9v14m29-27v14"/><g transform="translate(564 209) rotate(0) scale(0.44)"><path fill="#262040" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(583 206) rotate(0) scale(0.88)"><path fill="#262040" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(600 211) rotate(0) scale(0.69)"><path fill="#262040" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><path fill="#1559E9" data-fill="accent" d="M353 41q0 4 4 4q-4 0 -4 4q0 -4 -4 -4q4 0 4 -4Z"/>
+</g>
+</g>
+</svg>

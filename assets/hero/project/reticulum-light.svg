@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A tilted sight frames a red crosshair and a blue point."><title>Reticulum</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-reticulum-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-reticulum-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-reticulum-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-reticulum-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-reticulum-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-reticulum-light-stars{50%{opacity:.61}}
+.hero-motion [data-orb-hero="project-reticulum-light"] [data-layer="stars"]{animation:comet-project-reticulum-light-stars 10s ease-in-out infinite}
+@keyframes comet-project-reticulum-light-motion{50%{opacity:.61}}
+.hero-motion [data-orb-hero="project-reticulum-light"] [data-layer="motion"]{animation:comet-project-reticulum-light-motion 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-reticulum-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="383" cy="113" r="42" fill="#F33E2E" data-fill="primary"/><g transform="translate(365 45) rotate(0) scale(3)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="411" cy="61" r="1" fill="#101D33" data-fill="text-primary"/><g transform="translate(314 93) rotate(0) scale(3)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><path fill="#BACDE7" d="M0 202l245-14 119-36 62-49 174-37v154H0Z"/><path fill="#7294BB" d="M0 217l314-27 81-42 85-39 120-26v137Z"/><g transform="translate(-11 0)"><path fill="#36577F" d="M236 220l109-36 100-53 32 16 87-33 36-3v109Z"/><path fill="#172B46" d="M316 220l41-45 60-67 58-42 39 15 32 51-62 60 33 28Z"/><path fill="#36577F" d="M366 195l55-82 57-40 36 15 15 27-83 68-32 29Z"/><path fill="#6389B3" d="M381 183l39-62 54-42 16 2-67 49-36 60Z"/><ellipse fill="#172B46" cx="511" cy="108" rx="88" ry="78" transform="rotate(-15 511 108)"/><ellipse fill="#36577F" cx="512" cy="106" rx="79" ry="70" transform="rotate(-15 512 106)"/><ellipse fill="none" stroke="#6389B3" stroke-width="2.1" cx="512" cy="106" rx="75" ry="66" transform="rotate(-15 512 106)"/><ellipse fill="#E9F1F8" cx="518" cy="100" rx="66" ry="59" transform="rotate(-15 518 100)"/><ellipse fill="#BACDE7" cx="521" cy="104" rx="59" ry="51" transform="rotate(-15 521 104)"/><path fill="none" stroke="#36577F" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M484 53l-17 83m35-89-17 102m36-105-15 112m34-106-11 109m28-98-9 86m22-65-5 50m-109-46 118-10m-118 26 124-11m-120 29 121-10m-111 25 102-8m-81 24 61-7"/><path fill="#36577F" d="M456 99q2-36 31-47-10 25-8 47l-11 24Z"/><g opacity="0.65"><path fill="#6389B3" d="M464 92q43-38 86-35l7 8-61 46-29 8Z"/></g><path fill="none" stroke="#F33E2E" data-stroke="primary" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M487 148l17-102m-42 76 114-12"/><circle cx="491" cy="120" r="8.6" fill="#1559E9" data-fill="accent"/><g data-layer="motion">
+<path fill="#FFFCF5" d="M485 120 Q491 120 491 114 Q491 120 497 120 Q491 120 491 126 Q491 120 485 120Z"/>
+</g>
+<ellipse fill="none" stroke="#E9F1F8" stroke-width="1.6" cx="517" cy="101" rx="66" ry="59" transform="rotate(-15 517 101)"/><path fill="none" stroke="#6389B3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M392 199l11 4m-7-10 13 5m-8-12 15 6m-10-13 17 7"/><path fill="none" stroke="#C9DEFA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M490 60l17-10m21-5 17 4"/><g data-layer="stars">
+<g transform="translate(538 92) rotate(0) scale(3)"><path fill="#FFF9EF" data-fill="background-secondary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(506 130) rotate(0) scale(4)"><path fill="#FFF9EF" data-fill="background-secondary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="528" cy="116" r="1.5" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+</g><g transform="translate(347 209) rotate(0) scale(0.39)"><path fill="#172B46" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(333 215) rotate(0) scale(0.27)"><path fill="#172B46" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g>
+</g>
+</g>
+</svg>

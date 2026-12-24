@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A path of warm light climbs a single step on a ridge."><title>One step of light</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="quiet-step-of-light-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="quiet-step-of-light-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="quiet-step-of-light-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="quiet-step-of-light-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-quiet-step-of-light-dark-light{50%{opacity:.62}}
+.hero-motion [data-orb-hero="quiet-step-of-light-dark"] [data-layer="light"]{animation:comet-quiet-step-of-light-dark-light 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="quiet-step-of-light-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="490" cy="105" rx="63" ry="63" fill="#FF5041" data-fill="primary"/><g transform="translate(392 78) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="356" cy="104" rx="1.7" ry="1.7" fill="#FFF9EF" data-fill="text-primary"/><path fill="#603648" d="M0 194L282 182 391 143 477 162 600 110V220H0Z"/><path fill="#442D42" d="M0 217L289 186 417 131 528 139 600 104V220Z"/><path fill="#2D2033" d="M170 220L419 144 501 135 600 156V220Z"/><path fill="#161525" d="M231 220L378 176 431 169 431 151 507 145 522 168 600 157V220Z"/><path fill="#FF997E" d="M392 170L451 135 482 133 454 164Z"/><path fill="#864F61" d="M392 170L454 164V177L392 182Z"/><path fill="#E8BBA4" d="M287 220L392 182 454 177 411 220Z"/><path fill="#76B8FF" data-fill="accent" d="M353 211L378 199 407 201 369 207Z"/><g data-layer="light">
+<path fill="#FFCE91" d="M400 174L422 170 428 180 423 180Z"/><g transform="translate(446 146) rotate(0) scale(5)"><path fill="#FFF7E6" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+</g>
+</g>
+</svg>

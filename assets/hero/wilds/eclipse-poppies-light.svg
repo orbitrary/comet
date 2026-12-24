@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three red poppies rise above a dry hillside under a crescent of sunlight."><title>Poppies under eclipse</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="wilds-eclipse-poppies-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="wilds-eclipse-poppies-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="wilds-eclipse-poppies-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="wilds-eclipse-poppies-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="wilds-eclipse-poppies-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-wilds-eclipse-poppies-light-corona{50%{opacity:.62}}
+.hero-motion [data-orb-hero="wilds-eclipse-poppies-light"] [data-layer="corona"]{animation:comet-wilds-eclipse-poppies-light-corona 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="wilds-eclipse-poppies-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="417" cy="93" rx="61" ry="61" fill="#F33E2E" data-fill="primary"/><ellipse cx="427" cy="85" rx="60" ry="60" fill="#111F37"/><g transform="translate(344 102) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g data-layer="corona">
+<g transform="translate(464 133) rotate(0) scale(5)"><path fill="#FFCE91" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+<path fill="#E3C6AE" d="M0 196Q294 186 410 173Q534 168 600 134V220H0Z"/><path fill="#BB8271" d="M0 213Q405 200 600 145V220H0Z"/><path fill="#76495B" d="M70 220Q297 200 501 182Q566 171 600 159V220Z"/><path fill="#312438" d="M317 220Q412 211 522 177L600 177V220Z"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M451 221Q500 173 506 103M431 221Q435 198 422 178M492 221Q552 184 556 142M483 175Q495 140 473 135"/><path fill="#DE9977" d="M481 175Q443 176 452 157Q467 166 468 155ZM488 178Q508 154 540 156Q530 166 514 172Z"/><ellipse cx="474" cy="135" rx="5.3" ry="7" fill="#101D33" data-fill="text-primary"/><path fill="#F33E2E" data-fill="primary" d="M470 87C476 69 498 88 501 100C501 77 517 67 523 81C532 66 550 82 534 101Q516 128 484 108Z M406 164Q419 159 424 172Q430 161 441 164Q428 191 412 176Z M532 120Q551 114 553 134Q567 110 586 127Q562 164 532 120Z"/><path fill="#FB8B69" d="M488 91L501 102Q512 79 520 83L508 108ZM535 124L553 137 558 127 554 142Z"/><path fill="#111F37" d="M494 108Q501 100 511 105L516 109 501 114Z"/>
+</g>
+</g>
+</svg>

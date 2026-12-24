@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A plume of snow rolls into the shadow of a mountain pass."><title>Avalanche in shadow</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="summits-shadow-avalanche-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="summits-shadow-avalanche-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="summits-shadow-avalanche-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="summits-shadow-avalanche-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-summits-shadow-avalanche-light-drift{50%{transform:translate(-3px,1px)}}
+.hero-motion [data-orb-hero="summits-shadow-avalanche-light"] [data-layer="drift"]{animation:comet-summits-shadow-avalanche-light-drift 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="summits-shadow-avalanche-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="392" cy="111" rx="52" ry="52" fill="#F33E2E" data-fill="primary"/><g transform="translate(349 58) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="489" cy="38" rx="1.2" ry="1.2" fill="#101D33" data-fill="text-primary"/><path fill="#D3D7E2" d="M0 200L271 181 366 119 408 146 445 80 466 97 527 39 600 89V220H0Z"/><path fill="#8A9EBB" d="M174 220L381 166 432 121 530 46 600 113V220Z"/><path fill="#546282" d="M146 220L400 170 439 143 528 44 578 108 600 117V220Z"/><path fill="#F2F4FF" d="M389 170L451 106 529 39 589 83 557 76 536 56 541 84 516 68 467 126 470 114Z"/><path fill="#1559E9" data-fill="accent" d="M514 87L547 101 520 101 498 138 489 130Z"/><path fill="#F2F4FF" d="M503 83Q497 122 473 138Q421 160 425 188Q476 187 489 166Q512 145 503 83Z"/><g data-layer="drift">
+<ellipse cx="451" cy="157" rx="20" ry="20" fill="#F2F4FF"/><ellipse cx="467" cy="169" rx="24" ry="24" fill="#F2F4FF"/><ellipse cx="482" cy="147" rx="16" ry="16" fill="#F2F4FF"/><ellipse cx="489" cy="124" rx="10" ry="10" fill="#F2F4FF"/><ellipse cx="492" cy="110" rx="6" ry="6" fill="#F2F4FF"/><ellipse cx="433" cy="168" rx="17" ry="17" fill="#F2F4FF"/><ellipse cx="427" cy="147" rx="3" ry="3" fill="#F2F4FF"/><ellipse cx="454" cy="134" rx="4" ry="4" fill="#F2F4FF"/><ellipse cx="461" cy="122" rx="1.8" ry="1.8" fill="#F2F4FF"/><ellipse cx="505" cy="144" rx="2.4" ry="2.4" fill="#F2F4FF"/>
+</g>
+<path fill="#D3D7E2" d="M398 209Q420 201 466 167Q491 147 489 141Q490 174 470 181Q507 192 559 187V220H375Z"/><path fill="#97B1D7" d="M472 113Q485 127 462 146Q482 123 460 135ZM424 172Q434 159 454 160Q440 169 438 185Z"/><path fill="#24304E" d="M0 220L340 155 404 193 464 220ZM484 220L522 176 575 139 600 134V220Z"/>
+</g>
+</g>
+</svg>

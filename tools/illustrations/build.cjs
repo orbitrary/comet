@@ -18,13 +18,13 @@ for (const file of groups) {
   const topic = file.slice(3, -4)
   if (!slugPattern.test(topic) || !category || !items.length) throw Error('Invalid series: '+file)
   for (const item of items) {
-    const [slug, title, title_de, track, shape, rotation=0, zoom=1] = item
+    const [slug, title, title_de, track, shape, rotation=0, zoom=1, placement] = item
     const id = topic+'-'+slug
     if (!slugPattern.test(slug) || ids.has(id) || !title || !title_de || !category_de || labels.has(title)) throw Error('Verify labels: '+id)
     if (!Number.isInteger(track) || track<0 || track>23) throw Error('Invalid orbit: '+id)
     if (!Number.isFinite(rotation) || !Number.isFinite(zoom) || zoom<=0) throw Error('Invalid transform: '+id)
     if (!shape || shapes.has(shape)) throw Error('Missing or duplicate artwork: '+id)
-    const svg = draw([slug,title,track,shape,rotation,zoom])
+    const svg = draw({title,track,shape,rotation,zoom,placement})
     if (/(?:undefined|NaN|null|Infinity)/.test(svg)) throw Error('Check drawing: '+id)
     const rel = 'assets/illustrations/'+topic+'/'+slug+'.svg'
     files.set(rel,svg)

@@ -96,6 +96,126 @@
     "path": "assets/illustrations/cosmos/aurora.svg"
   },
   {
+    "id": "cosmos-asteroid-family",
+    "title": "Fragment family",
+    "title_de": "Gruppe von Bruchstücken",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/asteroid-family.svg"
+  },
+  {
+    "id": "cosmos-dark-filament",
+    "title": "Dark nebula filament",
+    "title_de": "Filament eines Dunkelnebels",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/dark-filament.svg"
+  },
+  {
+    "id": "cosmos-dust-vortex",
+    "title": "Dust vortex",
+    "title_de": "Staubwirbel",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/dust-vortex.svg"
+  },
+  {
+    "id": "cosmos-gegenschein",
+    "title": "Counterglow",
+    "title_de": "Gegenschein",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/gegenschein.svg"
+  },
+  {
+    "id": "cosmos-gravitational-lens",
+    "title": "Gravitational lens",
+    "title_de": "Gravitationslinse",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/gravitational-lens.svg"
+  },
+  {
+    "id": "cosmos-ion-front",
+    "title": "Ionization front",
+    "title_de": "Ionisationsfront",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/ion-front.svg"
+  },
+  {
+    "id": "cosmos-magnetosphere",
+    "title": "Magnetosphere",
+    "title_de": "Magnetosphäre",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/magnetosphere.svg"
+  },
+  {
+    "id": "cosmos-moon-braid",
+    "title": "Orbital resonance",
+    "title_de": "Bahnresonanz",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/moon-braid.svg"
+  },
+  {
+    "id": "cosmos-penumbra",
+    "title": "Penumbra transit",
+    "title_de": "Durchgang durch den Halbschatten",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/penumbra.svg"
+  },
+  {
+    "id": "cosmos-protostar",
+    "title": "Protostar cocoon",
+    "title_de": "Hülle eines Protosterns",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/protostar.svg"
+  },
+  {
+    "id": "cosmos-pulsar-cone",
+    "title": "Pulsar cones",
+    "title_de": "Strahlungskegel eines Pulsars",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/pulsar-cone.svg"
+  },
+  {
+    "id": "cosmos-quasar-jets",
+    "title": "Quasar jets",
+    "title_de": "Jets eines Quasars",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/quasar-jets.svg"
+  },
+  {
+    "id": "cosmos-roche-lobes",
+    "title": "Roche lobes",
+    "title_de": "Roche-Grenzflächen",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/roche-lobes.svg"
+  },
+  {
+    "id": "cosmos-sunspot-chain",
+    "title": "Sunspot chain",
+    "title_de": "Sonnenfleckenkette",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/sunspot-chain.svg"
+  },
+  {
+    "id": "cosmos-tidal-tail",
+    "title": "Tidal tail",
+    "title_de": "Gezeitenschweif",
+    "category": "Celestial objects",
+    "category_de": "Himmelskörper",
+    "path": "assets/illustrations/cosmos/tidal-tail.svg"
+  },
+  {
     "id": "flight-rocket",
     "title": "Rocket launch",
     "title_de": "Raketenstart",
@@ -190,6 +310,126 @@
     "category": "Spaceflight",
     "category_de": "Raumfahrt",
     "path": "assets/illustrations/flight/saucer.svg"
+  },
+  {
+    "id": "flight-booster-catch",
+    "title": "Booster catch",
+    "title_de": "Auffangen einer Raketenstufe",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/booster-catch.svg"
+  },
+  {
+    "id": "flight-deorbit-brake",
+    "title": "Aerobrake",
+    "title_de": "Atmosphärenbremse",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/deorbit-brake.svg"
+  },
+  {
+    "id": "flight-flyby-sail",
+    "title": "Solar sail flyby",
+    "title_de": "Vorbeiflug mit Sonnensegel",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/flyby-sail.svg"
+  },
+  {
+    "id": "flight-gimbal-trainer",
+    "title": "Gimbal trainer",
+    "title_de": "Kardanischer Trainingssimulator",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/gimbal-trainer.svg"
+  },
+  {
+    "id": "flight-ion-thruster",
+    "title": "Ion thruster",
+    "title_de": "Ionentriebwerk",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/ion-thruster.svg"
+  },
+  {
+    "id": "flight-moonhopper",
+    "title": "Moonhopper",
+    "title_de": "Mondhüpfer",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/moonhopper.svg"
+  },
+  {
+    "id": "flight-orbital-tug",
+    "title": "Orbital tug",
+    "title_de": "Orbitalschlepper",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/orbital-tug.svg"
+  },
+  {
+    "id": "flight-pressure-lock",
+    "title": "Pressure vestibule",
+    "title_de": "Druckschleuse",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/pressure-lock.svg"
+  },
+  {
+    "id": "flight-skydive",
+    "title": "Orbital skydive",
+    "title_de": "Fallschirmsprung aus der Umlaufbahn",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/skydive.svg"
+  },
+  {
+    "id": "flight-skyhook",
+    "title": "Skyhook pickup",
+    "title_de": "Aufnahme am orbitalen Fangseil",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/skyhook.svg"
+  },
+  {
+    "id": "flight-space-elevator",
+    "title": "Orbital elevator",
+    "title_de": "Weltraumaufzug",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/space-elevator.svg"
+  },
+  {
+    "id": "flight-specimen-return",
+    "title": "Sample return",
+    "title_de": "Rücktransport einer Probe",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/specimen-return.svg"
+  },
+  {
+    "id": "flight-tether-reel",
+    "title": "Tether reel",
+    "title_de": "Haltespule für ein Seil",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/tether-reel.svg"
+  },
+  {
+    "id": "flight-touchdown-pad",
+    "title": "Landing target",
+    "title_de": "Landeziel",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/touchdown-pad.svg"
+  },
+  {
+    "id": "flight-window-watch",
+    "title": "Forward observation port",
+    "title_de": "Vorderes Beobachtungsfenster",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/window-watch.svg"
   },
   {
     "id": "horizons-ridge",
@@ -288,6 +528,126 @@
     "path": "assets/illustrations/horizons/trail.svg"
   },
   {
+    "id": "horizons-basalt-amphitheater",
+    "title": "Basalt amphitheater",
+    "title_de": "Amphitheater aus Basalt",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/basalt-amphitheater.svg"
+  },
+  {
+    "id": "horizons-crater-pass",
+    "title": "Crater pass",
+    "title_de": "Kraterpass",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/crater-pass.svg"
+  },
+  {
+    "id": "horizons-dune-causeway",
+    "title": "Dune causeway",
+    "title_de": "Dammweg durch die Dünen",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/dune-causeway.svg"
+  },
+  {
+    "id": "horizons-dust-wall",
+    "title": "Martian dust wall",
+    "title_de": "Staubwand auf dem Mars",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/dust-wall.svg"
+  },
+  {
+    "id": "horizons-ejecta-shelf",
+    "title": "Ejecta shelf",
+    "title_de": "Terrasse aus Auswurfmaterial",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/ejecta-shelf.svg"
+  },
+  {
+    "id": "horizons-frost-rift",
+    "title": "Frost rift",
+    "title_de": "Frostspalte",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/frost-rift.svg"
+  },
+  {
+    "id": "horizons-heliopause",
+    "title": "Heliopause crossing",
+    "title_de": "Durchquerung der Heliopause",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/heliopause.svg"
+  },
+  {
+    "id": "horizons-ice-spires",
+    "title": "Ice spires on Europa",
+    "title_de": "Eisnadeln auf Europa",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/ice-spires.svg"
+  },
+  {
+    "id": "horizons-lava-tubes",
+    "title": "Lunar lava tubes",
+    "title_de": "Lavaröhren auf dem Mond",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/lava-tubes.svg"
+  },
+  {
+    "id": "horizons-mesa-beacon",
+    "title": "Mesa beacon",
+    "title_de": "Funkfeuer auf einem Tafelberg",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/mesa-beacon.svg"
+  },
+  {
+    "id": "horizons-mirror-lake",
+    "title": "Mirror lake at Mare Serenitatis",
+    "title_de": "Spiegelsee am Mare Serenitatis",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/mirror-lake.svg"
+  },
+  {
+    "id": "horizons-salt-flats",
+    "title": "Salt flats beneath twin moons",
+    "title_de": "Salzebenen unter Zwillingsmonden",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/salt-flats.svg"
+  },
+  {
+    "id": "horizons-sky-arch",
+    "title": "Phobos sky arch",
+    "title_de": "Himmelsbogen auf Phobos",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/sky-arch.svg"
+  },
+  {
+    "id": "horizons-terminator-track",
+    "title": "Terminator track",
+    "title_de": "Spur an der Tag-Nacht-Grenze",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/terminator-track.svg"
+  },
+  {
+    "id": "horizons-twilight-swale",
+    "title": "Twilight swale",
+    "title_de": "Senke in der Dämmerung",
+    "category": "Landscapes and routes",
+    "category_de": "Landschaften und Wege",
+    "path": "assets/illustrations/horizons/twilight-swale.svg"
+  },
+  {
     "id": "media-camera",
     "title": "Camera",
     "title_de": "Kamera",
@@ -382,6 +742,126 @@
     "category": "Image and sound",
     "category_de": "Bild und Ton",
     "path": "assets/illustrations/media/speaker.svg"
+  },
+  {
+    "id": "media-anaglyph",
+    "title": "Stereo lunar pair",
+    "title_de": "Stereobildpaar vom Mond",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/anaglyph.svg"
+  },
+  {
+    "id": "media-darkroom",
+    "title": "Orbital darkroom",
+    "title_de": "Dunkelkammer in der Umlaufbahn",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/darkroom.svg"
+  },
+  {
+    "id": "media-downlink-receiver",
+    "title": "Downlink receiver",
+    "title_de": "Empfänger der Bodenstation",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/downlink-receiver.svg"
+  },
+  {
+    "id": "media-exposure-bracket",
+    "title": "Exposure bracket",
+    "title_de": "Belichtungsreihe",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/exposure-bracket.svg"
+  },
+  {
+    "id": "media-frame-stitch",
+    "title": "Orbital frame stitch",
+    "title_de": "Zusammenfügen von Orbitalaufnahmen",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/frame-stitch.svg"
+  },
+  {
+    "id": "media-kinetoscope",
+    "title": "Kinetoscope drum",
+    "title_de": "Kinetoskoptrommel",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/kinetoscope.svg"
+  },
+  {
+    "id": "media-loop-tape",
+    "title": "Telemetry tape loop",
+    "title_de": "Bandschleife für Telemetriedaten",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/loop-tape.svg"
+  },
+  {
+    "id": "media-projection-dome",
+    "title": "Sky projection",
+    "title_de": "Himmelsprojektion",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/projection-dome.svg"
+  },
+  {
+    "id": "media-signal-probe",
+    "title": "Signal probe pickup",
+    "title_de": "Signalaufnahme mit einer Messsonde",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/signal-probe.svg"
+  },
+  {
+    "id": "media-slit-spectrum",
+    "title": "Slit spectrum",
+    "title_de": "Spaltspektrum",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/slit-spectrum.svg"
+  },
+  {
+    "id": "media-solar-photogram",
+    "title": "Solar photogram",
+    "title_de": "Fotogramm im Sonnenlicht",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/solar-photogram.svg"
+  },
+  {
+    "id": "media-spectrogram",
+    "title": "Pulsar spectrogram",
+    "title_de": "Spektrogramm eines Pulsars",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/spectrogram.svg"
+  },
+  {
+    "id": "media-synchronizer",
+    "title": "Timecode synchronizer",
+    "title_de": "Zeitcode-Synchronisator",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/synchronizer.svg"
+  },
+  {
+    "id": "media-viewfinder",
+    "title": "Lunar viewfinder",
+    "title_de": "Sucher für Mondaufnahmen",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/viewfinder.svg"
+  },
+  {
+    "id": "media-waveguide",
+    "title": "Acoustic waveguide",
+    "title_de": "Akustischer Wellenleiter",
+    "category": "Image and sound",
+    "category_de": "Bild und Ton",
+    "path": "assets/illustrations/media/waveguide.svg"
   },
   {
     "id": "technology-terminal",
@@ -480,6 +960,126 @@
     "path": "assets/illustrations/technology/pulse.svg"
   },
   {
+    "id": "technology-bitcell-loop",
+    "title": "Bitcell readout",
+    "title_de": "Auslesen einer Speicherzelle",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/bitcell-loop.svg"
+  },
+  {
+    "id": "technology-calibration-fork",
+    "title": "Calibration fork",
+    "title_de": "Kalibriergabel",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/calibration-fork.svg"
+  },
+  {
+    "id": "technology-cryogenic-feed",
+    "title": "Cryogenic feed pipe",
+    "title_de": "Zuleitung für tiefkalte Flüssigkeiten",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/cryogenic-feed.svg"
+  },
+  {
+    "id": "technology-fault-tree",
+    "title": "Fault tree",
+    "title_de": "Fehlerbaum",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/fault-tree.svg"
+  },
+  {
+    "id": "technology-gimbal-cable",
+    "title": "Gimbal cable routing",
+    "title_de": "Kabelführung einer kardanischen Aufhängung",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/gimbal-cable.svg"
+  },
+  {
+    "id": "technology-gripper-array",
+    "title": "Gripper array",
+    "title_de": "Greifergruppe",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/gripper-array.svg"
+  },
+  {
+    "id": "technology-heat-radiator",
+    "title": "Heat radiator",
+    "title_de": "Wärmestrahler",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/heat-radiator.svg"
+  },
+  {
+    "id": "technology-membrane-switch",
+    "title": "Membrane switch",
+    "title_de": "Folienschalter",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/membrane-switch.svg"
+  },
+  {
+    "id": "technology-monocoque-rib",
+    "title": "Monocoque ribs",
+    "title_de": "Spanten einer selbsttragenden Hülle",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/monocoque-rib.svg"
+  },
+  {
+    "id": "technology-optical-bench",
+    "title": "Optical bench",
+    "title_de": "Optische Bank",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/optical-bench.svg"
+  },
+  {
+    "id": "technology-photonic-bus",
+    "title": "Photonic bus",
+    "title_de": "Optischer Datenbus",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/photonic-bus.svg"
+  },
+  {
+    "id": "technology-reaction-wheel",
+    "title": "Reaction wheel",
+    "title_de": "Reaktionsrad",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/reaction-wheel.svg"
+  },
+  {
+    "id": "technology-telemetry-probe",
+    "title": "Telemetry test probe",
+    "title_de": "Prüfsonde für Telemetrie",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/telemetry-probe.svg"
+  },
+  {
+    "id": "technology-vacuum-valve",
+    "title": "Vacuum valve",
+    "title_de": "Vakuumventil",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/vacuum-valve.svg"
+  },
+  {
+    "id": "technology-wave-solder",
+    "title": "Wave solder",
+    "title_de": "Wellenlöten",
+    "category": "Software and technology",
+    "category_de": "Software und Technik",
+    "path": "assets/illustrations/technology/wave-solder.svg"
+  },
+  {
     "id": "library-journal",
     "title": "Notebook",
     "title_de": "Notizbuch",
@@ -574,6 +1174,126 @@
     "category": "Knowledge and writing",
     "category_de": "Wissen und Texte",
     "path": "assets/illustrations/library/typewriter.svg"
+  },
+  {
+    "id": "library-catalogue-card",
+    "title": "Catalogue card divider",
+    "title_de": "Trennkarte im Katalog",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/catalogue-card.svg"
+  },
+  {
+    "id": "library-embosser",
+    "title": "Archive embosser",
+    "title_de": "Prägestempel des Archivs",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/embosser.svg"
+  },
+  {
+    "id": "library-ephemeris",
+    "title": "Ephemeris tables",
+    "title_de": "Ephemeridentafeln",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/ephemeris.svg"
+  },
+  {
+    "id": "library-field-rubbing",
+    "title": "Meteorite rubbing",
+    "title_de": "Durchreibung eines Meteoriten",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/field-rubbing.svg"
+  },
+  {
+    "id": "library-fossil-cast",
+    "title": "Fossil cast",
+    "title_de": "Fossilabguss",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/fossil-cast.svg"
+  },
+  {
+    "id": "library-index-wheel",
+    "title": "Index wheel",
+    "title_de": "Registerrad",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/index-wheel.svg"
+  },
+  {
+    "id": "library-lunar-abacus",
+    "title": "Lunar abacus",
+    "title_de": "Mondabakus",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/lunar-abacus.svg"
+  },
+  {
+    "id": "library-lunar-scrollcase",
+    "title": "Lunar scroll case",
+    "title_de": "Schriftrollenköcher vom Mond",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/lunar-scrollcase.svg"
+  },
+  {
+    "id": "library-margin-orbits",
+    "title": "Margin calculations",
+    "title_de": "Berechnungen am Seitenrand",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/margin-orbits.svg"
+  },
+  {
+    "id": "library-microfiche",
+    "title": "Microfiche cassette",
+    "title_de": "Mikrofiche-Kassette",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/microfiche.svg"
+  },
+  {
+    "id": "library-orbital-bookplate",
+    "title": "Orbital bookplate",
+    "title_de": "Exlibris mit Umlaufbahn",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/orbital-bookplate.svg"
+  },
+  {
+    "id": "library-phonetic-chart",
+    "title": "Phonetic chart",
+    "title_de": "Lauttafel",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/phonetic-chart.svg"
+  },
+  {
+    "id": "library-pinhole-reading",
+    "title": "Pinhole reading",
+    "title_de": "Lesen mit einer Lochblende",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/pinhole-reading.svg"
+  },
+  {
+    "id": "library-specimen-label",
+    "title": "Specimen label",
+    "title_de": "Probenetikett",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/specimen-label.svg"
+  },
+  {
+    "id": "library-star-atlas-fold",
+    "title": "Folding star atlas",
+    "title_de": "Faltbarer Sternatlas",
+    "category": "Knowledge and writing",
+    "category_de": "Wissen und Texte",
+    "path": "assets/illustrations/library/star-atlas-fold.svg"
   },
   {
     "id": "messages-envelope",
@@ -672,6 +1392,126 @@
     "path": "assets/illustrations/messages/mailbox.svg"
   },
   {
+    "id": "messages-arrival-wire",
+    "title": "Arrival wire",
+    "title_de": "Ankunftstelegramm",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/arrival-wire.svg"
+  },
+  {
+    "id": "messages-distress-flare",
+    "title": "Distress flare",
+    "title_de": "Notfackel",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/distress-flare.svg"
+  },
+  {
+    "id": "messages-field-recorder",
+    "title": "Field voice log",
+    "title_de": "Sprachaufzeichnung im Gelände",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/field-recorder.svg"
+  },
+  {
+    "id": "messages-foil-message",
+    "title": "Pressed foil message",
+    "title_de": "In Folie geprägte Nachricht",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/foil-message.svg"
+  },
+  {
+    "id": "messages-handover-note",
+    "title": "Handover note",
+    "title_de": "Übergabenotiz",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/handover-note.svg"
+  },
+  {
+    "id": "messages-interference-map",
+    "title": "Interference map",
+    "title_de": "Karte der Signalstörungen",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/interference-map.svg"
+  },
+  {
+    "id": "messages-language-beam",
+    "title": "Language beam",
+    "title_de": "Gebündelte Sprachübertragung",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/language-beam.svg"
+  },
+  {
+    "id": "messages-laser-handshake",
+    "title": "Laser handshake",
+    "title_de": "Verbindungsaufbau per Laser",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/laser-handshake.svg"
+  },
+  {
+    "id": "messages-long-delay",
+    "title": "Round-trip delay",
+    "title_de": "Signallaufzeit für Hin- und Rückweg",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/long-delay.svg"
+  },
+  {
+    "id": "messages-navigation-ping",
+    "title": "Navigation ping",
+    "title_de": "Navigationsimpuls",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/navigation-ping.svg"
+  },
+  {
+    "id": "messages-optical-relay",
+    "title": "Optical relay",
+    "title_de": "Optisches Relais",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/optical-relay.svg"
+  },
+  {
+    "id": "messages-parity-packet",
+    "title": "Parity packet",
+    "title_de": "Datenpaket mit Paritätsprüfung",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/parity-packet.svg"
+  },
+  {
+    "id": "messages-relay-spool",
+    "title": "Field telegraph cable",
+    "title_de": "Telegrafenkabel im Gelände",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/relay-spool.svg"
+  },
+  {
+    "id": "messages-scope-beacon",
+    "title": "Horizon beacon",
+    "title_de": "Funkfeuer am Horizont",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/scope-beacon.svg"
+  },
+  {
+    "id": "messages-sealed-log",
+    "title": "Sealed transmission log",
+    "title_de": "Versiegeltes Übertragungsprotokoll",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/illustrations/messages/sealed-log.svg"
+  },
+  {
     "id": "security-shield",
     "title": "Protected",
     "title_de": "Geschützt",
@@ -766,6 +1606,126 @@
     "category": "Access and protection",
     "category_de": "Zugang und Schutz",
     "path": "assets/illustrations/security/ticket.svg"
+  },
+  {
+    "id": "security-compartment-doors",
+    "title": "Compartment doors",
+    "title_de": "Schotttüren",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/compartment-doors.svg"
+  },
+  {
+    "id": "security-custody-capsule",
+    "title": "Custody capsule",
+    "title_de": "Versiegelte Transportkapsel",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/custody-capsule.svg"
+  },
+  {
+    "id": "security-grounding-clamp",
+    "title": "Grounding clamp",
+    "title_de": "Erdungsklemme",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/grounding-clamp.svg"
+  },
+  {
+    "id": "security-hazard-beacon",
+    "title": "Hazard beacon array",
+    "title_de": "Reihe von Warnleuchten",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/hazard-beacon.svg"
+  },
+  {
+    "id": "security-mechanical-override",
+    "title": "Mechanical override",
+    "title_de": "Mechanische Notbetätigung",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/mechanical-override.svg"
+  },
+  {
+    "id": "security-quarantine-bay",
+    "title": "Quarantine bay",
+    "title_de": "Quarantänebereich",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/quarantine-bay.svg"
+  },
+  {
+    "id": "security-radiation-sash",
+    "title": "Radiation warning sash",
+    "title_de": "Warnband für Strahlung",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/radiation-sash.svg"
+  },
+  {
+    "id": "security-safety-tether",
+    "title": "Safety tether",
+    "title_de": "Sicherungsleine",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/safety-tether.svg"
+  },
+  {
+    "id": "security-sampling-barrier",
+    "title": "Sampling barrier",
+    "title_de": "Absperrung bei der Probenahme",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/sampling-barrier.svg"
+  },
+  {
+    "id": "security-signal-checkpoint",
+    "title": "Signal checkpoint",
+    "title_de": "Kontrollpunkt mit Signal",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/signal-checkpoint.svg"
+  },
+  {
+    "id": "security-solar-lockout",
+    "title": "Solar lockout",
+    "title_de": "Sperre für die Solaranlage",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/solar-lockout.svg"
+  },
+  {
+    "id": "security-tool-interlock",
+    "title": "Tool interlock",
+    "title_de": "Werkzeugverriegelung",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/tool-interlock.svg"
+  },
+  {
+    "id": "security-two-hand-reset",
+    "title": "Two-hand reset",
+    "title_de": "Rückstellung mit beiden Händen",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/two-hand-reset.svg"
+  },
+  {
+    "id": "security-visor-filter",
+    "title": "Radiation visor filter",
+    "title_de": "Strahlenschutzfilter für das Visier",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/visor-filter.svg"
+  },
+  {
+    "id": "security-whitelist-pad",
+    "title": "Approved landing pad",
+    "title_de": "Freigegebener Landeplatz",
+    "category": "Access and protection",
+    "category_de": "Zugang und Schutz",
+    "path": "assets/illustrations/security/whitelist-pad.svg"
   },
   {
     "id": "studio-ruler",
@@ -864,6 +1824,126 @@
     "path": "assets/illustrations/studio/roller.svg"
   },
   {
+    "id": "studio-bead-wire",
+    "title": "Bead wire orbit",
+    "title_de": "Umlaufbahn aus Draht und Perlen",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/bead-wire.svg"
+  },
+  {
+    "id": "studio-compass-cut",
+    "title": "Compass cut",
+    "title_de": "Kreisschnitt mit dem Zirkel",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/compass-cut.svg"
+  },
+  {
+    "id": "studio-engraving-arm",
+    "title": "Engraving arm",
+    "title_de": "Gravurarm",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/engraving-arm.svg"
+  },
+  {
+    "id": "studio-fold-study",
+    "title": "Sheet-metal fold study",
+    "title_de": "Studie einer Blechfaltung",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/fold-study.svg"
+  },
+  {
+    "id": "studio-heat-seal",
+    "title": "Heat-seal studio",
+    "title_de": "Werkstatt für Heißversiegelung",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/heat-seal.svg"
+  },
+  {
+    "id": "studio-holograph-stencil",
+    "title": "Holographic stencil",
+    "title_de": "Holografische Schablone",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/holograph-stencil.svg"
+  },
+  {
+    "id": "studio-kiln-cones",
+    "title": "Pyrometric cones",
+    "title_de": "Segerkegel",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/kiln-cones.svg"
+  },
+  {
+    "id": "studio-mesh-study",
+    "title": "Expanded mesh study",
+    "title_de": "Studie eines Streckgitters",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/mesh-study.svg"
+  },
+  {
+    "id": "studio-negative-space",
+    "title": "Negative-space study",
+    "title_de": "Studie zum Negativraum",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/negative-space.svg"
+  },
+  {
+    "id": "studio-paper-relief",
+    "title": "Paper relief",
+    "title_de": "Papierrelief",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/paper-relief.svg"
+  },
+  {
+    "id": "studio-regolith-glaze",
+    "title": "Regolith glaze",
+    "title_de": "Glasur aus Regolith",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/regolith-glaze.svg"
+  },
+  {
+    "id": "studio-screen-print",
+    "title": "Screen printing",
+    "title_de": "Siebdruck",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/screen-print.svg"
+  },
+  {
+    "id": "studio-surface-transfer",
+    "title": "Surface transfer",
+    "title_de": "Übertragung auf eine Oberfläche",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/surface-transfer.svg"
+  },
+  {
+    "id": "studio-vacuum-kiln",
+    "title": "Vacuum kiln",
+    "title_de": "Vakuumbrennofen",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/vacuum-kiln.svg"
+  },
+  {
+    "id": "studio-wire-maquette",
+    "title": "Wire maquette",
+    "title_de": "Drahtmodell",
+    "category": "Creative studio",
+    "category_de": "Kreativwerkstatt",
+    "path": "assets/illustrations/studio/wire-maquette.svg"
+  },
+  {
     "id": "planning-flag",
     "title": "Milestone",
     "title_de": "Meilenstein",
@@ -958,6 +2038,126 @@
     "category": "Planning and progress",
     "category_de": "Planung und Fortschritt",
     "path": "assets/illustrations/planning/timer.svg"
+  },
+  {
+    "id": "planning-branching-plan",
+    "title": "Branching plan",
+    "title_de": "Verzweigter Plan",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/branching-plan.svg"
+  },
+  {
+    "id": "planning-burn-sequence",
+    "title": "Burn sequence",
+    "title_de": "Abfolge der Triebwerkszündungen",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/burn-sequence.svg"
+  },
+  {
+    "id": "planning-contingency",
+    "title": "Contingency loop",
+    "title_de": "Schleife im Notfallplan",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/contingency.svg"
+  },
+  {
+    "id": "planning-crew-rotation",
+    "title": "Crew rotation",
+    "title_de": "Wechsel der Besatzung",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/crew-rotation.svg"
+  },
+  {
+    "id": "planning-duty-roster",
+    "title": "Duty roster",
+    "title_de": "Dienstplan",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/duty-roster.svg"
+  },
+  {
+    "id": "planning-ground-track",
+    "title": "Ground-track schedule",
+    "title_de": "Zeitplan der Bodenspur",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/ground-track.svg"
+  },
+  {
+    "id": "planning-launch-window",
+    "title": "Launch window",
+    "title_de": "Startfenster",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/launch-window.svg"
+  },
+  {
+    "id": "planning-mission-board",
+    "title": "Mission board",
+    "title_de": "Missionstafel",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/mission-board.svg"
+  },
+  {
+    "id": "planning-night-shift",
+    "title": "Night shift wheel",
+    "title_de": "Drehscheibe für Nachtschichten",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/night-shift.svg"
+  },
+  {
+    "id": "planning-resupply-ledger",
+    "title": "Resupply ledger",
+    "title_de": "Nachschubverzeichnis",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/resupply-ledger.svg"
+  },
+  {
+    "id": "planning-retro-count",
+    "title": "Terminal countdown",
+    "title_de": "Letzte Phase des Countdowns",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/retro-count.svg"
+  },
+  {
+    "id": "planning-tally-counter",
+    "title": "Sample tally counter",
+    "title_de": "Handzähler für Proben",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/tally-counter.svg"
+  },
+  {
+    "id": "planning-timeline-clips",
+    "title": "Timeline clips",
+    "title_de": "Markierungen am Zeitstrahl",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/timeline-clips.svg"
+  },
+  {
+    "id": "planning-transfer-window",
+    "title": "Transfer window",
+    "title_de": "Transferfenster",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/transfer-window.svg"
+  },
+  {
+    "id": "planning-waypoint-stack",
+    "title": "Waypoint stack",
+    "title_de": "Stapel von Wegpunkten",
+    "category": "Planning and progress",
+    "category_de": "Planung und Fortschritt",
+    "path": "assets/illustrations/planning/waypoint-stack.svg"
   },
   {
     "id": "nature-rain",
@@ -1056,6 +2256,126 @@
     "path": "assets/illustrations/nature/shell.svg"
   },
   {
+    "id": "nature-algae-loop",
+    "title": "Algae loop",
+    "title_de": "Algenkreislauf",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/algae-loop.svg"
+  },
+  {
+    "id": "nature-ammonia-squall",
+    "title": "Ammonia squall",
+    "title_de": "Ammoniakböe",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/ammonia-squall.svg"
+  },
+  {
+    "id": "nature-archaea-chain",
+    "title": "Archaea chain",
+    "title_de": "Kette von Archaeen",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/archaea-chain.svg"
+  },
+  {
+    "id": "nature-cave-moss",
+    "title": "Cave moss",
+    "title_de": "Höhlenmoos",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/cave-moss.svg"
+  },
+  {
+    "id": "nature-glassgrass",
+    "title": "Glassgrass under a dome",
+    "title_de": "Glasgras unter einer Kuppel",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/glassgrass.svg"
+  },
+  {
+    "id": "nature-ice-flower",
+    "title": "Ice flower",
+    "title_de": "Eisblume",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/ice-flower.svg"
+  },
+  {
+    "id": "nature-lichen-islands",
+    "title": "Lichen islands",
+    "title_de": "Flechteninseln",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/lichen-islands.svg"
+  },
+  {
+    "id": "nature-night-pollinator",
+    "title": "Night pollinator",
+    "title_de": "Nachtaktiver Bestäuber",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/night-pollinator.svg"
+  },
+  {
+    "id": "nature-reef-polyp",
+    "title": "Tidal reef polyps",
+    "title_de": "Riffpolypen in der Gezeitenzone",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/reef-polyp.svg"
+  },
+  {
+    "id": "nature-seed-sampler",
+    "title": "Seed sampler",
+    "title_de": "Saatgutprobe",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/seed-sampler.svg"
+  },
+  {
+    "id": "nature-spore-column",
+    "title": "Low-gravity spores",
+    "title_de": "Sporen bei geringer Schwerkraft",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/spore-column.svg"
+  },
+  {
+    "id": "nature-sublimation",
+    "title": "Sublimation plume",
+    "title_de": "Dampffahne durch Sublimation",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/sublimation.svg"
+  },
+  {
+    "id": "nature-sunpetal",
+    "title": "Heliotropic blossom",
+    "title_de": "Sonnenfolgende Blüte",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/sunpetal.svg"
+  },
+  {
+    "id": "nature-terrarium-strata",
+    "title": "Terrarium strata",
+    "title_de": "Schichten im Terrarium",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/terrarium-strata.svg"
+  },
+  {
+    "id": "nature-water-bead",
+    "title": "Water bead study",
+    "title_de": "Studie eines Wassertropfens",
+    "category": "Nature and weather",
+    "category_de": "Natur und Wetter",
+    "path": "assets/illustrations/nature/water-bead.svg"
+  },
+  {
     "id": "everyday-coffee",
     "title": "Coffee break",
     "title_de": "Kaffeepause",
@@ -1150,6 +2470,126 @@
     "category": "Everyday life and leisure",
     "category_de": "Alltag und Freizeit",
     "path": "assets/illustrations/everyday/lamp.svg"
+  },
+  {
+    "id": "everyday-airdry-line",
+    "title": "Air-dry line",
+    "title_de": "Wäscheleine",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/airdry-line.svg"
+  },
+  {
+    "id": "everyday-bento-tray",
+    "title": "Orbital bento tray",
+    "title_de": "Bentobox in der Umlaufbahn",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/bento-tray.svg"
+  },
+  {
+    "id": "everyday-coffee-pouch",
+    "title": "Astronaut coffee pouch",
+    "title_de": "Kaffeebeutel für Raumfahrer",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/coffee-pouch.svg"
+  },
+  {
+    "id": "everyday-crew-slumber",
+    "title": "Crew sleep mask",
+    "title_de": "Schlafmaske der Besatzung",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/crew-slumber.svg"
+  },
+  {
+    "id": "everyday-deck-plant-pot",
+    "title": "Deck plant pot",
+    "title_de": "Blumentopf an Deck",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/deck-plant-pot.svg"
+  },
+  {
+    "id": "everyday-gravity-slippers",
+    "title": "Gravity slippers",
+    "title_de": "Hausschuhe mit Bodenhaftung",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/gravity-slippers.svg"
+  },
+  {
+    "id": "everyday-hammock-shift",
+    "title": "Habitat hammock",
+    "title_de": "Hängematte im Habitat",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/hammock-shift.svg"
+  },
+  {
+    "id": "everyday-magnetic-tray",
+    "title": "Magnetic parts tray",
+    "title_de": "Magnetische Kleinteileschale",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/magnetic-tray.svg"
+  },
+  {
+    "id": "everyday-observation-stool",
+    "title": "Observation stool",
+    "title_de": "Beobachtungshocker",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/observation-stool.svg"
+  },
+  {
+    "id": "everyday-sample-souvenir",
+    "title": "Sample souvenir",
+    "title_de": "Gesteinsprobe als Andenken",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/sample-souvenir.svg"
+  },
+  {
+    "id": "everyday-seed-supper",
+    "title": "Seed supper",
+    "title_de": "Abendessen mit Saaten",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/seed-supper.svg"
+  },
+  {
+    "id": "everyday-shoe-brush",
+    "title": "Regolith shoe brush",
+    "title_de": "Schuhbürste für Mondstaub",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/shoe-brush.svg"
+  },
+  {
+    "id": "everyday-station-mug",
+    "title": "Station mug and lid",
+    "title_de": "Stationsbecher mit Deckel",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/station-mug.svg"
+  },
+  {
+    "id": "everyday-suit-patches",
+    "title": "Suit patch kit",
+    "title_de": "Flickzeug für den Raumanzug",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/suit-patches.svg"
+  },
+  {
+    "id": "everyday-vacuum-kettle",
+    "title": "Vacuum kettle",
+    "title_de": "Vakuumkocher",
+    "category": "Everyday life and leisure",
+    "category_de": "Alltag und Freizeit",
+    "path": "assets/illustrations/everyday/vacuum-kettle.svg"
   },
   {
     "id": "project-azimuth",
@@ -1560,6 +3000,102 @@
     "path": "assets/illustrations/project/asterism.svg"
   },
   {
+    "id": "project-aegaeon",
+    "title": "Aegaeon",
+    "title_de": "Aegaeon",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/aegaeon.svg"
+  },
+  {
+    "id": "project-antlia",
+    "title": "Antlia",
+    "title_de": "Antlia",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/antlia.svg"
+  },
+  {
+    "id": "project-arrokoth",
+    "title": "Arrokoth",
+    "title_de": "Arrokoth",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/arrokoth.svg"
+  },
+  {
+    "id": "project-hippocamp",
+    "title": "Hippocamp",
+    "title_de": "Hippocamp",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/hippocamp.svg"
+  },
+  {
+    "id": "project-ijiraq",
+    "title": "Ijiraq",
+    "title_de": "Ijiraq",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/ijiraq.svg"
+  },
+  {
+    "id": "project-methone",
+    "title": "Methone",
+    "title_de": "Methone",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/methone.svg"
+  },
+  {
+    "id": "project-neso",
+    "title": "Neso",
+    "title_de": "Neso",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/neso.svg"
+  },
+  {
+    "id": "project-noctua",
+    "title": "Noctua",
+    "title_de": "Noctua",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/noctua.svg"
+  },
+  {
+    "id": "project-quadrans",
+    "title": "Quadrans",
+    "title_de": "Quadrans",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/quadrans.svg"
+  },
+  {
+    "id": "project-rangifer",
+    "title": "Rangifer",
+    "title_de": "Rangifer",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/rangifer.svg"
+  },
+  {
+    "id": "project-reticulum",
+    "title": "Reticulum",
+    "title_de": "Reticulum",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/reticulum.svg"
+  },
+  {
+    "id": "project-selam",
+    "title": "Selam",
+    "title_de": "Selam",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/selam.svg"
+  },
+  {
     "id": "afterhours-controller",
     "title": "Arcade cabinet",
     "title_de": "Spielautomat",
@@ -1606,5 +3142,173 @@
     "category": "After hours",
     "category_de": "Nach Feierabend",
     "path": "assets/illustrations/afterhours/puzzle.svg"
+  },
+  {
+    "id": "afterhours-constellation-darts",
+    "title": "Constellation darts",
+    "title_de": "Darts mit Sternbildern",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/constellation-darts.svg"
+  },
+  {
+    "id": "afterhours-crater-bowling",
+    "title": "Crater bowling",
+    "title_de": "Bowling im Krater",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/crater-bowling.svg"
+  },
+  {
+    "id": "afterhours-dome-badminton",
+    "title": "Dome badminton",
+    "title_de": "Badminton unter der Kuppel",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/dome-badminton.svg"
+  },
+  {
+    "id": "afterhours-light-painting",
+    "title": "Long-exposure light painting",
+    "title_de": "Lichtmalerei mit Langzeitbelichtung",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/light-painting.svg"
+  },
+  {
+    "id": "afterhours-meteor-checkers",
+    "title": "Meteor checkers",
+    "title_de": "Damespiel mit Meteoren",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/meteor-checkers.svg"
+  },
+  {
+    "id": "afterhours-modular-dominoes",
+    "title": "Habitat dominoes",
+    "title_de": "Domino im Habitat",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/modular-dominoes.svg"
+  },
+  {
+    "id": "afterhours-moon-kite",
+    "title": "Moon kite",
+    "title_de": "Flugdrachen auf dem Mond",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/moon-kite.svg"
+  },
+  {
+    "id": "afterhours-moon-paddle",
+    "title": "Tidal paddle board",
+    "title_de": "Paddelbrett in der Gezeitenströmung",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/moon-paddle.svg"
+  },
+  {
+    "id": "afterhours-moon-sandcastle",
+    "title": "Lunar sandcastle",
+    "title_de": "Sandburg auf dem Mond",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/moon-sandcastle.svg"
+  },
+  {
+    "id": "afterhours-observatory-picnic",
+    "title": "Observatory picnic",
+    "title_de": "Picknick an der Sternwarte",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/observatory-picnic.svg"
+  },
+  {
+    "id": "afterhours-orbital-marionette",
+    "title": "Orbital marionette",
+    "title_de": "Marionette in der Umlaufbahn",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/orbital-marionette.svg"
+  },
+  {
+    "id": "afterhours-paper-plane-ring",
+    "title": "Paper-glider hoops",
+    "title_de": "Zielringe für Papierflieger",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/paper-plane-ring.svg"
+  },
+  {
+    "id": "afterhours-radio-club",
+    "title": "Habitat radio club",
+    "title_de": "Funkclub im Habitat",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/radio-club.svg"
+  },
+  {
+    "id": "afterhours-shadow-screen",
+    "title": "Station shadow theatre",
+    "title_de": "Schattentheater auf der Station",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/shadow-screen.svg"
+  },
+  {
+    "id": "afterhours-sleeping-bag-race",
+    "title": "Sleeping-bag race",
+    "title_de": "Schlafsackrennen",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/sleeping-bag-race.svg"
+  },
+  {
+    "id": "afterhours-solitaire-pegboard",
+    "title": "Peg solitaire",
+    "title_de": "Stecksolitär",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/solitaire-pegboard.svg"
+  },
+  {
+    "id": "afterhours-starboard-crochet",
+    "title": "Starboard crochet",
+    "title_de": "Häkeln an Steuerbord",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/starboard-crochet.svg"
+  },
+  {
+    "id": "afterhours-stargazing-quilt",
+    "title": "Stargazing quilt",
+    "title_de": "Decke zur Sternbeobachtung",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/stargazing-quilt.svg"
+  },
+  {
+    "id": "afterhours-telescope-social",
+    "title": "Telescope social",
+    "title_de": "Treffen am Teleskop",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/telescope-social.svg"
+  },
+  {
+    "id": "afterhours-yoyo-docking",
+    "title": "Yo-yo docking",
+    "title_de": "Andocken mit dem Jo-Jo",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/yoyo-docking.svg"
+  },
+  {
+    "id": "afterhours-zero-g-juggle",
+    "title": "Zero-gravity juggling",
+    "title_de": "Jonglieren in Schwerelosigkeit",
+    "category": "After hours",
+    "category_de": "Nach Feierabend",
+    "path": "assets/illustrations/afterhours/zero-g-juggle.svg"
   }
 ]

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A line of tracks climbs successive steps of ice to a red marker."><title>Glacier steps</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="summits-glacier-steps-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="summits-glacier-steps-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="summits-glacier-steps-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="summits-glacier-steps-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="summits-glacier-steps-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-summits-glacier-steps-light-glints{50%{opacity:.62}}
+.hero-motion [data-orb-hero="summits-glacier-steps-light"] [data-layer="glints"]{animation:comet-summits-glacier-steps-light-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="summits-glacier-steps-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<g transform="translate(369 56) rotate(0) scale(5)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="469" cy="37" rx="1.5" ry="1.5" fill="#101D33" data-fill="text-primary"/><ellipse cx="403" cy="89" rx="1.1" ry="1.1" fill="#101D33" data-fill="text-primary"/><path fill="#B7DCD9" d="M0 187L268 164 322 124 367 145 433 102 463 121 566 65 600 100V220H0Z"/><path fill="#296073" d="M0 220L319 166 385 135 456 151 547 87 600 105V220Z"/><path fill="#73AFB4" d="M167 220L415 154 470 151 495 105 574 83 600 98V220Z"/><path fill="#E3F4EF" d="M204 220L317 178 395 175 462 147 526 132 499 105 564 88 600 103 553 120 549 152 454 167 428 198 365 204 336 220Z"/><path fill="#80BFD0" d="M354 220L420 183 437 153 461 163 436 191 468 177 437 213ZM496 107L552 121 543 145 510 140Z"/><path fill="#112E43" d="M553 220L600 177V220ZM301 220L337 205 335 220Z"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M521 109V44"/><path fill="#F33E2E" data-fill="primary" d="M522 44Q547 29 576 49Q545 42 522 63Z"/><ellipse cx="369" cy="186" rx="4.4" ry="1.9" fill="#1559E9" data-fill="accent"/><ellipse cx="377" cy="180" rx="4.21" ry="1.83" fill="#296073"/><ellipse cx="391" cy="184" rx="4.02" ry="1.76" fill="#296073"/><ellipse cx="402" cy="176" rx="3.83" ry="1.69" fill="#296073"/><ellipse cx="415" cy="175" rx="3.64" ry="1.62" fill="#1559E9" data-fill="accent"/><ellipse cx="427" cy="169" rx="3.45" ry="1.55" fill="#296073"/><ellipse cx="450" cy="156" rx="3.26" ry="1.48" fill="#296073"/><ellipse cx="470" cy="153" rx="3.07" ry="1.41" fill="#296073"/><ellipse cx="481" cy="146" rx="2.88" ry="1.34" fill="#1559E9" data-fill="accent"/><ellipse cx="497" cy="145" rx="2.69" ry="1.27" fill="#296073"/><ellipse cx="525" cy="134" rx="2.5" ry="1.2" fill="#296073"/><ellipse cx="538" cy="128" rx="2.31" ry="1.13" fill="#296073"/><ellipse cx="530" cy="114" rx="2.12" ry="1.06" fill="#1559E9" data-fill="accent"/><ellipse cx="517" cy="109" rx="1.93" ry="0.99" fill="#296073"/><g data-layer="glints">
+<g transform="translate(451 163) rotate(0) scale(5)"><path fill="#FFF7E6" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(545 139) rotate(0) scale(4)"><path fill="#FFF7E6" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(401 199) rotate(0) scale(4)"><path fill="#FFF7E6" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+</g>
+</g>
+</svg>

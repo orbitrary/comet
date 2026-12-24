@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A path follows the crater rim to a cabin with a blue window."><title>Hut in the caldera</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="summits-crater-hut-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="summits-crater-hut-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="summits-crater-hut-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="summits-crater-hut-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-summits-crater-hut-light-smoke{50%{transform:translate(-3px,1px)}}
+.hero-motion [data-orb-hero="summits-crater-hut-light"] [data-layer="smoke"]{animation:comet-summits-crater-hut-light-smoke 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="summits-crater-hut-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="388" cy="79" rx="53" ry="53" fill="#F33E2E" data-fill="primary"/><g transform="translate(329 87) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="471" cy="43" rx="1.4" ry="1.4" fill="#101D33" data-fill="text-primary"/><path fill="#E3C6AE" d="M0 196L270 174 385 97 415 121 489 118 565 87 600 131V220H0Z"/><path fill="#BB8271" d="M0 220L364 137 420 154 526 129 571 103 600 136V220Z"/><path fill="#76495B" d="M150 220Q451 84 600 173L577 220Z"/><path fill="#312438" d="M192 220Q381 145 468 151L556 181 600 150V220Z"/><path fill="#DE9977" d="M253 220Q394 169 496 179Q388 181 321 220Z"/><path fill="#FFF0D7" d="M304 220Q453 155 535 180Q579 192 511 220H482Q560 190 524 184L478 181Q410 186 327 220Z"/><path fill="#76394B" d="M429 178V144L451 116 514 124 534 151V181Z"/><path fill="#F33E2E" data-fill="primary" d="M421 150L450 112 519 121 543 154 479 152 450 126Z"/><path fill="#FB8B69" d="M427 149L450 123 479 152V180L428 177Z"/><path fill="#111F37" d="M443 177V151H459V178ZM505 127V96H517V129Z"/><path fill="#1559E9" data-fill="accent" d="M487 157L520 158V172L487 171Z"/><path fill="none" stroke="#FFF7E6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M504 157V171M488 164H520"/><g data-layer="smoke">
+<path fill="#FFF0D7" d="M509 98C481 77 530 80 521 63Q513 51 469 64Q508 45 524 56Q534 69 514 81Q504 85 509 98Z"/>
+</g>
+<g transform="translate(575 178) rotate(0) scale(0.67)"><path fill="#312438" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(586 169) rotate(0) scale(0.49)"><path fill="#312438" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(561 181) rotate(0) scale(0.32)"><path fill="#312438" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g>
+</g>
+</g>
+</svg>

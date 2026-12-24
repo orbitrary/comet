@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,p,l,dot,disc,box,star}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,oval,ring,box,transform,g,tr,star}=require('./primitives.cjs')
 module.exports=['Landscapes and routes','Landschaften und Wege',[
   ['ridge','Mountain ridge','Gipfelgrat',15,
     p('M2 101 47 17 75 66 90 43 122 101Z')+disc(84,26,13)+p('M31 55 47 26 63 55 49 48 44 57 40 49Z',W)+l('M77 67 57 102',5)+p('M80 68 90 51 99 68 91 64 87 69Z',W)],
@@ -28,6 +28,64 @@ module.exports=['Landscapes and routes','Landschaften und Wege',[
     p('M11 63 31 31 48 35 67 3 111 63Z M11 75H111L85 103L76 96 53 118Z')+p('M32 34 35 58 47 39 38 38Z M68 12 53 53 75 47 83 59 101 59Z',W)+
     l('M4 69H116',4,R)+p('M34 75 53 110 64 76 74 91 93 76Z',W)],
   ['trail','Winding road','Serpentinen',5,
-    disc()+p('M10 55 31 36 49 48 69 27 110 58 87 49 71 42 48 57 31 50Z M17 91Q26 77 59 76C91 75 65 62 48 68Q60 60 79 68C99 79 68 82 53 86Q41 89 51 109Q32 106 17 91Z',W)+star(42,27,8)]
+    disc()+p('M10 55 31 36 49 48 69 27 110 58 87 49 71 42 48 57 31 50Z M17 91Q26 77 59 76C91 75 65 62 48 68Q60 60 79 68C99 79 68 82 53 86Q41 89 51 109Q32 106 17 91Z',W)+star(42,27,8)],
+  ['basalt-amphitheater','Basalt amphitheater','Amphitheater aus Basalt',0,
+    tr(1,2,g(-7,p('M4 19L22 11L31 16L49 7L65 14L86 4L101 12V28L116 34V87L101 108L62 116L23 110L4 94Z')+
+      l('M22 11L34 20L47 14L60 23L81 14L99 21M34 20V75M60 23V66M81 14V69M100 18V82M19 30V91',4.5)+oval(60,86,52,22,W)+
+      oval(60,82,44,12)+oval(60,78,32,8,W)+star(63,80,5,R))),0,0.967],
+  ['crater-pass','Crater pass','Kraterpass',12,
+    tr(-0.5,1.5,g(-5,p('M-3 93L29 37L43 47L79 13L96 44L119 83Q73 125-3 93')+
+      p('M28 47L40 58L78 25L91 48L78 38L73 50L63 47L44 65Z',W)+p('M5 97C5 73 84 95 85 60Q107 86 43 90L38 101Z',W)+
+      l('M20 70L26 60M65 70L73 66',4)+disc(25,18,11)+dot(22,16,3))),0,1.008],
+  ['dune-causeway','Dune causeway','Dammweg durch die Dünen',11,
+    tr(-2,1.5,g(-6,p('M0 66Q32 37 63 58Q90 28 120 47V96Q60 119 0 96Z')+
+      p('M23 104Q34 88 71 74Q98 62 68 56Q116 54 89 74Q61 89 59 107Z',W)+l('M13 72Q36 55 54 65M84 92L103 85',4)+
+      disc(47,24,17)+p('M10 42Q44 38 72 42Z',W)+l('M74 24H95M82 34H110',4,R))),0,1.016],
+  ['dust-wall','Martian dust wall','Staubwand auf dem Mars',5,
+    tr(0.5,-3,g(-7,p('M4 114Q39 90 40 56C45-11 125-4 115 56Q99 62 103 83L120 113Z')+
+      p('M22 113Q65 87 69 47Q80 13 113 31Q77 29 78 54Q78 96 48 113',W)+l('M53 59Q57 30 71 26M74 107Q98 88 91 61',5)+
+      l('M5 38H24M14 54H31M1 22H37',6,R)+disc(16,71,5))),0,0.885],
+  ['ejecta-shelf','Ejecta shelf','Terrasse aus Auswurfmaterial',7,
+    tr(0.5,2,g(7,p('M5 43L46 58L79 54L109 32L118 86L86 107L41 111L7 93Z')+
+      l('M7 64L43 78L79 73L111 54M10 81L42 95L81 89L115 72',5)+p('M44 19L61 5L80 12L74 33L52 43L37 32Z')+
+      l('M45 18L56 25L76 15M56 25L52 40',4)+l('M24 28L13 14M91 18L99 5',5,R)+disc(87,36,4))),0,1.009],
+  ['frost-rift','Frost rift','Frostspalte',20,
+    tr(-2,2.5,g(-12,p('M5 50L25 14L69 6L108 38L118 78L70 111L19 104Z')+
+      l('M8 52L51 39L72 48L108 37M20 103L36 66L61 58M89 96L70 78L113 69M26 14L46 26',4.8)+
+      p('M62 6L45 37L60 48L47 57L63 73L42 110H61L73 69L59 59L72 46L57 34L75 3Z',W)+dot(86,56,4.5))),0,0.966],
+  ['heliopause','Heliopause crossing','Durchquerung der Heliopause',11,
+    tr(-5.5,1.5,g(-15,p('M113 20C-24-36-26 157 113 102C10 115 10 5 113 20')+disc(61,62,25)+star(61,62,18)+
+      p('M81 43L119 50L85 65L94 56Z')+l('M89 82L114 79M78 32L98 31',5,R)+disc(115,66,4))),0,1.081],
+  ['ice-spires','Ice spires on Europa','Eisnadeln auf Europa',2,
+    tr(3.5,3.5,g(6,p('M0 91L22 30L36 41L57 2L73 38L91 20L117 100L51 112Z')+
+      l('M24 38L19 85L41 94M37 41L31 75M59 13L51 85L73 96M74 40L80 83M92 29L98 86',5)+
+      p('M0 86L61 100L114 86L120 94L61 109L0 93Z',W)+star(99,5,8,R))),0,1.008],
+  ['lava-tubes','Lunar lava tubes','Lavaröhren auf dem Mond',4,
+    tr(-1,-3,g(-9,p('M1 82L14 36L40 14L91 18L116 69L106 101L44 110L8 103Z')+
+      p('M17 86L25 48L51 30L87 34L104 72L84 47L54 43L37 55L29 89Z',W)+
+      p('M41 88C54 50 99 55 83 77Q94 85 110 86L98 95Q66 95 69 78Q67 70 41 88',W)+l('M11 96L48 99M45 18L54 29',4))),0,1.054],
+  ['mesa-beacon','Mesa beacon','Funkfeuer auf einem Tafelberg',23,
+    tr(-3,4.5,g(-4,p('M0 105L22 74L28 55H93L99 77L119 105Z')+
+      p('M16 91L37 77H66L52 83H37L29 91ZM74 64H88L100 91L90 86Z',W)+box(42,40,36,12,4)+box(51,15,18,29)+
+      transform('translate(60 24) scale(-1 1)',l('M19-8Q24 0 19 8M30-18Q42 0 30 18',5,R))+
+      transform('translate(60 24) scale(1 1)',l('M19-8Q24 0 19 8M30-18Q42 0 30 18',5,R))+l('M31 65H57M45 95H70',4))),0,1.017],
+  ['mirror-lake','Mirror lake at Mare Serenitatis','Spiegelsee am Mare Serenitatis',22,
+    tr(1,0,g(-6,p('M-1 67L36 18L55 43L79 5L122 67Z')+
+      p('M24 44L36 29L50 49L36 41L32 46ZM62 45L79 17L97 46L83 38L78 43L73 34Z',W)+p('M9 74H108L78 106L55 84L38 99Z')+
+      l('M24 85H47M65 95H96',4)+l('M10 107H47M65 114H92',5,R)+disc(9,24,9))),0,0.968],
+  ['salt-flats','Salt flats beneath twin moons','Salzebenen unter Zwillingsmonden',8,
+    tr(-1.5,-1.5,g(-7,p('M2 62H118V96L94 109H22L2 96Z')+
+      l('M39 61L46 73H77L85 61M46 73L29 91L2 85M77 73L95 91L117 85M29 91L52 110M95 91L73 110',5)+disc(43,29,21)+
+      disc(82,34,11)+l('M4 52H27M94 52H117',4,R))),0,0.992],
+  ['sky-arch','Phobos sky arch','Himmelsbogen auf Phobos',23,
+    tr(-6.5,-1.5,g(-8,p('M0 110L11 44L38 14L86 8L107 27L120 112L86 107L80 51L63 39L40 53L28 104Z')+
+      l('M16 74L29 44L55 27L82 26M88 51L100 87M43 14L49 27',5)+star(57,75,16,R)+l('M39 110H78',5,R)))],
+  ['terminator-track','Terminator track','Spur an der Tag-Nacht-Grenze',1,
+    g(15,disc(60,60,54)+p('M33 13Q106 47 62 115A54 54 0 0 0 33 13Z',W)+ring(60,60,51,7,R)+
+      l('M16 84L38 66L62 68L45 39L33 48L13 28',5)+dot(20,88,5)+dot(39,66,5)+dot(46,39,5)+disc(89,39,6)+disc(98,59,4)),0,1.009],
+  ['twilight-swale','Twilight swale','Senke in der Dämmerung',11,
+    tr(-3,1,g(-5,p('M1 65Q30 46 66 64Q88 41 116 40L121 102Q64 120 2 105Z')+
+      l('M3 98Q43 60 119 85M2 81Q20 63 55 72M61 70Q83 56 113 54M71 99L102 95',5)+
+      p('M51 4C14-4 3 48 43 50Q65 49 67 31C32 45 26 12 51 4')+star(80,21,10,R))),0,0.967]
 ]]
 

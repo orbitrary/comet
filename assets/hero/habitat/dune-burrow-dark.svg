@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A desert fox listens from a burrow above a trail of paw prints."><title>Tracks through the dune</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="habitat-dune-burrow-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="habitat-dune-burrow-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="habitat-dune-burrow-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="habitat-dune-burrow-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-habitat-dune-burrow-dark-whiskers{50%{opacity:.62}}
+.hero-motion [data-orb-hero="habitat-dune-burrow-dark"] [data-layer="whiskers"]{animation:comet-habitat-dune-burrow-dark-whiskers 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="habitat-dune-burrow-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="368" cy="99" rx="61" ry="61" fill="#FF5041" data-fill="primary"/><g transform="translate(505 50) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="433" cy="61" rx="1" ry="1" fill="#FFF9EF" data-fill="text-primary"/><ellipse cx="550" cy="41" rx="1.6" ry="1.6" fill="#FFF9EF" data-fill="text-primary"/><path fill="#603648" d="M0 204Q191 198 298 170Q415 103 526 151L600 133V220H0Z"/><path fill="#442D42" d="M0 220Q307 201 374 154Q424 123 509 163Q560 153 600 113V220Z"/><path fill="#2D2033" d="M177 220Q348 202 403 158C469 105 545 174 600 128V220Z"/><path fill="#161525" d="M239 220Q390 194 421 150C462 122 530 124 548 178L532 206Z"/><path fill="#FF5041" data-fill="primary" d="M421 177C428 165 447 163 461 157C447 145 434 118 437 86Q455 90 481 126L494 125Q503 103 533 93Q535 122 515 142Q532 155 523 174L499 193 431 190Z"/><path fill="#76394B" d="M465 142Q445 119 442 97C460 106 469 126 472 131ZM501 129Q510 112 526 103L514 135Z"/><path fill="#E8BBA4" d="M455 147Q472 158 491 154L497 164 505 166 509 161 515 155 525 150L522 164 511 176 487 181 473 166ZM446 105Q458 113 465 133L459 127 458 131 451 119Z"/><path fill="#FF997E" d="M482 128Q494 123 500 134L491 133 479 137Z"/><path fill="#111F37" d="M473 142Q482 139 488 146Q480 150 473 142ZM506 144Q508 139 515 140Q512 147 506 144ZM496 161Q503 158 508 161L502 166Z"/><ellipse cx="484" cy="144" rx="1.1" ry="1.1" fill="#FFF7E6"/><ellipse cx="510" cy="142" rx="1.1" ry="1.1" fill="#FFF7E6"/><path fill="none" stroke="#111F37" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M501 164q0 5-6 4m7-3 5 3"/><path fill="#864F61" d="M292 220Q393 181 518 179Q553 168 600 165V220Z"/><path fill="#E8BBA4" d="M320 220Q454 174 531 183L497 193 509 194 409 220Z"/><g data-layer="whiskers">
+<path fill="none" stroke="#E8BBA4" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M468 151l-34-4m33 9-21 1m75-4 25-11m-26 16 21-4"/>
+</g>
+<ellipse cx="407" cy="204" rx="6" ry="3.5" fill="#76B8FF" data-fill="accent"/><ellipse cx="402" cy="199" rx="1.7" ry="1.7" fill="#76B8FF" data-fill="accent"/><ellipse cx="407" cy="198" rx="1.8" ry="1.8" fill="#76B8FF" data-fill="accent"/><ellipse cx="412" cy="198" rx="1.7" ry="1.7" fill="#76B8FF" data-fill="accent"/><ellipse cx="440" cy="193" rx="4" ry="2" fill="#76B8FF" data-fill="accent"/><ellipse cx="437" cy="190" rx="1" ry="1" fill="#76B8FF" data-fill="accent"/><ellipse cx="441" cy="189" rx="1" ry="1" fill="#76B8FF" data-fill="accent"/><ellipse cx="444" cy="190" rx="1" ry="1" fill="#76B8FF" data-fill="accent"/>
+</g>
+</g>
+</svg>

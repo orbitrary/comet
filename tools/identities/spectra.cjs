@@ -48,7 +48,7 @@ m M0 368L496 393L902 327L1005 354L1200 284V440H0Z
 d M0 434L429 385L666 395L1008 307L876 374L1200 336V440H0Z`,18,
 `r *17 52 16|r3 M17 52L68 62|n M59 10L97 103L21 103Z|w M59 10L52 86L21 103Z|b M57 57L117 31V52Z|r M57 57L117 61V78Z`],
 
-["press","steel","wash","A broad red arc is broken by the ice on the far side of the rift.","Ein Eisbruch am Rand einer Schlucht teilt den roten Bogen am Himmel.",
+["press","steel","wash","A broad red arc spans a blue fissure between icy peaks.","Ein breiter roter Bogen überspannt eine blaue Spalte zwischen vereisten Gipfeln.",
 `r M615 210Q936 -75 1200 102V127Q937 -38 615 210Z|b *724 182 8|n 1067 152 3
 a M0 355L623 329L749 262L849 224L918 313L979 250L1120 147L1200 204V440H0Z
 w M847 223L918 309L857 284L817 352L817 272L739 272Z M1120 147L1199 205L1120 184L990 288Z

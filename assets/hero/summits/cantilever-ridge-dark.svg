@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A beacon stands on the tip of a rock shelf above an open ravine."><title>Cantilever ridge</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="summits-cantilever-ridge-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="summits-cantilever-ridge-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="summits-cantilever-ridge-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="summits-cantilever-ridge-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="summits-cantilever-ridge-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-summits-cantilever-ridge-dark-lamp{50%{opacity:.62}}
+.hero-motion [data-orb-hero="summits-cantilever-ridge-dark"] [data-layer="lamp"]{animation:comet-summits-cantilever-ridge-dark-lamp 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="summits-cantilever-ridge-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="367" cy="107" rx="52" ry="52" fill="#FF5041" data-fill="primary"/><g transform="translate(525 55) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="320" cy="45" rx="1.3" ry="1.3" fill="#FFF9EF" data-fill="text-primary"/><ellipse cx="462" cy="46" rx="1.1" ry="1.1" fill="#FFF9EF" data-fill="text-primary"/><path fill="#254758" d="M0 197L243 171 338 126 392 144 445 129 500 153 600 123V220H0Z"/><path fill="#163844" d="M0 220L326 166 383 177 499 138 600 147V220Z"/><path fill="#0F273B" d="M200 220L364 182 437 213 600 116V220Z"/><path fill="#061923" d="M332 220L485 175 514 148 394 130 379 107 442 101 527 112 600 75V220Z"/><path fill="#235570" d="M379 107L444 100 520 107 548 98 473 123 411 117Z"/><path fill="#0F273B" d="M395 124L411 117 473 123 518 119 495 143 477 129Z"/><g transform="translate(559 112) rotate(0) scale(0.56)"><path fill="#061923" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(575 108) rotate(0) scale(0.72)"><path fill="#061923" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(544 120) rotate(0) scale(0.31)"><path fill="#061923" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M417 112L430 76 447 112M421 99H441M420 105L438 87M441 106L424 86"/><path fill="#111F37" d="M416 82V64H445V82Z"/><path fill="#FF5041" data-fill="primary" d="M411 64L430 52 450 64Z"/><path fill="#76B8FF" data-fill="accent" d="M421 67H440V77H421Z"/><g data-layer="lamp">
+<g transform="translate(431 72) rotate(0) scale(5)"><path fill="#FFF7E6" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><path fill="#FFCE91" d="M423 70L355 62 421 74Z"/>
+</g>
+
+</g>
+</g>
+</svg>

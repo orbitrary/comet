@@ -2,9 +2,12 @@
 // Descriptions belong to the images. A project does not get a purpose assigned here.
 const fs=require('node:fs'),path=require('node:path')
 const root=path.resolve(__dirname,'../..')
-const paintings=require('./studio.cjs')
+const paintings=[...require('./studio.cjs'),...require('./outer.cjs')]
 const catalog=name=>new Map(JSON.parse(fs.readFileSync(path.join(root,'catalog',name+'.json'),'utf8')).map(row=>[row.id,row]))
-const categories={Star:'Stern',Moon:'Mond',Constellation:'Sternbild',Asterism:'Asterismus'}
+const categories={
+ Star:'Stern',Moon:'Mond',Constellation:'Sternbild',Asterism:'Asterismus',
+ 'Kuiper belt object':'Kuipergürtelobjekt','Historical constellation':'Historisches Sternbild'
+}
 const heroes=catalog('hero'),images=catalog('illustrations'),seen=new Set()
 const entries=paintings.map(({id:slug,title,category,en,de})=>{
  const id='project-'+slug,category_de=categories[category],h=heroes.get(id),img=images.get(id)
@@ -36,6 +39,8 @@ const intro=[
  '- [IAU Working Group on Star Names](https://exopla.net/star-names/modern-iau-star-names/)',
  '- [IAU constellations](https://www.iau.org/IAU/IAU/Astronomy-FAQs/Constellations.aspx)',
  '- [NASA JPL satellite names](https://ssd.jpl.nasa.gov/sats/discovery.html)',
+ '- [NASA on Arrokoth](https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/facts/)',
+ '- Historical constellations: [Noctua](https://www.lindahall.org/experience/digital-exhibitions/further-out/10-jamieson-alexander/), [Quadrans](https://penelope.uchicago.edu/Thayer/E/Gazetteer/Topics/astronomy/_Texts/secondary/Allen%2A/Quadrans%2A.html), [Rangifer](https://ase.exopla.net/index.php/Rangifer)',
  '',
  '## Use the catalog',
  '',

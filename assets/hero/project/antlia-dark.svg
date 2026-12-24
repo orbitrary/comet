@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A feather hangs in a bell jar connected by a narrow pipe to the brass cylinder of an air pump."><title>Antlia</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-antlia-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-antlia-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-antlia-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-antlia-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-antlia-dark-light{50%{transform:translateY(-3px)}}
+.hero-motion [data-orb-hero="project-antlia-dark"] [data-layer="light"]{animation:comet-project-antlia-dark-light 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-antlia-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="392" cy="95" r="59" fill="#FF5041" data-fill="primary"/><circle cx="311" cy="121" r="1.4" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(345 36) rotate(0) scale(5)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="545" cy="30" r="1.1" fill="#FFF9EF" data-fill="text-primary"/><circle cx="566" cy="79" r="1.4" fill="#FFF9EF" data-fill="text-primary"/><circle cx="448" cy="32" r="1.2" fill="#FFF9EF" data-fill="text-primary"/><path fill="#603648" d="M0 186L280 173 322 145 381 167 446 137 527 155 600 112V220H0Z"/><path fill="#442D42" d="M0 220L301 189 387 153 505 159 600 142V220Z"/><path fill="#2D2033" d="M171 220L360 169 536 166 600 148V220Z"/><path fill="#161525" d="M299 220L373 183 536 178 600 192V220Z"/><path fill="#442D42" d="M368 214L419 186 526 186 562 194 415 199Z"/><path fill="none" stroke="#111F37" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M466 156H484Q490 156 490 149V138Q490 131 502 131"/><path fill="none" stroke="#F0A663" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" d="M466 155H484Q490 155 490 149V138Q490 131 502 131"/><rect x="394" y="174" width="16" height="11" rx="2" fill="#111F37"/><rect x="516" y="174" width="16" height="11" rx="2" fill="#111F37"/><rect x="385" y="165" width="155" height="13" rx="3" fill="#82504B"/><rect x="385" y="165" width="155" height="3" rx="1" fill="#FFDF9F"/><rect x="385" y="174" width="155" height="4" rx="1" fill="#111F37"/><rect x="494" y="159" width="40" height="6" rx="2" fill="#F0A663"/><rect x="499" y="80" width="30" height="79" rx="2" fill="#111F37"/><rect x="501" y="84" width="26" height="74" rx="1" fill="#F0A663"/><rect x="519" y="85" width="8" height="73" rx="0" fill="#82504B"/><rect x="505" y="84" width="5" height="74" rx="0" fill="#FFDF9F"/><rect x="495" y="77" width="38" height="7" rx="2" fill="#111F37"/><rect x="495" y="77" width="38" height="3" rx="1" fill="#F0A663"/><rect x="497" y="150" width="34" height="4" rx="0" fill="#F0A663"/><rect x="511" y="47" width="6" height="30" rx="0" fill="#648AAA"/><rect x="508" y="44" width="12" height="11" rx="1" fill="#82504B"/><rect x="482" y="39" width="64" height="10" rx="5" fill="#111F37"/><rect x="482" y="38" width="64" height="8" rx="4" fill="#FF5041" data-fill="primary"/><rect x="487" y="39" width="30" height="2" rx="1" fill="#FF997E"/><path fill="none" stroke="#82504B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M430 87V60"/><circle cx="430" cy="60" r="8" fill="#111F37"/><circle cx="430" cy="60" r="6" fill="#F0A663"/><circle cx="428" cy="58" r="2" fill="#FFDF9F"/><path fill="#214366" d="M391 152V112A39 39 0 0 1 469 112V152Z"/><path fill="#36678A" d="M393 152V111Q395 81 424 75Q401 88 408 152Z"/><path fill="none" stroke="#648AAA" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" d="M391 152V112A39 39 0 0 1 469 112V152"/><path fill="none" stroke="#FFFEF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M400 109Q402 92 416 86M400 117V137"/><g data-layer="light">
+<path fill="#76B8FF" data-fill="accent" d="M410 142L416 130Q410 113 430 101L426 109Q435 97 453 94Q454 108 446 114L437 116 444 117Q438 125 419 130Z"/><path fill="none" stroke="#111F37" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M415 134Q426 117 445 101"/>
+</g>
+<rect x="385" y="151" width="90" height="8" rx="2" fill="#111F37"/><rect x="386" y="152" width="88" height="4" rx="1" fill="#F0A663"/><rect x="405" y="159" width="50" height="6" rx="1" fill="#111F37"/><rect x="389" y="152" width="32" height="1.5" rx="0.75" fill="#FFDF9F"/><circle cx="395" cy="171" r="1.35" fill="#FFDF9F"/><circle cx="531" cy="171" r="1.35" fill="#FFDF9F"/>
+</g>
+</g>
+</svg>

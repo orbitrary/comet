@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Concentric light echoes spread through a broken dust cloud above an infrared telescope."><title>Infrared echo</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="beyond-infrared-echo-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="beyond-infrared-echo-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="beyond-infrared-echo-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="beyond-infrared-echo-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#FF5041)}
+[data-orb-hero="beyond-infrared-echo-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="beyond-infrared-echo-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-beyond-infrared-echo-dark-light{50%{opacity:.65}}
+.hero-motion [data-orb-hero="beyond-infrared-echo-dark"] [data-layer="light"]{animation:comet-beyond-infrared-echo-dark-light 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="beyond-infrared-echo-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="324" cy="113" r="1.3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="373" cy="62" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="420" cy="27" r="1" fill="#FFF9EF" data-fill="text-primary"/><circle cx="549" cy="64" r="3" fill="#76B8FF" data-fill="accent"/><circle cx="575" cy="104" r="1.4" fill="#FFF9EF" data-fill="text-primary"/><circle cx="346" cy="150" r="1" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(450 101) rotate(-24) scale(1)"><path fill="#603648" d="M-94 28Q-54 84 23 58Q124 24 126-43C151 16 28 120-94 28"/><path fill="#442D42" d="M11 70Q107 44 122-19Q126 55 11 70"/><path fill="#FF997E" d="M-82-9C-74 42-9 58 49 20Q-2 68-63 35ZM-48-23C-15-71 65-59 83-24Q32-69-48-23"/><path fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M-38-2C-34 26 14 29 37 2S-2-31-26-16M-36 37Q50 60 68-3M-93 2Q-85 30-58 36"/><circle cx="0" cy="0" r="12" fill="#FF5041" data-fill="primary"/><g data-layer="light">
+<g transform="translate(0 0) rotate(0) scale(26)"><path fill="#FF5041" data-fill="primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(0 0) rotate(0) scale(10)"><path fill="#FFFEF8" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+</g><path fill="#603648" d="M0 220L287 191 352 180 487 198 549 179 600 161V220Z"/><path fill="#2D2033" d="M189 220L342 198 406 201 540 175 600 180V220Z"/><g transform="translate(540 168) rotate(0) scale(1)"><path fill="#161525" d="M-3-15L-11 13H10L3-15Z"/><g transform="translate(0 -12) rotate(-50) scale(1)"><path fill="#76B8FF" data-fill="accent" d="M-19 0Q0 21 19 0Z"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-19 0L0-16 19 0M0-16V1"/><circle cx="0" cy="-16" r="3" fill="#FFF9EF" data-fill="text-primary"/></g></g><path fill="#161525" d="M0 220L398 220 525 179 561 174 600 186V220Z"/>
+</g>
+</g>
+</svg>

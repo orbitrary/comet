@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Sunlight shines between two dunes and onto the strand."><title>Breach in the dunes</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="coasts-dune-breach-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="coasts-dune-breach-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="coasts-dune-breach-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="coasts-dune-breach-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="coasts-dune-breach-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-coasts-dune-breach-light-reflection{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="coasts-dune-breach-light"] [data-layer="reflection"]{animation:comet-coasts-dune-breach-light-reflection 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="coasts-dune-breach-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="460" cy="114" rx="65" ry="65" fill="#F33E2E" data-fill="primary"/><g transform="translate(358 83) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="524" cy="45" rx="1.4" ry="1.4" fill="#101D33" data-fill="text-primary"/><ellipse cx="534" cy="78" rx="1" ry="1" fill="#101D33" data-fill="text-primary"/><path fill="#E3C6AE" d="M0 190Q312 173 387 141L600 148V220H0Z"/><path fill="#FFF0D7" d="M50 220Q421 136 600 154V220Z"/><g data-layer="reflection">
+<g transform="translate(464 155) scale(0.73)"><path fill="#F33E2E" data-fill="primary" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(457 161) scale(0.41)"><path fill="#F33E2E" data-fill="primary" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(468 166) scale(0.32)"><path fill="#F33E2E" data-fill="primary" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(458 175) scale(0.61)"><path fill="#FB8B69" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(445 180) scale(0.32)"><path fill="#FB8B69" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+<path fill="#BB8271" d="M0 201C273 179 328 98 405 152L442 169 368 220H0ZM600 99Q545 130 508 159L462 177 600 211Z"/><path fill="#76495B" d="M0 220Q311 185 368 148L433 173 345 220ZM600 136Q536 163 495 169L427 220H600Z"/><path fill="#312438" d="M92 220Q364 178 392 160L422 174 333 220ZM600 171L465 220H600Z"/><path fill="#FFF0D7" d="M313 220L445 170 468 166 425 195 438 194 395 220Z"/><path fill="#1559E9" data-fill="accent" d="M386 186L394 175 403 182Z"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M383 174q-2-29-15-34M381 174q-7-19-24-21M386 173q1-25 7-31M527 186q-5-23-18-29M531 184q1-21 7-30"/>
+</g>
+</g>
+</svg>

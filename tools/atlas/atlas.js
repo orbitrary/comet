@@ -22,9 +22,13 @@ function standalone(source) {
   if (motion && root.querySelector('[data-orb-hero]')) root.classList.add('hero-motion')
   return root
 }
-function svg(uri) {
-  const source = db.images[uri]
+function sourceFor(uri) {
+  const source = db.images[theme][uri] ?? db.images.aurora[uri]
   if (!source) throw Error('Missing artwork ' + uri)
+  return source
+}
+function svg(uri) {
+  const source = sourceFor(uri)
   if (!/\sid\s*=/.test(source)) return source
   // Give drawings with local IDs their own document in both the grid and the dialog.
   const root = standalone(source)
@@ -116,6 +120,7 @@ function selectPath(uri){
 }
 function snippet(o){
  let set=tab==='identities'?(activePath===o.illustration?'illustrations':'hero'):tab
+ if(theme==='aurora'&&Object.hasOwn(db.images.comet,activePath))set='aurora:'+set
  let mode=activePath===o.dark?'dark':activePath===o.static?'static':activePath===o.comet?'comet':''
  return "{{ orb_svg('"+set+"', '"+o.id+"'"+(mode?", '"+mode+"'":"")+")|raw }}"
 }
@@ -129,7 +134,7 @@ async function copy(b,text){
  setTimeout(()=>b.textContent=old,1500)
 }
 $('save').onclick=()=>{
- const file=standalone(db.images[activePath]).outerHTML
+ const file=standalone(sourceFor(activePath)).outerHTML
  let url=URL.createObjectURL(new Blob([file],{type:'image/svg+xml;charset=utf-8'}))
  let a=document.createElement('a');a.href=url;a.download=theme+'-'+activePath.split('/').pop();a.click();setTimeout(()=>URL.revokeObjectURL(url),4000)
 }

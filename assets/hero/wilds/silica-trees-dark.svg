@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Forked crystal trunks split blue and red light above a ridge."><title>Silica trees</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="wilds-silica-trees-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="wilds-silica-trees-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="wilds-silica-trees-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="wilds-silica-trees-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-wilds-silica-trees-dark-stars{50%{opacity:.62}}
+.hero-motion [data-orb-hero="wilds-silica-trees-dark"] [data-layer="stars"]{animation:comet-wilds-silica-trees-dark-stars 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="wilds-silica-trees-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="487" cy="113" rx="64" ry="64" fill="#FF5041" data-fill="primary"/><g data-layer="stars">
+<g transform="translate(348 101) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="389" cy="46" rx="1.6" ry="1.6" fill="#FFF9EF" data-fill="text-primary"/><ellipse cx="538" cy="57" rx="1.6" ry="1.6" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<path fill="#273757" d="M0 207L340 144 399 163 512 108 600 136V220H0Z"/><path fill="#1C2A48" d="M0 220L324 181 472 160 600 138V220Z"/><path fill="#11223D" d="M209 220L383 183 490 158 600 171V220Z"/><path fill="#070F22" d="M268 220L485 168 566 154 600 154V220Z"/><g transform="translate(387 183) rotate(-5) scale(0.6)"><path fill="#070F22" d="M-14 3L-9 -46 -39 -64 -46 -97 -20 -84 -17 -70 -7 -63 -7 -115 2 -139 13 -121 9 -67 22 -83 23 -104 40 -117 40 -76 7 -47 10 -3Z"/><path fill="#475882" d="M-13 3L0 -47 -3 -119 2 -139 -7 -115 -7 -63 -20 -80 -46 -97 -39 -64 -9 -46ZM7 -47L40 -76 40 -117 34 -81 9 -67Z"/><path fill="#B8C8EB" d="M-45 -96L-20 -83 -16 -73 -34 -80ZM1 -138L13 -120 9 -72 4 -114ZM22 -83L24 -104 40 -117Z"/><path fill="#76B8FF" data-fill="accent" d="M-7 -61L0 -49 -2 -5ZM9 -67L27 -88 23 -79Z"/></g><g transform="translate(571 162) rotate(7) scale(0.5)"><path fill="#070F22" d="M-14 3L-9 -46 -39 -64 -46 -97 -20 -84 -17 -70 -7 -63 -7 -115 2 -139 13 -121 9 -67 22 -83 23 -104 40 -117 40 -76 7 -47 10 -3Z"/><path fill="#475882" d="M-13 3L0 -47 -3 -119 2 -139 -7 -115 -7 -63 -20 -80 -46 -97 -39 -64 -9 -46ZM7 -47L40 -76 40 -117 34 -81 9 -67Z"/><path fill="#B8C8EB" d="M-45 -96L-20 -83 -16 -73 -34 -80ZM1 -138L13 -120 9 -72 4 -114ZM22 -83L24 -104 40 -117Z"/><path fill="#76B8FF" data-fill="accent" d="M-7 -61L0 -49 -2 -5ZM9 -67L27 -88 23 -79Z"/></g><g transform="translate(444 179) rotate(-5) scale(1.05)"><path fill="#070F22" d="M-14 3L-9 -46 -39 -64 -46 -97 -20 -84 -17 -70 -7 -63 -7 -115 2 -139 13 -121 9 -67 22 -83 23 -104 40 -117 40 -76 7 -47 10 -3Z"/><path fill="#475882" d="M-13 3L0 -47 -3 -119 2 -139 -7 -115 -7 -63 -20 -80 -46 -97 -39 -64 -9 -46ZM7 -47L40 -76 40 -117 34 -81 9 -67Z"/><path fill="#B8C8EB" d="M-45 -96L-20 -83 -16 -73 -34 -80ZM1 -138L13 -120 9 -72 4 -114ZM22 -83L24 -104 40 -117Z"/><path fill="#76B8FF" data-fill="accent" d="M-7 -61L0 -49 -2 -5ZM9 -67L27 -88 23 -79Z"/></g><g transform="translate(531 177) rotate(7) scale(0.79)"><path fill="#070F22" d="M-14 3L-9 -46 -39 -64 -46 -97 -20 -84 -17 -70 -7 -63 -7 -115 2 -139 13 -121 9 -67 22 -83 23 -104 40 -117 40 -76 7 -47 10 -3Z"/><path fill="#475882" d="M-13 3L0 -47 -3 -119 2 -139 -7 -115 -7 -63 -20 -80 -46 -97 -39 -64 -9 -46ZM7 -47L40 -76 40 -117 34 -81 9 -67Z"/><path fill="#B8C8EB" d="M-45 -96L-20 -83 -16 -73 -34 -80ZM1 -138L13 -120 9 -72 4 -114ZM22 -83L24 -104 40 -117Z"/><path fill="#76B8FF" data-fill="accent" d="M-7 -61L0 -49 -2 -5ZM9 -67L27 -88 23 -79Z"/></g><path fill="#475882" d="M286 220L429 181 459 178 348 220ZM477 220L526 175 540 175 499 220Z"/>
+</g>
+</g>
+</svg>

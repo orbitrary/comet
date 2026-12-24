@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A red fish slips between ribbons of kelp and releases a string of bubbles."><title>Kelp labyrinth</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="habitat-kelp-labyrinth-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="habitat-kelp-labyrinth-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="habitat-kelp-labyrinth-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="habitat-kelp-labyrinth-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-habitat-kelp-labyrinth-light-breath{50%{transform:translate(1px,-4px)}}
+.hero-motion [data-orb-hero="habitat-kelp-labyrinth-light"] [data-layer="breath"]{animation:comet-habitat-kelp-labyrinth-light-breath 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="habitat-kelp-labyrinth-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="445" cy="101" rx="55" ry="55" fill="#F33E2E" data-fill="primary"/><g transform="translate(546 54) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="373" cy="75" rx="1" ry="1" fill="#101D33" data-fill="text-primary"/><ellipse cx="559" cy="78" rx="1.5" ry="1.5" fill="#101D33" data-fill="text-primary"/><path fill="#C1DFD3" d="M0 204C324 194 316 73 468 88Q551 97 600 50V220H0Z"/><path fill="#70AAA6" d="M0 213C329 199 332 75 489 98Q569 99 600 68V220H0Z"/><path fill="#6FAD95" d="M419 95L450 95 330 211 269 220ZM480 98L498 98 354 220ZM544 92L560 85 440 185Z"/><path fill="#FB8B69" d="M412 92L449 89 473 94 447 94 450 97Z"/><path fill="#28655F" d="M100 220Q346 210 439 180Q561 152 600 134V220Z"/><path fill="#103B43" d="M225 220Q355 197 464 198Q561 188 600 160V220Z"/><path fill="#28655F" d="M398 210C350 161 398 138 354 96Q407 111 389 158Q385 177 398 210ZM439 196C412 123 492 108 460 87Q504 103 467 136Q440 160 439 196ZM537 192C569 152 526 113 583 88Q543 134 573 190Z"/><path fill="#D83739" d="M439 128Q412 101 383 98Q404 123 401 140L381 168Q397 170 436 149Q469 169 494 142Q481 130 439 128Z"/><path fill="#F33E2E" data-fill="primary" d="M417 134C449 99 510 104 532 138Q509 163 451 152L420 139Q403 165 388 162Q403 143 403 132Q394 109 383 98Q410 113 417 134Z"/><path fill="#FB8B69" d="M416 134Q450 97 512 122Q457 108 416 134Z"/><path fill="#FFF7E6" d="M515 148Q483 160 442 145Q473 152 515 148Z"/><path fill="none" stroke="#111F37" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M500 117Q484 133 498 151M531 138l-11-2"/><path fill="#1559E9" data-fill="accent" d="M474 131Q453 132 445 149L462 145Q473 142 474 131ZM481 151L458 153 448 164Z"/><ellipse cx="509" cy="131" rx="4" ry="4" fill="#111F37"/><ellipse cx="510" cy="130" rx="1.2" ry="1.2" fill="#FFF7E6"/><ellipse cx="439" cy="130" rx="2" ry="2" fill="#FFF7E6"/><ellipse cx="447" cy="125" rx="1.5" ry="1.5" fill="#FFF7E6"/><ellipse cx="454" cy="123" rx="1.1" ry="1.1" fill="#FFF7E6"/><path fill="#103B43" d="M344 220Q364 193 345 160Q327 135 350 112Q337 152 354 170Q374 195 376 220ZM477 220Q471 173 447 146C435 126 470 120 448 96Q490 113 460 141Q455 151 491 183L497 220ZM519 220C516 148 570 149 589 125Q580 153 557 170L542 220Z"/><path fill="#386960" d="M479 195C463 151 421 179 404 165C422 197 453 175 479 195ZM549 181Q549 146 584 139Z"/><g data-layer="breath">
+<path fill="none" stroke="#FFF7E6" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M540 117a3 3 0 1 0 .1 0M536 105a1.8 1.8 0 1 0 .1 0"/><ellipse cx="541" cy="127" rx="1.3" ry="1.3" fill="#FFF7E6"/><ellipse cx="546" cy="108" rx="1.1" ry="1.1" fill="#FFF7E6"/><ellipse cx="538" cy="98" rx="1.1" ry="1.1" fill="#FFF7E6"/>
+</g>
+
+</g>
+</g>
+</svg>

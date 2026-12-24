@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="The setting sun casts long shadows from three blades of grass."><title>Grass like sundials</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="wilds-gnomon-grass-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="wilds-gnomon-grass-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="wilds-gnomon-grass-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="wilds-gnomon-grass-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-wilds-gnomon-grass-dark-dust{50%{transform:translate(-3px,1px)}}
+.hero-motion [data-orb-hero="wilds-gnomon-grass-dark"] [data-layer="dust"]{animation:comet-wilds-gnomon-grass-dark-dust 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="wilds-gnomon-grass-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="518" cy="102" rx="57" ry="57" fill="#FF5041" data-fill="primary"/><g data-layer="dust">
+<g transform="translate(355 78) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="409" cy="110" rx="1.3" ry="1.3" fill="#FFF9EF" data-fill="text-primary"/><ellipse cx="559" cy="41" rx="1.4" ry="1.4" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<path fill="#603648" d="M0 185Q252 190 420 145Q535 149 600 113V220H0Z"/><path fill="#442D42" d="M0 215Q243 179 412 180Q486 177 600 144V220H0Z"/><path fill="#E8BBA4" d="M0 220L294 192Q526 170 600 152V220Z"/><path fill="#864F61" d="M434 220L529 178 600 163V220Z"/><path fill="#2D2033" d="M363 220L477 176 401 220ZM284 220Q390 192 475 175Q322 220 315 220ZM439 220L490 174 459 220Z"/><path fill="#161525" d="M472 179Q452 116 420 98Q458 100 476 174Q469 108 495 67Q483 126 476 176Q504 124 532 119Q505 134 479 176Z"/><path fill="#76B8FF" data-fill="accent" d="M475 170L481 111 478 147Z"/><path fill="none" stroke="#FFCE91" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M428 102Q453 112 468 163M488 82L478 136M481 171Q498 140 523 124"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A cable hoist lowers a red crate into a mountain valley."><title>The sky hook</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="summits-sky-hook-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="summits-sky-hook-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="summits-sky-hook-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="summits-sky-hook-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="summits-sky-hook-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-summits-sky-hook-dark-lamp{50%{opacity:.62}}
+.hero-motion [data-orb-hero="summits-sky-hook-dark"] [data-layer="lamp"]{animation:comet-summits-sky-hook-dark-lamp 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="summits-sky-hook-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="414" cy="130" rx="44" ry="44" fill="#FF5041" data-fill="primary"/><g transform="translate(339 51) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="528" cy="53" rx="1.4" ry="1.4" fill="#FFF9EF" data-fill="text-primary"/><path fill="#293E66" d="M0 181L236 170 346 111 432 167 507 127 528 142 600 99V220H0Z"/><path fill="#1B3255" d="M0 220L358 146 416 187 551 136 600 111V220Z"/><path fill="#0E233E" d="M143 220L308 156 363 101 403 185 455 220ZM456 220L600 102V220Z"/><path fill="#071221" d="M255 220L370 153 405 199 422 220ZM498 220L600 138V220Z"/><g transform="translate(381 172) rotate(0) scale(0.37)"><path fill="#071221" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(390 187) rotate(0) scale(0.26)"><path fill="#071221" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(551 185) rotate(0) scale(0.26)"><path fill="#071221" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(572 171) rotate(0) scale(0.43)"><path fill="#071221" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M353 116L365 65 375 128M356 107L371 96 361 86 368 81M354 67H380M365 59V66M365 66Q483 64 600 13M365 60Q483 58 600 7"/><path fill="#76B8FF" data-fill="accent" d="M448 47L486 41 481 58 456 61Z"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M461 60V92Q466 101 473 94V60M467 96v5q9 7 0 11q-5 0-5-5M469 111L440 135M469 111L499 131"/><path fill="#FF5041" data-fill="primary" d="M440 135L485 129 499 133V168L450 175 440 171Z"/><path fill="#76394B" d="M440 135L451 139V175L440 171Z"/><path fill="#FF997E" d="M440 135L485 129 499 133 451 139Z"/><path fill="none" stroke="#A4BFDF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M452 141L497 167M453 171L497 136M468 138V171"/><g data-layer="lamp">
+<ellipse cx="465" cy="52" rx="2.8" ry="2.8" fill="#FFF7E6"/>
+</g>
+
+</g>
+</g>
+</svg>

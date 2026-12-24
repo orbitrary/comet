@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A slender red crescent hangs above a solitary blue stone. A faint rim reveals the moon in shadow."><title>Rest under a young moon</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="quiet-moon-handrest-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="quiet-moon-handrest-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="quiet-moon-handrest-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="quiet-moon-handrest-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-quiet-moon-handrest-dark-light{50%{opacity:.38}}
+.hero-motion [data-orb-hero="quiet-moon-handrest-dark"] [data-layer="light"]{animation:comet-quiet-moon-handrest-dark-light 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="quiet-moon-handrest-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="343" cy="103" r="1.1" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(381 68) rotate(0) scale(5)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="529" cy="38" r="1.2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="554" cy="94" r="1.3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="568" cy="82" r="1" fill="#FFF9EF" data-fill="text-primary"/><circle cx="465" cy="90" r="64" fill="#0B1429"/><path fill="#FF5041" data-fill="primary" d="M433 34.57A64 64 0 1 0 514.03 131.14A64 64 0 0 1 433 34.57Z"/><path fill="none" stroke="#6D536F" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M439 31.52A64 64 0 0 1 518 125.87"/><g data-layer="light">
+<g transform="translate(537 67) rotate(0) scale(5.3)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(545 61) rotate(0) scale(2.1)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+<path fill="#3B3159" d="M0 189Q250 181 345 166Q436 152 513 169L600 148V220H0Z"/><path fill="#2D2446" d="M0 207Q241 183 373 182T600 169V220H0Z"/><path fill="#1B1630" d="M69 220L370 190 439 180 473 178 525 183 600 166V220Z"/><path fill="#0F0F21" d="M187 220L393 195 452 180 489 186 546 181 600 189V220Z"/><path fill="#484B84" d="M314 220L437 190 458 185 473 185 416 206Z"/><path fill="#0F0F21" d="M426 189L447 171 474 163 485 169 493 182 477 191Z"/><path fill="#76B8FF" data-fill="accent" d="M429 187L447 171 474 163 456 180Z"/><path fill="#C2B6D7" d="M433 184L447 171 474 163 454 173Z"/><path fill="#2D2446" d="M474 163L488 171 493 183 486 180Z"/><path fill="#0F0F21" d="M460 191L493 181 537 188Z"/>
+</g>
+</g>
+</svg>

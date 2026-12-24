@@ -12,7 +12,7 @@ const p=(d,c=R)=>'<path d="'+d+'" '+col(c)+'/>'
 const l=(d,w=6,c=W,dash='')=>'<path d="'+d+'" fill="none" '+col(c,'stroke')+' stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round"'+(dash?' stroke-dasharray="'+dash+'"':'')+'/>'
 const dot=(x,y,r,c=W)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" '+col(c)+'/>'
 const disc=(x=60,y=60,r=51,c=R)=>dot(x,y,r,c)
-const oval=(x,y,rx,ry,c=R)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" '+col(c)+'/>'
+const oval=(x,y,rx,ry,c=R,w=0)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+rx+'" ry="'+ry+'" '+(w?'fill="none" '+col(c,'stroke')+' stroke-width="'+w+'"':col(c))+'/>'
 const ring=(x,y,r,w=5,c=W)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="none" '+col(c,'stroke')+' stroke-width="'+w+'"/>'
 const box=(x,y,w,h,r=8,c=R)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" '+col(c)+'/>'
 const transform=(t,s)=>'<g transform="'+t+'">'+s+'</g>'

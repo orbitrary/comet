@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Beads of hot plasma fall along curved field lines towards two dark sunspots."><title>Rain back into the sun</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="beyond-coronal-rain-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="beyond-coronal-rain-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="beyond-coronal-rain-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="beyond-coronal-rain-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-beyond-coronal-rain-dark-light{50%{transform:translateY(3px)}}
+.hero-motion [data-orb-hero="beyond-coronal-rain-dark"] [data-layer="light"]{animation:comet-beyond-coronal-rain-dark-light 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="beyond-coronal-rain-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="341" cy="83" r="1.7" fill="#FFF9EF" data-fill="text-primary"/><circle cx="399" cy="62" r="1.1" fill="#76B8FF" data-fill="accent"/><circle cx="568" cy="38" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="383" cy="133" r="1" fill="#FFF9EF" data-fill="text-primary"/><circle cx="513" cy="31" r="1" fill="#FFF9EF" data-fill="text-primary"/><circle cx="357" cy="105" r="4" fill="#76B8FF" data-fill="accent"/><path fill="#FF997E" d="M192 220Q433 74 600 110V220Z"/><path fill="#FF5041" data-fill="primary" d="M215 220Q440 86 600 114V220Z"/><path fill="#FF997E" d="M326 183Q428 129 534 123Q487 130 467 142L447 142L459 136Q402 148 326 183"/><path fill="#B22735" d="M300 220Q443 151 600 156V220Z"/><path fill="#822438" d="M481 220Q544 191 600 188V220Z"/><g transform="translate(436 153) rotate(-14) scale(1)"><ellipse cx="0" cy="0" rx="23" ry="9" fill="#2D2033"/></g><g transform="translate(440 152) rotate(-14) scale(1)"><ellipse cx="0" cy="0" rx="14" ry="6" fill="#161525"/></g><g transform="translate(537 126) rotate(-5) scale(1)"><ellipse cx="0" cy="0" rx="17" ry="5" fill="#2D2033"/></g><g transform="translate(536 126) rotate(-5) scale(1)"><ellipse cx="0" cy="0" rx="10" ry="3" fill="#161525"/></g><path fill="#FF5041" data-fill="primary" d="M428 147C372 33 481-14 528 120C471 6 395 31 428 147"/><path fill="none" stroke="#FF997E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M420 145C379 4 499-5 534 125M437 150C404 56 460 33 525 122"/><path fill="none" stroke="#FFDBAE" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M451 148Q447 130 448 119M509 127L501 112"/><g data-layer="light">
+<circle cx="415" cy="97" r="3" fill="#FF997E"/><circle cx="424" cy="73" r="2" fill="#FF997E"/><circle cx="469" cy="69" r="2.4" fill="#FF997E"/><circle cx="508" cy="86" r="3.8" fill="#FF997E"/><circle cx="520" cy="108" r="2" fill="#FF997E"/><circle cx="430" cy="121" r="3" fill="#FF997E"/><path fill="none" stroke="#FF997E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M413 107l1 7m100-16 3 6"/>
+</g>
+
+</g>
+</g>
+</svg>

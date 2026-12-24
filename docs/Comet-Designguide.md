@@ -31,7 +31,7 @@ The [Comet palette](../catalog/colors.json) leads with red and uses blue for sma
 
 ### Motion belongs to the scene
 
-Give **every new panorama** one subtle, seamless loop in both brightness modes. Pick a detail the scene already explains. Let water glints drift, a star and its reflection brighten together, or a few bubbles rise. Keep the camera and text area still.
+Give every panorama subtle, seamless motion in both brightness modes. Pick a detail the scene already explains. Let water glints drift, a star and its reflection brighten together, or a few bubbles rise. Keep the camera and text area still.
 
 Assign the moving group a `data-layer` name and select an effect from [output.cjs](../tools/hero/output.cjs). Match the resting pose, direction and speed at the loop boundary. The built-in effects ease away from the original drawing and return to it. Watch the entire loop twice with the surrounding landscape visible. Inspect the turning point for clipping and the restart for jumps.
 
@@ -57,11 +57,14 @@ Run the following commands from the Comet repository root. The artwork tools use
 
 | Family | Source |
 | --- | --- |
+| Individual scenes in every family | [scenes/](../tools/hero/scenes/), one file per slug inside its family folder |
 | Bridge and manta studies | [tidal.cjs](../tools/hero/tidal.cjs) |
 | Quiet scenes, orbits and horizons | [classics/](../tools/hero/classics/) |
 | Coasts, summits, flight, wildlife, structures and celestial mechanics | [Family files](../tools/hero/) such as [coasts.cjs](../tools/hero/coasts.cjs). English metadata and motion settings are in [captions.cjs](../tools/hero/captions.cjs). |
 | Habitats, districts, routes and deep sky | [frontier.cjs](../tools/hero/frontier.cjs) |
 | Named celestial scenes | [Identity sources](../tools/identities/) |
+
+For individual scenes, look up the path in the catalog and drop the brightness suffix. For example, [district/crater-market.cjs](../tools/hero/scenes/district/crater-market.cjs) draws `district-crater-market` on a 600 × 220 grid. The builder doubles the coordinates and supplies the sky. Each entry in `tracks` targets a distinct layer with either a named `action` or a midpoint CSS `effect` and a duration in `seconds`. Keep fixed transforms on a surrounding group.
 
 For an existing scene, replace `tidal-strait` with its ID. The first command updates just the two drawings and their catalog entry. The other two commands verify the result.
 
@@ -79,7 +82,9 @@ Run `node tools/hero/build.cjs` without `--only`, then [export the translations]
 
 Each [celestial name](IDENTITIES.md) connects a panorama to a smaller illustration. Both images should work alone. In [Pyxis](../assets/hero/project/azimuth-light.svg) a star lines up with a channel. The [smaller illustration](../assets/illustrations/project/azimuth.svg) turns that direction into a compass needle. Preserve the idea even when the viewpoint changes. Keep project descriptions, names and badge frames out of the drawings.
 
-Use [names.txt](../tools/identities/names.txt) for labels and the matching file in [tools/identities/](../tools/identities/) for both drawings. The five source files are `bearing.cjs`, `spectra.cjs`, `seeds.cjs`, `voyage.cjs` and `apogee.cjs`. The [drawing helpers](../tools/identities/studio.cjs) interpret the colors and coordinates. Prefix the moving parts with `~`.
+For individual scenes such as Antlia, keep the name, category and bilingual description in [identities/outer.cjs](../tools/identities/outer.cjs). Use the same short ID for the [panorama filename](../tools/hero/scenes/project/antlia.cjs) and the [illustration key](../tools/illustrations/outer.cjs). The builders add the `project-` prefix.
+
+For pairs listed in [names.txt](../tools/identities/names.txt), edit both drawings in the matching file under [tools/identities/](../tools/identities/). The five source files are `bearing.cjs`, `spectra.cjs`, `seeds.cjs`, `voyage.cjs` and `apogee.cjs`. The [drawing helpers](../tools/identities/studio.cjs) interpret the colors and coordinates. Prefix the moving parts with `~`.
 
 For example, edit the `azimuth` entry in [bearing.cjs](../tools/identities/bearing.cjs) to work on Pyxis. Rebuild both drawings before updating the index. The index builder also writes the linked Markdown table.
 
@@ -121,6 +126,8 @@ Then select a project in **Panorama** and **Illustration** on a standard page in
 ## Preview the collection offline
 
 With Aurora installed beside Comet, run `node tools/atlas/build.cjs ../Aurora-Comet-Atlas.html` from the Comet root. Open the resulting HTML file locally to compare both collections and preview palette and motion choices. The atlas contains the bundled drawings, fonts and fixed profile pictures. Site-specific artwork stays on the Grav site.
+
+The atlas keeps the two themes' drawings separate even when their paths match. For example, search for `flight-space-elevator` in each illustration collection. With Comet active, `orb_svg('illustrations', 'flight-space-elevator')` selects Comet's drawing. Use `orb_svg('aurora:illustrations', 'flight-space-elevator')` to select Aurora's drawing explicitly.
 
 The atlas discovers SVGs in [assets/profiles/](../assets/profiles/). To give a new profile a German display name, add its filename without the extension to `profileTitles` in the [atlas builder](../tools/atlas/build.cjs). Unlisted files use their ID as the title. Drawings with local SVG IDs use separate image documents so the grid and the enlarged preview can show the same drawing together.
 

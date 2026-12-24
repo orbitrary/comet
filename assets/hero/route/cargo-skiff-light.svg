@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A skiff carries two strapped crates across a still inlet."><title>Cargo skiff on an ammonia lake</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="route-cargo-skiff-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="route-cargo-skiff-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="route-cargo-skiff-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="route-cargo-skiff-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="route-cargo-skiff-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="route-cargo-skiff-light"] [data-stroke="background-secondary"]{stroke:var(--orb-background-secondary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-route-cargo-skiff-light-reflections{50%{transform:translateX(3px)}}
+.hero-motion [data-orb-hero="route-cargo-skiff-light"] [data-layer="reflections"]{animation:comet-route-cargo-skiff-light-reflections 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="route-cargo-skiff-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="395" cy="111" r="46" fill="#F33E2E" data-fill="primary"/><g transform="translate(306 114) rotate(0) scale(3)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(495 67) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="545" cy="52" r="1" fill="#101D33" data-fill="text-primary"/><path fill="#B7DCD9" d="M0 185Q254 187 371 159L469 121 555 139 600 108V220H0Z"/><path fill="#73AFB4" d="M0 200Q288 194 415 165Q480 144 600 146V220H0Z"/><path fill="#112E43" d="M0 220l235-32 89-45 38 13 35 12-184 52Z"/><path fill="#296073" d="M0 220l263-44 66-21 49 9 25 8 63-4 69-22 65-42v116Z"/><path fill="#73AFB4" d="M0 220l335-49h265v49Z"/><path fill="#E3F4EF" d="M206 220l191-51 93 1-72 10 20 9-36-2-25 16 31 6-84 3 6 8Z"/><g data-layer="reflections">
+<g transform="translate(397 172) rotate(0) scale(0.55)"><path fill="#F33E2E" data-fill="primary" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(381 180) rotate(0) scale(0.43)"><path fill="#FB8B69" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(390 190) rotate(0) scale(0.26)"><path fill="#FB8B69" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(480 183) rotate(0) scale(1.12)"><path fill="#112E43" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(485 197) rotate(0) scale(0.65)"><path fill="#80BFD0" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(523 203) rotate(0) scale(0.71)"><path fill="#E3F4EF" d="M-53 0L45 -1L22 2L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+<g transform="translate(334 160) rotate(0) scale(0.31)"><path fill="#112E43" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(317 164) rotate(0) scale(0.49)"><path fill="#112E43" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(575 137) rotate(0) scale(0.37)"><path fill="#112E43" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(476 183)"><path fill="#112E43" d="M-82-19l167-7-29 26H-61Z"/><path fill="#F33E2E" data-fill="primary" d="M-77-16l153-5-7 8-141 3Z"/><path fill="none" stroke="#E3F4EF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-80-18l160-6"/><path fill="#11233D" d="M-16-21v-27H28l7 25Z"/><path fill="#1559E9" data-fill="accent" d="M14-50v-16h24l10 15Z"/><path fill="#071523" d="M10-19v-33h42l7 28Z"/><path fill="#C9DEFA" d="M14-48h18v14H14Zm21 0h12l7 14H35Z"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M31-63v-22m-8 9h15"/><path fill="#FB8B69" d="M31-84l17 4-17 3Z"/><g transform="translate(-54 -20)"><rect x="0" y="-29" width="27" height="29" rx="0" fill="#C73532"/><path fill="none" stroke="#FFF9EF" data-stroke="background-secondary" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M3-25l21 22M3-3l21-22"/></g><g transform="translate(-24 -21)"><rect x="0" y="-29" width="27" height="29" rx="0" fill="#FB8B69"/><path fill="none" stroke="#FFF9EF" data-stroke="background-secondary" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M3-25l21 22M3-3l21-22"/></g><circle cx="67" cy="-16" r="2" fill="#FFFCF5"/></g>
+</g>
+</g>
+</svg>

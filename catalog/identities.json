@@ -188,8 +188,8 @@
     "path": "assets/hero/project/press-light.svg",
     "dark": "assets/hero/project/press-dark.svg",
     "illustration": "assets/illustrations/project/press.svg",
-    "description": "A broad red arc is broken by the ice on the far side of the rift.",
-    "description_de": "Ein Eisbruch am Rand einer Schlucht teilt den roten Bogen am Himmel."
+    "description": "A broad red arc spans a blue fissure between icy peaks.",
+    "description_de": "Ein breiter roter Bogen überspannt eine blaue Spalte zwischen vereisten Gipfeln."
   },
   {
     "id": "project-scroll",
@@ -610,5 +610,149 @@
     "illustration": "assets/illustrations/project/asterism.svg",
     "description": "Three red stars guide a sailboat along a ribbon of light between two snowy peaks.",
     "description_de": "Drei rote Sterne weisen einem Segelboot den Weg über eine Lichtspur zwischen zwei verschneiten Gipfeln."
+  },
+  {
+    "id": "project-aegaeon",
+    "title": "Aegaeon",
+    "title_de": "Aegaeon",
+    "category": "Moon",
+    "category_de": "Mond",
+    "path": "assets/hero/project/aegaeon-light.svg",
+    "dark": "assets/hero/project/aegaeon-dark.svg",
+    "illustration": "assets/illustrations/project/aegaeon.svg",
+    "description": "A blue moonlet gleams in a thin arc of dust beyond the broad rings of Saturn.",
+    "description_de": "Ein kleiner blauer Mond leuchtet in einem dünnen Staubbogen jenseits der breiten Saturnringe."
+  },
+  {
+    "id": "project-antlia",
+    "title": "Antlia",
+    "title_de": "Antlia",
+    "category": "Constellation",
+    "category_de": "Sternbild",
+    "path": "assets/hero/project/antlia-light.svg",
+    "dark": "assets/hero/project/antlia-dark.svg",
+    "illustration": "assets/illustrations/project/antlia.svg",
+    "description": "A feather hangs in a bell jar connected by a narrow pipe to the brass cylinder of an air pump.",
+    "description_de": "Unter einer Glasglocke schwebt eine Feder. Ein dünnes Rohr verbindet die Glocke mit dem Messingzylinder einer Luftpumpe."
+  },
+  {
+    "id": "project-arrokoth",
+    "title": "Arrokoth",
+    "title_de": "Arrokoth",
+    "category": "Kuiper belt object",
+    "category_de": "Kuipergürtelobjekt",
+    "path": "assets/hero/project/arrokoth-light.svg",
+    "dark": "assets/hero/project/arrokoth-dark.svg",
+    "illustration": "assets/illustrations/project/arrokoth.svg",
+    "description": "Two rust-coloured worlds touch at a bright seam as a small probe flies past Arrokoth.",
+    "description_de": "Eine kleine Sonde fliegt an Arrokoth vorbei, dessen zwei rostrote Hälften sich an einer hellen Naht berühren."
+  },
+  {
+    "id": "project-hippocamp",
+    "title": "Hippocamp",
+    "title_de": "Hippocamp",
+    "category": "Moon",
+    "category_de": "Mond",
+    "path": "assets/hero/project/hippocamp-light.svg",
+    "dark": "assets/hero/project/hippocamp-dark.svg",
+    "illustration": "assets/illustrations/project/hippocamp.svg",
+    "description": "The curled tail of a seahorse echoes the curve of a blue wave behind it.",
+    "description_de": "Der eingerollte Schwanz eines Seepferdchens nimmt die Form der blauen Welle hinter ihm auf."
+  },
+  {
+    "id": "project-ijiraq",
+    "title": "Ijiraq",
+    "title_de": "Ijiraq",
+    "category": "Moon",
+    "category_de": "Mond",
+    "path": "assets/hero/project/ijiraq-light.svg",
+    "dark": "assets/hero/project/ijiraq-dark.svg",
+    "illustration": "assets/illustrations/project/ijiraq.svg",
+    "description": "Dark rings cross the lower edge of the faceted moon Ijiraq.",
+    "description_de": "Dunkle Ringe kreuzen den unteren Rand des kantigen Mondes Ijiraq."
+  },
+  {
+    "id": "project-methone",
+    "title": "Methone",
+    "title_de": "Methone",
+    "category": "Moon",
+    "category_de": "Mond",
+    "path": "assets/hero/project/methone-light.svg",
+    "dark": "assets/hero/project/methone-dark.svg",
+    "illustration": "assets/illustrations/project/methone.svg",
+    "description": "A narrow blue shadow follows the rounded rim of Methone inside concentric orbits.",
+    "description_de": "Ein schmaler blauer Schatten säumt den abgerundeten Rand von Methone inmitten konzentrischer Bahnen."
+  },
+  {
+    "id": "project-neso",
+    "title": "Neso",
+    "title_de": "Neso",
+    "category": "Moon",
+    "category_de": "Mond",
+    "path": "assets/hero/project/neso-light.svg",
+    "dark": "assets/hero/project/neso-dark.svg",
+    "illustration": "assets/illustrations/project/neso.svg",
+    "description": "A distant red point marks Neso on a long orbit around a striped planet.",
+    "description_de": "Ein ferner roter Punkt markiert Neso auf einer lang gestreckten Bahn um einen gestreiften Planeten."
+  },
+  {
+    "id": "project-noctua",
+    "title": "Noctua",
+    "title_de": "Noctua",
+    "category": "Historical constellation",
+    "category_de": "Historisches Sternbild",
+    "path": "assets/hero/project/noctua-light.svg",
+    "dark": "assets/hero/project/noctua-dark.svg",
+    "illustration": "assets/illustrations/project/noctua.svg",
+    "description": "A red-eyed owl spreads its wings over a mountain ridge.",
+    "description_de": "Eine Eule mit roten Augen breitet über einem Bergkamm die Flügel aus."
+  },
+  {
+    "id": "project-quadrans",
+    "title": "Quadrans",
+    "title_de": "Quadrans",
+    "category": "Historical constellation",
+    "category_de": "Historisches Sternbild",
+    "path": "assets/hero/project/quadrans-light.svg",
+    "dark": "assets/hero/project/quadrans-dark.svg",
+    "illustration": "assets/illustrations/project/quadrans.svg",
+    "description": "A quarter-circle scale with a fine pointer is set into a rock face.",
+    "description_de": "Eine Viertelkreisskala mit einem feinen Zeiger ist in einen Felsen eingelassen."
+  },
+  {
+    "id": "project-rangifer",
+    "title": "Rangifer",
+    "title_de": "Rangifer",
+    "category": "Historical constellation",
+    "category_de": "Historisches Sternbild",
+    "path": "assets/hero/project/rangifer-light.svg",
+    "dark": "assets/hero/project/rangifer-dark.svg",
+    "illustration": "assets/illustrations/project/rangifer.svg",
+    "description": "A reindeer with branching red antlers strides across a green ridge.",
+    "description_de": "Ein Rentier mit verzweigtem rotem Geweih schreitet über einen grünen Bergrücken."
+  },
+  {
+    "id": "project-reticulum",
+    "title": "Reticulum",
+    "title_de": "Reticulum",
+    "category": "Constellation",
+    "category_de": "Sternbild",
+    "path": "assets/hero/project/reticulum-light.svg",
+    "dark": "assets/hero/project/reticulum-dark.svg",
+    "illustration": "assets/illustrations/project/reticulum.svg",
+    "description": "A tilted sight frames a red crosshair and a blue point.",
+    "description_de": "Ein rotes Fadenkreuz und ein blauer Punkt sind in einem geneigten Visier zu sehen."
+  },
+  {
+    "id": "project-selam",
+    "title": "Selam",
+    "title_de": "Selam",
+    "category": "Moon",
+    "category_de": "Mond",
+    "path": "assets/hero/project/selam-light.svg",
+    "dark": "assets/hero/project/selam-dark.svg",
+    "illustration": "assets/illustrations/project/selam.svg",
+    "description": "The red twin lobes of Selam orbit a larger brown asteroid.",
+    "description_de": "Die beiden verbundenen roten Hälften von Selam umkreisen einen größeren braunen Asteroiden."
   }
 ]

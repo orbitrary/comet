@@ -2,7 +2,21 @@
 
 ## [Unreleased]
 
-### Added
+### v0.1.1
+
+#### Added
+
+- Added 162 panoramas with day and night drawings and 213 illustrations, with English and German editor labels.
+- Paired 12 of the new panoramas with matching illustrations under the same celestial names.
+
+#### Fixed
+
+- Kept parent and child artwork with matching paths separate in the offline atlas, including SVG downloads.
+- Corrected the description of the red arc above the ice in `project-press` (Tethys).
+
+### v0.1.0
+
+#### Added
 
 - Introduced the Orbitrary identity for Grav 2.x with a red and blue palette, light and dark variants, logos, wordmarks, favicons and profile images.
 - Added 153 panoramas and 201 illustrations. The collection includes 51 matching pairs for celestial identities such as Asterism.
@@ -11,7 +25,7 @@
 - Added a preview manifest recording the Aurora and Comet revisions and a guide for updating and rolling back the pair.
 - Added automatic integration checks against the latest commit on Aurora's preview branch.
 
-### Changed
+#### Changed
 
 - Exposed Aurora’s inherited page visibility controls and optional sharing metadata in Comet’s editor.
 - Updated the generated forms and compiled styles for Aurora's navigation, documentation, API references, journals, galleries and courses.
@@ -23,7 +37,7 @@
 - Standardised the palette ID on `comet` and the empty state style on `mascot`.
 - Reused the original still poses for shared parts across the mascot scenes, removing twelve duplicate source files.
 
-### Fixed
+#### Fixed
 
 - Kept the mobile menu links visible while Alpine is unavailable.
 - Aligned the child stylesheet imports with the parent build so Comet needs no separate Tailwind installation.
@@ -32,3 +46,11 @@
 - Matched atlas profile names by file ID and isolated SVGs with local IDs in repeated previews.
 - Updated Git ignore rules to include the compiled stylesheet that supplies the Comet palette.
 - Removed the hardcoded release number from the offline atlas.
+
+### v0.0.0
+
+#### Added
+
+- Initial preview
+
+## Releases

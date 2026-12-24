@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A ribbon of steam rises from a scarlet lava lake between pale mineral shelves and the broken rim of a caldera."><title>The pale caldera</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="horizons-pale-caldera-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="horizons-pale-caldera-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="horizons-pale-caldera-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="horizons-pale-caldera-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-horizons-pale-caldera-light-light{50%{transform:translateX(2px)}}
+.hero-motion [data-orb-hero="horizons-pale-caldera-light"] [data-layer="light"]{animation:comet-horizons-pale-caldera-light-light 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="horizons-pale-caldera-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="489" cy="90" r="66" fill="#FB8B69"/><g transform="translate(360 61) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="410" cy="44" r="1" fill="#101D33" data-fill="text-primary"/><circle cx="564" cy="69" r="1.3" fill="#101D33" data-fill="text-primary"/><circle cx="300" cy="126" r="0.9" fill="#101D33" data-fill="text-primary"/><path fill="#E3C6AE" d="M0 191L260 176 325 138 347 145 381 106 415 82 447 96 478 134 508 111 541 104 583 69 600 60V220H0Z"/><path fill="#BB8271" d="M0 209L297 181 342 152 382 123 415 82 426 109 461 145 518 122 559 101 600 67V220H0Z"/><path fill="#76495B" d="M0 220L267 206 330 172 388 138 412 98 419 118 455 145 427 143 347 167 314 186 507 145 575 94 600 81V220Z"/><path fill="#312438" d="M346 168L390 140 413 100 391 149ZM406 144L422 129 442 143ZM480 144L551 123 600 93V151L533 137Z"/><path fill="#E3C6AE" d="M63 220L276 193 353 157 441 133 521 125 600 141V220Z"/><path fill="#FFF0D7" d="M235 220L353 161 424 141 526 129 598 143 579 174 545 197 444 220Z"/><path fill="#BB8271" d="M249 220L349 170 420 146 530 133 592 146 558 183 480 203 409 220Z"/><path fill="#76495B" d="M277 220L383 161 445 144 519 136 585 147 568 171 531 186 480 199Z"/><path fill="#312438" d="M336 199L376 179 404 157 482 146 540 145 573 149 511 177Z"/><path fill="#F33E2E" data-fill="primary" d="M323 205L390 173 453 155 516 146 569 153 538 177 482 190 420 193 369 208Z"/><path fill="#FB8B69" d="M341 198L390 173 453 155 516 146 552 151 512 151 470 157 394 177ZM353 201L443 189 495 181 529 166 526 175 491 185 413 194Z"/><path fill="#FFCF81" d="M391 183L450 169 475 168 516 156 546 155 504 163 498 168 452 173 406 182 428 182 384 189ZM464 182L508 173 515 174 495 180Z"/><path fill="#FFF0D7" d="M67 220L241 206 332 167 299 192 357 179 320 198 283 203 364 201 472 193 548 175 600 139V220Z"/><path fill="#E3C6AE" d="M287 220L323 206 407 203 375 220ZM394 220L484 196 566 173 600 153V220Z"/><path fill="#76495B" d="M0 220L289 202 328 189 300 208 397 206 362 220ZM446 220L489 204 534 201 600 167V220Z"/><path fill="#312438" d="M277 220L323 210 369 213 344 220ZM502 220L525 205 544 207 600 183V220Z"/><path fill="#FFF0D7" d="M333 207L348 197 365 198 386 208ZM381 207L396 201 410 203 417 209Z"/><path fill="#312438" d="M340 205L349 197 358 200 368 207ZM380 207L396 201 391 208Z"/><g data-layer="light">
+<path fill="#E3F4EF" d="M472 168C425 128 503 110 470 79Q450 61 462 48Q455 63 480 77C522 102 448 127 472 168Z"/><path fill="#FFF3D7" d="M482 156C482 121 541 106 505 76Q548 101 494 131Z"/><path fill="#E3F4EF" d="M456 157Q433 141 460 114Q443 138 456 157Z"/>
+</g>
+<path fill="none" stroke="#FFF3D7" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M455 172L478 168 492 168M395 182L441 172M499 164L520 161"/>
+</g>
+</g>
+</svg>

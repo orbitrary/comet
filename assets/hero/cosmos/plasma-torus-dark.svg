@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A volcanic moon feeds a broad band of charged particles around a striped giant."><title>A moon feeds the torus</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="cosmos-plasma-torus-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="cosmos-plasma-torus-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="cosmos-plasma-torus-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#FF5041)}
+[data-orb-hero="cosmos-plasma-torus-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="cosmos-plasma-torus-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-cosmos-plasma-torus-dark-light{50%{opacity:.65}}
+.hero-motion [data-orb-hero="cosmos-plasma-torus-dark"] [data-layer="light"]{animation:comet-cosmos-plasma-torus-dark-light 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="cosmos-plasma-torus-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="354" cy="70" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="558" cy="45" r="1.3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="550" cy="137" r="1.5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="432" cy="156" r="1.2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="401" cy="49" r="1.4" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(461 95) rotate(-18) scale(1)"><g transform="translate(0 0) rotate(0) scale(1)"><ellipse cx="0" cy="0" rx="130" ry="36" fill="#254758"/></g><g transform="translate(0 0) rotate(0) scale(1)"><ellipse cx="0" cy="0" rx="115" ry="22" fill="#101D33" data-fill="background-secondary"/></g><g transform="translate(0 0) rotate(0) scale(1)"><ellipse rx="123" ry="29" fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="0.8"/></g><circle cx="0" cy="0" r="66" fill="#061923"/><path fill="#0F273B" d="M-66 3Q-7-21 65 6L63 19Q-11 2-66 15M-50-42Q0-60 52-39Q11-50-50-42"/><path fill="#235570" d="M-63-14Q-23-33 63-17Q-5-27-63-9M-54 38Q0 22 55 35Q-11 30-54 38"/><path fill="#163844" d="M-130 0A130 36 0 0 0 130 0H115A115 22 0 0 1-115 0Z"/><path fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M-123 0A123 29 0 0 0 123 0"/><circle cx="-88" cy="19" r="15" fill="#FF5041" data-fill="primary"/><path fill="#FF997E" d="M-83 8Q-67-11-55 0Q-67-2-74 13L-67 12L-70 15L-88 12Z"/><g data-layer="light">
+<path fill="none" stroke="#FF997E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M-79 2Q-72-9-59-5M-67 4l8 3"/><circle cx="84" cy="-20" r="6" fill="#76B8FF" data-fill="accent"/>
+</g>
+</g><path fill="#254758" d="M0 220Q416 211 600 143V220Z"/><path fill="#0F273B" d="M72 220Q415 213 600 160V220Z"/><path fill="#061923" d="M282 220Q492 198 600 167V220Z"/>
+</g>
+</g>
+</svg>

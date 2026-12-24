@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A tied mailbag waits beside the open doorway of a roadside post."><title>Last post for the outpost</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="route-outpost-postbag-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="route-outpost-postbag-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="route-outpost-postbag-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="route-outpost-postbag-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="route-outpost-postbag-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="route-outpost-postbag-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#FF5041)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-route-outpost-postbag-dark-window{50%{opacity:.61}}
+.hero-motion [data-orb-hero="route-outpost-postbag-dark"] [data-layer="window"]{animation:comet-route-outpost-postbag-dark-window 10s ease-in-out infinite}
+@keyframes comet-route-outpost-postbag-dark-motion{50%{opacity:.61}}
+.hero-motion [data-orb-hero="route-outpost-postbag-dark"] [data-layer="motion"]{animation:comet-route-outpost-postbag-dark-motion 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="route-outpost-postbag-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="460" cy="72" rx="50" ry="50" fill="#FF5041" data-fill="primary"/><path fill="#FFF9EF" data-fill="text-primary" d="M337 95.4q0 3.6 3.6 3.6q-3.6 0 -3.6 3.6q0 -3.6 -3.6 -3.6q3.6 0 3.6 -3.6Z"/><ellipse cx="378" cy="54" rx="1.2" ry="1.2" fill="#FFF9EF" data-fill="text-primary"/><path fill="#603648" d="M0 194L285 174 392 111 466 149 600 92V220H0Z"/><path fill="#442D42" d="M14 220L318 183 425 128 524 158 600 127V220Z"/><path fill="#161525" d="M252 220L374 179 466 166 600 156V220Z"/><path fill="#E8BBA4" d="M294 220L396 189 505 178 475 188 384 220ZM488 182L600 173V180L529 190 489 188Z"/><path fill="#442D42" d="M493 172L468 220H419L485 171Z"/><path fill="#2D2033" d="M458 162V109L501 80 549 117V174Z"/><path fill="#161525" d="M549 174V117L579 108V163Z"/><path fill="#FF5041" data-fill="primary" d="M442 119L501 71 540 76 593 111 541 120 501 85 454 119Z"/><path fill="#B93445" d="M501 71L540 76 593 111 541 120Z"/><path fill="#FF9973" d="M501 71L540 76 550 82 508 77Z"/><path fill="none" stroke="#E8BBA4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M536 76V51M528 60H547M530 69L544 54"/><path fill="#E8BBA4" d="M473 168V115H505V170Z"/><path fill="#161525" d="M476 166V118H502V170Z"/><path fill="#442D42" d="M502 170L516 177V124L502 118Z"/><path fill="#76B8FF" data-fill="accent" d="M520 133L538 135V151L520 149ZM555 131L571 128V143L555 147Z"/><path fill="none" stroke="#E8BBA4" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M529 134V150M520 141L538 143M563 129V145M555 139L571 135"/><path fill="#161525" d="M458 161L550 172 534 178 445 167Z"/><path fill="#E8BBA4" d="M458 161L546 172 542 174 451 164ZM466 167L511 173 506 176 461 170ZM458 173L504 179 498 182 453 176Z"/><g data-layer="window">
+<ellipse cx="500" cy="104" rx="4" ry="4" fill="#FFE5A6"/><path fill="#FFE5A6" d="M476 118L480 121V165L476 166Z"/>
+</g>
+<g data-layer="motion">
+<path fill="#E8F4FF" d="M534 135q0 4 4 4q-4 0 -4 4q0 -4 -4 -4q4 0 4 -4Z"/>
+</g>
+<path fill="#161525" d="M391 205L328 220H419L451 202Z"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="3" stroke-linecap="round" d="M393 176C360 191 361 218 404 203M415 128Q376 132 380 175"/><path fill="#FF5041" data-fill="primary" d="M392 210C371 207 369 194 383 175Q399 148 396 138L375 118 393 119 400 111 409 119 423 112 432 120 420 139C450 154 460 185 449 204Q418 212 392 210Z"/><path fill="#B93445" d="M381 116L401 131 396 120 412 124 430 117 417 135 399 135ZM397 139Q401 156 386 187L396 183Q386 201 408 206L448 201Q428 216 389 209Q369 203 379 182Z"/><path fill="#FF9973" d="M411 140Q437 152 445 179L423 156 426 164ZM402 112L414 119 427 115 412 124Z"/><path fill="none" stroke="#161525" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M396 133L422 136M397 137L419 140"/><path fill="none" stroke="#161525" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M402 137Q375 148 381 136Q385 126 402 137Q373 159 386 158Q396 159 402 137L420 151M401 138Q386 157 395 173"/><path fill="#E8F4FF" d="M401 166L437 160 440 183 405 188Z"/><path fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="2.1" d="M401 166L422 177 437 160M404 188L416 174M440 183L427 172"/>
+</g>
+</g>
+</svg>

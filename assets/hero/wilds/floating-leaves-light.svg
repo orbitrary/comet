@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Red petals and two veined leaves drift among fine ripples on a mountain pool."><title>Leaves on the floating garden</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="wilds-floating-leaves-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="wilds-floating-leaves-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="wilds-floating-leaves-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="wilds-floating-leaves-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-wilds-floating-leaves-light-ripples{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="wilds-floating-leaves-light"] [data-layer="ripples"]{animation:comet-wilds-floating-leaves-light-ripples 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="wilds-floating-leaves-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="458" cy="129" rx="47" ry="47" fill="#F33E2E" data-fill="primary"/><g transform="translate(525 64) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="401" cy="82" rx="1.6" ry="1.6" fill="#101D33" data-fill="text-primary"/><path fill="#B7DCD9" d="M0 196L289 177 356 120 434 161 528 120 600 87V220H0Z"/><path fill="#296073" d="M0 219L262 196 389 148 434 161 484 159 600 118V220Z"/><path fill="#E3F4EF" d="M83 220L390 161H512L483 165 600 161V220Z"/><path fill="#73AFB4" d="M192 220L386 208 360 204 398 194 365 187 421 173 316 184ZM600 189L567 200 522 220H600Z"/><g data-layer="ripples">
+<g transform="translate(457 163) scale(0.43)"><path fill="#FB8B69" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(448 169) scale(0.26)"><path fill="#FB8B69" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(475 175) scale(0.32)"><path fill="#FB8B69" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><path fill="none" stroke="#296073" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M396 194Q340 204 449 204T470 190M491 183Q535 179 556 183T516 192"/>
+</g>
+<path fill="#112E43" d="M373 196Q408 181 454 188Q437 204 373 196ZM491 186Q518 177 546 185Q523 194 491 186Z"/><path fill="#386960" d="M376 195Q417 170 454 187Q420 202 376 195ZM491 185Q522 170 548 183Q518 192 491 185Z"/><path fill="none" stroke="#E3F4EF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M380 194L450 186M401 191l11-8m3 7 11 4m68-10 48-3m-31 2 9-5"/><path fill="#F33E2E" data-fill="primary" d="M447 185Q469 169 482 181Q472 192 447 185ZM473 192Q502 201 491 189L481 187ZM508 200Q523 194 535 199Q528 204 508 200Z"/><path fill="#1559E9" data-fill="accent" d="M438 200L468 197 451 201Z"/>
+</g>
+</g>
+</svg>
