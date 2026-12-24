@@ -1276,6 +1276,17 @@
     "alt_de": "Ein blauer Satellit markiert die Stunde in einer gewaltigen Sichel aus Stein."
   },
   {
+    "id": "project-asterism",
+    "title": "Asterism",
+    "title_de": "Asterism",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/hero/project/asterism-light.svg",
+    "dark": "assets/hero/project/asterism-dark.svg",
+    "alt": "Three red stars guide a sailboat along a ribbon of light between two snowy peaks.",
+    "alt_de": "Drei rote Sterne weisen einem Segelboot den Weg über eine Lichtspur zwischen zwei verschneiten Gipfeln."
+  },
+  {
     "id": "habitat-mantis",
     "title": "Butterfly meadow",
     "title_de": "Falterwiese",

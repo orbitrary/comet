@@ -1,6 +1,6 @@
 # Illustrations
 
-Choose from 200 illustrations in 14 series. Each drawing occupies a transparent 320 × 200 canvas with a red central shape, an orbital line and a small blue satellite. The [illustration catalog](../catalog/illustrations.json) lists searchable IDs, file paths and titles in English and German.
+Choose from 201 illustrations in 14 series. Each drawing occupies a transparent 320 × 200 canvas with a red central shape, an orbital line and a small blue satellite. The [illustration catalog](../catalog/illustrations.json) lists searchable IDs, file paths and titles in English and German.
 
 ## Add an illustration to a page
 
@@ -44,7 +44,7 @@ For text and gallery modules, a valid local `image` takes priority. Use `alt` fo
 | Celestial names | [Pyxis](../assets/illustrations/project/azimuth.svg) | `project-azimuth` |
 | After hours | [Arcade cabinet](../assets/illustrations/afterhours/controller.svg) | `afterhours-controller` |
 
-The [50 celestial names](IDENTITIES.md) share their IDs with matching panoramas. For a state message or a mascot, use the separate [state and pose catalogs](States.md).
+The [51 celestial names](IDENTITIES.md) share their IDs with matching panoramas. For a state message or a mascot, use the separate [state and pose catalogs](States.md).
 
 ## Place an illustration in a template
 

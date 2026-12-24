@@ -598,5 +598,17 @@
     "illustration": "assets/illustrations/project/pendulum.svg",
     "description": "A small blue satellite marks the hour inside a huge crescent of stone.",
     "description_de": "Ein blauer Satellit markiert die Stunde in einer gewaltigen Sichel aus Stein."
+  },
+  {
+    "id": "project-asterism",
+    "title": "Asterism",
+    "title_de": "Asterism",
+    "category": "Asterism",
+    "category_de": "Asterismus",
+    "path": "assets/hero/project/asterism-light.svg",
+    "dark": "assets/hero/project/asterism-dark.svg",
+    "illustration": "assets/illustrations/project/asterism.svg",
+    "description": "Three red stars guide a sailboat along a ribbon of light between two snowy peaks.",
+    "description_de": "Drei rote Sterne weisen einem Segelboot den Weg über eine Lichtspur zwischen zwei verschneiten Gipfeln."
   }
 ]

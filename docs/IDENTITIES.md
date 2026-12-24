@@ -1,6 +1,6 @@
 # Celestial names
 
-Each of the 50 names pairs a panorama in two brightness modes with a small illustration. Use the same ID in `hero.art` for the [panorama](Hero.md) and `orb.art` for the [illustration](Illustrations.md) on a standard page. For example, `project-azimuth` selects Pyxis. The ID stays the same in every language.
+Each of the 51 names pairs a panorama in two brightness modes with a small illustration. Use the same ID in `hero.art` for the [panorama](Hero.md) and `orb.art` for the [illustration](Illustrations.md) on a standard page. For example, `project-azimuth` selects Pyxis. The ID stays the same in every language.
 
 Choose the name and artwork independently of any project purpose. The drawings interpret the names freely. Star positions and paths are schematic. Check name and domain availability before adopting a public identity.
 
@@ -56,6 +56,7 @@ Choose the name and artwork independently of any project purpose. The drawings i
 | **Metis** | Moon | `project-gravity` | [Day](../assets/hero/project/gravity-light.svg) · [Night](../assets/hero/project/gravity-dark.svg) · [Illustration](../assets/illustrations/project/gravity.svg) |
 | **Helene** | Moon | `project-equinox` | [Day](../assets/hero/project/equinox-light.svg) · [Night](../assets/hero/project/equinox-dark.svg) · [Illustration](../assets/illustrations/project/equinox.svg) |
 | **Perdita** | Moon | `project-pendulum` | [Day](../assets/hero/project/pendulum-light.svg) · [Night](../assets/hero/project/pendulum-dark.svg) · [Illustration](../assets/illustrations/project/pendulum.svg) |
+| **Asterism** | Asterism | `project-asterism` | [Day](../assets/hero/project/asterism-light.svg) · [Night](../assets/hero/project/asterism-dark.svg) · [Illustration](../assets/illustrations/project/asterism.svg) |
 
 ## Name references
 

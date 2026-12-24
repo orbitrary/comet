@@ -1552,6 +1552,14 @@
     "path": "assets/illustrations/project/pendulum.svg"
   },
   {
+    "id": "project-asterism",
+    "title": "Asterism",
+    "title_de": "Asterism",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/asterism.svg"
+  },
+  {
     "id": "afterhours-controller",
     "title": "Arcade cabinet",
     "title_de": "Spielautomat",

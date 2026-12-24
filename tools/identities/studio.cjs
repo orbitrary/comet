@@ -40,5 +40,5 @@ const paintings=names.map(([id,title,category])=>{
  plates.delete(id)
  return {id,title,category,...p}
 })
-if(plates.size || paintings.length!==50)throw Error('Check joined titles and plates')
+if(plates.size || paintings.length<50)throw Error('Check joined titles and plates')
 module.exports=paintings

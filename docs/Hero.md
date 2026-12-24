@@ -1,6 +1,6 @@
 # Panoramas
 
-Select a panorama in the **Comet** tab of a standard page, blog, post, modular page or hero module. The 152 entries in the [panorama catalog](../catalog/hero.json) each include a light and a dark drawing. The page switches between them automatically.
+Select a panorama in the **Comet** tab of a standard page, blog, post, modular page or hero module. The 153 entries in the [panorama catalog](../catalog/hero.json) each include a light and a dark drawing. The page switches between them automatically.
 
 ## Add a panorama
 

@@ -4,7 +4,7 @@ const fs=require('node:fs'),path=require('node:path')
 const root=path.resolve(__dirname,'../..')
 const paintings=require('./studio.cjs')
 const catalog=name=>new Map(JSON.parse(fs.readFileSync(path.join(root,'catalog',name+'.json'),'utf8')).map(row=>[row.id,row]))
-const categories={Star:'Stern',Moon:'Mond',Constellation:'Sternbild'}
+const categories={Star:'Stern',Moon:'Mond',Constellation:'Sternbild',Asterism:'Asterismus'}
 const heroes=catalog('hero'),images=catalog('illustrations'),seen=new Set()
 const entries=paintings.map(({id:slug,title,category,en,de})=>{
  const id='project-'+slug,category_de=categories[category],h=heroes.get(id),img=images.get(id)
@@ -23,7 +23,7 @@ function output(p,s){
 const intro=[
  '# Celestial names',
  '',
- 'Each of the 50 names pairs a panorama in two brightness modes with a small illustration. Use the same ID in `hero.art` for the [panorama](Hero.md) and `orb.art` for the [illustration](Illustrations.md) on a standard page. For example, `project-azimuth` selects Pyxis. The ID stays the same in every language.',
+ 'Each of the '+entries.length+' names pairs a panorama in two brightness modes with a small illustration. Use the same ID in `hero.art` for the [panorama](Hero.md) and `orb.art` for the [illustration](Illustrations.md) on a standard page. For example, `project-azimuth` selects Pyxis. The ID stays the same in every language.',
  '',
  'Choose the name and artwork independently of any project purpose. The drawings interpret the names freely. Star positions and paths are schematic. Check name and domain availability before adopting a public identity.',
  '',

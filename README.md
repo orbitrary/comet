@@ -74,9 +74,9 @@ This page uses the Star atlas palette. Remove `orb.palette` to inherit the neare
 
 | Guide | What it covers |
 | --- | --- |
-| [Panoramas](docs/Hero.md) | 152 scenes with separate light and dark drawings, page images and motion |
-| [Illustrations](docs/Illustrations.md) | 200 small drawings across 14 series |
-| [Celestial names](docs/IDENTITIES.md) | 50 named pairs drawn from the panoramas and illustrations |
+| [Panoramas](docs/Hero.md) | 153 scenes with separate light and dark drawings, page images and motion |
+| [Illustrations](docs/Illustrations.md) | 201 small drawings across 14 series |
+| [Celestial names](docs/IDENTITIES.md) | 51 named pairs drawn from the panoramas and illustrations |
 | [Empty states and poses](docs/States.md) | 50 states with a choice of illustration or mascot, plus 50 independent poses |
 | [Avatars](docs/Avatars.md) | Ready-made profile pictures and a local PHP avatar generator |
 | [Art direction](docs/Comet-Designguide.md) | Composition, animation, source files and review steps for new artwork |

@@ -48,3 +48,4 @@ moonrise|Dione|Moon
 gravity|Metis|Moon
 equinox|Helene|Moon
 pendulum|Perdita|Moon
+asterism|Asterism|Asterism
