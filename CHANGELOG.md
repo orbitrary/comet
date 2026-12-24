@@ -8,9 +8,12 @@
 - Added 153 panoramas and 201 illustrations. The collection includes 51 matching pairs for celestial identities such as Asterism.
 - Added 50 empty states with neutral illustrations and optional Comet artwork, plus 50 standalone mascot poses. Both mascot collections include still and animated variants.
 - Supplied English and German artwork descriptions, drawing tools, an offline preview atlas, validation checks and design guidelines.
+- Added a preview manifest recording the Aurora and Comet revisions and a guide for updating and rolling back the pair.
+- Added automatic integration checks against the latest commit on Aurora's preview branch.
 
 ### Changed
 
+- Exposed Aurora’s inherited page visibility controls and optional sharing metadata in Comet’s editor.
 - Updated the generated forms and compiled styles for Aurora's navigation, documentation, API references, journals, galleries and courses.
 - Converted Comet into an Aurora child theme. Aurora supplies shared layouts, plugin integrations, editor labels and artwork discovery.
 - Combined Comet and Aurora artwork in the editor while keeping brand assets, palette defaults and mascot artwork in Comet.
@@ -22,6 +25,7 @@
 
 ### Fixed
 
+- Kept the mobile menu links visible while Alpine is unavailable.
 - Aligned the child stylesheet imports with the parent build so Comet needs no separate Tailwind installation.
 - Assigned explicit IDs to the six panoramas in the *Quiet horizons* series so reordering them preserves saved selections.
 - Kept the IDs and paths of all 34 frontier panoramas stable when inserting or moving drawings.
