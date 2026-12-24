@@ -36,7 +36,7 @@ function leuchtfeuer({d,n,sky,w,lit,r,b,warm,gold,pale,mid,deep}){
  return s
 }
 
-function hafen({d,n,sky,w,lit,r,b,warm,gold,pale,mid,deep}){
+function hafen({d,n,sky,lit,r,b,warm,gold,deep}){
  const dusk=d?'#372D50':'#E3B1A2',rock=d?'#332946':'#745580',haze=d?'#553D61':'#9A709A',metal=d?'#5679AC':'#90C0EF',light=d?gold:lit,water=d?'#2B4469':'#739ED2',iron=d?'#173259':'#3F6391'
  let s=G('himmelskoerper',stars([[633,54,9,b],[702,139,3],[813,51,2,r],[895,102,6],[962,22,2],[1028,65,2],[1164,152,8],[1114,72,2],[783,120,2],[666,211,3]],d?lit:n)+C(851,238,116,r)+P(warm,'M735 236H967A116 116 0 0 1 735 236')+bars(sky,[[694,213,94],[724,202,98,5],[944,189,39,4],[728,255,36,3],[813,263,104,4]]))
  s+=G('silhouette',P(dusk,'M0 377H335L400 363L517 359L603 308L671 293L713 262L792 292L841 277L882 314L984 213L1024 251L1141 172L1200 189V440H0Z')+P(haze,'M451 385L666 324L713 262L693 311L755 302L803 329L872 295L944 284L1038 217L1052 253L1141 172L1200 228V440H451Z')+P(rock,'M499 365L597 340V291H608V304H632V273H649V295H657V319H688V316H755V299H776V277H789V300H800V235H820V286H870V259H925V214H972V262H983V212H1126V262H1164V202H1200V440H499Z'))
@@ -60,7 +60,7 @@ function hafen({d,n,sky,w,lit,r,b,warm,gold,pale,mid,deep}){
  return s
 }
 
-function gezeiten({d,n,sky,w,lit,r,b,warm,gold,pale,mid,deep}){
+function gezeiten({d,n,sky,lit,r,b,warm,gold}){
  const dusk=d?'#202349':'#795DAA',paleMoon=d?'#C3B1F7':'#8870D4',moon=d?'#896AE8':'#684CAF',back=d?'#373260':'#DABCE3',glint=d?'#FBADCA':'#FFD0AB',lagoon=d?'#443B89':'#AD9BE6',water=d?'#293068':'#7D6ECA'
  let s=G('himmelskoerper',stars([[618,61,2],[703,123,9],[649,226,2],[741,82,2],[859,37,8,r],[922,103,2],[1083,49,6],[1155,95,2],[1102,163,9,b],[1157,179,2],[818,166,2],[752,221,2],[986,32,1.8]],d?lit:n)+C(992,167,119,r)+P(warm,'M873 167H1111A119 119 0 0 1 873 167Z')+P(gold,'M898 240H1086A119 119 0 0 1 898 240Z')+C(960,131,18,'#FF7750')+C(934,168,7,'#FE7851')+C(1016,87,9,'#FF7750')+bars(sky,[[808,188,127,4],[856,198,100,2],[1071,134,92,4],[1057,124,47,2],[1060,228,104,4]])+M(-14,-5,1,C(816,119,60,paleMoon)+P(moon,'M856 74A60 60 0 0 1 773 161Q845 185 856 74Z')+C(797,101,12,moon)+C(826,87,4,moon)+C(840,122,6,moon))+star(736,173,10,r))
  s+=G('ferne',P(back,'M0 371L236 356L469 362L548 340L608 329L653 290L689 286L741 236L786 273L833 279L866 249L893 272L949 265L1014 302L1111 240L1152 242L1200 187V440H0Z')+P(lagoon,'M648 329L742 236L734 271L756 282L737 292L824 302L867 249L846 299L1014 321L1111 240L1100 270L1129 268L1200 205V440H648Z')+P(dusk,'M677 341L800 303L868 310L897 284L926 292L962 316L1021 319L1109 273L1147 254L1200 202V440H677Z'))
@@ -71,7 +71,7 @@ function gezeiten({d,n,sky,w,lit,r,b,warm,gold,pale,mid,deep}){
  return s
 }
 
-function eis({d,n,sky,w,lit,r,b,warm,gold,pale,mid,deep}){
+function eis({d,n,sky,lit,r,b,warm,gold,pale,mid}){
  const ice=d?'#6ED5D9':'#A0F1E7',snow=d?'#BDECF6':'#E3FAFE',blue=d?'#2B799E':'#45C2D3',sea=d?'#174572':'#2687B5',shadow=d?'#102E54':'#17567C',slab=d?'#235779':'#6DBAD5',cold=d?'#2E6393':'#9ADDE8'
  let s=G('himmelskoerper',stars([[636,99,2],[681,66,8,b],[711,211,2],[789,37,2],[943,63,8],[1100,42,3],[1167,86,8,r],[1025,198,2],[854,64,2]],d?lit:n)+C(819,168,87,r)+P(warm,'M732 169H906A87 87 0 0 1 732 169Z')+bars(sky,[[672,143,115,5],[738,153,80],[868,127,81],[879,115,73,4]])+C(713,187,13,b))
  const ridge=P(pale,'M0 391L340 384L516 342L611 337L683 287L710 293L787 233L804 244L859 214L912 239L979 188L1006 197L1060 117L1103 152L1200 89V440H0Z')+P(cold,'M417 394L687 311L787 233L773 278L791 275L776 299L833 249L864 261L981 190L1069 133L1200 249V440H400Z')

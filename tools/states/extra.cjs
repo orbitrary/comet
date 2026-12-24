@@ -1,5 +1,8 @@
 // Free-standing, original scenes for stores, media libraries, teams, help desks and devices.
-const {ink,fur,stripe,red,blue,white,paper,silver,sky,sand,group,place,pivot,shape,solid,line,dot,oval,rect,star,dashed,tag,pieces,grip,paw,standing,arm,shine,alert,music,letters,heart,globe,mug,flag,box,camera,hero,carry,run,leap,rope,seated,paws,hunched,doze,tray,throwArcs}=require('./studio.cjs')
+const {
+  ink, stripe, red, blue, white, paper, silver, sky, sand, place, pivot, shape, solid, line, dot, oval, rect, star, dashed, pieces, grip, paw, standing,
+  arm, shine, alert, music, letters, heart, globe, box, camera, hero, carry, run, leap, rope, seated, hunched, doze, tray, throwArcs
+} = require('./studio.cjs')
 const scene={}
 scene.cart=c=>{
  const wire=solid('M-263-72H275L217 76H-225Z',sky,12)+line('M-186-72L-157 75M-77-72L-66 75M37-72L30 75M156-72L136 75M-239 3H248',ink,9)

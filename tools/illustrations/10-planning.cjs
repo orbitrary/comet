@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,A,I,S,p,l,dot,disc,oval,ring,box,g,tr,rep,star,gear,sun}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,ring,box,g,tr,rep,star,gear}=require('./primitives.cjs')
 module.exports=['Planning and progress','Planung und Fortschritt',[
   ['flag','Milestone','Meilenstein',2,
     l('M22 10V109M5 110H39',7,R)+p('M30 19C61-8 81 40 112 13V68C77 95 64 48 30 74Z')+star(55,40,14)],

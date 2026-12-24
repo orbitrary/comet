@@ -1,7 +1,9 @@
 // Stage dimensions are 1280 × 800. The body and props are assembled in
 // local coordinates, so a tilt uses a shoulder pivot instead of a page pivot.
 const f=require('./figur.cjs')
-const {ink,fur,stripe,red,blue,white,paper,silver,sky,sand,group,place,pivot,shape,solid,line,dot,oval,rect,star,dashed,tag,pieces,grip,paw,standing}=f
+const {
+  ink, red, blue, white, paper, sky, sand, group, place, pivot, shape, solid, line, dot, oval, rect, star, pieces, grip, paw, standing
+} = f
 const arm=(ax,ay,x,y,flip=false,angle=0,k=1,open=false)=>{
  const sx=(ax+x)/2+(flip?14:-14),sy=(ay+y)/2+24
  return line('M'+ax+' '+ay+'Q'+sx+' '+sy+' '+x+' '+y,ink,65*k)+(open?paw:grip)(x,y,angle,k,flip)
@@ -12,7 +14,6 @@ const music=(c,x,y,angle=0,k=1,color=blue)=>c.drift(place(x,y,line('M-26 26V-34L
 const letters=(x,y,n=3,color=blue,step=34)=>[...Array(n)].map((_,i)=>place(x,y+i*step,line('M0 0h'+(i===n-1?82:147),color,11))).join('')
 const heart=(color=red)=>solid('M0 82C-12 71-106 10-98-44Q-81-109 0-58Q81-109 98-44C106 10 12 71 0 82Z',color,9)+line('M-76-29Q-74-58-45-53',white,10)
 const globe=(x=0,y=0,k=1)=>place(x,y,dot(0,0,119,sky,10)+oval(0,0,63,119,'none',9,blue)+line('M-104-44Q0-8 104-44M-104 44Q0 8 104 44',blue,9),-19,k)
-const mug=(color=paper)=>solid('M39-37H79C118-37 120 33 65 35H43Z',paper,9)+solid('M-80-60H70V8Q70 64 5 64H-19Q-80 64-80 8Z',color)+star(-4,0,34,color===blue?paper:blue)
 const flag=(c,color=blue)=>line('M0 230V-174',ink,15)+dot(0,-181,18,red,7)+
  c.tilt(solid('M0-157C75-223 132-91 206-160V-25C135 44 66-77 0-21Z',color)+star(87,-89,46,paper),'fabric',0,-93,4,6.6)
 const box=(x,y,k=1)=>place(x,y,rect(-124,-108,248,216,15,sand)+shape('M-117-25H117V-70H-117Z',paper)+
@@ -72,4 +73,4 @@ function tray(c,obj,{x=640,y=524,top=395,tilt=13,eyes=6,d=143,scale=1,back='',un
 function throwArcs(c,x=243,y=152){
  return c.drift(place(x,y,line('M-5 35Q44 4 91 0M-16 99Q-6 69 43 53',blue,11),-11),'swoosh',6,1)
 }
-module.exports={...f,arm,shine,alert,music,letters,heart,globe,mug,flag,box,camera,hero,carry,run,leap,rope,seated,paws,hunched,doze,tray,throwArcs}
+module.exports={...f,arm,shine,alert,music,letters,heart,globe,flag,box,camera,hero,carry,run,leap,rope,seated,paws,hunched,doze,tray,throwArcs}

@@ -1,22 +1,22 @@
-/* Orbitrary · Leise Horizonte · SVG 1200 x 440 */
-const M=[
+// Each scene carries its published slug so reordering cannot change a saved selection.
+const scenes=[
  {
-  "id": "umlauf",
+  "id": "orbit",
   "name": "Umlauf",
   "desc": "Ein blauer Satellit zieht seine Bahn über bewaldeten Hügeln und einer roten Sonne."
  },
  {
-  "id": "gezeiten",
+  "id": "tides",
   "name": "Gezeiten",
   "desc": "Die rote Sonne setzt sich als dreifache Wellenlinie in einem See fort."
  },
  {
-  "id": "luftpost",
+  "id": "airmail",
   "name": "Luftpost",
   "desc": "Ein kleiner blauer Papierflieger zieht einen Bogen über grüne Hügel."
  },
  {
-  "id": "funk",
+  "id": "broadcast",
   "name": "Funkfeuer",
   "desc": "Eine kleine Funkbake sendet drei Bögen durch die untergehende Sonne."
  },
@@ -26,7 +26,7 @@ const M=[
   "desc": "Zwei geschwungene Linien führen zwischen blauen Bergrücken zu einem roten Sonnenaufgang."
  },
  {
-  "id": "sichel",
+  "id": "crescent",
   "name": "Sichel",
   "desc": "Eine schmale rote Sichel steht über violetten Dünen. Ein Punkt bewegt sich entlang ihrer Bahn."
  }
@@ -40,16 +40,15 @@ const star=(x,y,n,c)=>T(x,y,n,P(c,'M-1 0Q-.08 -.08 0 -1Q.08 -.08 1 0Q.08 .08 0 1
 const pine=(x,y,h,c)=>T(x,y,h/100,P(c,'M-2.5 0V-12H-22L-12 -38L-18 -36L-9 -61L-12 -59L0 -100L12 -59L9 -61L18 -36L12 -38L22 -12H2.5V0Z'))
 
 const palette=dark=>({
- dark,p:dark?'#101D33':'#FFF9EF',n:dark?'#C1CEE4':'#23385A',b:dark?'#76B8FF':'#1559E9',r:dark?'#FF5041':'#F33E2E',
- line:dark?'#9FB3D4':'#374D70',star:dark?'#D2E5FF':'#425878',land:dark?'#071221':'#172B46'
+ p:dark?'#101D33':'#FFF9EF',n:dark?'#C1CEE4':'#23385A',b:dark?'#76B8FF':'#1559E9',r:dark?'#FF5041':'#F33E2E',
+ line:dark?'#9FB3D4':'#374D70',land:dark?'#071221':'#172B46'
 })
 function draw(id,dark=false){
- const m=M.find(a=>a.id===id)
  const {p,n,b,r,line,land}=palette(dark)
  const sun=(x,y,s)=>C(x,y,s,r)
 
  let s=G('himmel','<rect width="1200" height="440" fill="'+p+'"/>')
- if(id==='umlauf'){
+ if(id==='orbit'){
   const far=dark?'#293E66':'#BDCEE6',middle=dark?'#1B3255':'#7696BE',deep=dark?'#0E233E':'#36577F'
   s+=G('abend',sun(954,293,76)+star(1093,111,6,b)+C(777,225,2.4,n)+C(970,85,1.9,n))
   const f='M589 345C635 77 1034 45 983 327'
@@ -61,7 +60,7 @@ function draw(id,dark=false){
   s+=G('kiefern',pine(1060,342,50,land)+pine(1139,321,83,land)+pine(1167,315,57,land))
 
   s+=G('vordergrund',P(land,'M0 410C257 399 383 439 614 416C783 398 903 367 1026 338Q1122 305 1200 307V440H0Z'))
- }else if(id==='gezeiten'){
+ }else if(id==='tides'){
   const far=dark?'#363D65':'#BBB9D4',ridge=dark?'#252C50':'#757BA7',water=dark?'#13233F':'#E6E7F1',edge=dark?'#080F24':'#252F57',ice=dark?'#839ABE':'#6A7EAD'
   s+=G('abend',sun(934,277,80)+star(780,176,6,n)+C(1044,133,2.5,b))
   s+=G('ufer',P(far,'M0 356L240 359L418 344L574 327L656 312L720 314L795 322L841 332H1200V440H0ZM986 332L1070 310L1097 313L1164 281L1200 266V371H986Z')+P(ridge,'M0 365L253 357L443 340L574 339L649 316L702 321L775 340L935 348L1036 328L1120 285L1156 288L1200 273V440H0Z'))
@@ -74,7 +73,7 @@ function draw(id,dark=false){
   s+=G('steg',P(land,'M586 329H765V335H586ZM684 335H690V354H684ZM745 335H751V360H745ZM597 335H603V362H597Z')+P(ridge,'M729 362H758L749 365H699ZM682 354H696L684 356H673Z'))
 
   s+=G('vorne',P(land,'M0 361L321 390L585 338L638 329L657 342L625 354L667 361L554 371L449 405L206 440H0ZM876 440L1010 413L1109 406L1200 377V440Z'))
- }else if(id==='luftpost'){
+ }else if(id==='airmail'){
   const far=dark?'#254B59':'#A0C9C4',mid=dark?'#193844':'#538F90',front=dark?'#0D2835':'#245963',end=dark?'#071822':'#123341'
   s+=G('sonne',sun(867,328,58)+C(1016,80,2.3,n)+star(1136,157,6,b))
   s+=G('flugbahn',L(line,2,'M580 357C713 219 889 326 1026 156'))
@@ -83,7 +82,7 @@ function draw(id,dark=false){
   s+=G('ferne',P(far,'M0 391C302 429 377 309 603 349C700 367 814 387 909 341C1029 286 1126 269 1200 283V440H0Z'))
   s+=G('huegel',P(mid,'M0 384C246 408 407 331 621 331C785 331 938 412 1200 366V440H0Z')+P(front,'M0 409C300 431 353 359 530 374C745 393 848 437 1033 362Q1133 326 1200 329L1200 440H0Z'))
   s+=G('nah',P(end,'M0 439Q127 391 238 397C391 403 431 449 736 427C928 412 1092 339 1200 372V440H0Z'))
- }else if(id==='funk'){
+ }else if(id==='broadcast'){
   const back=dark?'#56334A':'#DABFAD',mid=dark?'#392942':'#AF7969',near=dark?'#241D34':'#67485A'
   s+=G('sonne',sun(934,265,89)+C(1082,165,3,b)+star(790,158,5,n))
   const arcs=[21,39,57].map(v=>L(p,4,'M'+(v*.65)+' '+(-v*.76)+' A'+v+' '+v+' 0 0 1 '+(v*.65)+' '+(v*.76))).join('')
@@ -104,7 +103,7 @@ function draw(id,dark=false){
   s+=G('hang',P(land,'M0 400L260 394L400 404L520 400L689 380L472 434L458 440H0Z'))
 
   s+=G('fels',P(land,'M734 440L917 396L972 352L1004 352L1041 330L1090 325L1200 270V440Z'))
- }else if(id==='sichel'){
+ }else if(id==='crescent'){
   const far=dark?'#382C52':'#CCBBD6',mid=dark?'#241E3C':'#8F77AA',front=dark?'#110F25':'#493865',deep=dark?'#070D1E':'#24203C'
   s+=G('bahn',L(line,1.6,'M597 337C698 217 993 159 1183 241Q1215 255 1245 274')+C(680,272.23,9,p)+C(680,272.23,6,b)+C(1124,125,2.5,n))
   s+=G('finsternis',sun(921,205,85)+C(942,190,78,p)+C(942,190,75,dark?'#040B19':'#172440')+star(996,138,10,p)+star(996,138,7,dark?'#FFD9D0':n))
@@ -113,7 +112,7 @@ function draw(id,dark=false){
    P(front,'M0 393C249 420 309 354 504 382C707 414 779 348 887 353C1027 358 1088 416 1200 344V440H0Z')+
    P(deep,'M0 414C228 422 391 382 609 415C838 449 1011 343 1200 349V440H0Z'))
  }
- return '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="'+m.desc+'">\n'+s+'</svg>'
+ return '\n'+s
 }
-module.exports={draw,M}
+module.exports={draw,scenes}
 

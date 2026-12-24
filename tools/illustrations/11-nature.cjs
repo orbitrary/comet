@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,A,I,S,p,l,dot,disc,oval,ring,box,g,tr,rep,star,gear,sun}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,oval,box,g,tr,rep,star,sun}=require('./primitives.cjs')
 module.exports=['Nature and weather','Natur und Wetter',[
   ['rain','Rain','Regen',3,
     p('M26 76A23 23 0 0 1 25 30A35 35 0 0 1 92 25A26 26 0 0 1 91 76Z')+

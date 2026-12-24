@@ -5,13 +5,13 @@ const assert = require('node:assert/strict')
 const root = path.resolve(__dirname, '../..')
 const read = file => fs.readFileSync(path.join(root, file), 'utf8')
 const rows = JSON.parse(read('catalog/hero.json'))
-const ids = new Set()
+const catalogue = new Map()
 const files = new Set()
 const shapes = new Set()
 for (const row of rows) {
-  assert(/^[a-z0-9-]+$/.test(row.id) && !ids.has(row.id), row.id)
+  assert(/^[a-z0-9-]+$/.test(row.id) && !catalogue.has(row.id), row.id)
   assert(row.title && row.alt && row.category && row.title_de && row.alt_de && row.category_de, row.id)
-  ids.add(row.id)
+  catalogue.set(row.id, row)
   for (const [mode, file] of [['light', row.path], ['dark', row.dark]]) {
     assert(file.endsWith('-'+mode+'.svg') && /^assets\/hero\/[a-z0-9-]+\/[a-z0-9-]+\.svg$/.test(file), file)
     assert(!files.has(file), file)
@@ -28,5 +28,14 @@ for (const row of rows) {
     }
   }
 }
-assert(ids.size >= 150)
-console.log(ids.size+' distinct compositions · '+files.size+' SVGs in the catalogue')
+assert(catalogue.size, 'Empty panorama collection')
+// A reordered source must still publish each drawing under its declared family and slug.
+for (const [family, en, de, [slug, title]] of require('./frontier.cjs')) {
+  const id = family + '-' + slug
+  const row = catalogue.get(id)
+  assert(row, 'Missing panorama ' + id)
+  assert.deepEqual([row.category, row.category_de, row.title], [en, de, title], id)
+  assert.equal(row.path, 'assets/hero/' + family + '/' + slug + '-light.svg')
+  assert.equal(row.dark, 'assets/hero/' + family + '/' + slug + '-dark.svg')
+}
+console.log(catalogue.size+' distinct compositions · '+files.size+' SVGs in the catalogue')

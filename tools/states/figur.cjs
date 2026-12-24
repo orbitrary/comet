@@ -1,4 +1,4 @@
-// Vektorbauteile für Comet. Die ursprünglichen Posen bleiben unter parts/ unangetastet.
+// Reuse the still poses as named parts for scenes and additional poses.
 const fs=require('node:fs'),path=require('node:path')
 const ink='#101D33',fur='#808B9E',stripe='#46536A',red='#F33E2E',blue='#1559E9',paper='#FFF4DF',white='#FFFEFA',silver='#B5C4DF',sky='#CDDAF3',sand='#F1DDBB'
 const group=(tf,s)=>'<g transform="'+tf+'">'+s+'</g>'
@@ -16,29 +16,27 @@ const dashed=(d,c=blue,w=7,pat='1 20')=>'<path fill="none" stroke="'+c+'" stroke
 const tag=(name,s)=>'<g data-part="'+name+'">'+s+'</g>'
 const esc=v=>v.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;')
 const archives={}
-// Scanne die namensgebenden Gruppen der zwölf originalen SVGs. Nur bei diesen
-// mitgelieferten, geschlossenen Vorlagen verwenden, nicht mit beliebigen Uploads.
+// Extract nested groups from the bundled originals. This assumes their exact SVG structure.
 function pieces(name){
  if(archives[name])return archives[name]
- const s=fs.readFileSync(path.join(__dirname,'parts','Comet-'+name+'.svg'),'utf8')
+ const s=fs.readFileSync(path.join(__dirname,'../poses/originals/Statisch','Comet-'+name+'.svg'),'utf8')
   .replaceAll(/id="komet-[^-"]+?-([^"]+)"/g,'data-part="$1"')
   .replaceAll(/\sid="komet-[^"]+"/g,'')
  const find=(text,name)=>{
    let idx=text.indexOf('<g data-part="'+name+'"')
-   if(idx<0)throw Error('Fehlendes Bauteil '+name)
+   if(idx<0)throw Error('Missing part '+name)
    let n=0
    for(const hit of text.slice(idx).matchAll(/<\/?g(?: |>)[^<]*/g)){
      if(hit[0].startsWith('</g>')){if(!--n)return text.slice(idx,idx+hit.index+4)}
      else n++
    }
-   throw Error('Unvollständige Gruppe '+name)
+   throw Error('Unclosed group '+name)
  }
  const blocks={};for(const [,key] of s.matchAll(/data-part="([^"]+)"/g))blocks[key]=find(s,key)
  const cut=(...ids)=>ids.map(id=>{if(!blocks[id])throw Error(name+' / '+id);return blocks[id]}).join('')
- cut.parts=blocks
  cut.edit=(id,edits)=>Object.entries(edits).reduce((svg,[k,next])=>{
    const src=cut(k)
-   if(!svg.includes(src))throw Error(id+' enthält '+k+' nicht.')
+   if(!svg.includes(src))throw Error(id+' does not contain '+k)
    return svg.replace(src,next)
  },cut(id))
  return (archives[name]=cut)
@@ -89,7 +87,7 @@ function stage(meta){
  }
  return {motion,turn,move,tilt,drift,glint,blink,head,namedFace,tail,scarf,build}
 }
-// Hand und Körper lassen sich unabhängig versetzen. Die Gesten liegen über dem Objekt.
+// Position the paws independently so they can overlap an object.
 function grip(x,y,angle=0,factor=1,flip=false){
  const hand=pieces('Post')('pfote-links')
  return place(x,y,group((flip?'scale(-1 1) ':'')+'translate(-390 -490)',hand),angle,factor)
@@ -103,5 +101,5 @@ function standing({tail,scarf},flip=false){
  const sw=group('translate(-718 -6) rotate(-1 1183 630)',tail('Winken',flip?-6:6))
  return sw+scarf('Winken')+w('koerper','hinterpfote-links','hinterpfote-rechts','schal')
 }
-module.exports={ink,fur,stripe,red,blue,white,paper,silver,sky,sand,group,place,pivot,shape,solid,line,dot,oval,rect,star,dashed,tag,pieces,stage,grip,paw,standing}
+module.exports={ink,fur,stripe,red,blue,white,paper,silver,sky,sand,group,place,pivot,shape,solid,line,dot,oval,rect,star,dashed,pieces,stage,grip,paw,standing}
 

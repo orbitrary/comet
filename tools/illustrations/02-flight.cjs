@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,A,I,S,p,l,dot,disc,oval,ring,box,g,tr,rep,star,gear,sun}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,oval,ring,box,g,rep,star}=require('./primitives.cjs')
 module.exports=['Spaceflight','Raumfahrt',[
   ['rocket','Rocket launch','Raketenstart',12,
     p('M60 0C87 19 90 60 74 91H46C30 60 33 19 60 0Z M38 46L20 72V100L46 84Z M82 46 100 72V100L74 84Z')+

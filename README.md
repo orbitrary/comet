@@ -9,7 +9,9 @@ Comet is a Grav 2 theme for publishing with the Orbitrary visual identity. A red
 
 ## Install Comet
 
-Comet requires **Grav 2.x** and **[Aurora](https://github.com/orbitrary/aurora)**. Check the [theme dependencies](blueprints.yaml) for compatible versions. Aurora provides the page layouts, navigation, plugin integrations, fonts, icons and scripts. Comet supplies its own palette, artwork, branding and editor choices. All theme assets are served locally.
+Comet requires **Grav 2.2.43 or later in the 2.x series** and **[Aurora](https://github.com/orbitrary/aurora)**. Check the [theme dependencies](blueprints.yaml) for compatible versions. Aurora provides the page layouts, navigation, plugin integrations, fonts, icons and scripts. Comet supplies its own palette, artwork, branding and editor choices. All theme assets are served locally.
+
+Aurora supplies the dynamic artwork choices and shared editor labels. Keep site translations in `user/languages/`.
 
 1. Install Aurora in `user/themes/aurora/`. Check that `user/themes/aurora/aurora.php` exists.
 2. Place the contents of this repository in `user/themes/comet/`. The file `comet.php` should sit directly in that directory.
@@ -74,11 +76,12 @@ This page uses the Star atlas palette. Remove `orb.palette` to inherit the neare
 
 | Guide | What it covers |
 | --- | --- |
+| [Add a project identity](docs/Artwork.md) | Three trusted SVGs, optional translations and a cache clear |
 | [Panoramas](docs/Hero.md) | 153 scenes with separate light and dark drawings, page images and motion |
 | [Illustrations](docs/Illustrations.md) | 201 small drawings across 14 series |
 | [Celestial names](docs/IDENTITIES.md) | 51 named pairs drawn from the panoramas and illustrations |
 | [Empty states and poses](docs/States.md) | 50 states with a choice of illustration or mascot, plus 50 independent poses |
-| [Avatars](docs/Avatars.md) | Ready-made profile pictures and a local PHP avatar generator |
+| [Profile pictures](docs/Profiles.md) | Four Orbitrary profile pictures in SVG and PNG formats |
 | [Art direction](docs/Comet-Designguide.md) | Composition, animation, source files and review steps for new artwork |
 
 ## Maintain a site

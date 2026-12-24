@@ -1,49 +1,88 @@
-const fs=require('node:fs'),path=require('node:path')
-const {execFileSync}=require('node:child_process')
-const dest=path.resolve(process.argv[2]||'Aurora-Comet-Atlas.html')
-process.chdir(path.join(__dirname,'../../..'))
-const read=f=>fs.readFileSync(f,'utf8')
-const data={aurora:{},comet:{},images:{},palette:{}}
-const store=(theme,url)=>{
- if(data.images[url] && data.images[url]!==read(theme+'/'+url))throw Error('Asset collision '+url)
- return data.images[url]??=read(theme+'/'+url)
+'use strict'
+
+const fs = require('node:fs')
+const path = require('node:path')
+
+const root = path.resolve(__dirname, '../../..')
+const destination = path.resolve(process.argv[2] || 'Aurora-Comet-Atlas.html')
+const read = file => fs.readFileSync(file, 'utf8')
+const data = {aurora: {}, comet: {}, images: {}, palette: {}}
+const brandTitles = {
+  wordmark: 'Wortmarke',
+  mark: 'Bildmarke',
+  app: 'App-Icon',
+  maskable: 'Maskierbares Icon',
+  'wordmark-dark': 'Wortmarke · Nacht',
+  'mark-dark': 'Bildmarke · Nacht',
+  'wordmark-white': 'Wortmarke · Weiß',
+  'wordmark-black': 'Wortmarke · Schwarz'
 }
-for(let theme of ['aurora','comet']){
- const index=data[theme]
- for(let set of ['hero','illustrations','icons','states','poses','identities','colors']){
-  let file=theme+'/catalog/'+set+'.json'
-  if(!fs.existsSync(file))continue
-  let rows=JSON.parse(read(file))
-  if(set==='colors'){Object.assign(data.palette,rows);continue}
-  for(let item of rows)for(let k of ['path','dark','comet','illustration','static'])if(item[k])store(theme,item[k])
-  index[set]=rows
- }
- index.brand=['wordmark','mark','app','maskable','wordmark-dark','mark-dark','wordmark-white','wordmark-black'].map((id,i)=>{
-  const p='assets/brand/'+(theme==='comet'?'orbitrary/':'')+id+'.svg'
-  const name=theme+'/'+p
-  data.images[name]=read(name)
-  return {id,title:['Wortmarke','Bildmarke','App-Icon','Maskierbares Icon','Wortmarke · Nacht','Bildmarke · Nacht','Wortmarke · Weiß','Wortmarke · Schwarz'][i],path:name}
- })
+const profileTitles = {
+  '1-versteck': 'Versteck',
+  '2-nachtwache': 'Nachtwache',
+  '3-kopfueber': 'Kopfüber',
+  '4-durchblick': 'Durchblick'
 }
-let t=data.comet
-t.icons=data.aurora.icons
-t.profiles=fs.readdirSync('comet/assets/profiles').sort().filter(k=>k.endsWith('.svg')).map((k,i)=>{
- let p='assets/profiles/'+k;store('comet',p)
- return {title:['Versteck','Nachtwache','Kopfüber','Durchblick'][i],id:k.slice(0,-4),path:p}
-})
-let temp=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'atlas-comet-'))
-execFileSync('php',['comet/tools/avatars/avatar.php','--batch',temp,'250'])
-t.avatars=fs.readdirSync(temp).filter(k=>k.endsWith('.svg')).sort().map((file,i)=>{
- let p='avatars/'+file;data.images[p]=read(temp+'/'+file)
- return {title:'Comet '+(i+1),id:file.slice(0,-4),path:p}
-})
-fs.rmSync(temp,{recursive:true})
-let fonts=''
-for(let [name,slug] of [['NunitoSans','nunito-sans'],['SpaceGrotesk','space-grotesk']]){
- const src=fs.readFileSync('aurora/assets/fonts/'+name+'/'+slug+'-latin-wght-normal.woff2')
- fonts+='@font-face{font-family:'+name+';font-weight:300 900;font-display:swap;src:url(data:font/woff2;base64,'+src.toString('base64')+') format("woff2")}'
+
+function store(theme, url) {
+  const source = read(path.join(root, theme, url))
+  if (Object.hasOwn(data.images, url) && data.images[url] !== source) {
+    throw Error('Asset collision ' + url)
+  }
+  data.images[url] = source
 }
-const base='comet/tools/atlas/'
-const html=read(base+'index.html').replace('/*STYLES*/',()=>fonts+read(base+'atlas.css')).replace('/*CODE*/',()=>read(base+'atlas.js')).replace('/*DATA*/',()=>JSON.stringify(data).replaceAll('</script','<\\/script'))
-fs.writeFileSync(dest,html)
-console.log(Object.keys(data.images).length,'sources',html.length,'characters')
+
+function collect(theme) {
+  const index = data[theme]
+  for (const set of ['hero', 'illustrations', 'icons', 'states', 'poses', 'identities', 'colors']) {
+    const file = path.join(root, theme, 'catalog', set + '.json')
+    if (!fs.existsSync(file)) continue
+    const rows = JSON.parse(read(file))
+    if (set === 'colors') {
+      Object.assign(data.palette, rows)
+      continue
+    }
+    for (const item of rows) {
+      for (const key of ['path', 'dark', 'comet', 'illustration', 'static']) {
+        if (item[key]) store(theme, item[key])
+      }
+    }
+    index[set] = rows
+  }
+  const folder = theme === 'comet' ? 'comet/assets/brand/orbitrary/' : 'aurora/assets/brand/'
+  index.brand = Object.entries(brandTitles).map(([id, title]) => {
+    const url = folder + id + '.svg'
+    data.images[url] = read(path.join(root, url))
+    return {id, title, path: url}
+  })
+}
+
+function profiles() {
+  const folder = path.join(root, 'comet/assets/profiles')
+  return fs.readdirSync(folder).filter(file => file.endsWith('.svg')).sort().map(file => {
+    const id = path.basename(file, '.svg')
+    const url = 'assets/profiles/' + file
+    const title = Object.hasOwn(profileTitles, id) ? profileTitles[id] : id
+    store('comet', url)
+    return {title, id, path: url}
+  })
+}
+
+function font(name, slug) {
+  const file = path.join(root, 'aurora/assets/fonts', name, slug + '-latin-wght-normal.woff2')
+  const src = fs.readFileSync(file).toString('base64')
+  return '@font-face{font-family:' + name + ';font-weight:300 900;font-display:swap;src:url(data:font/woff2;base64,' + src + ') format("woff2")}'
+}
+
+collect('aurora')
+collect('comet')
+data.comet.icons = data.aurora.icons
+data.comet.profiles = profiles()
+
+const fonts = font('NunitoSans', 'nunito-sans') + font('SpaceGrotesk', 'space-grotesk')
+const html = read(path.join(__dirname, 'index.html'))
+  .replace('/*STYLES*/', () => fonts + read(path.join(__dirname, 'atlas.css')))
+  .replace('/*CODE*/', () => read(path.join(__dirname, 'atlas.js')))
+  .replace('/*DATA*/', () => JSON.stringify(data).replaceAll('<', '\\u003c'))
+fs.writeFileSync(destination, html)
+console.log(Object.keys(data.images).length, 'sources', html.length, 'characters')

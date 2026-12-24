@@ -1,10 +1,10 @@
 # Panoramas
 
-Select a panorama in the **Comet** tab of a standard page, blog, post, modular page or hero module. The 153 entries in the [panorama catalog](../catalog/hero.json) each include a light and a dark drawing. The page switches between them automatically.
+Select a panorama in the **Comet** tab of a standard page, blog, post, modular page or hero module. The [panorama catalog](../catalog/hero.json) lists the bundled light and dark drawings. The page switches between them automatically. To add a trusted pair without a Node.js build, follow [Site artwork](Artwork.md).
 
 ## Add a panorama
 
-Use the catalog ID in `hero.art`. Keep `hero` at the top level of the page header. Here is a complete example for a standard page.
+Use the panorama ID in `hero.art`. Keep `hero` at the top level of the page header. Here is a complete example for a standard page.
 
 ~~~yaml
 ---
@@ -67,7 +67,7 @@ Use the built-in hero partial for the complete banner. For a custom decorative p
 </div>
 ~~~
 
-The helper looks in Comet first, then Aurora. To select a parent drawing explicitly, use `orb_svg('aurora:hero', 'veil-lagoon')`. Use the raw filter only with the trusted catalog helper. Uploaded files belong in page media.
+The helper looks for a complete pair in the site's trusted artwork first, then in Comet and finally in Aurora. To select a parent drawing explicitly, use `orb_svg('aurora:hero', 'veil-lagoon')`. Use the raw filter only with the trusted artwork helper. Uploaded files belong in page media.
 
 Outside Grav, `path` and `dark` in the catalog are relative to the Comet directory. An external image uses the embedded fallback colors and stays still. To animate a trusted inline panorama, add `hero-motion` to an ancestor and preserve the SVG stylesheet and data attributes. The stylesheet respects reduced motion and print. Describe informative images in the page language using `alt` or `alt_de` as a starting point.
 

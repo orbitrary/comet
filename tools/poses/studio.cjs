@@ -1,4 +1,7 @@
-const {ink,fur,stripe,red,blue,white,paper,silver,sky,sand,group,place,pivot,shape,solid,line,dot,oval,rect,star,dashed,tag,pieces,grip,paw,standing,arm,shine,alert,music,letters,heart,globe,mug,flag,box,camera,hero,carry,run,leap,rope,seated,paws,hunched,doze,tray,throwArcs}=require('../states/studio.cjs')
+const {
+  ink, fur, stripe, red, blue, white, paper, silver, sky, sand, place, shape, solid, line, dot, oval, rect, star, dashed, pieces, grip, paw,
+  arm, shine, alert, music, heart, hero, carry, seated, hunched, tray
+} = require('../states/studio.cjs')
 const scenes={}
 scenes.pizza=['One last slice','Das letzte Stück',
  'Comet proudly presents a slice of pizza. The last topping is already falling off.',

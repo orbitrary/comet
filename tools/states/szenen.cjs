@@ -1,6 +1,8 @@
 // Szenen in einem gemeinsamen 1280 × 800-Koordinatenraum.
 // Größen der Originalpfade bleiben im Bezugssystem ihrer jeweiligen Vorlage.
-const {ink,fur,stripe,red,blue,white,paper,silver,sky,sand,group,place,pivot,shape,solid,line,dot,oval,rect,star,dashed,tag,pieces,grip,paw,standing}=require('./figur.cjs')
+const {
+  ink, red, blue, white, paper, silver, sky, sand, group, place, shape, solid, line, dot, oval, rect, star, dashed, pieces, grip, paw, standing
+} = require('./figur.cjs')
 const scene={}
 
 scene.empty=({tilt,tail,scarf,drift,glint})=>{

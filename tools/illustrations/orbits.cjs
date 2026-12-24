@@ -18,7 +18,7 @@ const paths=[
  ['M160 100C71 147 16 136 50 99C81 66 222 30 267 72',[50,99],[63,48],[240,152],'M267 72Q286 93 258 109',[258,109]],
  ['M49 150C67 140 70 105 109 88Q153 68 199 81Q253 96 272 73',[49,150],[74,54],[244,137],'M272 73Q282 58 262 45',[262,45],true]
 ]
-function draw([id,title,track,shape,rotation=0,zoom=1]){
+function draw([,title,track,shape,rotation=0,zoom=1]){
   const [path,mark,spark,dust,tail,orbiter,cap]=paths[track%paths.length]
   const orient=s=>track>=paths.length?transform('translate(320 0) scale(-1 1)',s):s
   const sky=l(path,2.1,I)+dot(...mark,4,I)+star(...spark,8,I)+dot(...dust,2.4,S)+(cap?dot(...path.match(/^M(\d+) (\d+)/).slice(1),2.6,I):'')

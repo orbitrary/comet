@@ -21,7 +21,7 @@ const icons={
  files:shape('M99 79V66Q99 54 112 54H140L155 69H206Q217 69 217 79Z')+shape('M94 141L108 92Q110 85 120 85H222Q230 85 228 94L214 141Q212 149 202 149H102Q92 149 94 141Z')+line('M123 105H153',W,6),
  messages:place(160,101,-9,rect(-61,-44,122,88,11)+line('M-57-33L-7 6Q0 11 7 6L57-33M-56 33L-18-1M56 33L18-1',W,5)+dot(0,5,13,W)+dot(0,5,8,A)),
  notifications:shape('M150 59V54a10 10 0 1 1 20 0V59Q193 66 193 97Q194 113 206 124Q211 131 203 134H117Q109 131 114 124Q126 113 127 95Q127 65 150 59ZM145 140H175a15 14 0 0 1-30 0Z')+line('M137 98Q137 76 154 71',W,5)+line('M119 65Q109 72 109 88M201 65Q211 73 211 88',A,4),
- 'server-error':[52,86,120].map((y,i)=>rect(109,y,102,28,8)+dot(125,y+14,4,W)+line('M140 '+(y+14)+'h24',W,4)).join('')+dot(201,129,24,W)+dot(201,129,20,A)+line('M201 118V131',W,5)+dot(201,140,2.7,W),
+ 'server-error':[52,86,120].map(y=>rect(109,y,102,28,8)+dot(125,y+14,4,W)+line('M140 '+(y+14)+'h24',W,4)).join('')+dot(201,129,24,W)+dot(201,129,20,A)+line('M201 118V131',W,5)+dot(201,140,2.7,W),
  timeout:place(160,100,10,rect(-44,-54,88,11,5)+rect(-44,43,88,11,5)+shape('M-34-41H34Q34-12 8 0Q34 12 34 41H-34Q-34 12-8 0Q-34-12-34-41Z')+shape('M-26-33H26Q24-16 0-3Q-24-16-26-33ZM-25 34Q-23 13 0 4Q23 13 25 34ZM-20-25H20Q16-18 0-9Q-16-18-20-25ZM-17 31Q0 16 17 31Z',W)+line('M0-6V7',W,3)+dot(0,13,2.5,W)),
  'sign-in':place(160,100,-36,shape('M-5-13H60L70-3L54 13H40L33 6L25 13H-5A35 35 0 1 1-5-13Z')+dot(-36,0,11,W)+line('M7-5H53',W,4)),
  drafts:rect(115,45,79,110,8)+line('M130 67H175M130 82H159M130 137H150',W,5)+place(191,103,34,shape('M-16-40Q-16-51 0-51Q16-51 16-40V35L0 57L-16 35Z',W)+shape('M-12-40Q-12-47 0-47Q12-47 12-40V-30H-12ZM-12-25H12V29H-12ZM-11 34H11L0 49Z',A)+line('M-5-20V22',W,3)),
@@ -50,7 +50,7 @@ const orbits={
 Object.assign(icons,require("./marks.cjs")({R,A,T,W,shape,line,dot,rect,place}))
 const cycles=Object.values(orbits)
 Object.keys(icons).forEach((key,i)=>{orbits[key]??=cycles[(i*3+1)%cycles.length]})
-function draw({id,title},i){
+function draw({id,title}){
  const file=path.join(__dirname,'base',id+'.svg')
  if(fs.existsSync(file))return fs.readFileSync(file,'utf8').replace(/aria-label="[^"]+"/,'aria-label="'+title+'"')
  const sign=icons[id]

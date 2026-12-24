@@ -1,6 +1,6 @@
 # Illustrations
 
-Choose from 201 illustrations in 14 series. Each drawing occupies a transparent 320 × 200 canvas with a red central shape, an orbital line and a small blue satellite. The [illustration catalog](../catalog/illustrations.json) lists searchable IDs, file paths and titles in English and German.
+Each bundled drawing occupies a transparent 320 × 200 canvas with a red central shape, an orbital line and a small blue satellite. The [illustration catalog](../catalog/illustrations.json) lists searchable IDs, file paths and titles in English and German. See [Site artwork](Artwork.md) to add your own trusted SVGs without rebuilding the theme.
 
 ## Add an illustration to a page
 
@@ -44,11 +44,11 @@ For text and gallery modules, a valid local `image` takes priority. Use `alt` fo
 | Celestial names | [Pyxis](../assets/illustrations/project/azimuth.svg) | `project-azimuth` |
 | After hours | [Arcade cabinet](../assets/illustrations/afterhours/controller.svg) | `afterhours-controller` |
 
-The [51 celestial names](IDENTITIES.md) share their IDs with matching panoramas. For a state message or a mascot, use the separate [state and pose catalogs](States.md).
+The [celestial names](IDENTITIES.md) share their IDs with matching panoramas. For a state message or a mascot, use the separate [state and pose catalogs](States.md).
 
 ## Place an illustration in a template
 
-Embed a trusted catalog drawing in Twig to use the page palette. This example hides a decorative picture from assistive technology.
+Embed a trusted drawing in Twig to use the page palette. This example hides a decorative picture from assistive technology.
 
 ~~~twig
 <div class="art-on-card" aria-hidden="true">
@@ -84,4 +84,4 @@ node tools/illustrations/build.cjs
 node tools/illustrations/build.cjs --check
 ~~~
 
-For a celestial pair, edit the shared source described in [Art direction](Comet-Designguide.md#celestial-pairs). When a label or ID changes, [refresh the editor choices](Comet-Designguide.md#refresh-editor-choices).
+For a celestial pair, edit the shared source described in [Art direction](Comet-Designguide.md#celestial-pairs). After rebuilding the catalog, [export the translations](Comet-Designguide.md#export-the-translations) and clear the Grav cache.

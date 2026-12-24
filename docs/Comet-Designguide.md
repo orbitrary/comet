@@ -49,7 +49,9 @@ Comet is a ninja who believes he is better hidden than he is. A striped tail aro
 
 Use the same cool gray fur, cheek tufts, star on the ear, dark suit and red scarf in both brightness modes. Adjust the surrounding surface if the silhouette gets lost. Supply a still drawing and an animated counterpart for each [pose or state](States.md). A blink or a moving scarf should be enough to reward a second look.
 
-## Edit a drawing
+## Edit a bundled drawing
+
+For a drawing used on one site, follow [Site artwork](Artwork.md). Grav discovers trusted SVGs after a cache clear. You can skip the Node.js tools below.
 
 Run the following commands from the Comet repository root. The artwork tools use Node.js built-in modules. Find the ID in [hero.json](../catalog/hero.json), inspect both SVGs and locate the matching drawing source before editing. Keep its ID, output paths and English and German descriptions in sync.
 
@@ -57,7 +59,7 @@ Run the following commands from the Comet repository root. The artwork tools use
 | --- | --- |
 | Bridge and manta studies | [tidal.cjs](../tools/hero/tidal.cjs) |
 | Quiet scenes, orbits and horizons | [classics/](../tools/hero/classics/) |
-| Coasts, summits, flight, wildlife, structures and celestial mechanics | [Family files](../tools/hero/) such as [coasts.cjs](../tools/hero/coasts.cjs). English metadata and motion settings are in [legacy.cjs](../tools/hero/legacy.cjs). |
+| Coasts, summits, flight, wildlife, structures and celestial mechanics | [Family files](../tools/hero/) such as [coasts.cjs](../tools/hero/coasts.cjs). English metadata and motion settings are in [captions.cjs](../tools/hero/captions.cjs). |
 | Habitats, districts, routes and deep sky | [frontier.cjs](../tools/hero/frontier.cjs) |
 | Named celestial scenes | [Identity sources](../tools/identities/) |
 
@@ -69,7 +71,9 @@ node tools/hero/build.cjs --only tidal-strait --check
 node tools/hero/check.cjs
 ~~~
 
-For a new ID, register the drawing in its family and check how [build.cjs](../tools/hero/build.cjs) assigns categories. Run `node tools/hero/build.cjs` without `--only` to include it in the catalog. This exports the authored sources. Review the diff for unexpected changes to unrelated scenes.
+To publish a new scene, register it in its family. In [frontier.cjs](../tools/hero/frontier.cjs), use `habitat`, `district`, `route` or `beyond`. The family and slug determine the published ID and file paths. For example, `route('camp', …)` produces `route-camp` wherever it appears in the list. Keep both parts stable when reordering drawings or revising labels.
+
+Run `node tools/hero/build.cjs` without `--only`, then [export the translations](#export-the-translations). Review the diff for unexpected changes to unrelated scenes.
 
 ## Celestial pairs
 
@@ -88,14 +92,37 @@ node tools/illustrations/build.cjs --check
 node tools/identities/build.cjs --check
 ~~~
 
-## Refresh editor choices
+## Export the translations
 
-When an editor-facing ID or label changes, use the blueprint tool from the installed Aurora dependency. Run these commands from Comet with both themes in the same Grav themes directory. The `--child` option targets Comet.
+The collection builders export the drawings and bilingual JSON records used by the offline atlas. They leave manually added files at other paths alone. Only drawings maintained in the source files enter these exports.
+
+After rebuilding a collection, run the following from the Comet root with Aurora installed alongside it. The first command exports the catalog text to `artwork/en.yaml` and `artwork/de.yaml` for Grav. The second compares the results without writing. A project illustration and identity can share the panorama title. The identity description comes from the panorama's alternative text.
 
 ~~~sh
-node ../aurora/tools/system/blueprints.cjs --child
-node ../aurora/tools/system/blueprints.cjs --child --check
+node ../aurora/tools/system/artwork.cjs --child
+node ../aurora/tools/system/artwork.cjs --child --check
 ~~~
+
+To rebuild all bundled collections, translations, CSS imports and editor fields together, run `node ../aurora/tools/system/generate.cjs --child`. Use `node ../aurora/tools/system/blueprints.cjs --child` on its own for changes to the field schema. Run `npm run blueprints` from Aurora for shared editor text. Grav supplies the artwork options dynamically. Clear its cache after installing the changes.
+
+## Check the exports and editor
+
+From the Comet root, run `node ../aurora/tools/tests/exports.cjs --child`. This rebuilds in a temporary directory, compares the results and checks that manual additions survive. It also checks that the state builder works in a standalone checkout.
+
+Use a clean Grav installation with both themes and no local artwork or translation overrides. Replace `/path/to/grav` with its root to compare the drawings and translations against the public exports and check the editor fields.
+
+~~~sh
+php ../aurora/tools/tests/artwork.php /path/to/grav --child
+php ../aurora/tools/tests/blueprints.php /path/to/grav --child
+~~~
+
+Then select a project in **Panorama** and **Illustration** on a standard page in Admin. Save, reopen and check both IDs, the English and German labels and the rendered artwork.
+
+## Preview the collection offline
+
+With Aurora installed beside Comet, run `node tools/atlas/build.cjs ../Aurora-Comet-Atlas.html` from the Comet root. Open the resulting HTML file locally to compare both collections and preview palette and motion choices. The atlas contains the bundled drawings, fonts and fixed profile pictures. Site-specific artwork stays on the Grav site.
+
+The atlas discovers SVGs in [assets/profiles/](../assets/profiles/). To give a new profile a German display name, add its filename without the extension to `profileTitles` in the [atlas builder](../tools/atlas/build.cjs). Unlisted files use their ID as the title. Drawings with local SVG IDs use separate image documents so the grid and the enlarged preview can show the same drawing together.
 
 ## Review before publishing
 

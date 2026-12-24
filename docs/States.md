@@ -1,6 +1,6 @@
 # Empty states and mascot poses
 
-Use an empty state when the visitor needs to know what happened and what to do next. Comet includes 50 states, each with a neutral illustration, a still mascot and an animated mascot. The page supplies the message and the link independently of the picture.
+Use an empty state when the visitor needs to know what happened and what to do next. Each bundled state includes a neutral illustration, a still mascot and an animated mascot. The page supplies the message and the link independently of the picture. See [Site artwork](Artwork.md) to add your own drawings or translations without a build.
 
 ## Show a state on a page
 
@@ -22,7 +22,7 @@ orb:
 
 In Admin, open the **Comet** tab and choose **Empty state** and **Style**. The **Comet** style corresponds to `mascot` in the page header. Set `style: illustration` for the neutral picture or omit the field to inherit the theme's `empty_style` setting. The default is `illustration`.
 
-Leave out any custom text fields to use the [state catalog](../catalog/states.json) in the page language. Omit `url` to hide the action. On a multilingual site, put custom text in the corresponding language file, such as `empty.en.md` or `empty.de.md`.
+Leave out any custom text fields to use the Grav translations in the page language. Omit `url` to hide the action. On a multilingual site, put custom text in the corresponding language file, such as `empty.en.md` or `empty.de.md`.
 
 On a dedicated empty page the state title is the main heading. Keep `show_title: false` to prevent a duplicate. On `default.md`, the same state appears below the page content with a secondary heading. A state displays information only. Choosing `404` does not set an HTTP status, and choosing `search` does not run a query.
 
@@ -45,7 +45,7 @@ Quote the numeric ID as `state: '404'` when editing YAML by hand.
 
 ## Choose a drawing
 
-Each state occupies a 320 × 200 slot. In the catalog, `path` points to the [neutral illustration](../assets/illustrations/comet-states/search.svg), `static` to the [still character](../assets/comet/static/search.svg), and `comet` to the [animated character](../assets/comet/states/search.svg). Paths start at the theme directory.
+Each state occupies a 320 × 200 slot. In the [state catalog](../catalog/states.json), `path` points to the [neutral illustration](../assets/illustrations/comet-states/search.svg), `static` to the [still character](../assets/comet/static/search.svg), and `comet` to the [animated character](../assets/comet/states/search.svg). Paths start at the theme directory.
 
 The global **Enable SVG animations** switch controls the mascot. When it is off, the theme loads the still file. With motion enabled, the animated SVG remains still in print and for visitors who prefer reduced motion. In a custom template, use the helper to honor the switch.
 
@@ -57,7 +57,7 @@ The built-in layout hides the decorative drawing from assistive technology and e
 
 ## Add a pose without a message
 
-The [pose catalog](../catalog/poses.json) provides 50 independent square drawings. Use a pose sparingly where visitors have room to notice it. A cat whose tail gives away his hiding place works well beside a quiet section of text.
+The [pose catalog](../catalog/poses.json) lists independent square drawings. Use a pose sparingly where visitors have room to notice it. A cat whose tail gives away his hiding place works well beside a quiet section of text.
 
 ~~~twig
 {{ orb_svg('poses', 'versteck')|raw }}
@@ -75,15 +75,17 @@ This follows the site motion setting. To request a still file explicitly, use `o
 
 ## Create a state or pose
 
-Follow the [art direction guide](Comet-Designguide.md) for character proportions and motion. For a state, edit [content.json](../tools/states/content.json) for English and German copy, [labels.json](../tools/states/labels.json) for character descriptions and [marks.cjs](../tools/states/marks.cjs) for symbols. The character scenes live in [szenen.cjs](../tools/states/szenen.cjs) and [extra.cjs](../tools/states/extra.cjs), with shared parts in [figur.cjs](../tools/states/figur.cjs). Keep the ID and list order stable because position affects the ornament around each symbol.
+Follow the [art direction guide](Comet-Designguide.md) for character proportions and motion. Aurora owns the shared English and German messages in its `tools/states/content.json`. With both themes installed side by side, the state builder reads this source and includes the IDs with character descriptions in [labels.json](../tools/states/labels.json). A standalone Comet checkout uses the last exported [state catalog](../catalog/states.json) for the messages. Install Aurora alongside Comet to pick up new states or revised text.
 
-For square poses, edit the relevant subject file in [tools/poses/](../tools/poses/). The reusable vector sources are in [originals/](../tools/poses/originals/). A [crop entry](../tools/poses/crop.json) sets the left edge, top edge and side length in stage coordinates. Allow for the moving ears, paws and tail.
+Edit [marks.cjs](../tools/states/marks.cjs) for symbols. The character scenes live in [szenen.cjs](../tools/states/szenen.cjs) and [extra.cjs](../tools/states/extra.cjs), with shared parts in [figur.cjs](../tools/states/figur.cjs). Keep the ID and list order stable because position affects the ornament around each symbol.
 
-Run only the relevant command from the Comet root. Each writes its catalog and all corresponding SVG files.
+For square poses, edit the relevant subject file in [tools/poses/](../tools/poses/). Both poses and state scenes reuse named groups from the [twelve original still drawings](../tools/poses/originals/Statisch/). Preserve the group names and pivot coordinates when editing those drawings and rebuild both collections. A [crop entry](../tools/poses/crop.json) sets the left edge, top edge and side length in stage coordinates. Allow for the moving ears, paws and tail.
+
+Run the relevant builder from the Comet root to export its catalog and SVGs. Append `--check` to either command for a read-only comparison.
 
 ~~~sh
 node tools/states/build.cjs
 node tools/poses/build.cjs
 ~~~
 
-Compare the still and animated drawings in both brightness modes. Check the first and last frames, the full movement range, reduced motion and print. Follow the [editor list instructions](Comet-Designguide.md#refresh-editor-choices) if a selectable state changes.
+[Export the translations](Comet-Designguide.md#export-the-translations) and clear the Grav cache after installation. Compare the still and animated drawings in both brightness modes. Check the first and last frames, the full movement range, reduced motion and print.

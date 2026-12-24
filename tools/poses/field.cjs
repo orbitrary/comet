@@ -1,4 +1,7 @@
-const {ink,fur,stripe,red,blue,white,paper,silver,sky,sand,group,place,pivot,shape,solid,line,dot,oval,rect,star,dashed,tag,pieces,grip,paw,standing,arm,shine,alert,music,letters,heart,globe,mug,flag,box,camera,hero,carry,run,leap,rope,seated,paws,hunched,doze,tray,throwArcs}=require('../states/studio.cjs')
+const {
+  ink, stripe, red, blue, white, paper, silver, sky, sand, group, place, pivot, shape, solid, line, dot, oval, rect, star, dashed, pieces, grip, paw,
+  arm, shine, alert, flag, hero, carry, run, seated, paws, throwArcs
+} = require('../states/studio.cjs')
 const scenes={}
 scenes.telescope=['Wrong end','Verkehrt herum',
  'Comet peers into the wide end of a brass telescope. The dot is right behind him.',

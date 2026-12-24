@@ -1,0 +1,8 @@
+{
+  "id": "comet",
+  "name": "Comet",
+  "panorama": "quiet-orbit",
+  "styles": {"mascot": "Comet"},
+  "collections": ["hero", "illustrations", "states", "poses", "identities"],
+  "builders": ["illustrations", "hero", "states", "poses", "identities"]
+}

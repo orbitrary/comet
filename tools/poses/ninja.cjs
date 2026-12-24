@@ -1,4 +1,7 @@
-const {ink,fur,stripe,red,blue,white,paper,silver,sky,sand,group,place,pivot,shape,solid,line,dot,oval,rect,star,dashed,tag,pieces,grip,paw,standing,arm,shine,alert,music,letters,heart,globe,mug,flag,box,camera,hero,carry,run,leap,rope,seated,paws,hunched,doze,tray,throwArcs}=require('../states/studio.cjs')
+const {
+  ink, red, blue, white, paper, sky, sand, group, place, pivot, shape, solid, line, dot, oval, rect, star, dashed, pieces, grip, standing,
+  arm, shine, alert, hero, run, leap, rope
+} = require('../states/studio.cjs')
 const scenes={}
 // The quiet running joke. These are opt-in poses for corners, reveals and small rewards.
 scenes.tip=['Silent steps','Schleichgang',

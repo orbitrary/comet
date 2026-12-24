@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,A,I,S,p,l,dot,disc,oval,ring,box,g,tr,rep,star,gear,sun}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,ring,box,g,tr,rep,gear}=require('./primitives.cjs')
 module.exports=['Access and protection','Zugang und Schutz',[
   ['shield','Protected','Geschützt',22,
     p('M60 4Q81 18 108 19V49Q108 94 60 116Q12 94 12 49V19Q39 18 60 4Z')+l('M34 57 53 76 86 41',9),-6],

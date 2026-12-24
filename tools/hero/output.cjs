@@ -77,7 +77,7 @@ function collection(prefix,colors) {
    console.log(only+' · one panorama, both modes')
    return
   }
-  if(rows.length<150)throw Error(rows.length)
+  if(!rows.length)throw Error('Empty panorama collection')
   write('catalog/hero.json',JSON.stringify(rows,null,2))
   console.log(rows.length+' hero scenes · '+2*rows.length+' SVGs')
  }}

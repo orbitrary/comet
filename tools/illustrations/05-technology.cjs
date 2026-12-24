@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,A,I,S,p,l,dot,disc,oval,ring,box,g,tr,rep,star,gear,sun}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,oval,ring,box,g,rep}=require('./primitives.cjs')
 module.exports=['Software and technology','Software und Technik',[
   ['terminal','Command line','Befehlszeile',12,
     box(4,17,112,86,10)+l('M5 38H115M30 54 46 68 30 82M58 82H86',5)+dot(17,28,3)+dot(27,28,3)+dot(37,28,3),-5],

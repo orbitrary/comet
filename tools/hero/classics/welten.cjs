@@ -5,7 +5,6 @@ const P=(f,d,o=1)=>'<path fill="'+f+'" d="'+d+'"'+(o===1?'':' opacity="'+o+'"')+
 const L=(f,w,d)=>'<path fill="none" stroke="'+f+'" stroke-width="'+w+'" d="'+d+'" stroke-linecap="round" stroke-linejoin="round"/>'
 const G=(t,a)=>'<g transform="'+t+'">'+a+'</g>'
 const M=(x,y,a,s=1)=>G('translate('+x+' '+y+') scale('+s+')',a)
-const A=(x,y,a,v)=>G('rotate('+v+' '+x+' '+y+')',a)
 const num=x=>Math.round(x*100)/100
 const sp=(x,y,r,f)=>M(x,y,P(f,'M0 -1Q.1 -.13 1 0Q.1 .1 0 1Q-.1 .1 -1 0Q-.13 -.1 0 -1Z'),r)
 const stars=(a,c)=>a.map(([x,y,r,f])=>r<4?C(x,y,r,f||c):sp(x,y,r,f||c)).join('')
@@ -17,7 +16,7 @@ const draw=(key,d=false)=>{
 }
 module.exports={draw}
 
-function garten({d,n,w,red,blue,lit,sky,dots}){
+function garten({d,n,red,blue,lit,sky,dots}){
  const pale=d?'#234656':'#BAE5DC',sea=d?'#1D646B':'#6DBBB3',mid=d?'#163C50':'#267887',deep=d?'#0D263B':'#16455C',mint=d?'#71F5CC':'#72EDC0',jade=d?'#21C398':'#049C77',glass=d?'#235D72':'#A1E0E2',canopy=d?'#167E79':'#077266',peach='#FFAE64',gold='#F9E973'
  let s=layer('sun',stars([[638,98,8,blue],[726,37,2],[674,183,2],[745,108,2],[1036,73,3],[943,25,2],[1148,60,8],[1102,177,2,red],[1167,154,2]],dots)+C(819,145,98,red)+P('#FF794A','M721 145H917A98 98 0 0 1 721 145Z')+R(680,141,91,5,sky,3)+R(706,151,115,3,sky,2)+R(871,90,64,3,sky,2)+C(1090,109,18,blue)+C(1082,103,16,sky))
  s+=layer('valley',P(pale,'M0 371Q109 347 236 361T453 346Q559 341 609 312L660 247L707 276L751 197L772 189L794 222L1002 292L1116 217L1149 233L1200 170V440H0Z')+P(sea,'M200 406Q508 325 579 339L649 312L681 269L716 297L739 246L812 318L1115 295L1163 236L1200 222V440H0Z')+P(mid,'M0 396Q409 414 612 323L680 313L723 290L754 282L1063 276L1103 260L1126 261L1173 220L1200 202V440H0Z'))
@@ -58,7 +57,7 @@ function ring({d,n,w,red,blue,lit,sky,dots}){
  s+=layer('shuttle',M(1110,174,G('rotate(-27)',P(red,'M-138 1L0 -4V3ZM-84 6L0 5V8Z')+P(n,'M-13 6V-6L-23 -21H-15L2 -8H26L47 1L23 7Z')+P(lit,'M-12 -4H30L42 1H-12Z')+P(red,'M-2 -4L13 -12L12 -3Z')+C(32,0,2,blue))))
  return s
 }
-function sturm({d,n,w,red,blue,lit,sky,dots}){
+function sturm({d,n,w,red,blue,lit,dots}){
  const pale=d?'#4D364F':'#FFCC9B',back=d?'#9A4154':'#F68354',mid=d?'#59294D':'#BD4753',deep=d?'#281D41':'#552849',hot=d?'#FF7F4C':'#FF984D',gold='#FFE79E'
  let s=layer('skyline',stars([[677,88,9,red],[718,146,3],[825,61,3],[944,27,2],[616,264,3],[1107,167,8],[993,200,2],[1165,65,2],[773,237,2],[620,174,2],[865,261,8,blue]],dots))
  const meteor=(x,y,k,f)=>M(x,y,G('rotate(-27)',P(f,'M0 -3L158 0L0 3Z')+C(0,0,3,f)),k)
@@ -71,7 +70,7 @@ function sturm({d,n,w,red,blue,lit,sky,dots}){
  return s
 }
 
-function dunkelstern({d,n,w,red,blue,lit,sky,dots}){
+function dunkelstern({d,n,red,blue,lit,dots}){
  const lilac=d?'#A17CFA':'#9D74ED',purple=d?'#53388A':'#7046BA',mid=d?'#372457':'#4F338C',light=d?'#634490':'#C7B4F1',deep=d?'#181437':'#2C2056',sun='#FF915B',blush='#FFBB9A'
  let s=layer('corona',C(911,157,133,d?'#372038':'#FFE3C2')+C(911,157,121,sun)+C(911,157,116,red)+C(906,160,110,d?'#05091D':'#161330')+C(1008,98,8,lit)+sp(1008,98,32,lit)+stars([[638,151,9,lilac],[721,76,2],[659,275,2],[1088,33,3],[1105,177,7,red],[1168,132,3],[766,115,3],[1082,227,2],[789,47,5],[1179,46,8,blue],[814,249,2],[659,39,2]],dots))
  s+=layer('valley',P(light,'M0 351L171 367L296 359L327 353L444 357L592 332L648 284L672 291L729 240L761 277L790 276L839 316L887 291L974 281L1024 208L1048 229L1067 219L1138 288L1200 211V440H0Z')+P(purple,'M0 399L253 372L393 386L566 347L607 357L678 299L710 289L787 353L808 332L894 324L968 308L1048 229L1105 273L1200 185V440H0Z')+P(lilac,'M1048 229L1021 287L993 293L934 348L903 347L959 300L971 301ZM729 240L761 277L790 276L801 288L762 284L743 265L740 280L710 289Z')+P(mid,'M0 363L101 372L262 405L427 382L603 346L715 317L817 352L1016 349L1125 298L1200 246V440H0Z')+P(lilac,'M361 440L773 370L939 356H1101L948 440Z')+P(blush,'M578 440L848 379L835 373L919 356H975L861 373L907 379L725 440Z')+P(deep,'M0 385L158 402L313 398L420 377L549 374L630 341L688 328L782 362L410 440H0ZM735 440L831 409L945 400L857 389L1004 352L1061 311L1149 275L1200 276V440Z'))

@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,A,I,S,p,l,dot,disc,oval,ring,box,g,tr,rep,star,gear,sun}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,oval,ring,box,g,rep,star}=require('./primitives.cjs')
 module.exports=['Image and sound','Bild und Ton',[
   ['camera','Camera','Kamera',10,
     box(4,28,112,77,11)+p('M28 34 39 15H81L92 34Z')+box(11,20,13,7,2)+ring(60,66,27,6)+dot(60,66,13)+l('M88 40H102',5)+dot(51,57,4,R),-8],

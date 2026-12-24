@@ -12,7 +12,6 @@ const star=(x,y,size,c)=>T(P('M0 -1Q.12 -.13 1 0Q.12 .13 0 1Q-.12 .13 -1 0Q-.12 
 const rad=Math.PI/180
 const pos=(a,b,t)=>[a*Math.cos(t*rad),b*Math.sin(t*rad)]
 const orb=(a,b,rotate,c,w=1.55,dots=[],dash='',x=0,y=0)=>T('<ellipse rx="'+a+'" ry="'+b+'" fill="none" stroke="'+c+'" stroke-width="'+w+'"'+(dash?' stroke-dasharray="'+dash+'" stroke-linecap="round"':'')+'/>'+dots.map(([t,r,fill])=>C(...pos(a,b,t),r,fill||c)).join(''),x,y,rotate)
-const keys=['relais','pass','archiv','start','leuchtfeuer','hafen','gezeiten','eis','garten','ring','sturm','dunkelstern']
 function draw(key,dark=false){
  const sky=dark?'#101D33':'#FFF9EF',n=dark?'#FFF9EF':'#101D33',h=dark?'#97A9C6':'#64768C'
  const b=dark?'#76B8FF':'#1559E9',r=dark?'#FF5041':'#F33E2E',teal=dark?'#61DFC9':'#049489',violet=dark?'#C3A4FF':'#794DD7'
@@ -20,7 +19,7 @@ function draw(key,dark=false){
  const sun=(x,y,size,col=r)=>C(x,y,size+3,sky)+C(x,y,size,col)
  const dotted='0.5 7.5'
  const sprinkles=a=>a.map(([x,y,z,c])=>z>4?star(x,y,z,c||n):C(x,y,z,c||n)).join('')
- let back='',core='',front='',skybits='',cx=898,cy=220
+ let back,core,front,skybits,cx=898,cy=220
  if(key==='relais'){
    back=orb(294,106,-26,n,1.9,[[291,5],[131,5],[239,3]])+orb(283,147,19,h,1.1,[[8,5],[227,4]],dotted)
    core=sun(-36,4,125)+T([29,60,91,135].map((u,i)=>P('M'+pt(u*.53,-u*.8)+'C'+pt(u*1.14,-u*.48)+' '+pt(u*1.14,u*.48)+' '+pt(u*.53,u*.8)+'C'+pt(u*1.01,u*.41)+' '+pt(u*1.01,-u*.41)+' '+pt(u*.53,-u*.8),i===3?r:sky)).join('')+C(0,0,6,sky),-16,3,-15)
@@ -93,5 +92,5 @@ function draw(key,dark=false){
  }else throw Error('Unbekanntes Motiv: '+key)
  return group('himmel','<rect width="1200" height="440" fill="'+sky+'"/>')+'<g transform="translate('+cx+' '+cy+')">\n'+group('sterne',skybits)+group('bahnen',back)+group('zentrum',core)+group('vordergrund',front)+'</g>'
 }
-module.exports={draw,keys}
+module.exports={draw}
 

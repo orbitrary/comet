@@ -1,24 +1,24 @@
-const {P,L,R,C,E,T,G,rep,star,stars,pine,pines,fleck}=require('./brush.cjs')
+const {P,L,R,C,T,G,rep,stars,pines}=require('./brush.cjs')
 module.exports=[
-['arch','Sonnentor','Eine schmale Treppe führt durch einen hohen Torbogen direkt in die Abendsonne.','clay',({a,m,h,d,w,u,p,n,b,r,l,v})=>
+['arch','Sonnentor','Eine schmale Treppe führt durch einen hohen Torbogen direkt in die Abendsonne.','clay',({a,m,h,d,w,n,b,r})=>
  G('himmel',C(r,929,204,82)+stars(n,[739,147,6,b],[1101,105,2],[1052,182,2.4]))+
  G('weite',P(a,'M0 371L592 333L797 264L919 298L1044 247L1200 206V440H0Z')+P(m,'M0 376L503 388L744 318L878 297L1016 322L1200 278V440H0Z'))+
  G('tor',P(h,'M819 311V198A99 99 0 0 1 1017 198V311H985V198A67 67 0 0 0 851 198V311Z')+P(d,'M831 311V198A99 99 0 0 1 1029 198V311H997V198A67 67 0 0 0 863 198V311Z')+P(h,'M0 411L493 362L702 335L790 298H1057L1200 345V440H0Z')+P(d,'M0 407L515 382L813 315H1033L1200 362V440H0Z'))+
  G('stufen',rep(9,i=>{const y=307+8*i+.82*i*i,dx=2*i+.63*i*i;return P(w,'M'+(866-dx)+' '+y+'h'+(125+dx*2)+'l3 5H'+(863-dx)+'Z')}))
 ],
-['wind-farm','Landwind','Drei Windräder drehen sich hinter einem welligen Feld.','lagoon',({a,m,h,d,w,u,p,n,b,r,l,v})=>{
+['wind-farm','Landwind','Drei Windräder drehen sich hinter einem welligen Feld.','lagoon',({a,m,h,d,n,b,r,l})=>{
  const turbine=(x,y,k,f,rot)=>T(x,y,P(f,'M-3 -8L-5 172H6L3 -8Z')+rep(3,i=>T(0,0,P(f,'M-1 0L-7 -32Q-2 -98 1 -99L5 -32L2 0Z'),120*i+rot))+C(b,0,0,6),0,k)
  return G('abend',C(r,953,232,86)+stars(n,[765,110,5],[1083,114,2.4],[698,200,2]))+
  G('wind',P(a,'M0 355Q492 378 813 309Q999 260 1200 301V440H0Z')+turbine(763,244,.45,l,24)+turbine(1083,216,.59,l,47)+P(m,'M0 398Q491 311 743 347Q838 368 1200 266V440H0Z')+turbine(921,190,1,n,36))+
  G('feld',P(h,'M0 383Q243 349 635 395C805 423 1028 272 1200 327V440H0Z')+P(d,'M0 414Q391 363 673 392Q812 376 949 405Q1110 356 1200 371V440H0Z'))
 }],
-['timepiece','Sternstunde','Eine Sternenuhr mit rotem Zifferblatt ragt über die flachen Dächer der Stadt.','iris',({a,m,h,d,w,u,p,n,b,r,l,v})=>
+['timepiece','Sternstunde','Eine Sternenuhr mit rotem Zifferblatt ragt über die flachen Dächer der Stadt.','iris',({a,m,h,d,w,n,b,r})=>
  G('himmel',stars(n,[780,178,6,b],[825,105,2],[1110,93,3],[1080,225,2.2,b]))+
  G('stadt',P(a,'M0 390L544 336L612 348V298H671V343H703V277L749 255L795 277V305H886V248H1052V302H1077V281H1146V244L1200 216V440H0Z')+P(m,'M0 392L571 379V340H647V326H738V296H768V314H925V330H1066V313H1101V342H1150V305H1200V440H0Z'))+
  G('uhr',R(h,859,165,146,224)+R(d,878,165,130,224)+R(d,852,153,163,14,4)+C(d,934,188,82)+C(r,934,188,65)+rep(12,i=>T(934,188,L(w,2.8,'M0 -49V-56'),30*i))+L(d,6,'M905 170L934 188L963 154')+C(w,934,188,6)+rep(3,i=>R(w,906+i*24,285,8,27,4)))+
  G('dach',P(h,'M0 386L524 352L830 361V329H923V367H1062V322L1113 285L1200 343V440H0Z')+P(d,'M0 424L683 386V367L759 330L823 368V397H1094V356L1200 305V440H0Z'))
 ],
-['antenna','Mastspitze','Die Spitze eines hohen Gittermasts schneidet die tief stehende Sonne.','steel',({a,m,h,d,w,u,p,n,b,r,l,v})=>
+['antenna','Mastspitze','Die Spitze eines hohen Gittermasts schneidet die tief stehende Sonne.','steel',({a,m,h,d,n,b,r})=>
  G('himmel',C(r,879,200,92)+stars(n,[749,96,7,b],[1087,153,2.5],[697,244,2]))+
  G('huegel',P(a,'M0 367L587 335L744 285L817 316L1028 258L1200 285V440H0Z')+P(m,'M0 397L535 352L670 369L930 307L1080 310L1200 259V440H0Z'))+
  G('mast',L(n,1.8,'M760 351L926 166L1097 328M827 355L925 220L1018 334')+
@@ -26,13 +26,13 @@ module.exports=[
  R(b,894,159,64,8,3)+R(b,906,124,40,7,3)+C(b,926,84,6))+
  G('wald',P(h,'M0 394L561 369L761 342L950 313L1200 327V440H0Z')+pines(h,[713,353,58],[755,350,68],[780,360,87],[1049,335,45],[1162,339,72])+P(d,'M0 415L568 379L756 399L1097 346L1200 349V440H0Z')+pines(d,[652,415,51],[1101,375,82],[1127,372,66]))
 ],
-['tunnel','Tunnelblick','Ein abgerundetes Fenster gibt den Blick auf eine rote Sonne und ein langes Flusstal frei.','cobalt',({a,m,h,d,w,u,p,n,b,r,l,v})=>
+['tunnel','Tunnelblick','Ein abgerundetes Fenster gibt den Blick auf eine rote Sonne und ein langes Flusstal frei.','cobalt',({a,m,h,d,w,u,p,n,b,r})=>
  G('himmel',stars(n,[732,97,5,b],[1095,108,2],[690,155,2]))+
  G('fenster',R(d,728,134,407,246,86)+R(u,746,152,371,216,71)+R(p,756,162,351,196,64)+C(r,982,236,64)+P(a,'M756 236L786 231L834 253L888 217L955 264L1066 225L1107 242V303H756Z')+
  P(m,'M756 244L824 298L945 264L1016 272L1107 251V308H756Z')+P(h,'M756 267L817 300L986 287L1107 271V330H756Z')+P(w,'M980 287C901 298 1048 303 879 328H936C1056 292 908 299 980 287Z'))+
  G('sims',P(h,'M0 374L589 338L1165 301L1200 319V440H0Z')+P(d,'M0 419L484 371L930 312L1200 293V440H0Z')+R(b,900,347,70,6,3))
 ],
-['reservoir','Hochspeicher','Ein Wasserturm auf schlanken Beinen überragt ein kleines Haus am Waldrand.','fjord',({a,m,h,d,w,u,p,n,b,r,l,v})=>
+['reservoir','Hochspeicher','Ein Wasserturm auf schlanken Beinen überragt ein kleines Haus am Waldrand.','fjord',({a,m,h,d,w,n,b,r,v})=>
  G('himmel',stars(n,[763,110,7,b],[1099,190,3],[841,195,2],[1008,76,2]))+
  G('wald',P(a,'M0 352L462 362L697 304L830 331L1007 285L1200 251V440H0Z')+P(m,'M0 396L410 345L672 364L799 315L1014 352L1200 297V440H0Z')+pines(m,[1028,365,86],[1052,365,48],[809,335,52],[767,346,75],[741,347,37]))+
  G('turm',L(n,6,'M888 228L874 356M965 228L981 356M926 228V356')+L(n,2,'M877 343L965 233M888 233L979 343')+P(r,'M864 148H989V213L949 241H904L864 213Z')+P(v,'M864 148H902V213L917 241H904L864 213Z')+

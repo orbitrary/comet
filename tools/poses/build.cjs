@@ -1,14 +1,7 @@
 // Build the selectable square poses independently of page and state copy.
 const fs=require('node:fs'),path=require('node:path')
-const root=path.resolve(__dirname,'../..')
 const {stage}=require('../states/figur.cjs')
-const output=(file,src)=>{
- const target=path.join(root,file)
- if(/\.svg$/.test(file)&&(/(?:\bid="|<script\b|\bNaN\b|\bundefined\b|\bnull\b)/.test(src)||!src.includes('aria-label=')))throw Error('Invalid SVG '+file)
- fs.mkdirSync(path.dirname(target),{recursive:true})
- fs.writeFileSync(target,src)
- return file
-}
+const output=require('../mascot-output.cjs')
 function pair(meta,svg,still){
  const filename='/Comet-'+meta.id[0].toUpperCase()+meta.id.slice(1)+'.svg'
  if(!svg.includes('prefers-reduced-motion')||!svg.includes('@keyframes')||still.includes('@keyframes'))throw Error('Check motion for '+meta.id)

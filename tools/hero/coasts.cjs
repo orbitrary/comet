@@ -1,6 +1,6 @@
-const {P,L,R,C,E,T,G,rep,star,stars,pine,pines,fleck}=require('./brush.cjs')
+const {P,L,R,C,T,G,stars,pines,fleck}=require('./brush.cjs')
 module.exports=[
-['buoy','Echoortung','Von einer blauen Boje breiten sich feine Kreise über eine windstille Bucht aus.','fjord',({a,m,h,d,w,u,p,n,b,r,l,v})=>{
+['buoy','Echoortung','Von einer blauen Boje breiten sich feine Kreise über eine windstille Bucht aus.','fjord',({a,m,h,d,w,u,p,n,b,r,l})=>{
  const ripples=[37,77,127,185].map(x=>'<ellipse cx="903" cy="324" rx="'+x+'" ry="'+Math.round(.185*x)+'" stroke="'+l+'" fill="none" stroke-width="1.8"/>').join('')
  return G('abend',C(r,980,254,64)+stars(n,[719,182,6],[1104,94,2.4],[802,226,2,b]))+
  G('bucht',P(a,'M0 369L378 363L607 327L717 295L761 293L833 303L1005 293L1054 266L1096 270L1200 212V440H0Z')+P(m,'M0 386L300 394L603 336L745 306L807 301L791 311L848 316L1021 305L1094 289L1200 252V440H0Z')+
@@ -11,7 +11,7 @@ module.exports=[
  P(d,'M0 377L351 378L533 349L455 382L573 385L375 440H0ZM670 440L885 396L956 393L1200 327V440Z')+
  fleck(u,800,370,102)+fleck(m,1072,360,87))
 }],
-['fluke','Abtauchen','Eine Walfluke schneidet die tief stehende Sonne. Drei Tropfen bleiben in der Luft.','cobalt',({a,m,h,d,w,u,p,n,b,r,l,v})=>{
+['fluke','Abtauchen','Eine Walfluke schneidet die tief stehende Sonne. Drei Tropfen bleiben in der Luft.','cobalt',({a,m,h,d,w,n,b,r})=>{
  return G('licht',C(r,923,245,88)+stars(n,[741,156,2.7],[1120,127,7,b],[695,243,2]))+
  G('wasser',P(a,'M0 364Q443 355 671 323T1200 307V440H0Z')+P(m,'M0 374Q313 363 712 332C880 320 964 358 1200 314V440H0Z'))+
  G('fluke',T(928,322,P(d,'M-24 0Q-16 -43 -58 -54Q-97 -64 -108 -98C-72 -90 -30 -102 -3 -71Q23 -102 96 -110C88 -81 68 -64 42 -54Q16 -39 19 0Z')+
@@ -22,7 +22,7 @@ module.exports=[
  P(h,'M0 357C466 412 633 331 827 355C946 370 1003 330 1200 326V440H0Z')+
  P(d,'M0 407C235 327 529 435 821 390C1040 356 1034 408 1200 366V440H0Z'))
 }],
-['sea-stack','Felsentor','Die Sonne scheint durch einen Felsbogen. Ein winziges Boot kreuzt die Spiegelung.','clay',({a,m,h,d,w,u,p,n,b,r,l,v})=>{
+['sea-stack','Felsentor','Die Sonne scheint durch einen Felsbogen. Ein winziges Boot kreuzt die Spiegelung.','clay',({a,m,h,d,w,n,b,r,v})=>{
  return G('abend',C(r,933,258,64)+stars(n,[819,127,6],[1023,99,2.4],[698,228,2,b]))+
  G('meer',P(a,'M0 348L334 371L561 334L826 291H1200V440H0Z')+P(m,'M0 358L469 372L619 351L810 332H1200V440H0Z')+fleck(v,922,302,105)+fleck(v,932,315,77)+fleck(r,927,327,138)+fleck(v,906,345,93))+
  G('tor',P(h,'M636 329L751 286L793 208L840 182L910 166L929 168L987 145L1060 182L1094 237L1200 252V325L989 316L1015 253L987 214L921 199L868 224L851 294L886 314Z')+
@@ -30,7 +30,7 @@ module.exports=[
  G('kahn',P(d,'M847 350H925L910 358H862Z')+P(b,'M863 343L890 316V343Z')+L(d,2,'M893 348V315')+fleck(w,880,362,97))+
  G('strand',P(h,'M0 348L264 342L433 351L655 354L524 366L617 371L401 386L0 405Z')+P(d,'M0 393L247 373L486 392L705 440H0ZM731 440L1036 366L1100 368L1200 339V440Z'))
 }],
-['submerge','Unter Wasser','Ein kleines Tauchboot folgt einem Schwarm unter der Wasserlinie.','fjord',({a,m,h,d,w,u,p,n,b,r,l,v})=>{
+['submerge','Unter Wasser','Ein kleines Tauchboot folgt einem Schwarm unter der Wasserlinie.','fjord',({a,m,h,d,w,n,b,r,l})=>{
  const fish=(x,y,k)=>T(x,y,P(d,'M-10 0Q-1 -7 8 0L16 -6V6L8 0Q-1 7 -10 0Z'),0,k)
  return G('horizont',C(r,844,235,61)+stars(n,[989,142,6],[732,98,2.1])+
  P(a,'M0 370L562 330Q746 253 863 254T1200 234V440H0Z')+
@@ -41,7 +41,7 @@ module.exports=[
  G('schwarm',fish(796,317,1)+fish(828,331,.8)+fish(849,311,.65)+fish(826,304,.53))+
  G('riff',P(h,'M0 390L495 364Q725 319 838 376T1200 338V440H0Z')+P(d,'M0 377Q392 355 731 417T1200 301V440H0Z'))
 }],
-['kayak','Gegenstrom','Ein einzelnes Kajak durchquert eine schmale Passage zwischen zwei bewaldeten Ufern.','lagoon',({a,m,h,d,w,u,p,n,b,r,l,v})=>{
+['kayak','Gegenstrom','Ein einzelnes Kajak durchquert eine schmale Passage zwischen zwei bewaldeten Ufern.','lagoon',({a,m,h,d,w,n,b,r,v})=>{
  return G('abend',C(r,974,271,73)+stars(n,[695,201,3,b],[849,116,7],[1058,151,1.8]))+
  G('spiegel',P(w,'M0 355L580 354L780 300H1200V440H0Z')+P(a,'M0 393L706 320L1002 304L912 322L1143 311L1200 330V440H0Z')+fleck(v,953,315,103)+fleck(v,975,328,68))+
  G('ufer',P(m,'M0 413L612 348L826 262L940 302L712 349ZM1027 293L1200 205V308Z')+
@@ -51,7 +51,7 @@ module.exports=[
  C(d,-5,-31,6.4)+L(d,2.8,'M-36 7L31 -34')+L(d,6,'M29 -33L38 -38M-37 8L-45 13'),-4)+fleck(m,888,380,143))+
  G('zweige',P(d,'M0 359Q244 332 436 381L683 348L839 334L712 382L737 383L524 440H0ZM837 440L1200 297V440Z')+pines(d,[1123,341,122],[1179,314,162],[1086,355,90],[650,369,46],[701,354,74]))
 }],
-['ice-floe','Drifteis','Eine Eisinsel mit einem blauen Fähnchen treibt unter einer roten Polarsonne.','steel',({a,m,h,d,w,u,p,n,b,r,l,v})=>{
+['ice-floe','Drifteis','Eine Eisinsel mit einem blauen Fähnchen treibt unter einer roten Polarsonne.','steel',({a,m,h,d,w,u,p,n,b,r})=>{
  return G('dunst',C(r,869,213,74)+R(p,727,209,94,4,2)+R(p,910,234,86,3,1.5)+stars(n,[1017,80,2.4],[1113,192,6,b]))+
  G('meer',P(a,'M0 390L414 350L633 320L767 274L853 277L930 246L1092 269L1200 243V440H0Z')+
  P(m,'M0 394L526 341L905 278H1200V440H0Z')+P(h,'M0 424L642 333L975 342L1131 325L1200 339V440H0Z'))+

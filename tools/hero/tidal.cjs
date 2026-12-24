@@ -1,7 +1,7 @@
 // Two independent panoramic drawings. The deck, sun and channel share a perspective.
 // The second drawing uses a wave as both skyline and the roof of a submerged scene.
 const {P,L,C,G,T,rep,stars,pines,fleck}=require('./brush.cjs')
-function strait({d,h,m,w,a,p,r,u,b,n,v,dark}){
+function strait({d,h,m,w,a,r,u,b,n,v,dark}){
  const steel=dark?'#92B6DF':'#1C395A', white='#FFF9EF'
  const sun=G('sun',C(r,921,215,85)+P(v,'M846 254L985 248L966 272L885 281Z'))
  // Each support is evaluated against the deck and the parabola of the cable.
@@ -33,7 +33,7 @@ function strait({d,h,m,w,a,p,r,u,b,n,v,dark}){
  const sail=G('sail',P(d,'M827 361L877 356L867 366H840Z')+P(white,'M858 327L855 354L833 358Z')+P(b,'M860 334L873 353L860 354Z')+fleck(h,849,370,38)+fleck(w,852,376,25))
  return sun+stars(n,[678,108,5,b],[739,79,1.9],[1120,56,2],[988,65,2.2])+back+bay+bridge+shores+sail
 }
-function manta({d,h,m,w,a,p,r,u,b,n,v,dark}){
+function manta({d,h,m,w,a,r,u,b,n,v,dark}){
  const foam=dark?'#94E3DD':'#E6FAEE', body=dark?'#08162B':'#102540'
  if(dark){m='#265469'; a='#347589';u='#4494A0';h='#143C53'}
  const surface=G('break',C(r,1016,145,91)+stars(n,[829,77,2],[1121,71,5,b],[767,153,5,b],[876,113,1.6])+

@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,A,I,S,p,l,dot,disc,oval,ring,box,g,tr,rep,star,gear,sun}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,ring,g,rep,star,sun}=require('./primitives.cjs')
 module.exports=['Celestial objects','Himmelskörper',[
   ['saturn','Ringed planet','Ringplanet',6,
     disc(60,60,43)+l('M15 48C-30 81 156 78 105 48',16,W)+l('M15 48C-30 81 156 78 105 48',7,R)+l('M43 32Q53 26 65 27',4),-25],

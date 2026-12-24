@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,A,I,S,p,l,dot,disc,oval,ring,box,g,tr,rep,star,gear,sun}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,ring,box,g,tr,rep,star}=require('./primitives.cjs')
 module.exports=['Creative studio','Kreativwerkstatt',[
   ['ruler','Set square','Geodreieck',21,
     p('M7 6H14L115 107V114H7Z')+p('M31 58V91H64Z',W)+rep(6,i=>tr(0,14*i,l(i%2?'M8 28H20':'M8 28H17',4.5))),-8],

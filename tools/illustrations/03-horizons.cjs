@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,A,I,S,p,l,dot,disc,oval,ring,box,g,tr,rep,star,gear,sun}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,box,star}=require('./primitives.cjs')
 module.exports=['Landscapes and routes','Landschaften und Wege',[
   ['ridge','Mountain ridge','Gipfelgrat',15,
     p('M2 101 47 17 75 66 90 43 122 101Z')+disc(84,26,13)+p('M31 55 47 26 63 55 49 48 44 57 40 49Z',W)+l('M77 67 57 102',5)+p('M80 68 90 51 99 68 91 64 87 69Z',W)],

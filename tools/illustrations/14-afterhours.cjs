@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,p,l,dot,disc,oval,ring,box,g,tr,rep,star,gear,sun}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,box,g,star}=require('./primitives.cjs')
 module.exports=['After hours','Nach Feierabend',[
  ['controller','Arcade cabinet','Spielautomat',19,
    p('M17 7H103V22L94 51 108 65V79H96V112H23V78H14V66L24 52 15 24Z')+

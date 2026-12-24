@@ -1,22 +1,39 @@
 const $=id=>document.getElementById(id)
-const labels={hero:'Panoramen',illustrations:'Illustrationen',states:'Leere Ansichten',icons:'Symbole',identities:'Himmelsnamen',poses:'Posen',profiles:'Profile',avatars:'Avatare',brand:'Logos'}
+const db=JSON.parse($('atlas-data').textContent)
+const labels={hero:'Panoramen',illustrations:'Illustrationen',states:'Leere Ansichten',icons:'Symbole',identities:'Himmelsnamen',poses:'Posen',profiles:'Profile',brand:'Logos'}
 const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const keyName=id=>({sternatlas:'Sternenatlas'}[id]||id.charAt(0).toUpperCase()+id.slice(1))
-const icon=id=>db.images[db.aurora.icons.find(x=>x.id===id).path]
+const icon=id=>svg(db.aurora.icons.find(x=>x.id===id).path)
 const title=o=>o.title_de||o.title||o.id,category=o=>o.category_de||o.category||''
 const mode=matchMedia('(prefers-color-scheme: dark)')
 const params=new URLSearchParams(location.hash.slice(1))
 let theme=params.get('theme')==='comet'?'comet':'aurora',tab=params.get('tab')||'hero',color=theme,dark=mode.matches,motion=false,limit=24,rows,pos,activePath
-let serial=0
-function svg(uri){
- let src=db.images[uri],prefix='im'+(++serial)+'-'
- if(!src)throw Error('Missing artwork '+uri)
- for(const [,id] of src.matchAll(/\bid="([^"]+)"/g))src=src.replaceAll('id="'+id+'"','id="'+prefix+id+'"').replaceAll('url(#'+id+')','url(#'+prefix+id+')').replaceAll('href="#'+id+'"','href="#'+prefix+id+'"')
- return src
+function applyPalette(root) {
+  for (const [key, value] of Object.entries(db.palette[color][dark ? 'dark' : 'light'])) {
+    root.style.setProperty('--' + key, value)
+  }
+}
+
+function standalone(source) {
+  const root = new DOMParser().parseFromString(source, 'image/svg+xml').documentElement
+  if (root.localName !== 'svg') throw Error('Invalid SVG')
+  applyPalette(root)
+  root.style.color = 'var(--orb-text-primary)'
+  if (motion && root.querySelector('[data-orb-hero]')) root.classList.add('hero-motion')
+  return root
+}
+function svg(uri) {
+  const source = db.images[uri]
+  if (!source) throw Error('Missing artwork ' + uri)
+  if (!/\sid\s*=/.test(source)) return source
+  // Give drawings with local IDs their own document in both the grid and the dialog.
+  const root = standalone(source)
+  const url = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(root.outerHTML)
+  return '<img src="' + url + '" alt="' + esc(root.getAttribute('aria-label')) + '">'
 }
 function paint(){
  const d=document.documentElement
- for(let [k,v]of Object.entries(db.palette[color][dark?'dark':'light']))d.style.setProperty('--'+k,v)
+ applyPalette(d)
  d.style.colorScheme=dark?'dark':'light'
  d.classList.toggle('dark',dark);d.classList.toggle('hero-motion',motion)
  $('mode').innerHTML=icon(dark?'sun':'moon')+'<span class="mode-label">'+(dark?'Hell':'Dunkel')+'</span>'
@@ -24,7 +41,7 @@ function paint(){
  $('motion').innerHTML=icon(motion?'pause':'play')+(motion?'Anhalten':'Animieren')
  $('motion').setAttribute('aria-pressed',String(motion))
  $('motion').hidden=!['hero','identities','poses','states'].includes(tab)||tab==='states'&&theme==='aurora'
- $('word').innerHTML=svg(db[theme].brand[0].path)
+ $('word').innerHTML=svg(db[theme].brand.find(item => item.id === 'wordmark').path)
  $('searchico').innerHTML=icon('search')
 }
 function swap(reset=true){
@@ -34,7 +51,7 @@ function swap(reset=true){
  $('tabs').querySelector('[aria-pressed="true"]').scrollIntoView?.({block:'nearest',inline:'nearest'})
  $('color').innerHTML=[theme,...Object.keys(db.palette).filter(k=>k!==theme&&(theme==='comet'||k!=='comet'))].map(k=>'<option value="'+k+'">'+keyName(k)+'</option>').join('')
  $('color').value=color
- $('color').parentElement.hidden=['profiles','avatars','poses'].includes(tab)
+ $('color').parentElement.hidden=['profiles','poses'].includes(tab)
  let cats=[...new Set(db[theme][tab].map(category))].filter(Boolean)
  $('cat').innerHTML='<option value="">Alle Bereiche</option>'+cats.map(k=>'<option>'+esc(k)+'</option>').join('')
  $('cat').hidden=cats.length<2
@@ -52,14 +69,14 @@ function dataPaths(o){
 function filter(){
  let q=$('q').value.trim().toLowerCase().split(/\s+/)
  rows=db[theme][tab].filter(o=>(!$('cat').value||category(o)===$('cat').value)&&q.every(k=>Object.values(o).join(' ').toLowerCase().includes(k)))
- limit=tab==='icons'?84:tab==='avatars'?42:24
+ limit=tab==='icons'?84:24
  draw()
 }
 function neutral(item){
  return tab!=='brand'?'':item.id.includes('white')||item.id.endsWith('-dark')?'background:#10182f':item.id.includes('black')?'background:#fbfaf7':''
 }
 function draw(){
- let small=['icons','avatars'].includes(tab)
+ let small=tab==='icons'
  $('shelf').innerHTML=rows.slice(0,limit).map((o,i)=>{
  let pic='<div class="art '+(['poses','illustrations'].includes(tab)?'visible':'')+'" style="'+neutral(o)+'">'+dataPaths(o).map(svg).join('')+'</div>'
  let line='<div class="caption"><span class="title">'+esc(title(o))+'</span>'+(!small&&category(o)?'<small>'+esc(category(o))+'</small>':'')+(!small?'<span class="link">↗</span>':'')+'</div>'
@@ -76,18 +93,18 @@ function focusTile(i){
  $('dtitle').textContent=title(o)
  $('desc').textContent=o.description_de||o.body_de||o.alt_de||''
  $('canvas').style.cssText=neutral(o)
- const only=['icons','illustrations','brand','poses','profiles','avatars'].includes(tab)
+ const only=['icons','illustrations','brand','poses','profiles'].includes(tab)
  $('canvas').innerHTML=paths.map((path,j)=>{
  let tag=tab==='states'?(j?'Comet':'Illustration'):(j?'Illustration':'Panorama')
  if(paths.length>1&&tab==='states')return '<button class="twin" data-uri="'+esc(path)+'">'+svg(path)+tag+'</button>'
- return '<div class="'+(only?'single':'')+(['avatars','profiles'].includes(tab)||j?' sample':'')+(tab==='icons'?' mini':'')+'">'+svg(path)+'</div>'
+ return '<div class="'+(only?'single':'')+(tab==='profiles'||j?' sample':'')+(tab==='icons'?' mini':'')+'">'+svg(path)+'</div>'
  }).join('')
  let alternatives=paths.slice()
  if(o.static&&!alternatives.includes(o.static))alternatives.push(o.static)
  if(o.comet&&!alternatives.includes(o.comet))alternatives.push(o.comet)
  if(tab==='poses'&&!alternatives.includes(o.path))alternatives.push(o.path)
- if(alternatives.length>1)$('canvas').innerHTML+='<div class="row">'+alternatives.map((path,j)=>'<button data-uri="'+esc(path)+'" class="chip">'+(path===o.static?'Comet · statisch':path===o.comet||tab==='poses'?'Comet · animiert':path===o.illustration||tab==='states'?'Illustration':'Panorama')+'</button>').join('')+'</div>'
- $('twig').hidden=['avatars','profiles'].includes(tab)||tab==='brand'&&!['mark','wordmark'].includes(o.id)
+ if(alternatives.length>1)$('canvas').innerHTML+='<div class="row">'+alternatives.map(path=>'<button data-uri="'+esc(path)+'" class="chip">'+(path===o.static?'Comet · statisch':path===o.comet||tab==='poses'?'Comet · animiert':path===o.illustration||tab==='states'?'Illustration':'Panorama')+'</button>').join('')+'</div>'
+ $('twig').hidden=tab==='profiles'||tab==='brand'&&!['mark','wordmark'].includes(o.id)
  selectPath(activePath)
  if(!$('detail').open)$('detail').showModal()
  $('detail').scrollTop=0
@@ -112,10 +129,7 @@ async function copy(b,text){
  setTimeout(()=>b.textContent=old,1500)
 }
 $('save').onclick=()=>{
- let file=db.images[activePath]
- let props=Object.entries(db.palette[color][dark?'dark':'light']).map(([k,v])=>'--'+k+':'+v).join(';')
- file=file.replace(/<svg [^>]+>/,m=>m+'<style>:root{'+props+';color:var(--orb-text-primary)}</style>')
- if(motion&&rows[pos].dark&&activePath!==rows[pos].illustration)file=file.replace('<svg ','<svg class="hero-motion" ')
+ const file=standalone(db.images[activePath]).outerHTML
  let url=URL.createObjectURL(new Blob([file],{type:'image/svg+xml;charset=utf-8'}))
  let a=document.createElement('a');a.href=url;a.download=theme+'-'+activePath.split('/').pop();a.click();setTimeout(()=>URL.revokeObjectURL(url),4000)
 }
@@ -131,7 +145,7 @@ $('families').onclick=e=>{let b=e.target.closest('button');if(b){theme=color=b.v
 $('tabs').onclick=e=>{let b=e.target.closest('button');if(b){tab=b.value;swap()}}
 $('mode').onclick=()=>{dark=!dark;paint();draw()}
 $('motion').onclick=()=>{motion=!motion;paint();draw()}
-$('color').onchange=()=>{color=$('color').value;paint()}
+$('color').onchange=()=>{color=$('color').value;paint();draw()}
 $('q').oninput=filter;$('cat').onchange=filter
 $('next').onclick=()=>{limit+=tab==='icons'?84:24;draw()}
 swap()
