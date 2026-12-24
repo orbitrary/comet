@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Grounding clamp">
+  <g data-layer="bahn">
+    <path d="M49 150C67 140 70 105 109 88Q153 68 199 81Q253 96 272 73" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="49" cy="150" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    <g transform="translate(74 54) scale(0.8)">
+    <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    </g>
+    <circle cx="244" cy="137" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
+    <circle cx="49" cy="150" r="2.6" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+  </g>
+  <g data-layer="zeichen">
+    <g transform="translate(160 100) scale(1.068)">
+    <g transform="rotate(0 0 0)">
+    <g transform="translate(-60 -60)">
+    <g transform="translate(4 0)">
+    <g transform="rotate(-6 60 60)">
+    <path d="M17 51L93 12Q105 6 115 18L101 33 94 30 88 42 79 38 57 59 23 69Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M23 50L60 66 86 55 94 62 103 51 115 62 97 82Q92 86 84 85L15 71Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M23 61L4 53M23 61L6 79" fill="none" stroke="#F33E2E" style="stroke:var(--orb-primary,var(--color-primary,#F33E2E))" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M6 80C3 110 60 118 92 100" fill="none" stroke="#F33E2E" style="stroke:var(--orb-primary,var(--color-primary,#F33E2E))" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="30" cy="60" r="13" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <circle cx="30" cy="60" r="7" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M48 43L71 31" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    </g>
+    </g>
+    </g>
+    </g>
+  </g>
+  <g data-layer="satellit">
+    <path d="M272 73Q282 58 262 45" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".6 7"/>
+    <circle cx="262" cy="45" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
+  </g>
+</svg>

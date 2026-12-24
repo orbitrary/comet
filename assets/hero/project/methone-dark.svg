@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A narrow blue shadow follows the rounded rim of Methone inside concentric orbits."><title>Methone</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-methone-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-methone-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-methone-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-methone-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-methone-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-methone-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#FF5041)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-methone-dark-motion{50%{opacity:.61}}
+.hero-motion [data-orb-hero="project-methone-dark"] [data-layer="motion"]{animation:comet-project-methone-dark-motion 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-methone-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<g transform="translate(334 52) rotate(0) scale(3)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="423" cy="20" r="1" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(566 48) rotate(0) scale(3)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="307" cy="175" r="1" fill="#FFF9EF" data-fill="text-primary"/><path fill="#273757" d="M192 220q176-27 408-119v13Q420 189 252 220Z"/><path fill="#11223D" d="M277 220q152-37 323-99v9q-159 62-296 90Z"/><g transform="translate(14 8) scale(.91)"><ellipse fill="none" stroke="#475882" stroke-width="1.25" cx="487" cy="113" rx="140" ry="74" transform="rotate(-14 487 113)"/><ellipse fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="1.25" cx="487" cy="113" rx="128" ry="83" transform="rotate(-14 487 113)"/><ellipse fill="none" stroke="#FF997E" stroke-width="2.55" cx="487" cy="113" rx="107" ry="71" transform="rotate(-14 487 113)"/><g opacity="0.46"><path fill="#1C2A48" d="M349 168q39-26 67-34l-14 19-46 17Zm205-83 46-21v6l-24 13Z"/></g><path fill="#070F22" d="M449 169q-46-27-36-61 8-28 50-52 38-23 73-16 33 8 37 38 7 34-28 70-40 40-96 21Z"/><path fill="#FF5041" data-fill="primary" d="M451 163q-41-22-35-53 7-29 50-54 42-24 71-15 30 8 35 36 4 34-32 69-39 34-89 17Z"/><path fill="#FF997E" d="M421 98q16-27 46-43 41-24 70-14 28 6 33 26-21-15-55-12-51 5-94 43Z"/><path fill="#11223D" d="M419 139q30 16 63 13 38 0 81-58-9 38-40 60-37 27-72 9-27-9-32-24Z"/><path fill="#475882" d="M448 155q39 9 65-6l27-23q-14 25-37 32-26 7-55-3Z"/><path fill="#B93445" d="M436 132q48 13 102-21-16 24-52 34-33 4-50-13Z"/><path fill="#FF9973" d="M437 117q45 10 85-22-17 20-55 25Z"/><path fill="none" stroke="#B8C8EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M439 92q35-32 78-36m4 0 13 1"/><path fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M358 151q22-18 47-27m144-62 28-4"/><g data-layer="motion">
+<path fill="#76B8FF" data-fill="accent" d="M581.7 128 Q587 128 587 122.7 Q587 128 592.3 128 Q587 128 587 133.3 Q587 128 581.7 128Z"/><circle cx="588" cy="128" r="1.25" fill="#B8C8EB"/>
+</g>
+<path fill="none" stroke="#FFE5A6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M457 82q26-21 56-23"/><path fill="none" stroke="#1C2A48" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M474 168l21-2m10-4 15-7"/></g>
+</g>
+</g>
+</svg>

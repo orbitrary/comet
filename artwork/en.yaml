@@ -329,7 +329,7 @@ ORB_ART:
       "PROJECT_PRESS":
         TITLE: "Tethys"
         CATEGORY: "Celestial names"
-        ALT: "A broad red arc is broken by the ice on the far side of the rift."
+        ALT: "A broad red arc spans a blue fissure between icy peaks."
       "PROJECT_SCROLL":
         TITLE: "Ersa"
         CATEGORY: "Celestial names"
@@ -614,6 +614,654 @@ ORB_ART:
         TITLE: "Beneath the swell"
         CATEGORY: "Tidal studies"
         ALT: "A manta glides beneath the sun, where its rays break through the surface."
+      "BEYOND_BOW_SHOCK":
+        TITLE: "Bow shock"
+        CATEGORY: "Deep sky"
+        ALT: "A red star ploughs a bright arc through a stream of dust above wind-sculpted cliffs."
+      "BEYOND_CAUSTIC":
+        TITLE: "Gravitational lens"
+        CATEGORY: "Deep sky"
+        ALT: "A blue beam splits into two arcs around a dark lens above twin observatory domes."
+      "BEYOND_CORONAL_RAIN":
+        TITLE: "Rain back into the sun"
+        CATEGORY: "Deep sky"
+        ALT: "Beads of hot plasma fall along curved field lines towards two dark sunspots."
+      "BEYOND_DUST_BRIDGE":
+        TITLE: "Bridge of dust"
+        CATEGORY: "Deep sky"
+        ALT: "Two tilted galaxies draw a bright tidal bridge out of each other’s spiral arms."
+      "BEYOND_INFRARED_ECHO":
+        TITLE: "Infrared echo"
+        CATEGORY: "Deep sky"
+        ALT: "Concentric light echoes spread through a broken dust cloud above an infrared telescope."
+      "BEYOND_ION_FRONT":
+        TITLE: "The ion front"
+        CATEGORY: "Deep sky"
+        ALT: "A line of ionised gas rolls up in a curl at the edge of a cold cloud."
+      "BEYOND_LUNAR_TRAIN":
+        TITLE: "Caught in a tidal train"
+        CATEGORY: "Deep sky"
+        ALT: "Three little moons rise in succession above a broken ice shelf. A larger red moon leads the way."
+      "BEYOND_MAGNETIC_TAIL":
+        TITLE: "The magnetic tail"
+        CATEGORY: "Deep sky"
+        ALT: "Solar wind divides around a planet and pinches its magnetic field into a long tail."
+      "BEYOND_MOLECULAR_WALL":
+        TITLE: "Edge of the molecular cloud"
+        CATEGORY: "Deep sky"
+        ALT: "A young star eats into the walls of a cold cloud, leaving two narrow columns of gas."
+      "BEYOND_ROGUE_NIGHT":
+        TITLE: "Rogue in the dark"
+        CATEGORY: "Deep sky"
+        ALT: "A wandering planet crosses a band of dust. Its thin red rim is mirrored in a high alpine lake."
+      "BEYOND_UMBRA_FAN":
+        TITLE: "Shadow fan"
+        CATEGORY: "Deep sky"
+        ALT: "A narrow shadow crosses a moon. A fan of softer shadows falls on the opposite ridge."
+      "BEYOND_XRAY_SHELL":
+        TITLE: "Shell in X-rays"
+        CATEGORY: "Deep sky"
+        ALT: "A blue stellar remnant lights torn filaments inside a broken supernova shell."
+      "COASTS_CLIFF_GAUGES":
+        TITLE: "Cliff gauges"
+        CATEGORY: "Coasts"
+        ALT: "A tiny blue craft passes red tide marks on a sheer cliff."
+      "COASTS_CURRENT_STEPS":
+        TITLE: "Steps into the current"
+        CATEGORY: "Coasts"
+        ALT: "Water cascades over three ledges beside a red and white lighthouse."
+      "COASTS_DRIFTWOOD_AERIAL":
+        TITLE: "Aerial of driftwood"
+        CATEGORY: "Coasts"
+        ALT: "A blue receiver sits at the fork of a driftwood aerial."
+      "COASTS_DUNE_BREACH":
+        TITLE: "Breach in the dunes"
+        CATEGORY: "Coasts"
+        ALT: "Sunlight shines between two dunes and onto the strand."
+      "COASTS_ECLIPSE_PIER":
+        TITLE: "The eclipse pier"
+        CATEGORY: "Coasts"
+        ALT: "A jetty points towards a red crescent of sunlight."
+      "COASTS_GROUND_SWELL":
+        TITLE: "Swell over the reef"
+        CATEGORY: "Coasts"
+        ALT: "A breaking swell rises above a red reef."
+      "COASTS_MAGNETIC_BEACH":
+        TITLE: "Beach of magnetic sand"
+        CATEGORY: "Coasts"
+        ALT: "Curved trails of iron sand rise above red lodestones along a black strand below a low sun."
+      "COASTS_SEA_ICE_ARCH":
+        TITLE: "An arch of sea ice"
+        CATEGORY: "Coasts"
+        ALT: "A red boat passes beneath a fractured sea arch among drifting ice floes."
+      "COASTS_SHORE_LICHEN":
+        TITLE: "Lichen at the high-water mark"
+        CATEGORY: "Coasts"
+        ALT: "A scarlet colony of branching lichen reaches the high tide line."
+      "COASTS_SKY_IN_POOLS":
+        TITLE: "The sky in a rock pool"
+        CATEGORY: "Coasts"
+        ALT: "A small red sun is reflected in a shallow rock pool."
+      "COASTS_TIDAL_ORGAN":
+        TITLE: "Organ in the sea caves"
+        CATEGORY: "Coasts"
+        ALT: "Foam surges into the pipes at the foot of a cliff."
+      "COASTS_WHALE_ROAD":
+        TITLE: "Road of whales"
+        CATEGORY: "Coasts"
+        ALT: "A whale surfaces and blows a plume of spray beneath a red sun."
+      "COSMOS_ACCRETION_FORK":
+        TITLE: "Accretion streams"
+        CATEGORY: "Celestial mechanics"
+        ALT: "Two streams join a tilted accretion disc. A small blue companion travels just outside the fork."
+      "COSMOS_CASSINI_GAP":
+        TITLE: "Across the Cassini gap"
+        CATEGORY: "Celestial mechanics"
+        ALT: "A survey craft tilts its panels to pass between the two bright edges of a gap in the rings."
+      "COSMOS_LIBRATION_LANTERN":
+        TITLE: "Lantern over a wobbling moon"
+        CATEGORY: "Celestial mechanics"
+        ALT: "A blue relay beacon rounds a cratered moon above a field of circular impact basins."
+      "COSMOS_MICRO_TRANSIT":
+        TITLE: "Transit and spectrum"
+        CATEGORY: "Celestial mechanics"
+        ALT: "A tiny silhouette passes in front of a striped star while a spectrograph separates the incoming light."
+      "COSMOS_MUTUAL_ECLIPSE":
+        TITLE: "Mutual eclipse"
+        CATEGORY: "Celestial mechanics"
+        ALT: "One world slides into the shadow of another above a pair of volcanic cones."
+      "COSMOS_PLASMA_TORUS":
+        TITLE: "A moon feeds the torus"
+        CATEGORY: "Celestial mechanics"
+        ALT: "A volcanic moon feeds a broad band of charged particles around a striped giant."
+      "COSMOS_RETROGRADE":
+        TITLE: "Against the orbit"
+        CATEGORY: "Celestial mechanics"
+        ALT: "A planet loops westward against a reference grid above a small tracking telescope."
+      "COSMOS_SHEPHERD_EDGE":
+        TITLE: "The shepherd and the edge"
+        CATEGORY: "Celestial mechanics"
+        ALT: "A shepherd moon pulls a wave out of a ring of dust. Larger fragments follow the trough."
+      "COSMOS_SPIN_ORBIT":
+        TITLE: "Spin locked to the orbit"
+        CATEGORY: "Celestial mechanics"
+        ALT: "A white mark on a red moon faces the blue planet at two opposite points in its orbit."
+      "COSMOS_TERMINATOR":
+        TITLE: "The moving terminator"
+        CATEGORY: "Celestial mechanics"
+        ALT: "A red cyclone touches the moving edge of daylight above a slender blue horizon."
+      "COSMOS_TROJAN_TANDEM":
+        TITLE: "Trojan companions"
+        CATEGORY: "Celestial mechanics"
+        ALT: "Two groups of rocky companions travel sixty degrees ahead of and behind a blue planet."
+      "COSMOS_UMBRA_LADDER":
+        TITLE: "Ladder of shadows"
+        CATEGORY: "Celestial mechanics"
+        ALT: "A line of moons passes from full light into the tapering shadow behind a red planet."
+      "DISTRICT_AIRLOCK_SQUARE":
+        TITLE: "Airlock square"
+        CATEGORY: "Districts"
+        ALT: "A ramp crosses a landing square and enters the red pressure lock."
+      "DISTRICT_CRATER_MARKET":
+        TITLE: "Market beneath the crater wall"
+        CATEGORY: "Districts"
+        ALT: "Three striped awnings shade jars and produce at a crater market."
+      "DISTRICT_DOME_RESERVOIR":
+        TITLE: "The district reservoir"
+        CATEGORY: "Districts"
+        ALT: "A glass dome overlooks the reservoir beside a striped retaining wall."
+      "DISTRICT_DUST_ALLEY":
+        TITLE: "Dust in the service lane"
+        CATEGORY: "Districts"
+        ALT: "A six-wheeled lunar rover lowers its sample arm into dust blowing between two workshops."
+      "DISTRICT_HANGING_GREENHOUSES":
+        TITLE: "Hanging greenhouses"
+        CATEGORY: "Districts"
+        ALT: "Two suspended glass gardens grow red blooms along a steep cliff."
+      "DISTRICT_MIRROR_YARD":
+        TITLE: "Courtyard of mirrors"
+        CATEGORY: "Districts"
+        ALT: "A beam bounces between two tilted mirrors in a sunken courtyard."
+      "DISTRICT_MOONDIAL_COURT":
+        TITLE: "Courtyard of the moondial"
+        CATEGORY: "Districts"
+        ALT: "A crescent lights the red tip of a dial above its blue shadow."
+      "DISTRICT_TRACK_JUNCTION":
+        TITLE: "Rails above the city"
+        CATEGORY: "Districts"
+        ALT: "A red train crosses a junction high above the streets."
+      "FLIGHT_AEROBRAKE_TRACK":
+        TITLE: "Aerobrake track"
+        CATEGORY: "Flight paths"
+        ALT: "A blue capsule traces a red arc above the atmosphere."
+      "FLIGHT_BALLUTE":
+        TITLE: "Atmospheric brake"
+        CATEGORY: "Flight paths"
+        ALT: "An inflated red braking canopy tows a small blue capsule."
+      "FLIGHT_DAWN_KITE_TRAIN":
+        TITLE: "Kites pulling dawn"
+        CATEGORY: "Flight paths"
+        ALT: "Two linked kites carry a line high above a sunlit slope."
+      "FLIGHT_ICE_FAN_LANDING":
+        TITLE: "Descent on the ice fan"
+        CATEGORY: "Flight paths"
+        ALT: "Three footpads support a spherical lander at the end of a glacier where the ice fans out across the basin."
+      "FLIGHT_INVERTED_CANOPY":
+        TITLE: "Inverted canopy"
+        CATEGORY: "Flight paths"
+        ALT: "Parachute lines converge on a blue capsule above a dune."
+      "FLIGHT_LIGHT_SAMPLER":
+        TITLE: "Sampling the aurora"
+        CATEGORY: "Flight paths"
+        ALT: "A twin-wing probe turns its optical instrument towards the folded curtain of a polar aurora."
+      "FLIGHT_MAGNETOSAIL":
+        TITLE: "Magnetic sail"
+        CATEGORY: "Flight paths"
+        ALT: "A small craft tows a red magnetic sail across a pale arc."
+      "FLIGHT_MESSENGER_GLIDE":
+        TITLE: "Messenger in the updraft"
+        CATEGORY: "Flight paths"
+        ALT: "A small delta-wing shuttle banks over a headland with two pale contrails following the coast."
+      "FLIGHT_RELAY_SKIP":
+        TITLE: "Flying below the relay"
+        CATEGORY: "Flight paths"
+        ALT: "A climbing probe passes a hilltop relay that sends a pair of signals."
+      "FLIGHT_RIDGE_ROTOR":
+        TITLE: "Rotor over the ridge"
+        CATEGORY: "Flight paths"
+        ALT: "A compact coaxial rotorcraft with a shrouded tail fan clears a snow cornice high above the trees."
+      "FLIGHT_RING_THREADER":
+        TITLE: "Threading the rings"
+        CATEGORY: "Flight paths"
+        ALT: "A narrow red spacecraft threads between blue planetary rings."
+      "FLIGHT_THERMAL_LADDER":
+        TITLE: "The thermal ladder"
+        CATEGORY: "Flight paths"
+        ALT: "A small red glider rides a spiralling updraft above a rocky shelf."
+      "HABITAT_ALPINE_BASK":
+        TITLE: "Basking in the alpenglow"
+        CATEGORY: "Habitats"
+        ALT: "A red lizard basks on the last sunlit ledge below a snowy peak."
+      "HABITAT_BASALT_WARREN":
+        TITLE: "Warren in the basalt"
+        CATEGORY: "Habitats"
+        ALT: "A long-eared rabbit peers out from a basalt burrow."
+      "HABITAT_CANYON_WEB":
+        TITLE: "Web across a canyon"
+        CATEGORY: "Habitats"
+        ALT: "A red spider waits at the centre of a web spanning two cliffs."
+      "HABITAT_CRATER_NEST":
+        TITLE: "Nest in a crater"
+        CATEGORY: "Habitats"
+        ALT: "Two red eggs catch the setting sun on a nest woven into a crater ledge."
+      "HABITAT_DUNE_BURROW":
+        TITLE: "Tracks through the dune"
+        CATEGORY: "Habitats"
+        ALT: "A desert fox listens from a burrow above a trail of paw prints."
+      "HABITAT_KELP_LABYRINTH":
+        TITLE: "Kelp labyrinth"
+        CATEGORY: "Habitats"
+        ALT: "A red fish slips between ribbons of kelp and releases a string of bubbles."
+      "HABITAT_RIM_POLLINATORS":
+        TITLE: "Pollinators on the rim"
+        CATEGORY: "Habitats"
+        ALT: "A hawk moth sips from a scarlet trumpet flower on the rim of a crater."
+      "HABITAT_VESPER_WINGS":
+        TITLE: "Wings at vesper"
+        CATEGORY: "Habitats"
+        ALT: "A bat spreads its wings over a ridge in front of the red evening sun."
+      "HORIZONS_LUNAR_FREIGHT":
+        TITLE: "Freight at the lunar rim"
+        CATEGORY: "Horizons"
+        ALT: "A freight train hauls two containers along a raised track at moonrise."
+      "HORIZONS_NIGHTSIDE_ARRIVAL":
+        TITLE: "Arrival on the nightside"
+        CATEGORY: "Horizons"
+        ALT: "A shuttle banks above the lights of a runway and control tower."
+      "HORIZONS_PALE_CALDERA":
+        TITLE: "The pale caldera"
+        CATEGORY: "Horizons"
+        ALT: "A ribbon of steam rises from a scarlet lava lake between pale mineral shelves and the broken rim of a caldera."
+      "HORIZONS_PENUMBRA_FARM":
+        TITLE: "Penumbra fields"
+        CATEGORY: "Horizons"
+        ALT: "A solar farm and granary stand where the shadow crosses terraced fields."
+      "HORIZONS_RIM_LIBRARY":
+        TITLE: "Library at the rim"
+        CATEGORY: "Horizons"
+        ALT: "Steps lead from the ridge to a library whose illuminated shelves overlook the valley."
+      "HORIZONS_TWIN_DAWN":
+        TITLE: "Light from two suns"
+        CATEGORY: "Horizons"
+        ALT: "A pair of rising suns casts diverging shadows from the survey cairn."
+      "LINES_EPICYCLE":
+        TITLE: "A path around a path"
+        CATEGORY: "Orbits"
+        ALT: "A double loop traces the path of a blue traveller across a rotating red disc."
+      "LINES_HORIZON_GRID":
+        TITLE: "Coordinates over the horizon"
+        CATEGORY: "Orbits"
+        ALT: "A blue craft rises above the vanishing point of a red horizon grid."
+      "LINES_INTERFEROGRAM":
+        TITLE: "Interference fringes"
+        CATEGORY: "Orbits"
+        ALT: "Two oscillations reinforce and cancel across a red field between a pair of measuring points."
+      "LINES_POLAR_SWEEP":
+        TITLE: "The polar sweep"
+        CATEGORY: "Orbits"
+        ALT: "A fine bearing needle sweeps a sector of concentric range rings."
+      "LINES_SLOWNESS_MAP":
+        TITLE: "Map of bent light"
+        CATEGORY: "Orbits"
+        ALT: "Curved rays pass through a round lens over a warped coordinate grid."
+      "LINES_STRESS_LINES":
+        TITLE: "Lines of stress"
+        CATEGORY: "Orbits"
+        ALT: "A fractured blue crystal deflects fine contours across a red disc."
+      "PLACES_CERAMIC_ARRAY":
+        TITLE: "Ceramic listening array"
+        CATEGORY: "Structures"
+        ALT: "Three curved dishes face the sky from a purple ridge."
+      "PLACES_GRAVEL_BRIDGE":
+        TITLE: "Gravel bridge"
+        CATEGORY: "Structures"
+        ALT: "A gravel path crosses a stream on a rough arch of stacked stones. Sunlight skips across the water."
+      "PLACES_GRAVITIC_WALK":
+        TITLE: "Walk of gravity"
+        CATEGORY: "Structures"
+        ALT: "A stepped walkway coils up from the ridge to a hovering red platform."
+      "PLACES_HELIOSTAT_WELL":
+        TITLE: "Heliostat well"
+        CATEGORY: "Structures"
+        ALT: "Two beams of sunlight converge in a pit beneath blue mirrors."
+      "PLACES_ICE_CORE_VAULT":
+        TITLE: "Ice core vault"
+        CATEGORY: "Structures"
+        ALT: "A stepped approach leads to a glowing crystal in a vaulted ice bank."
+      "PLACES_REGOLITH_KILN":
+        TITLE: "Regolith kiln"
+        CATEGORY: "Structures"
+        ALT: "Smoke trails from the roof of a glowing hillside kiln."
+      "PLACES_SEED_BANK_DOME":
+        TITLE: "Seed-bank dome"
+        CATEGORY: "Structures"
+        ALT: "Amber grain and young shoots grow in terraced beds beneath the curved glass of a hillside seed bank."
+      "PLACES_SHADOW_PLINTH":
+        TITLE: "The shadow plinth"
+        CATEGORY: "Structures"
+        ALT: "The red tip of a tall stone pillar catches the light above a long shadow."
+      "PLACES_SINTERED_GATE":
+        TITLE: "The sintered gate"
+        CATEGORY: "Structures"
+        ALT: "A blue path disappears behind the right pillar of a fired stone arch."
+      "PLACES_STEPWELL":
+        TITLE: "The crater stepwell"
+        CATEGORY: "Structures"
+        ALT: "Spring water spills across scalloped mineral terraces into a blue pool in the crater."
+      "PLACES_TELESCOPE_SLIT":
+        TITLE: "The telescope slit"
+        CATEGORY: "Structures"
+        ALT: "An open observatory dome frames a truss telescope trained on the blue star beside a red moon."
+      "PLACES_WEATHER_CHAIN":
+        TITLE: "A chain of weather stations"
+        CATEGORY: "Structures"
+        ALT: "Cables link three red weather stations on a broken ridge."
+      "PROJECT_AEGAEON":
+        TITLE: "Aegaeon"
+        CATEGORY: "Celestial names"
+        ALT: "A blue moonlet gleams in a thin arc of dust beyond the broad rings of Saturn."
+      "PROJECT_ANTLIA":
+        TITLE: "Antlia"
+        CATEGORY: "Celestial names"
+        ALT: "A feather hangs in a bell jar connected by a narrow pipe to the brass cylinder of an air pump."
+      "PROJECT_ARROKOTH":
+        TITLE: "Arrokoth"
+        CATEGORY: "Celestial names"
+        ALT: "Two rust-coloured worlds touch at a bright seam as a small probe flies past Arrokoth."
+      "PROJECT_HIPPOCAMP":
+        TITLE: "Hippocamp"
+        CATEGORY: "Celestial names"
+        ALT: "The curled tail of a seahorse echoes the curve of a blue wave behind it."
+      "PROJECT_IJIRAQ":
+        TITLE: "Ijiraq"
+        CATEGORY: "Celestial names"
+        ALT: "Dark rings cross the lower edge of the faceted moon Ijiraq."
+      "PROJECT_METHONE":
+        TITLE: "Methone"
+        CATEGORY: "Celestial names"
+        ALT: "A narrow blue shadow follows the rounded rim of Methone inside concentric orbits."
+      "PROJECT_NESO":
+        TITLE: "Neso"
+        CATEGORY: "Celestial names"
+        ALT: "A distant red point marks Neso on a long orbit around a striped planet."
+      "PROJECT_NOCTUA":
+        TITLE: "Noctua"
+        CATEGORY: "Celestial names"
+        ALT: "A red-eyed owl spreads its wings over a mountain ridge."
+      "PROJECT_QUADRANS":
+        TITLE: "Quadrans"
+        CATEGORY: "Celestial names"
+        ALT: "A quarter-circle scale with a fine pointer is set into a rock face."
+      "PROJECT_RANGIFER":
+        TITLE: "Rangifer"
+        CATEGORY: "Celestial names"
+        ALT: "A reindeer with branching red antlers strides across a green ridge."
+      "PROJECT_RETICULUM":
+        TITLE: "Reticulum"
+        CATEGORY: "Celestial names"
+        ALT: "A tilted sight frames a red crosshair and a blue point."
+      "PROJECT_SELAM":
+        TITLE: "Selam"
+        CATEGORY: "Celestial names"
+        ALT: "The red twin lobes of Selam orbit a larger brown asteroid."
+      "QUIET_BLUE_INTERVAL":
+        TITLE: "The blue interval"
+        CATEGORY: "Quiet horizons"
+        ALT: "A blue stream threads between snow shelves, dark pebbles and clusters of firs below the pass."
+      "QUIET_COLD_SUNDOWN":
+        TITLE: "Cold sundown"
+        CATEGORY: "Quiet horizons"
+        ALT: "Cold light glints below a blue promontory at sundown."
+      "QUIET_COMET_WITHDRAWS":
+        TITLE: "A comet withdrawing"
+        CATEGORY: "Quiet horizons"
+        ALT: "A bright blue comet leaves twin trails over rolling purple hills."
+      "QUIET_ICE_LANTERN":
+        TITLE: "An ice lantern"
+        CATEGORY: "Quiet horizons"
+        ALT: "A red light shines through the narrow cleft of an ice lantern."
+      "QUIET_LUNAR_RAIN_SHADOW":
+        TITLE: "The rain shadow"
+        CATEGORY: "Quiet horizons"
+        ALT: "Slanting rain falls behind the ridge below an arc in the sky."
+      "QUIET_MOON_HANDREST":
+        TITLE: "Rest under a young moon"
+        CATEGORY: "Quiet horizons"
+        ALT: "A slender red crescent hangs above a solitary blue stone. A faint rim reveals the moon in shadow."
+      "QUIET_QUIET_IMPACT":
+        TITLE: "After the quiet impact"
+        CATEGORY: "Quiet horizons"
+        ALT: "A single bright trail ends at a shallow crater with a blue fragment."
+      "QUIET_RED_STILLNESS":
+        TITLE: "Red stillness"
+        CATEGORY: "Quiet horizons"
+        ALT: "A low red sun echoes in the narrow bands of the still water."
+      "QUIET_SHELTER_ROCK":
+        TITLE: "Shelter under stone"
+        CATEGORY: "Quiet horizons"
+        ALT: "A small lantern lights the tent ropes and the stones beneath a sheltering overhang."
+      "QUIET_STEP_OF_LIGHT":
+        TITLE: "One step of light"
+        CATEGORY: "Quiet horizons"
+        ALT: "A path of warm light climbs a single step on a ridge."
+      "QUIET_TWO_FOOTPRINTS":
+        TITLE: "Two footprints"
+        CATEGORY: "Quiet horizons"
+        ALT: "Two boot prints with ribbed soles lead across a snowbank at sunset."
+      "QUIET_VAPOUR_NOTES":
+        TITLE: "Notes in the vapour"
+        CATEGORY: "Quiet horizons"
+        ALT: "A single red curve follows layers of vapour beneath the sun."
+      "ROUTE_CARGO_SKIFF":
+        TITLE: "Cargo skiff on an ammonia lake"
+        CATEGORY: "On the way"
+        ALT: "A skiff carries two strapped crates across a still inlet."
+      "ROUTE_DUST_SLED":
+        TITLE: "Dust sled"
+        CATEGORY: "On the way"
+        ALT: "A red twin-runner skimmer trails a curl of dust below the sandstone fins."
+      "ROUTE_ICE_DRILL_ROAD":
+        TITLE: "Tracks to the ice rig"
+        CATEGORY: "On the way"
+        ALT: "Snow tracks wind up to the suspended barrel of an ice corer at a glacier research outpost."
+      "ROUTE_LUNAR_SWITCHYARD":
+        TITLE: "Lunar switchyard"
+        CATEGORY: "On the way"
+        ALT: "A shunter waits where the tracks divide below the lunar yard’s glazed control tower."
+      "ROUTE_MORNING_CARAVAN":
+        TITLE: "Caravan at first light"
+        CATEGORY: "On the way"
+        ALT: "Two rovers travel nose to tail as the sun rises above a ridge."
+      "ROUTE_OUTPOST_POSTBAG":
+        TITLE: "Last post for the outpost"
+        CATEGORY: "On the way"
+        ALT: "A tied mailbag waits beside the open doorway of a roadside post."
+      "ROUTE_PRESSURE_TRAMWAY":
+        TITLE: "Tramway past the pressure wall"
+        CATEGORY: "On the way"
+        ALT: "A suspended tram slips past the ribs of a high glass pressure wall above a ravine."
+      "ROUTE_RING_ROAD":
+        TITLE: "Road along the rings"
+        CATEGORY: "On the way"
+        ALT: "A road winds round the volcanic rim, echoing the bright rings of the planet overhead."
+      "ROUTE_TETHER_ANCHOR":
+        TITLE: "Tether landing"
+        CATEGORY: "On the way"
+        ALT: "A red cable car passes the last snow cornice on its approach to the summit station."
+      "ROUTE_WAYSTONE_SIGNAL":
+        TITLE: "The waystone signal"
+        CATEGORY: "On the way"
+        ALT: "A pale trail leads to a blue signal on a stone with a red cap."
+      "SUMMITS_ALBEDO_RIDGE":
+        TITLE: "Ridge of changing albedo"
+        CATEGORY: "Summits"
+        ALT: "A red tent marks a campsite below a long white ridge."
+      "SUMMITS_BASALT_PIPE":
+        TITLE: "Basalt chimney"
+        CATEGORY: "Summits"
+        ALT: "A pale plume curls away from a glowing basalt chimney."
+      "SUMMITS_CANTILEVER_RIDGE":
+        TITLE: "Cantilever ridge"
+        CATEGORY: "Summits"
+        ALT: "A beacon stands on the tip of a rock shelf above an open ravine."
+      "SUMMITS_CLIFF_HARP":
+        TITLE: "Harp on the cliff"
+        CATEGORY: "Summits"
+        ALT: "The strings of a scarlet harp bridge an alpine cleft."
+      "SUMMITS_CRATER_HUT":
+        TITLE: "Hut in the caldera"
+        CATEGORY: "Summits"
+        ALT: "A path follows the crater rim to a cabin with a blue window."
+      "SUMMITS_GLACIER_STEPS":
+        TITLE: "Glacier steps"
+        CATEGORY: "Summits"
+        ALT: "A line of tracks climbs successive steps of ice to a red marker."
+      "SUMMITS_SCARLET_SCREE":
+        TITLE: "Scarlet scree"
+        CATEGORY: "Summits"
+        ALT: "Red rubble tumbles between darker boulders on the steep slope."
+      "SUMMITS_SHADOW_AVALANCHE":
+        TITLE: "Avalanche in shadow"
+        CATEGORY: "Summits"
+        ALT: "A plume of snow rolls into the shadow of a mountain pass."
+      "SUMMITS_SKY_HOOK":
+        TITLE: "The sky hook"
+        CATEGORY: "Summits"
+        ALT: "A cable hoist lowers a red crate into a mountain valley."
+      "SUMMITS_TERMINATOR_COL":
+        TITLE: "Saddle on the day line"
+        CATEGORY: "Summits"
+        ALT: "Sunlight touches a warm peak across a blue pool in the saddle."
+      "SUMMITS_THREE_LIGHTS_LEDGE":
+        TITLE: "Three lights on the ledge"
+        CATEGORY: "Summits"
+        ALT: "Three lanterns leave coloured reflections on a snowy ledge."
+      "SUMMITS_WIND_NOTCH":
+        TITLE: "Wind through the notch"
+        CATEGORY: "Summits"
+        ALT: "Two gusts pass through a snowy notch and curl past a red shelter."
+      "TIDAL_BLUE_HOLE":
+        TITLE: "Blue hole"
+        CATEGORY: "Tidal studies"
+        ALT: "A swimmer dives along the current towards a deep blue sinkhole."
+      "TIDAL_BRINE_FLIGHT":
+        TITLE: "Flight over brine pools"
+        CATEGORY: "Tidal studies"
+        ALT: "A long-winged bird banks over terraced salt pans."
+      "TIDAL_CALVING":
+        TITLE: "The calving front"
+        CATEGORY: "Tidal studies"
+        ALT: "A slanting block of ice breaks away beneath the setting sun."
+      "TIDAL_FROZEN_CHANNEL":
+        TITLE: "Lead in the ice"
+        CATEGORY: "Tidal studies"
+        ALT: "Wind lifts loose snow from a broken ice shelf above a winding channel of blue water."
+      "TIDAL_INVERTED_ISLAND":
+        TITLE: "The inverted island"
+        CATEGORY: "Tidal studies"
+        ALT: "A rocky island breaks up into lilac reflections beneath the sun."
+      "TIDAL_LUNAR_SWASH":
+        TITLE: "A wave of dust"
+        CATEGORY: "Tidal studies"
+        ALT: "A line of stone fragments rises in a wave of dust below a banded moon."
+      "TIDAL_MELT_LAKE":
+        TITLE: "Lake of meltwater"
+        CATEGORY: "Tidal studies"
+        ALT: "A red sail catches the breeze on a meltwater lake below snowy peaks."
+      "TIDAL_NIGHT_BLOOM":
+        TITLE: "Water that glows"
+        CATEGORY: "Tidal studies"
+        ALT: "A small research cutter trails a luminous blue wake past the wooded headland."
+      "TIDAL_REEF_LENS":
+        TITLE: "Reef lens"
+        CATEGORY: "Tidal studies"
+        ALT: "A blue fish swims through a shaft of light over branching coral."
+      "TIDAL_SALT_MIRROR":
+        TITLE: "Salt mirror"
+        CATEGORY: "Tidal studies"
+        ALT: "A long reflection of the low sun stretches across a level salt flat."
+      "TIDAL_SHORE_CLOCK":
+        TITLE: "Clock at low water"
+        CATEGORY: "Tidal studies"
+        ALT: "A red sundial casts a blue shadow across a marked ring on the shore."
+      "TIDAL_SPRING_TIDE":
+        TITLE: "Spring tide"
+        CATEGORY: "Tidal studies"
+        ALT: "The tide sweeps through a notch in the headland under a rising red moon."
+      "TIDAL_TIDAL_ORCHARD":
+        TITLE: "Orchard in the tide"
+        CATEGORY: "Tidal studies"
+        ALT: "Three fruit trees stand in shallow water above broken reflections."
+      "TIDAL_TIDE_LOCK":
+        TITLE: "The tide lock"
+        CATEGORY: "Tidal studies"
+        ALT: "A blue launch waits at a red lock gate below the raised canal."
+      "TIDAL_VENT_FIELD":
+        TITLE: "Garden of vents"
+        CATEGORY: "Tidal studies"
+        ALT: "Bubbles rise from three vents towards an undulating surface."
+      "TIDAL_WATERLINE_WINDOW":
+        TITLE: "Observation below the waves"
+        CATEGORY: "Tidal studies"
+        ALT: "A red fish passes a long illuminated window below the surface."
+      "WILDS_BASALT_ORCHID":
+        TITLE: "Orchid in the basalt"
+        CATEGORY: "In the wild"
+        ALT: "A spray of moth orchids arches out of a fissure between basalt columns."
+      "WILDS_ECLIPSE_POPPIES":
+        TITLE: "Poppies under eclipse"
+        CATEGORY: "In the wild"
+        ALT: "Three red poppies rise above a dry hillside under a crescent of sunlight."
+      "WILDS_FLOATING_LEAVES":
+        TITLE: "Leaves on the floating garden"
+        CATEGORY: "In the wild"
+        ALT: "Red petals and two veined leaves drift among fine ripples on a mountain pool."
+      "WILDS_FRACTURE_FERNS":
+        TITLE: "Ferns in the fracture"
+        CATEGORY: "In the wild"
+        ALT: "A curling red fern unfurls from a green seam in the rock."
+      "WILDS_GNOMON_GRASS":
+        TITLE: "Grass like sundials"
+        CATEGORY: "In the wild"
+        ALT: "The setting sun casts long shadows from three blades of grass."
+      "WILDS_LICHEN_CIRCLES":
+        TITLE: "Rings in the lichen"
+        CATEGORY: "In the wild"
+        ALT: "Loose circles of scarlet and blue lichen trace a sloping ledge."
+      "WILDS_POLAR_MOSS":
+        TITLE: "Moss under the polar light"
+        CATEGORY: "In the wild"
+        ALT: "Tufts of blue moss reflect the green folds of a polar sky."
+      "WILDS_SILICA_TREES":
+        TITLE: "Silica trees"
+        CATEGORY: "In the wild"
+        ALT: "Forked crystal trunks split blue and red light above a ridge."
+      "WILDS_SOLSTICE_LICHEN":
+        TITLE: "Solstice lichen"
+        CATEGORY: "In the wild"
+        ALT: "A narrow shaft of solstice light crosses the branching lichen on a rock face."
+      "WILDS_SPORE_CLOUD":
+        TITLE: "Cloud of spores"
+        CATEGORY: "In the wild"
+        ALT: "A cloud of tiny spores rises above three red-capped mushrooms on a lilac bank."
+      "WILDS_SUNDEW_POND":
+        TITLE: "Sundew by the collecting pool"
+        CATEGORY: "In the wild"
+        ALT: "Bright drops cling to the radiating hairs of two sundew leaves near a pond."
+      "WILDS_WIND_BORNE_SEEDS":
+        TITLE: "Seeds borne in low gravity"
+        CATEGORY: "In the wild"
+        ALT: "Seeds spill from a red pod and ride the air above a windswept hillside."
     ILLUSTRATIONS:
       "COSMOS_SATURN":
         TITLE: "Ringed planet"
@@ -651,6 +1299,51 @@ ORB_ART:
       "COSMOS_AURORA":
         TITLE: "Northern lights"
         CATEGORY: "Celestial objects"
+      "COSMOS_ASTEROID_FAMILY":
+        TITLE: "Fragment family"
+        CATEGORY: "Celestial objects"
+      "COSMOS_DARK_FILAMENT":
+        TITLE: "Dark nebula filament"
+        CATEGORY: "Celestial objects"
+      "COSMOS_DUST_VORTEX":
+        TITLE: "Dust vortex"
+        CATEGORY: "Celestial objects"
+      "COSMOS_GEGENSCHEIN":
+        TITLE: "Counterglow"
+        CATEGORY: "Celestial objects"
+      "COSMOS_GRAVITATIONAL_LENS":
+        TITLE: "Gravitational lens"
+        CATEGORY: "Celestial objects"
+      "COSMOS_ION_FRONT":
+        TITLE: "Ionization front"
+        CATEGORY: "Celestial objects"
+      "COSMOS_MAGNETOSPHERE":
+        TITLE: "Magnetosphere"
+        CATEGORY: "Celestial objects"
+      "COSMOS_MOON_BRAID":
+        TITLE: "Orbital resonance"
+        CATEGORY: "Celestial objects"
+      "COSMOS_PENUMBRA":
+        TITLE: "Penumbra transit"
+        CATEGORY: "Celestial objects"
+      "COSMOS_PROTOSTAR":
+        TITLE: "Protostar cocoon"
+        CATEGORY: "Celestial objects"
+      "COSMOS_PULSAR_CONE":
+        TITLE: "Pulsar cones"
+        CATEGORY: "Celestial objects"
+      "COSMOS_QUASAR_JETS":
+        TITLE: "Quasar jets"
+        CATEGORY: "Celestial objects"
+      "COSMOS_ROCHE_LOBES":
+        TITLE: "Roche lobes"
+        CATEGORY: "Celestial objects"
+      "COSMOS_SUNSPOT_CHAIN":
+        TITLE: "Sunspot chain"
+        CATEGORY: "Celestial objects"
+      "COSMOS_TIDAL_TAIL":
+        TITLE: "Tidal tail"
+        CATEGORY: "Celestial objects"
       "FLIGHT_ROCKET":
         TITLE: "Rocket launch"
         CATEGORY: "Spaceflight"
@@ -686,6 +1379,51 @@ ORB_ART:
         CATEGORY: "Spaceflight"
       "FLIGHT_SAUCER":
         TITLE: "Flying saucer"
+        CATEGORY: "Spaceflight"
+      "FLIGHT_BOOSTER_CATCH":
+        TITLE: "Booster catch"
+        CATEGORY: "Spaceflight"
+      "FLIGHT_DEORBIT_BRAKE":
+        TITLE: "Aerobrake"
+        CATEGORY: "Spaceflight"
+      "FLIGHT_FLYBY_SAIL":
+        TITLE: "Solar sail flyby"
+        CATEGORY: "Spaceflight"
+      "FLIGHT_GIMBAL_TRAINER":
+        TITLE: "Gimbal trainer"
+        CATEGORY: "Spaceflight"
+      "FLIGHT_ION_THRUSTER":
+        TITLE: "Ion thruster"
+        CATEGORY: "Spaceflight"
+      "FLIGHT_MOONHOPPER":
+        TITLE: "Moonhopper"
+        CATEGORY: "Spaceflight"
+      "FLIGHT_ORBITAL_TUG":
+        TITLE: "Orbital tug"
+        CATEGORY: "Spaceflight"
+      "FLIGHT_PRESSURE_LOCK":
+        TITLE: "Pressure vestibule"
+        CATEGORY: "Spaceflight"
+      "FLIGHT_SKYDIVE":
+        TITLE: "Orbital skydive"
+        CATEGORY: "Spaceflight"
+      "FLIGHT_SKYHOOK":
+        TITLE: "Skyhook pickup"
+        CATEGORY: "Spaceflight"
+      "FLIGHT_SPACE_ELEVATOR":
+        TITLE: "Orbital elevator"
+        CATEGORY: "Spaceflight"
+      "FLIGHT_SPECIMEN_RETURN":
+        TITLE: "Sample return"
+        CATEGORY: "Spaceflight"
+      "FLIGHT_TETHER_REEL":
+        TITLE: "Tether reel"
+        CATEGORY: "Spaceflight"
+      "FLIGHT_TOUCHDOWN_PAD":
+        TITLE: "Landing target"
+        CATEGORY: "Spaceflight"
+      "FLIGHT_WINDOW_WATCH":
+        TITLE: "Forward observation port"
         CATEGORY: "Spaceflight"
       "HORIZONS_RIDGE":
         TITLE: "Mountain ridge"
@@ -723,6 +1461,51 @@ ORB_ART:
       "HORIZONS_TRAIL":
         TITLE: "Winding road"
         CATEGORY: "Landscapes and routes"
+      "HORIZONS_BASALT_AMPHITHEATER":
+        TITLE: "Basalt amphitheater"
+        CATEGORY: "Landscapes and routes"
+      "HORIZONS_CRATER_PASS":
+        TITLE: "Crater pass"
+        CATEGORY: "Landscapes and routes"
+      "HORIZONS_DUNE_CAUSEWAY":
+        TITLE: "Dune causeway"
+        CATEGORY: "Landscapes and routes"
+      "HORIZONS_DUST_WALL":
+        TITLE: "Martian dust wall"
+        CATEGORY: "Landscapes and routes"
+      "HORIZONS_EJECTA_SHELF":
+        TITLE: "Ejecta shelf"
+        CATEGORY: "Landscapes and routes"
+      "HORIZONS_FROST_RIFT":
+        TITLE: "Frost rift"
+        CATEGORY: "Landscapes and routes"
+      "HORIZONS_HELIOPAUSE":
+        TITLE: "Heliopause crossing"
+        CATEGORY: "Landscapes and routes"
+      "HORIZONS_ICE_SPIRES":
+        TITLE: "Ice spires on Europa"
+        CATEGORY: "Landscapes and routes"
+      "HORIZONS_LAVA_TUBES":
+        TITLE: "Lunar lava tubes"
+        CATEGORY: "Landscapes and routes"
+      "HORIZONS_MESA_BEACON":
+        TITLE: "Mesa beacon"
+        CATEGORY: "Landscapes and routes"
+      "HORIZONS_MIRROR_LAKE":
+        TITLE: "Mirror lake at Mare Serenitatis"
+        CATEGORY: "Landscapes and routes"
+      "HORIZONS_SALT_FLATS":
+        TITLE: "Salt flats beneath twin moons"
+        CATEGORY: "Landscapes and routes"
+      "HORIZONS_SKY_ARCH":
+        TITLE: "Phobos sky arch"
+        CATEGORY: "Landscapes and routes"
+      "HORIZONS_TERMINATOR_TRACK":
+        TITLE: "Terminator track"
+        CATEGORY: "Landscapes and routes"
+      "HORIZONS_TWILIGHT_SWALE":
+        TITLE: "Twilight swale"
+        CATEGORY: "Landscapes and routes"
       "MEDIA_CAMERA":
         TITLE: "Camera"
         CATEGORY: "Image and sound"
@@ -758,6 +1541,51 @@ ORB_ART:
         CATEGORY: "Image and sound"
       "MEDIA_SPEAKER":
         TITLE: "Speaker"
+        CATEGORY: "Image and sound"
+      "MEDIA_ANAGLYPH":
+        TITLE: "Stereo lunar pair"
+        CATEGORY: "Image and sound"
+      "MEDIA_DARKROOM":
+        TITLE: "Orbital darkroom"
+        CATEGORY: "Image and sound"
+      "MEDIA_DOWNLINK_RECEIVER":
+        TITLE: "Downlink receiver"
+        CATEGORY: "Image and sound"
+      "MEDIA_EXPOSURE_BRACKET":
+        TITLE: "Exposure bracket"
+        CATEGORY: "Image and sound"
+      "MEDIA_FRAME_STITCH":
+        TITLE: "Orbital frame stitch"
+        CATEGORY: "Image and sound"
+      "MEDIA_KINETOSCOPE":
+        TITLE: "Kinetoscope drum"
+        CATEGORY: "Image and sound"
+      "MEDIA_LOOP_TAPE":
+        TITLE: "Telemetry tape loop"
+        CATEGORY: "Image and sound"
+      "MEDIA_PROJECTION_DOME":
+        TITLE: "Sky projection"
+        CATEGORY: "Image and sound"
+      "MEDIA_SIGNAL_PROBE":
+        TITLE: "Signal probe pickup"
+        CATEGORY: "Image and sound"
+      "MEDIA_SLIT_SPECTRUM":
+        TITLE: "Slit spectrum"
+        CATEGORY: "Image and sound"
+      "MEDIA_SOLAR_PHOTOGRAM":
+        TITLE: "Solar photogram"
+        CATEGORY: "Image and sound"
+      "MEDIA_SPECTROGRAM":
+        TITLE: "Pulsar spectrogram"
+        CATEGORY: "Image and sound"
+      "MEDIA_SYNCHRONIZER":
+        TITLE: "Timecode synchronizer"
+        CATEGORY: "Image and sound"
+      "MEDIA_VIEWFINDER":
+        TITLE: "Lunar viewfinder"
+        CATEGORY: "Image and sound"
+      "MEDIA_WAVEGUIDE":
+        TITLE: "Acoustic waveguide"
         CATEGORY: "Image and sound"
       "TECHNOLOGY_TERMINAL":
         TITLE: "Command line"
@@ -795,6 +1623,51 @@ ORB_ART:
       "TECHNOLOGY_PULSE":
         TITLE: "System diagnostics"
         CATEGORY: "Software and technology"
+      "TECHNOLOGY_BITCELL_LOOP":
+        TITLE: "Bitcell readout"
+        CATEGORY: "Software and technology"
+      "TECHNOLOGY_CALIBRATION_FORK":
+        TITLE: "Calibration fork"
+        CATEGORY: "Software and technology"
+      "TECHNOLOGY_CRYOGENIC_FEED":
+        TITLE: "Cryogenic feed pipe"
+        CATEGORY: "Software and technology"
+      "TECHNOLOGY_FAULT_TREE":
+        TITLE: "Fault tree"
+        CATEGORY: "Software and technology"
+      "TECHNOLOGY_GIMBAL_CABLE":
+        TITLE: "Gimbal cable routing"
+        CATEGORY: "Software and technology"
+      "TECHNOLOGY_GRIPPER_ARRAY":
+        TITLE: "Gripper array"
+        CATEGORY: "Software and technology"
+      "TECHNOLOGY_HEAT_RADIATOR":
+        TITLE: "Heat radiator"
+        CATEGORY: "Software and technology"
+      "TECHNOLOGY_MEMBRANE_SWITCH":
+        TITLE: "Membrane switch"
+        CATEGORY: "Software and technology"
+      "TECHNOLOGY_MONOCOQUE_RIB":
+        TITLE: "Monocoque ribs"
+        CATEGORY: "Software and technology"
+      "TECHNOLOGY_OPTICAL_BENCH":
+        TITLE: "Optical bench"
+        CATEGORY: "Software and technology"
+      "TECHNOLOGY_PHOTONIC_BUS":
+        TITLE: "Photonic bus"
+        CATEGORY: "Software and technology"
+      "TECHNOLOGY_REACTION_WHEEL":
+        TITLE: "Reaction wheel"
+        CATEGORY: "Software and technology"
+      "TECHNOLOGY_TELEMETRY_PROBE":
+        TITLE: "Telemetry test probe"
+        CATEGORY: "Software and technology"
+      "TECHNOLOGY_VACUUM_VALVE":
+        TITLE: "Vacuum valve"
+        CATEGORY: "Software and technology"
+      "TECHNOLOGY_WAVE_SOLDER":
+        TITLE: "Wave solder"
+        CATEGORY: "Software and technology"
       "LIBRARY_JOURNAL":
         TITLE: "Notebook"
         CATEGORY: "Knowledge and writing"
@@ -830,6 +1703,51 @@ ORB_ART:
         CATEGORY: "Knowledge and writing"
       "LIBRARY_TYPEWRITER":
         TITLE: "Typewriter"
+        CATEGORY: "Knowledge and writing"
+      "LIBRARY_CATALOGUE_CARD":
+        TITLE: "Catalogue card divider"
+        CATEGORY: "Knowledge and writing"
+      "LIBRARY_EMBOSSER":
+        TITLE: "Archive embosser"
+        CATEGORY: "Knowledge and writing"
+      "LIBRARY_EPHEMERIS":
+        TITLE: "Ephemeris tables"
+        CATEGORY: "Knowledge and writing"
+      "LIBRARY_FIELD_RUBBING":
+        TITLE: "Meteorite rubbing"
+        CATEGORY: "Knowledge and writing"
+      "LIBRARY_FOSSIL_CAST":
+        TITLE: "Fossil cast"
+        CATEGORY: "Knowledge and writing"
+      "LIBRARY_INDEX_WHEEL":
+        TITLE: "Index wheel"
+        CATEGORY: "Knowledge and writing"
+      "LIBRARY_LUNAR_ABACUS":
+        TITLE: "Lunar abacus"
+        CATEGORY: "Knowledge and writing"
+      "LIBRARY_LUNAR_SCROLLCASE":
+        TITLE: "Lunar scroll case"
+        CATEGORY: "Knowledge and writing"
+      "LIBRARY_MARGIN_ORBITS":
+        TITLE: "Margin calculations"
+        CATEGORY: "Knowledge and writing"
+      "LIBRARY_MICROFICHE":
+        TITLE: "Microfiche cassette"
+        CATEGORY: "Knowledge and writing"
+      "LIBRARY_ORBITAL_BOOKPLATE":
+        TITLE: "Orbital bookplate"
+        CATEGORY: "Knowledge and writing"
+      "LIBRARY_PHONETIC_CHART":
+        TITLE: "Phonetic chart"
+        CATEGORY: "Knowledge and writing"
+      "LIBRARY_PINHOLE_READING":
+        TITLE: "Pinhole reading"
+        CATEGORY: "Knowledge and writing"
+      "LIBRARY_SPECIMEN_LABEL":
+        TITLE: "Specimen label"
+        CATEGORY: "Knowledge and writing"
+      "LIBRARY_STAR_ATLAS_FOLD":
+        TITLE: "Folding star atlas"
         CATEGORY: "Knowledge and writing"
       "MESSAGES_ENVELOPE":
         TITLE: "Letter"
@@ -867,6 +1785,51 @@ ORB_ART:
       "MESSAGES_MAILBOX":
         TITLE: "Mailbox"
         CATEGORY: "Communication"
+      "MESSAGES_ARRIVAL_WIRE":
+        TITLE: "Arrival wire"
+        CATEGORY: "Communication"
+      "MESSAGES_DISTRESS_FLARE":
+        TITLE: "Distress flare"
+        CATEGORY: "Communication"
+      "MESSAGES_FIELD_RECORDER":
+        TITLE: "Field voice log"
+        CATEGORY: "Communication"
+      "MESSAGES_FOIL_MESSAGE":
+        TITLE: "Pressed foil message"
+        CATEGORY: "Communication"
+      "MESSAGES_HANDOVER_NOTE":
+        TITLE: "Handover note"
+        CATEGORY: "Communication"
+      "MESSAGES_INTERFERENCE_MAP":
+        TITLE: "Interference map"
+        CATEGORY: "Communication"
+      "MESSAGES_LANGUAGE_BEAM":
+        TITLE: "Language beam"
+        CATEGORY: "Communication"
+      "MESSAGES_LASER_HANDSHAKE":
+        TITLE: "Laser handshake"
+        CATEGORY: "Communication"
+      "MESSAGES_LONG_DELAY":
+        TITLE: "Round-trip delay"
+        CATEGORY: "Communication"
+      "MESSAGES_NAVIGATION_PING":
+        TITLE: "Navigation ping"
+        CATEGORY: "Communication"
+      "MESSAGES_OPTICAL_RELAY":
+        TITLE: "Optical relay"
+        CATEGORY: "Communication"
+      "MESSAGES_PARITY_PACKET":
+        TITLE: "Parity packet"
+        CATEGORY: "Communication"
+      "MESSAGES_RELAY_SPOOL":
+        TITLE: "Field telegraph cable"
+        CATEGORY: "Communication"
+      "MESSAGES_SCOPE_BEACON":
+        TITLE: "Horizon beacon"
+        CATEGORY: "Communication"
+      "MESSAGES_SEALED_LOG":
+        TITLE: "Sealed transmission log"
+        CATEGORY: "Communication"
       "SECURITY_SHIELD":
         TITLE: "Protected"
         CATEGORY: "Access and protection"
@@ -902,6 +1865,51 @@ ORB_ART:
         CATEGORY: "Access and protection"
       "SECURITY_TICKET":
         TITLE: "Ticket"
+        CATEGORY: "Access and protection"
+      "SECURITY_COMPARTMENT_DOORS":
+        TITLE: "Compartment doors"
+        CATEGORY: "Access and protection"
+      "SECURITY_CUSTODY_CAPSULE":
+        TITLE: "Custody capsule"
+        CATEGORY: "Access and protection"
+      "SECURITY_GROUNDING_CLAMP":
+        TITLE: "Grounding clamp"
+        CATEGORY: "Access and protection"
+      "SECURITY_HAZARD_BEACON":
+        TITLE: "Hazard beacon array"
+        CATEGORY: "Access and protection"
+      "SECURITY_MECHANICAL_OVERRIDE":
+        TITLE: "Mechanical override"
+        CATEGORY: "Access and protection"
+      "SECURITY_QUARANTINE_BAY":
+        TITLE: "Quarantine bay"
+        CATEGORY: "Access and protection"
+      "SECURITY_RADIATION_SASH":
+        TITLE: "Radiation warning sash"
+        CATEGORY: "Access and protection"
+      "SECURITY_SAFETY_TETHER":
+        TITLE: "Safety tether"
+        CATEGORY: "Access and protection"
+      "SECURITY_SAMPLING_BARRIER":
+        TITLE: "Sampling barrier"
+        CATEGORY: "Access and protection"
+      "SECURITY_SIGNAL_CHECKPOINT":
+        TITLE: "Signal checkpoint"
+        CATEGORY: "Access and protection"
+      "SECURITY_SOLAR_LOCKOUT":
+        TITLE: "Solar lockout"
+        CATEGORY: "Access and protection"
+      "SECURITY_TOOL_INTERLOCK":
+        TITLE: "Tool interlock"
+        CATEGORY: "Access and protection"
+      "SECURITY_TWO_HAND_RESET":
+        TITLE: "Two-hand reset"
+        CATEGORY: "Access and protection"
+      "SECURITY_VISOR_FILTER":
+        TITLE: "Radiation visor filter"
+        CATEGORY: "Access and protection"
+      "SECURITY_WHITELIST_PAD":
+        TITLE: "Approved landing pad"
         CATEGORY: "Access and protection"
       "STUDIO_RULER":
         TITLE: "Set square"
@@ -939,6 +1947,51 @@ ORB_ART:
       "STUDIO_ROLLER":
         TITLE: "Paint roller"
         CATEGORY: "Creative studio"
+      "STUDIO_BEAD_WIRE":
+        TITLE: "Bead wire orbit"
+        CATEGORY: "Creative studio"
+      "STUDIO_COMPASS_CUT":
+        TITLE: "Compass cut"
+        CATEGORY: "Creative studio"
+      "STUDIO_ENGRAVING_ARM":
+        TITLE: "Engraving arm"
+        CATEGORY: "Creative studio"
+      "STUDIO_FOLD_STUDY":
+        TITLE: "Sheet-metal fold study"
+        CATEGORY: "Creative studio"
+      "STUDIO_HEAT_SEAL":
+        TITLE: "Heat-seal studio"
+        CATEGORY: "Creative studio"
+      "STUDIO_HOLOGRAPH_STENCIL":
+        TITLE: "Holographic stencil"
+        CATEGORY: "Creative studio"
+      "STUDIO_KILN_CONES":
+        TITLE: "Pyrometric cones"
+        CATEGORY: "Creative studio"
+      "STUDIO_MESH_STUDY":
+        TITLE: "Expanded mesh study"
+        CATEGORY: "Creative studio"
+      "STUDIO_NEGATIVE_SPACE":
+        TITLE: "Negative-space study"
+        CATEGORY: "Creative studio"
+      "STUDIO_PAPER_RELIEF":
+        TITLE: "Paper relief"
+        CATEGORY: "Creative studio"
+      "STUDIO_REGOLITH_GLAZE":
+        TITLE: "Regolith glaze"
+        CATEGORY: "Creative studio"
+      "STUDIO_SCREEN_PRINT":
+        TITLE: "Screen printing"
+        CATEGORY: "Creative studio"
+      "STUDIO_SURFACE_TRANSFER":
+        TITLE: "Surface transfer"
+        CATEGORY: "Creative studio"
+      "STUDIO_VACUUM_KILN":
+        TITLE: "Vacuum kiln"
+        CATEGORY: "Creative studio"
+      "STUDIO_WIRE_MAQUETTE":
+        TITLE: "Wire maquette"
+        CATEGORY: "Creative studio"
       "PLANNING_FLAG":
         TITLE: "Milestone"
         CATEGORY: "Planning and progress"
@@ -974,6 +2027,51 @@ ORB_ART:
         CATEGORY: "Planning and progress"
       "PLANNING_TIMER":
         TITLE: "Stopwatch"
+        CATEGORY: "Planning and progress"
+      "PLANNING_BRANCHING_PLAN":
+        TITLE: "Branching plan"
+        CATEGORY: "Planning and progress"
+      "PLANNING_BURN_SEQUENCE":
+        TITLE: "Burn sequence"
+        CATEGORY: "Planning and progress"
+      "PLANNING_CONTINGENCY":
+        TITLE: "Contingency loop"
+        CATEGORY: "Planning and progress"
+      "PLANNING_CREW_ROTATION":
+        TITLE: "Crew rotation"
+        CATEGORY: "Planning and progress"
+      "PLANNING_DUTY_ROSTER":
+        TITLE: "Duty roster"
+        CATEGORY: "Planning and progress"
+      "PLANNING_GROUND_TRACK":
+        TITLE: "Ground-track schedule"
+        CATEGORY: "Planning and progress"
+      "PLANNING_LAUNCH_WINDOW":
+        TITLE: "Launch window"
+        CATEGORY: "Planning and progress"
+      "PLANNING_MISSION_BOARD":
+        TITLE: "Mission board"
+        CATEGORY: "Planning and progress"
+      "PLANNING_NIGHT_SHIFT":
+        TITLE: "Night shift wheel"
+        CATEGORY: "Planning and progress"
+      "PLANNING_RESUPPLY_LEDGER":
+        TITLE: "Resupply ledger"
+        CATEGORY: "Planning and progress"
+      "PLANNING_RETRO_COUNT":
+        TITLE: "Terminal countdown"
+        CATEGORY: "Planning and progress"
+      "PLANNING_TALLY_COUNTER":
+        TITLE: "Sample tally counter"
+        CATEGORY: "Planning and progress"
+      "PLANNING_TIMELINE_CLIPS":
+        TITLE: "Timeline clips"
+        CATEGORY: "Planning and progress"
+      "PLANNING_TRANSFER_WINDOW":
+        TITLE: "Transfer window"
+        CATEGORY: "Planning and progress"
+      "PLANNING_WAYPOINT_STACK":
+        TITLE: "Waypoint stack"
         CATEGORY: "Planning and progress"
       "NATURE_RAIN":
         TITLE: "Rain"
@@ -1011,6 +2109,51 @@ ORB_ART:
       "NATURE_SHELL":
         TITLE: "Seashell"
         CATEGORY: "Nature and weather"
+      "NATURE_ALGAE_LOOP":
+        TITLE: "Algae loop"
+        CATEGORY: "Nature and weather"
+      "NATURE_AMMONIA_SQUALL":
+        TITLE: "Ammonia squall"
+        CATEGORY: "Nature and weather"
+      "NATURE_ARCHAEA_CHAIN":
+        TITLE: "Archaea chain"
+        CATEGORY: "Nature and weather"
+      "NATURE_CAVE_MOSS":
+        TITLE: "Cave moss"
+        CATEGORY: "Nature and weather"
+      "NATURE_GLASSGRASS":
+        TITLE: "Glassgrass under a dome"
+        CATEGORY: "Nature and weather"
+      "NATURE_ICE_FLOWER":
+        TITLE: "Ice flower"
+        CATEGORY: "Nature and weather"
+      "NATURE_LICHEN_ISLANDS":
+        TITLE: "Lichen islands"
+        CATEGORY: "Nature and weather"
+      "NATURE_NIGHT_POLLINATOR":
+        TITLE: "Night pollinator"
+        CATEGORY: "Nature and weather"
+      "NATURE_REEF_POLYP":
+        TITLE: "Tidal reef polyps"
+        CATEGORY: "Nature and weather"
+      "NATURE_SEED_SAMPLER":
+        TITLE: "Seed sampler"
+        CATEGORY: "Nature and weather"
+      "NATURE_SPORE_COLUMN":
+        TITLE: "Low-gravity spores"
+        CATEGORY: "Nature and weather"
+      "NATURE_SUBLIMATION":
+        TITLE: "Sublimation plume"
+        CATEGORY: "Nature and weather"
+      "NATURE_SUNPETAL":
+        TITLE: "Heliotropic blossom"
+        CATEGORY: "Nature and weather"
+      "NATURE_TERRARIUM_STRATA":
+        TITLE: "Terrarium strata"
+        CATEGORY: "Nature and weather"
+      "NATURE_WATER_BEAD":
+        TITLE: "Water bead study"
+        CATEGORY: "Nature and weather"
       "EVERYDAY_COFFEE":
         TITLE: "Coffee break"
         CATEGORY: "Everyday life and leisure"
@@ -1046,6 +2189,51 @@ ORB_ART:
         CATEGORY: "Everyday life and leisure"
       "EVERYDAY_LAMP":
         TITLE: "Reading lamp"
+        CATEGORY: "Everyday life and leisure"
+      "EVERYDAY_AIRDRY_LINE":
+        TITLE: "Air-dry line"
+        CATEGORY: "Everyday life and leisure"
+      "EVERYDAY_BENTO_TRAY":
+        TITLE: "Orbital bento tray"
+        CATEGORY: "Everyday life and leisure"
+      "EVERYDAY_COFFEE_POUCH":
+        TITLE: "Astronaut coffee pouch"
+        CATEGORY: "Everyday life and leisure"
+      "EVERYDAY_CREW_SLUMBER":
+        TITLE: "Crew sleep mask"
+        CATEGORY: "Everyday life and leisure"
+      "EVERYDAY_DECK_PLANT_POT":
+        TITLE: "Deck plant pot"
+        CATEGORY: "Everyday life and leisure"
+      "EVERYDAY_GRAVITY_SLIPPERS":
+        TITLE: "Gravity slippers"
+        CATEGORY: "Everyday life and leisure"
+      "EVERYDAY_HAMMOCK_SHIFT":
+        TITLE: "Habitat hammock"
+        CATEGORY: "Everyday life and leisure"
+      "EVERYDAY_MAGNETIC_TRAY":
+        TITLE: "Magnetic parts tray"
+        CATEGORY: "Everyday life and leisure"
+      "EVERYDAY_OBSERVATION_STOOL":
+        TITLE: "Observation stool"
+        CATEGORY: "Everyday life and leisure"
+      "EVERYDAY_SAMPLE_SOUVENIR":
+        TITLE: "Sample souvenir"
+        CATEGORY: "Everyday life and leisure"
+      "EVERYDAY_SEED_SUPPER":
+        TITLE: "Seed supper"
+        CATEGORY: "Everyday life and leisure"
+      "EVERYDAY_SHOE_BRUSH":
+        TITLE: "Regolith shoe brush"
+        CATEGORY: "Everyday life and leisure"
+      "EVERYDAY_STATION_MUG":
+        TITLE: "Station mug and lid"
+        CATEGORY: "Everyday life and leisure"
+      "EVERYDAY_SUIT_PATCHES":
+        TITLE: "Suit patch kit"
+        CATEGORY: "Everyday life and leisure"
+      "EVERYDAY_VACUUM_KETTLE":
+        TITLE: "Vacuum kettle"
         CATEGORY: "Everyday life and leisure"
       "PROJECT_AZIMUTH":
         CATEGORY: "Celestial names"
@@ -1149,6 +2337,30 @@ ORB_ART:
         CATEGORY: "Celestial names"
       "PROJECT_ASTERISM":
         CATEGORY: "Celestial names"
+      "PROJECT_AEGAEON":
+        CATEGORY: "Celestial names"
+      "PROJECT_ANTLIA":
+        CATEGORY: "Celestial names"
+      "PROJECT_ARROKOTH":
+        CATEGORY: "Celestial names"
+      "PROJECT_HIPPOCAMP":
+        CATEGORY: "Celestial names"
+      "PROJECT_IJIRAQ":
+        CATEGORY: "Celestial names"
+      "PROJECT_METHONE":
+        CATEGORY: "Celestial names"
+      "PROJECT_NESO":
+        CATEGORY: "Celestial names"
+      "PROJECT_NOCTUA":
+        CATEGORY: "Celestial names"
+      "PROJECT_QUADRANS":
+        CATEGORY: "Celestial names"
+      "PROJECT_RANGIFER":
+        CATEGORY: "Celestial names"
+      "PROJECT_RETICULUM":
+        CATEGORY: "Celestial names"
+      "PROJECT_SELAM":
+        CATEGORY: "Celestial names"
       "AFTERHOURS_CONTROLLER":
         TITLE: "Arcade cabinet"
         CATEGORY: "After hours"
@@ -1166,6 +2378,69 @@ ORB_ART:
         CATEGORY: "After hours"
       "AFTERHOURS_PUZZLE":
         TITLE: "Puzzle piece"
+        CATEGORY: "After hours"
+      "AFTERHOURS_CONSTELLATION_DARTS":
+        TITLE: "Constellation darts"
+        CATEGORY: "After hours"
+      "AFTERHOURS_CRATER_BOWLING":
+        TITLE: "Crater bowling"
+        CATEGORY: "After hours"
+      "AFTERHOURS_DOME_BADMINTON":
+        TITLE: "Dome badminton"
+        CATEGORY: "After hours"
+      "AFTERHOURS_LIGHT_PAINTING":
+        TITLE: "Long-exposure light painting"
+        CATEGORY: "After hours"
+      "AFTERHOURS_METEOR_CHECKERS":
+        TITLE: "Meteor checkers"
+        CATEGORY: "After hours"
+      "AFTERHOURS_MODULAR_DOMINOES":
+        TITLE: "Habitat dominoes"
+        CATEGORY: "After hours"
+      "AFTERHOURS_MOON_KITE":
+        TITLE: "Moon kite"
+        CATEGORY: "After hours"
+      "AFTERHOURS_MOON_PADDLE":
+        TITLE: "Tidal paddle board"
+        CATEGORY: "After hours"
+      "AFTERHOURS_MOON_SANDCASTLE":
+        TITLE: "Lunar sandcastle"
+        CATEGORY: "After hours"
+      "AFTERHOURS_OBSERVATORY_PICNIC":
+        TITLE: "Observatory picnic"
+        CATEGORY: "After hours"
+      "AFTERHOURS_ORBITAL_MARIONETTE":
+        TITLE: "Orbital marionette"
+        CATEGORY: "After hours"
+      "AFTERHOURS_PAPER_PLANE_RING":
+        TITLE: "Paper-glider hoops"
+        CATEGORY: "After hours"
+      "AFTERHOURS_RADIO_CLUB":
+        TITLE: "Habitat radio club"
+        CATEGORY: "After hours"
+      "AFTERHOURS_SHADOW_SCREEN":
+        TITLE: "Station shadow theatre"
+        CATEGORY: "After hours"
+      "AFTERHOURS_SLEEPING_BAG_RACE":
+        TITLE: "Sleeping-bag race"
+        CATEGORY: "After hours"
+      "AFTERHOURS_SOLITAIRE_PEGBOARD":
+        TITLE: "Peg solitaire"
+        CATEGORY: "After hours"
+      "AFTERHOURS_STARBOARD_CROCHET":
+        TITLE: "Starboard crochet"
+        CATEGORY: "After hours"
+      "AFTERHOURS_STARGAZING_QUILT":
+        TITLE: "Stargazing quilt"
+        CATEGORY: "After hours"
+      "AFTERHOURS_TELESCOPE_SOCIAL":
+        TITLE: "Telescope social"
+        CATEGORY: "After hours"
+      "AFTERHOURS_YOYO_DOCKING":
+        TITLE: "Yo-yo docking"
+        CATEGORY: "After hours"
+      "AFTERHOURS_ZERO_G_JUGGLE":
+        TITLE: "Zero-gravity juggling"
         CATEGORY: "After hours"
     STATES:
       "EMPTY":
@@ -1572,3 +2847,27 @@ ORB_ART:
         CATEGORY: "Moon"
       "PROJECT_ASTERISM":
         CATEGORY: "Asterism"
+      "PROJECT_AEGAEON":
+        CATEGORY: "Moon"
+      "PROJECT_ANTLIA":
+        CATEGORY: "Constellation"
+      "PROJECT_ARROKOTH":
+        CATEGORY: "Kuiper belt object"
+      "PROJECT_HIPPOCAMP":
+        CATEGORY: "Moon"
+      "PROJECT_IJIRAQ":
+        CATEGORY: "Moon"
+      "PROJECT_METHONE":
+        CATEGORY: "Moon"
+      "PROJECT_NESO":
+        CATEGORY: "Moon"
+      "PROJECT_NOCTUA":
+        CATEGORY: "Historical constellation"
+      "PROJECT_QUADRANS":
+        CATEGORY: "Historical constellation"
+      "PROJECT_RANGIFER":
+        CATEGORY: "Historical constellation"
+      "PROJECT_RETICULUM":
+        CATEGORY: "Constellation"
+      "PROJECT_SELAM":
+        CATEGORY: "Moon"

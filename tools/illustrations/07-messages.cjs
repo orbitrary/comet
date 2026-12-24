@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,p,l,dot,disc,box,star}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,oval,ring,box,g,tr,star}=require('./primitives.cjs')
 module.exports=['Communication','Kommunikation',[
   ['envelope','Letter','Brief',23,
     box(4,22,112,76,10)+l('M5 26 54 65Q60 70 66 65L115 26M12 95 43 58M108 95 77 58',5),-12],
@@ -37,5 +37,60 @@ module.exports=['Communication','Kommunikation',[
     l('M31 88C-19 97 8 115 60 115S139 97 89 88',6,R)],
   ['mailbox','Mailbox','Briefkasten',13,
     p('M3 83V51A30 30 0 0 1 63 51V83ZM48 21H87Q116 21 116 51V83H68V51Q68 29 48 21ZM48 88H72V116H48Z')+
-    l('M17 53H49',6)+box(78,20,14,47,5,W)+box(82,2,6,60,3)+box(82,2,32,14,2)]
+    l('M17 53H49',6)+box(78,20,14,47,5,W)+box(82,2,6,60,3)+box(82,2,32,14,2)],
+  ['arrival-wire','Arrival wire','Ankunftstelegramm',9,
+    tr(-2,-4,g(-9,p('M3 47L60 8L117 47V109H3Z')+p('M18 23H102V56L60 86L18 56Z',W)+
+      l('M2 46L60 86L118 46M3 108L42 75M79 75L117 108',5)+l('M33 36H83M33 48H70M48 60H66',4.5,R))),0,0.898],
+  ['distress-flare','Distress flare','Notfackel',11,
+    tr(-8,7.5,g(35,box(45,53,30,61,5)+box(41,49,38,12,3)+p('M42 43C21 22 57 16 41-8Q65-3 62 20Q74 16 75 4Q91 32 69 43Z')+
+      p('M51 43Q48 31 56 24L61 34L70 26L66 43Z',W)+l('M45 68H75M45 80H75M45 101H75',4.5)+
+      l('M19 11L27 19M89 6L84 17M98 32L86 35',4.5,R)))],
+  ['field-recorder','Field voice log','Sprachaufzeichnung im Gelände',3,
+    tr(-0.5,1,g(-9,box(15,13,90,102,12)+box(25,2,23,19,6)+box(72,2,23,19,6)+box(26,28,68,31,3,W)+
+      l('M33 44H41L46 37L53 52L61 36L67 47L74 43H86',4.5,R)+dot(39,77,9)+dot(64,77,5)+dot(83,77,5)+
+      l('M29 97H92M35 105H85',3.7))),0,0.943],
+  ['foil-message','Pressed foil message','In Folie geprägte Nachricht',5,
+    tr(1,1,g(-9,p('M1 22Q35-2 74 16Q101 28 118 9V93Q92 115 56 101Q27 90 1 109Z')+
+      l('M35 11V96M76 18V106M15 42Q22 37 26 38M15 55L26 51M15 69L26 65M87 73L103 69M87 86L98 83',4.5)+star(56,53,17)+
+      dot(55,78,4)+p('M94 41L100 34L110 42L103 51Z',W))),0,0.944],
+  ['handover-note','Handover note','Übergabenotiz',22,
+    tr(-0.5,-3.5,g(-12,box(3,9,83,90,6)+l('M17 25H62M17 39H47M17 53H34',5)+box(31,30,86,88,9,W)+box(36,35,76,78,6)+
+      l('M53 76L69 89L96 58',8)+l('M47 48H63',4))),0,0.855],
+  ['interference-map','Interference map','Karte der Signalstörungen',7,
+    tr(0,-0.5,g(-25,dot(61,60,40)+disc(24,60,8)+disc(96,60,8)+l('M33.24 41.1a21 21 0 0 1 0 37.8',6.5,R)+
+      l('M86.76 41.1a21 21 0 0 0 0 37.8',6.5,R)+l('M39.84 27.6a36 36 0 0 1 0 64.8',6.5,R)+
+      l('M80.16 27.6a36 36 0 0 0 0 64.8',6.5,R)+l('M46.44 14.1a51 51 0 0 1 0 91.8',6.5,R)+
+      l('M73.56 14.1a51 51 0 0 0 0 91.8',6.5,R)+star(60,60,12)+disc(7,60,3.5)+disc(113,60,3.5))),0,1.144],
+  ['language-beam','Language beam','Gebündelte Sprachübertragung',13,
+    tr(-2,0,g(-6,box(0,7,64,57,9)+p('M10 58V78L30 59')+l('M14 49L29 20H33L47 49M21 39H41',5.5)+box(47,44,77,66,12,W)+
+      box(52,49,67,57,9)+p('M109 100V118L88 102')+l('M67 68H105M85 59V67M74 71Q80 87 101 94M97 71Q93 85 71 94',4.5)+
+      l('M75 20Q103 14 100 35M89 29L101 37L110 26',4.5,R))),0,0.886],
+  ['laser-handshake','Laser handshake','Verbindungsaufbau per Laser',15,
+    g(-21,g(0,p('M1 41H26L40 55V70L29 80H1Z')+box(40,54,8,17,2)+l('M10 49V71M21 56H30',4)+l('M21 78V102M10 103H32',6,R))+
+      g(180,p('M1 41H26L40 55V70L29 80H1Z')+box(40,54,8,17,2)+l('M10 49V71M21 56H30',4)+l('M21 78V102M10 103H32',6,R))+
+      l('M44 62H76',4,R)+star(60,62,12,R)),0,1.024],
+  ['long-delay','Round-trip delay','Signallaufzeit für Hin- und Rückweg',8,
+    tr(0.5,1.5,g(3,disc(29,82,27)+disc(90,35,27)+l('M29 66V83L42 91M90 19V37L80 43',5.5)+
+      l('M9 49Q8 14 53 13M104 72Q103 103 65 105',6,R)+p('M42-1L63 13L42 26ZM75 92L54 105L75 118Z'))),0,0.966],
+  ['navigation-ping','Navigation ping','Navigationsimpuls',0,
+    tr(-2.5,-1.5,g(10,disc(55,65,46)+dot(55,65,37)+p('M22 98L60 46L81 35L67 72Z')+p('M39 81L71 46L54 71Z',W)+
+      l('M83 11Q109 13 111 39M87 24Q96 25 99 35',5,R)+disc(82,38,5))),0,1.064],
+  ['optical-relay','Optical relay','Optisches Relais',1,
+    tr(3,1.5,g(-15,p('M7 86L16 23L31 16L21 80ZM89 103L99 40L114 34L103 97Z')+
+      l('M4 23L17 53L8 77M15 70L40 105M98 49L75 15M107 48L116 73L105 95',5.5,R)+p('M20 49L96 63V73L20 55Z')+
+      star(59,60,15,R)+l('M31 103H50M64 13H85',6,R))),0,0.96],
+  ['parity-packet','Parity packet','Datenpaket mit Paritätsprüfung',2,
+    tr(-1,-1,g(-9,p('M4 32L58 5L113 29V87L57 115L4 88Z')+l('M4 31L57 59L114 29M57 58V114M29 17L85 45M84 15L30 45',5)+
+      g(24,box(13,50,12,12,1,W)+box(31,50,12,12,1,W)+box(13,68,12,12,1,W),13,50)+dot(92,84,29)+disc(92,84,24)+
+      l('M79 83L89 93L106 73',5.6))),0,0.937],
+  ['relay-spool','Field telegraph cable','Telegrafenkabel im Gelände',4,
+    tr(-2,-4,g(-12,oval(40,56,35,41)+box(45,14,24,84)+oval(66,56,31,42)+oval(38,56,28,32,W)+oval(38,56,22,26)+
+      oval(38,56,8,10,W)+l('M62 15Q94 52 63 96M75 17Q106 55 75 93',4)+l('M31 95C37 127 129 116 108 84L103 74',5,R)+
+      g(-16,box(91,51,22,29,5)+box(96,38,12,17,2)+l('M91 66H113',4),99,69))),0,1.034],
+  ['scope-beacon','Horizon beacon','Funkfeuer am Horizont',17,
+    tr(-3,6,g(-5,box(3,96,114,14,5)+p('M16 98L28 80H92L105 98Z')+box(40,44,40,44,9)+disc(60,51,20)+
+      l('M26 48A34 34 0 0 1 94 48M9 48A51 51 0 0 1 111 48',6,R)+star(60,52,14)+l('M41 73H80',5))),0,0.983],
+  ['sealed-log','Sealed transmission log','Versiegeltes Übertragungsprotokoll',10,
+    tr(3.5,0.5,g(-10,box(9,4,90,109,7)+l('M26 8V112M41 22H81M41 36H70M41 50H59',5)+p('M62 84V121L78 111L95 121V84Z')+
+      dot(79,74,31)+disc(79,74,26)+box(66,73,26,17,3,W)+ring(79,72,8,4)+disc(79,80,3))),0,0.967]
 ]]

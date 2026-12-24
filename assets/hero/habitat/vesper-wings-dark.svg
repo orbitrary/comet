@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A bat spreads its wings over a ridge in front of the red evening sun."><title>Wings at vesper</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="habitat-vesper-wings-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="habitat-vesper-wings-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="habitat-vesper-wings-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="habitat-vesper-wings-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-habitat-vesper-wings-dark-stars{50%{opacity:.62}}
+.hero-motion [data-orb-hero="habitat-vesper-wings-dark"] [data-layer="stars"]{animation:comet-habitat-vesper-wings-dark-stars 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="habitat-vesper-wings-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="456" cy="107" rx="77" ry="77" fill="#FF5041" data-fill="primary"/><g transform="translate(347 83) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g data-layer="stars">
+<ellipse cx="532" cy="37" rx="1.6" ry="1.6" fill="#FFF9EF" data-fill="text-primary"/><ellipse cx="364" cy="51" rx="1" ry="1" fill="#FFF9EF" data-fill="text-primary"/><ellipse cx="553" cy="71" rx="1.1" ry="1.1" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<path fill="#3B3159" d="M0 202L260 175 335 128 408 173 440 156 484 171 589 108 600 112V220H0Z"/><path fill="#2D2446" d="M167 220L334 162 356 155 419 182 457 172 530 176 600 117V220Z"/><path fill="#1B1630" d="M169 220L384 181 464 198 521 164 600 140V220Z"/><path fill="#0F0F21" d="M310 220L377 198 451 211 600 157V220Z"/><g transform="translate(352 176) rotate(0) scale(0.3)"><path fill="#1B1630" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(364 177) rotate(0) scale(0.17)"><path fill="#1B1630" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(381 180) rotate(0) scale(0.23)"><path fill="#1B1630" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(555 177) rotate(0) scale(0.53)"><path fill="#0F0F21" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(569 177) rotate(0) scale(0.38)"><path fill="#0F0F21" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(582 166) rotate(0) scale(0.48)"><path fill="#0F0F21" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(348 207) rotate(0) scale(0.22)"><path fill="#0F0F21" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><path fill="#111F37" d="M458 110Q433 71 398 64L387 49 374 61 321 59Q347 65 352 84Q367 76 381 99Q407 89 426 128Q444 119 454 147Q462 136 470 139Q480 112 502 116Q507 91 530 87Q541 65 567 59L527 55 515 42 508 56Q482 64 473 102L472 89 464 99 455 95 446 87Z"/><path fill="#364D71" d="M333 63L378 65 389 58 437 99 389 69 377 83 375 68ZM487 91L512 56 518 51 528 59 557 59 525 64 503 82 515 60Z"/><path fill="#76B8FF" data-fill="accent" d="M381 67Q401 74 422 110Q400 86 381 67ZM515 59Q496 99 487 113L491 92Z"/><path fill="#76394B" d="M448 93L455 102 451 106ZM469 96L468 109 463 103Z"/><ellipse cx="456" cy="110" rx="1.5" ry="1.5" fill="#FFF7E6"/><ellipse cx="464" cy="109" rx="1.4" ry="1.4" fill="#FFF7E6"/><path fill="#FF997E" d="M458 114L464 113 461 116Z"/>
+</g>
+</g>
+</svg>

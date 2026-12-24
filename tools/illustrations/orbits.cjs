@@ -18,11 +18,15 @@ const paths=[
  ['M160 100C71 147 16 136 50 99C81 66 222 30 267 72',[50,99],[63,48],[240,152],'M267 72Q286 93 258 109',[258,109]],
  ['M49 150C67 140 70 105 109 88Q153 68 199 81Q253 96 272 73',[49,150],[74,54],[244,137],'M272 73Q282 58 262 45',[262,45],true]
 ]
-function draw([,title,track,shape,rotation=0,zoom=1]){
-  const [path,mark,spark,dust,tail,orbiter,cap]=paths[track%paths.length]
+function draw({title,track,shape,rotation=0,zoom=1,placement={}}){
+  const [base,mark,spark,dust,tail,orbiter,cap]=paths[track%paths.length]
+  // A wide or open glyph may need more clearance. Keep the trail and markers.
+  const {x=160,y=100,path=base}=placement
+  const start=typeof path==='string' && path.match(/^M(\d+) (\d+)/)
+  if (!Number.isFinite(x)||!Number.isFinite(y)||!start) throw Error('Invalid placement: '+title)
   const orient=s=>track>=paths.length?transform('translate(320 0) scale(-1 1)',s):s
-  const sky=l(path,2.1,I)+dot(...mark,4,I)+star(...spark,8,I)+dot(...dust,2.4,S)+(cap?dot(...path.match(/^M(\d+) (\d+)/).slice(1),2.6,I):'')
-  const core=tr(160,100,g(rotation,tr(-60,-60,shape),0,0),zoom)
+  const sky=l(path,2.1,I)+dot(...mark,4,I)+star(...spark,8,I)+dot(...dust,2.4,S)+(cap?dot(...start.slice(1),2.6,I):'')
+  const core=tr(x,y,g(rotation,tr(-60,-60,shape),0,0),zoom)
   const point=l(tail,2.3,S,'.6 7')+dot(...orbiter,10.5,A)
   return '<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="'+esc(title)+'">\n'+layer('bahn',orient(sky))+layer('zeichen',core)+layer('satellit',orient(point))+'</svg>\n'
 }

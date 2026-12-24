@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A white mark on a red moon faces the blue planet at two opposite points in its orbit."><title>Spin locked to the orbit</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="cosmos-spin-orbit-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="cosmos-spin-orbit-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="cosmos-spin-orbit-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="cosmos-spin-orbit-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-cosmos-spin-orbit-dark-light{50%{opacity:.65}}
+.hero-motion [data-orb-hero="cosmos-spin-orbit-dark"] [data-layer="light"]{animation:comet-cosmos-spin-orbit-dark-light 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="cosmos-spin-orbit-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="336" cy="119" r="1" fill="#FFF9EF" data-fill="text-primary"/><circle cx="388" cy="38" r="1.5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="536" cy="163" r="1.4" fill="#FFF9EF" data-fill="text-primary"/><circle cx="562" cy="27" r="1" fill="#FFF9EF" data-fill="text-primary"/><circle cx="449" cy="33" r="1.8" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(460 100) rotate(-19) scale(1)"><g transform="translate(0 0) rotate(0) scale(1)"><ellipse rx="112" ry="64" fill="none" stroke="#A1B6D8" stroke-width="0.8"/></g><path fill="none" stroke="#A1B6D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-112 0H112" stroke-dasharray="3 4"/><circle cx="0" cy="0" r="42" fill="#76B8FF" data-fill="accent"/><path fill="#A4BFDF" d="M-42 0Q-8-16 41-9L41-2Q-8-10-42 6M-29 17Q-1 10 33 11Q16 17-29 17"/><path fill="#0E233E" d="M0-42Q62 0 0 42A42 42 0 0 0 0-42"/><g transform="translate(-112 0) rotate(0) scale(1)"><circle cx="0" cy="0" r="22" fill="#FF5041" data-fill="primary"/><path fill="#071221" d="M0-22Q21 0 0 22A22 22 0 0 0 0-22"/><g transform="translate(12 0) rotate(0) scale(6)"><path fill="#FFFEF8" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g></g><g transform="translate(112 0) rotate(0) scale(1)"><circle cx="0" cy="0" r="22" fill="#FF5041" data-fill="primary"/><path fill="#071221" d="M0-22Q21 0 0 22A22 22 0 0 0 0-22"/><g transform="translate(-12 0) rotate(0) scale(6)"><path fill="#FFFEF8" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g></g><g data-layer="light">
+<path fill="#FF5041" data-fill="primary" d="M-14-68H6L-1-76L22-63L0-56L6-61H-14ZM12 67H-7L-2 74L-23 62L-2 55L-7 61H12Z"/>
+</g>
+</g><path fill="#293E66" d="M0 220Q344 202 402 184L600 167V220Z"/><path fill="#1B3255" d="M0 220L346 188 510 203 600 186V220Z"/><path fill="#071221" d="M233 220Q369 181 600 217V220Z"/>
+</g>
+</g>
+</svg>

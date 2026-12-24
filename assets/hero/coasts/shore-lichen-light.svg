@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A scarlet colony of branching lichen reaches the high tide line."><title>Lichen at the high-water mark</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="coasts-shore-lichen-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="coasts-shore-lichen-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="coasts-shore-lichen-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="coasts-shore-lichen-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-coasts-shore-lichen-light-foam{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="coasts-shore-lichen-light"] [data-layer="foam"]{animation:comet-coasts-shore-lichen-light-foam 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="coasts-shore-lichen-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="404" cy="138" rx="50" ry="50" fill="#F33E2E" data-fill="primary"/><g transform="translate(338 86) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="424" cy="53" rx="1.2" ry="1.2" fill="#101D33" data-fill="text-primary"/><ellipse cx="544" cy="77" rx="1.7" ry="1.7" fill="#101D33" data-fill="text-primary"/><path fill="#C1DFD3" d="M0 204Q329 160 427 156L600 85V220H0Z"/><path fill="#E0F3DC" d="M0 220L334 169 470 163 340 220Z"/><g data-layer="foam">
+<g transform="translate(409 165) scale(0.49)"><path fill="#F33E2E" data-fill="primary" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(413 171) scale(0.29)"><path fill="#F33E2E" data-fill="primary" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(324 190) scale(0.44)"><path fill="#70AAA6" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(383 182) scale(0.38)"><path fill="#70AAA6" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+<path fill="#28655F" d="M180 220L441 165 484 120 518 131 540 94 600 81V220Z"/><path fill="#103B43" d="M337 220L455 184 483 157 530 155 565 123 600 129V220Z"/><path fill="#6FAD95" d="M426 179L487 119 532 129 473 136ZM539 106L578 101 557 116 507 127Z"/><path fill="#F33E2E" data-fill="primary" d="M427 188Q465 165 461 145C460 133 468 133 471 142L471 160Q487 153 485 128Q486 115 495 129L494 147Q510 142 516 120Q522 107 527 119L521 137 548 120Q566 118 554 128L519 148 538 147Q555 151 543 157L503 157 489 171 505 174Q518 185 492 181L478 178 452 195Z"/><path fill="none" stroke="#FB8B69" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M441 186L478 164 511 150 533 136M481 163L488 147M452 178L466 151"/><ellipse cx="426" cy="189" rx="5" ry="5" fill="#1559E9" data-fill="accent"/><ellipse cx="441" cy="175" rx="4" ry="4" fill="#1559E9" data-fill="accent"/><ellipse cx="421" cy="180" rx="2.4" ry="2.4" fill="#1559E9" data-fill="accent"/><ellipse cx="433" cy="168" rx="2" ry="2" fill="#1559E9" data-fill="accent"/>
+</g>
+</g>
+</svg>

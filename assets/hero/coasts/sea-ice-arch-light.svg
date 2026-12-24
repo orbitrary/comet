@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A red boat passes beneath a fractured sea arch among drifting ice floes."><title>An arch of sea ice</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="coasts-sea-ice-arch-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="coasts-sea-ice-arch-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="coasts-sea-ice-arch-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="coasts-sea-ice-arch-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-coasts-sea-ice-arch-light-wake{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="coasts-sea-ice-arch-light"] [data-layer="wake"]{animation:comet-coasts-sea-ice-arch-light-wake 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="coasts-sea-ice-arch-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<g transform="translate(338 86) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="382" cy="74" rx="1.2" ry="1.2" fill="#101D33" data-fill="text-primary"/><path fill="#B7DCD9" d="M0 203L254 186 379 124 462 162 600 111V220H0Z"/><path fill="#73AFB4" d="M0 220L495 148 600 157V220Z"/><path fill="#296073" d="M301 195L346 96 400 58 456 43 526 60 561 101 600 177 529 186 497 132 456 112 407 140 375 187Z"/><path fill="#112E43" d="M339 188L388 111 462 83 516 99 575 181 529 186 497 132 456 112 407 140 375 187Z"/><path fill="#E3F4EF" d="M331 157L346 96 400 58 456 43 526 60 561 101 580 145 514 85 491 76 472 81 454 66 381 99Z"/><path fill="#80BFD0" d="M346 96L381 99 362 118 327 152ZM400 58L439 63 427 78 450 66 456 43Z"/><path fill="none" stroke="#112E43" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M443 46L460 62 455 72 480 90M480 90L477 103"/><path fill="#E3F4EF" d="M202 211L321 187 372 207 288 217ZM480 206L547 191 600 207 504 214Z"/><path fill="#1559E9" data-fill="accent" d="M450 161L450 130 470 161Z"/><path fill="#F33E2E" data-fill="primary" d="M417 166L478 161 467 172 433 174Z"/><g data-layer="wake">
+<g transform="translate(443 176) scale(0.89)"><path fill="#E3F4EF" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(403 183) scale(0.34)"><path fill="#E3F4EF" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(470 186) scale(0.28)"><path fill="#E3F4EF" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(444 181) scale(0.2)"><path fill="#FB8B69" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+
+</g>
+</g>
+</svg>

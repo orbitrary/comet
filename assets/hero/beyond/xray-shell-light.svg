@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A blue stellar remnant lights torn filaments inside a broken supernova shell."><title>Shell in X-rays</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="beyond-xray-shell-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="beyond-xray-shell-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="beyond-xray-shell-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#F33E2E)}
+[data-orb-hero="beyond-xray-shell-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="beyond-xray-shell-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-beyond-xray-shell-light-light{50%{opacity:.65}}
+.hero-motion [data-orb-hero="beyond-xray-shell-light"] [data-layer="light"]{animation:comet-beyond-xray-shell-light-light 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="beyond-xray-shell-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="332" cy="128" r="1" fill="#101D33" data-fill="text-primary"/><circle cx="374" cy="40" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="418" cy="192" r="1" fill="#101D33" data-fill="text-primary"/><circle cx="533" cy="211" r="1.2" fill="#101D33" data-fill="text-primary"/><circle cx="574" cy="48" r="1.4" fill="#101D33" data-fill="text-primary"/><g transform="translate(463 108) rotate(-20) scale(1)"><path fill="#E3C6AE" d="M120-37Q71-59 43-82L-24-78Q-65-71-75-44Q-95-28-102 16Q-88 47-29 66L-7 76Q43 95 92 46L115 45L42 18Z"/><path fill="#BB8271" d="M87-37L49-65L20-73L-41-62Q-64-41-84-3L-69 27L-14 63L42 62L90 39L38 4Z"/><path fill="#76495B" d="M71-32Q0-85-60-19L-65 13Q-31 60 41 45L64 26L26 8Z"/><path fill="#312438" d="M118-9L-4-31Q-54-22-41 7Q-3 27 89 17L9 4Z"/><path fill="none" stroke="#F33E2E" data-stroke="primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M-88 21Q-91-51-23-64M-69 44L-46 48L-30 61L4 63M15-68Q46-62 68-43M45 55L59 42L88 38"/><path fill="#1559E9" data-fill="accent" d="M-14-9L112-7L11 1L96 16L-6 7Z"/><g data-layer="light">
+<g transform="translate(0 0) rotate(0) scale(12)"><path fill="#FFFEF8" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(62 -41) rotate(0) scale(5)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(-40 40) rotate(0) scale(4)"><path fill="#F33E2E" data-fill="primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="-66" cy="-5" r="2" fill="#FFF0D7"/><circle cx="-50" cy="-29" r="1" fill="#FFF0D7"/><circle cx="34" cy="29" r="1.5" fill="#FFF0D7"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

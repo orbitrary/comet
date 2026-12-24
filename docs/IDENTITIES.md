@@ -1,6 +1,6 @@
 # Celestial names
 
-Each of the 51 names pairs a panorama in two brightness modes with a small illustration. Use the same ID in `hero.art` for the [panorama](Hero.md) and `orb.art` for the [illustration](Illustrations.md) on a standard page. For example, `project-azimuth` selects Pyxis. The ID stays the same in every language.
+Each of the 63 names pairs a panorama in two brightness modes with a small illustration. Use the same ID in `hero.art` for the [panorama](Hero.md) and `orb.art` for the [illustration](Illustrations.md) on a standard page. For example, `project-azimuth` selects Pyxis. The ID stays the same in every language.
 
 Choose the name and artwork independently of any project purpose. The drawings interpret the names freely. Star positions and paths are schematic. Check name and domain availability before adopting a public identity.
 
@@ -57,12 +57,26 @@ Choose the name and artwork independently of any project purpose. The drawings i
 | **Helene** | Moon | `project-equinox` | [Day](../assets/hero/project/equinox-light.svg) · [Night](../assets/hero/project/equinox-dark.svg) · [Illustration](../assets/illustrations/project/equinox.svg) |
 | **Perdita** | Moon | `project-pendulum` | [Day](../assets/hero/project/pendulum-light.svg) · [Night](../assets/hero/project/pendulum-dark.svg) · [Illustration](../assets/illustrations/project/pendulum.svg) |
 | **Asterism** | Asterism | `project-asterism` | [Day](../assets/hero/project/asterism-light.svg) · [Night](../assets/hero/project/asterism-dark.svg) · [Illustration](../assets/illustrations/project/asterism.svg) |
+| **Aegaeon** | Moon | `project-aegaeon` | [Day](../assets/hero/project/aegaeon-light.svg) · [Night](../assets/hero/project/aegaeon-dark.svg) · [Illustration](../assets/illustrations/project/aegaeon.svg) |
+| **Antlia** | Constellation | `project-antlia` | [Day](../assets/hero/project/antlia-light.svg) · [Night](../assets/hero/project/antlia-dark.svg) · [Illustration](../assets/illustrations/project/antlia.svg) |
+| **Arrokoth** | Kuiper belt object | `project-arrokoth` | [Day](../assets/hero/project/arrokoth-light.svg) · [Night](../assets/hero/project/arrokoth-dark.svg) · [Illustration](../assets/illustrations/project/arrokoth.svg) |
+| **Hippocamp** | Moon | `project-hippocamp` | [Day](../assets/hero/project/hippocamp-light.svg) · [Night](../assets/hero/project/hippocamp-dark.svg) · [Illustration](../assets/illustrations/project/hippocamp.svg) |
+| **Ijiraq** | Moon | `project-ijiraq` | [Day](../assets/hero/project/ijiraq-light.svg) · [Night](../assets/hero/project/ijiraq-dark.svg) · [Illustration](../assets/illustrations/project/ijiraq.svg) |
+| **Methone** | Moon | `project-methone` | [Day](../assets/hero/project/methone-light.svg) · [Night](../assets/hero/project/methone-dark.svg) · [Illustration](../assets/illustrations/project/methone.svg) |
+| **Neso** | Moon | `project-neso` | [Day](../assets/hero/project/neso-light.svg) · [Night](../assets/hero/project/neso-dark.svg) · [Illustration](../assets/illustrations/project/neso.svg) |
+| **Noctua** | Historical constellation | `project-noctua` | [Day](../assets/hero/project/noctua-light.svg) · [Night](../assets/hero/project/noctua-dark.svg) · [Illustration](../assets/illustrations/project/noctua.svg) |
+| **Quadrans** | Historical constellation | `project-quadrans` | [Day](../assets/hero/project/quadrans-light.svg) · [Night](../assets/hero/project/quadrans-dark.svg) · [Illustration](../assets/illustrations/project/quadrans.svg) |
+| **Rangifer** | Historical constellation | `project-rangifer` | [Day](../assets/hero/project/rangifer-light.svg) · [Night](../assets/hero/project/rangifer-dark.svg) · [Illustration](../assets/illustrations/project/rangifer.svg) |
+| **Reticulum** | Constellation | `project-reticulum` | [Day](../assets/hero/project/reticulum-light.svg) · [Night](../assets/hero/project/reticulum-dark.svg) · [Illustration](../assets/illustrations/project/reticulum.svg) |
+| **Selam** | Moon | `project-selam` | [Day](../assets/hero/project/selam-light.svg) · [Night](../assets/hero/project/selam-dark.svg) · [Illustration](../assets/illustrations/project/selam.svg) |
 
 ## Name references
 
 - [IAU Working Group on Star Names](https://exopla.net/star-names/modern-iau-star-names/)
 - [IAU constellations](https://www.iau.org/IAU/IAU/Astronomy-FAQs/Constellations.aspx)
 - [NASA JPL satellite names](https://ssd.jpl.nasa.gov/sats/discovery.html)
+- [NASA on Arrokoth](https://science.nasa.gov/solar-system/kuiper-belt/arrokoth-2014-mu69/facts/)
+- Historical constellations: [Noctua](https://www.lindahall.org/experience/digital-exhibitions/further-out/10-jamieson-alexander/), [Quadrans](https://penelope.uchicago.edu/Thayer/E/Gazetteer/Topics/astronomy/_Texts/secondary/Allen%2A/Quadrans%2A.html), [Rangifer](https://ase.exopla.net/index.php/Rangifer)
 
 ## Use the catalog
 

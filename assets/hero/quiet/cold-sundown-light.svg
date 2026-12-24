@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Cold light glints below a blue promontory at sundown."><title>Cold sundown</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="quiet-cold-sundown-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="quiet-cold-sundown-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="quiet-cold-sundown-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="quiet-cold-sundown-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-quiet-cold-sundown-light-light{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="quiet-cold-sundown-light"] [data-layer="light"]{animation:comet-quiet-cold-sundown-light-light 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="quiet-cold-sundown-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="469" cy="101" rx="69" ry="69" fill="#F33E2E" data-fill="primary"/><g transform="translate(369 73) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="563" cy="56" rx="1.2" ry="1.2" fill="#101D33" data-fill="text-primary"/><path fill="#E3C6AE" d="M0 184Q220 176 347 134L446 153 600 130V220H0Z"/><path fill="#FFF0D7" d="M0 220L360 167 556 142 600 154V220Z"/><path fill="#BB8271" d="M124 220L304 179 399 159 405 177 342 185 394 192 306 220Z"/><path fill="#76495B" d="M178 220L420 151 446 152 485 174 400 180 354 201 395 204 377 220Z"/><path fill="#1559E9" data-fill="accent" d="M320 191L420 151 446 152 470 166 421 159Z"/><path fill="#312438" d="M200 220L382 185 353 208 404 213 392 220ZM600 172L541 191 573 196 511 220H600Z"/><g data-layer="light">
+<g transform="translate(493 159) scale(0.65)"><path fill="#F33E2E" data-fill="primary" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(488 163) scale(0.48)"><path fill="#F33E2E" data-fill="primary" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(506 169) scale(0.38)"><path fill="#F33E2E" data-fill="primary" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(469 186) scale(0.54)"><path fill="#F33E2E" data-fill="primary" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(428 199) scale(0.88)"><path fill="#FB8B69" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(458 191) scale(0.41)"><path fill="#FB8B69" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+
+</g>
+</g>
+</svg>

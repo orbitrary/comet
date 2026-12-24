@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Reaction wheel">
+  <g data-layer="bahn">
+    <g transform="translate(320 0) scale(-1 1)">
+    <path d="M160 100C106 84 54 115 45 136C33 164 112 149 161 122Q207 97 229 76" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="45" cy="136" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    <g transform="translate(83 62) scale(0.8)">
+    <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    </g>
+    <circle cx="243" cy="119" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
+    </g>
+  </g>
+  <g data-layer="zeichen">
+    <g transform="translate(160 100) scale(0.944)">
+    <g transform="rotate(0 0 0)">
+    <g transform="translate(-60 -60)">
+    <g transform="rotate(-15 60 60)">
+    <circle cx="60" cy="60" r="50" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <circle cx="60" cy="60" r="39" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <g transform="rotate(0 60 60)">
+    <path d="M56 59L62 13H72L63 60Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    </g>
+    <g transform="rotate(60 60 60)">
+    <path d="M56 59L62 13H72L63 60Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    </g>
+    <g transform="rotate(120 60 60)">
+    <path d="M56 59L62 13H72L63 60Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    </g>
+    <g transform="rotate(180 60 60)">
+    <path d="M56 59L62 13H72L63 60Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    </g>
+    <g transform="rotate(240 60 60)">
+    <path d="M56 59L62 13H72L63 60Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    </g>
+    <g transform="rotate(300 60 60)">
+    <path d="M56 59L62 13H72L63 60Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    </g>
+    <circle cx="60" cy="60" r="18" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <circle cx="60" cy="60" r="14" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <circle cx="60" cy="60" r="6" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <path d="M6 38A58 58 0 0 1 61 2M114 82A58 58 0 0 1 59 118" fill="none" stroke="#F33E2E" style="stroke:var(--orb-primary,var(--color-primary,#F33E2E))" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M58-6L76 1 57 7ZM62 126L44 119 63 113Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    </g>
+    </g>
+    </g>
+    </g>
+  </g>
+  <g data-layer="satellit">
+    <g transform="translate(320 0) scale(-1 1)">
+    <path d="M229 76C274 25 218 30 242 61Q259 79 277 42" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".6 7"/>
+    <circle cx="277" cy="42" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
+    </g>
+  </g>
+</svg>

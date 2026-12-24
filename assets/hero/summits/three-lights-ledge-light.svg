@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three lanterns leave coloured reflections on a snowy ledge."><title>Three lights on the ledge</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="summits-three-lights-ledge-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="summits-three-lights-ledge-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="summits-three-lights-ledge-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="summits-three-lights-ledge-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="summits-three-lights-ledge-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-summits-three-lights-ledge-light-glow{50%{opacity:.62}}
+.hero-motion [data-orb-hero="summits-three-lights-ledge-light"] [data-layer="glow"]{animation:comet-summits-three-lights-ledge-light-glow 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="summits-three-lights-ledge-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<g transform="translate(361 83) rotate(0) scale(5)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="483" cy="58" rx="1.6" ry="1.6" fill="#101D33" data-fill="text-primary"/><ellipse cx="553" cy="43" rx="1.3" ry="1.3" fill="#101D33" data-fill="text-primary"/><ellipse cx="396" cy="118" rx="1" ry="1" fill="#101D33" data-fill="text-primary"/><path fill="#D3D7E2" d="M0 200L267 181 383 137 425 79 447 121 547 57 600 97V220H0Z"/><path fill="#8A9EBB" d="M82 220L372 157 422 94 447 126 550 82 600 112V220Z"/><path fill="#546282" d="M209 220L418 142 447 148 600 93V220Z"/><path fill="#24304E" d="M257 220L453 171 600 132V220Z"/><path fill="#F2F4FF" d="M305 220L546 145 600 136V152L432 220Z"/><g transform="translate(417 193) scale(0.87)"><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M-8 -43Q-6 -65 0 -66Q8 -62 9 -43"/><path fill="#111F37" d="M-18 0L-14 -7 -12 -40 -18 -43 -5 -53 5 -53 18 -43 13 -40 15 -7 18 0Z"/><path fill="#F33E2E" data-fill="primary" d="M-10 -38H10V-9H-10Z"/><path fill="#FFF7E6" d="M-5 -14Q-2 -18 1 -29L6 -16 3 -13Z"/><path fill="none" stroke="#24304E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-13 -21H14"/></g><g transform="translate(481 172) scale(1.18)"><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M-8 -43Q-6 -65 0 -66Q8 -62 9 -43"/><path fill="#111F37" d="M-18 0L-14 -7 -12 -40 -18 -43 -5 -53 5 -53 18 -43 13 -40 15 -7 18 0Z"/><path fill="#1559E9" data-fill="accent" d="M-10 -38H10V-9H-10Z"/><path fill="#FFF7E6" d="M-5 -14Q-2 -18 1 -29L6 -16 3 -13Z"/><path fill="none" stroke="#24304E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-13 -21H14"/></g><g transform="translate(542 156) scale(0.72)"><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M-8 -43Q-6 -65 0 -66Q8 -62 9 -43"/><path fill="#111F37" d="M-18 0L-14 -7 -12 -40 -18 -43 -5 -53 5 -53 18 -43 13 -40 15 -7 18 0Z"/><path fill="#F33E2E" data-fill="primary" d="M-10 -38H10V-9H-10Z"/><path fill="#FFF7E6" d="M-5 -14Q-2 -18 1 -29L6 -16 3 -13Z"/><path fill="none" stroke="#24304E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-13 -21H14"/></g><g data-layer="glow">
+<path fill="#F33E2E" data-fill="primary" d="M389 213L407 194 427 194ZM506 178L539 158 552 158Z"/><path fill="#1559E9" data-fill="accent" d="M414 216L469 174 495 174Z"/>
+</g>
+
+</g>
+</g>
+</svg>

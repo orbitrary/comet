@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A long-eared rabbit peers out from a basalt burrow."><title>Warren in the basalt</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="habitat-basalt-warren-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="habitat-basalt-warren-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="habitat-basalt-warren-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="habitat-basalt-warren-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-habitat-basalt-warren-light-breath{50%{transform:translate(1px,-4px)}}
+.hero-motion [data-orb-hero="habitat-basalt-warren-light"] [data-layer="breath"]{animation:comet-habitat-basalt-warren-light-breath 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="habitat-basalt-warren-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="472" cy="112" rx="90" ry="90" fill="#F33E2E" data-fill="primary"/><g transform="translate(365 109) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="359" cy="79" rx="1.3" ry="1.3" fill="#101D33" data-fill="text-primary"/><ellipse cx="559" cy="48" rx="1" ry="1" fill="#101D33" data-fill="text-primary"/><path fill="#BACDE7" d="M0 192L259 180 360 142 418 121 528 176 600 124V220H0Z"/><path fill="#7294BB" d="M70 220L370 174 448 156 516 161 579 110 600 117V220Z"/><path fill="#E9F1F8" d="M122 220Q248 198 308 198L446 166 536 167 600 128V220Z"/><path fill="#172B46" d="M0 220L348 202 394 185 412 144 439 136 461 150 515 174 551 152 577 92 600 101V220Z"/><path fill="#36577F" d="M365 196L398 158 414 145 429 142 407 186ZM527 169L576 100 596 95 550 181 503 186Z"/><path fill="#111F37" d="M397 192Q410 121 481 145L513 177 503 199Z"/><path fill="#36577F" d="M312 194L354 146 366 146 382 119 404 112 421 119 436 119 452 153 429 176Z"/><path fill="#172B46" d="M377 178L383 124 401 117 418 135 405 146 397 179Z"/><path fill="#111F37" d="M387 185L401 141 421 128 442 135 456 171Z"/><path fill="#BACDE7" d="M351 150L381 118 407 109 434 116 439 125 404 117 386 126Z"/><path fill="#E9F1F8" d="M351 150L381 118 407 109 433 116 398 115 376 128Z"/><path fill="#172B46" d="M334 189L356 160 374 152 365 184Z"/><g transform="translate(-17 -11)"><path fill="#F9FCFF" d="M422 178C427 154 441 145 455 145Q454 133 468 121C450 102 445 73 453 66Q464 73 480 118Q484 86 506 67C509 91 498 110 493 120Q506 122 516 138L524 147 521 153 505 159 499 176Z"/><path fill="#BACDE7" d="M484 125Q473 133 480 151L495 158 483 165 492 170 474 184 437 180 439 158Q449 147 462 151L455 138 469 131ZM482 118Q490 87 501 79L490 118Z"/><path fill="#FB8B69" d="M457 79Q468 91 476 119L473 120Q459 99 457 79ZM487 118Q496 94 502 84L493 117Z"/><ellipse cx="499" cy="135" rx="3.6" ry="3.6" fill="#111F37"/><ellipse cx="520" cy="147" rx="2" ry="2" fill="#111F37"/><ellipse cx="500" cy="134" rx="1" ry="1" fill="#FFF7E6"/><path fill="none" stroke="#111F37" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M520 149q-3 7-9 4m3-4 20-6m-20 8 17 2"/><path fill="#1559E9" data-fill="accent" d="M499 177Q502 157 521 159Q518 172 505 174Q515 162 531 170L516 177Z"/></g><path fill="#E9F1F8" d="M0 220Q376 189 440 160L500 163Q561 178 600 153V220Z"/><path fill="#7294BB" d="M235 220L496 182 452 194 548 174 481 216Z"/><path fill="#172B46" d="M333 190L381 165 398 158 415 164 428 163 432 171 387 180Z"/><path fill="#36577F" d="M334 190L381 165 399 158 387 180Z"/><path fill="#E9F1F8" d="M354 177L380 164 400 155 423 163 415 168 396 162Z"/><path fill="#BACDE7" d="M466 183L497 173 541 176 524 180 499 178Z"/><g data-layer="breath">
+<path fill="#FFF7E6" d="M517 126Q527 120 525 115C523 104 534 104 540 107Q527 105 529 116Q530 124 517 126Z"/>
+</g>
+
+</g>
+</g>
+</svg>

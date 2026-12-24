@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A red-eyed owl spreads its wings over a mountain ridge."><title>Noctua</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-noctua-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="project-noctua-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-noctua-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="project-noctua-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-noctua-dark-eyes{50%{opacity:.72}}
+.hero-motion [data-orb-hero="project-noctua-dark"] [data-layer="eyes"]{animation:comet-project-noctua-dark-eyes 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-noctua-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="446" cy="106" r="54" fill="#FF5041" data-fill="primary"/><g transform="translate(340 48) rotate(0) scale(4)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="554" cy="37" r="1" fill="#FFF9EF" data-fill="text-primary"/><path fill="#3B3159" d="M0 199Q214 191 320 177l80-36 77 11 123-72v140Z"/><path fill="#2D2446" d="M0 212l292-13 109-40 76 9 123-78v130Z"/><path fill="#0F0F21" d="M284 220l111-46 49 17 52-21 104-64v114Z"/><path fill="#55496D" d="M343 220l71-30 53 24 133-108v114Z"/><g transform="translate(322 197) rotate(0) scale(0.29)"><path fill="#0F0F21" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(339 192) rotate(0) scale(0.44)"><path fill="#0F0F21" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(585 147) rotate(0) scale(0.54)"><path fill="#0F0F21" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(567 162) rotate(0) scale(0.47)"><path fill="#0F0F21" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(442 118) rotate(-6)"><g transform="translate(0 0) rotate(20) scale(-1 1)"><path fill="#FFF9EF" data-fill="text-primary" d="M8-11Q49-42 76-42Q109-43 143-75Q143-56 127-47Q139-51 152-62Q151-44 133-34L149-39Q144-24 125-17L139-20Q129-8 113-7Q117 0 97 0Q91 9 73 8Q62 14 48 10L32 19 5 13Z"/><path fill="#1B1630" d="M22-10Q48-36 81-36Q117-38 135-61Q116-35 104-31Q130-39 140-46Q127-33 101-26Q122-30 135-32Q113-18 83-21Q113-15 119-19Q102-10 70-12L67-7Q51-11 38-1Z"/><path fill="#484B84" d="M54-22q18-11 34-10l-18 5 5 2-17 1 11 2-25 7Z"/><path fill="none" stroke="#2D2446" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M46 2l8-5m6 6 6-7m8 6 6-7m5 5 6-6"/></g><g transform="translate(0 0) rotate(-12) scale(0.94)"><path fill="#FFF9EF" data-fill="text-primary" d="M8-11Q49-42 76-42Q109-43 143-75Q143-56 127-47Q139-51 152-62Q151-44 133-34L149-39Q144-24 125-17L139-20Q129-8 113-7Q117 0 97 0Q91 9 73 8Q62 14 48 10L32 19 5 13Z"/><path fill="#1B1630" d="M22-10Q48-36 81-36Q117-38 135-61Q116-35 104-31Q130-39 140-46Q127-33 101-26Q122-30 135-32Q113-18 83-21Q113-15 119-19Q102-10 70-12L67-7Q51-11 38-1Z"/><path fill="#484B84" d="M54-22q18-11 34-10l-18 5 5 2-17 1 11 2-25 7Z"/><path fill="none" stroke="#2D2446" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M46 2l8-5m6 6 6-7m8 6 6-7m5 5 6-6"/></g><path fill="#FFF9EF" data-fill="text-primary" d="M-30-6q29-13 59 0l11 28-23-1-13 23-22-21-19 2Z"/><path fill="#484B84" d="M-27 6l12 9 15 3 19-4 9-9-6 15-17 7-5 9-7-10-13-5Z"/><path fill="#FFF9EF" data-fill="text-primary" d="M-28-34l13 8Q0-32 15-26L27-33 23-19Q33 4 0 19Q-30 9-23-21Z"/><path fill="#2D2446" d="M-22-19Q-13-26 0-13Q13-26 21-19Q27-2 0 14Q-21 4-22-19Z"/><path fill="#1B1630" d="M-22-17L0-10 21-18Q15 4 0 5Q-16 4-22-17Z"/><g data-layer="eyes">
+<circle cx="-11" cy="-7" r="7" fill="#FF5041" data-fill="primary"/><circle cx="11" cy="-7" r="7" fill="#FF5041" data-fill="primary"/>
+</g>
+<circle cx="-11" cy="-7" r="4" fill="#11233D"/><circle cx="11" cy="-7" r="4" fill="#11233D"/><circle cx="-12" cy="-9" r="1.6" fill="#FFF9EF" data-fill="text-primary"/><circle cx="10" cy="-9" r="1.6" fill="#FFF9EF" data-fill="text-primary"/><path fill="#76B8FF" data-fill="accent" d="M-4 0L0-5 4 0 0 9Z"/></g>
+</g>
+</g>
+</svg>

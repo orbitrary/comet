@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two boot prints with ribbed soles lead across a snowbank at sunset."><title>Two footprints</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="quiet-two-footprints-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="quiet-two-footprints-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="quiet-two-footprints-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="quiet-two-footprints-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-quiet-two-footprints-light-ice{50%{opacity:.62}}
+.hero-motion [data-orb-hero="quiet-two-footprints-light"] [data-layer="ice"]{animation:comet-quiet-two-footprints-light-ice 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="quiet-two-footprints-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="445" cy="97" rx="59" ry="59" fill="#F33E2E" data-fill="primary"/><g transform="translate(368 60) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="511" cy="77" rx="1.4" ry="1.4" fill="#101D33" data-fill="text-primary"/><path fill="#BACDE7" d="M0 198Q350 146 487 136Q535 133 600 151V220H0Z"/><path fill="#7294BB" d="M0 216L308 158 461 152 600 125V220Z"/><path fill="#E9F1F8" d="M95 220Q438 151 600 131V220Z"/><path fill="#6389B3" d="M391 220L600 184V220Z"/><g transform="translate(417 188) rotate(-15)"><path fill="#6389B3" d="M-33 -5Q-16 -9 -6 -11Q15 -16 30 -9Q45 0 26 8Q1 13 -8 6L-34 7Q-40 1 -33 -5Z"/><path fill="#36577F" d="M-31 -5L-17 -6 -16 5 -33 5Q-36 0 -31 -5Z"/><g transform="translate(-10 0) scale(0.7)"><path fill="#1559E9" data-fill="accent" d="M-2 -9L3 -10 1 1 4 8 -1 8 -4 1Z"/></g><g transform="translate(-2 0) scale(0.91)"><path fill="#1559E9" data-fill="accent" d="M-2 -9L3 -10 1 1 4 8 -1 8 -4 1Z"/></g><g transform="translate(6 0) scale(1.03)"><path fill="#1559E9" data-fill="accent" d="M-2 -9L3 -10 1 1 4 8 -1 8 -4 1Z"/></g><g transform="translate(14 0) scale(1.02)"><path fill="#1559E9" data-fill="accent" d="M-2 -9L3 -10 1 1 4 8 -1 8 -4 1Z"/></g><g transform="translate(22 0) scale(0.88)"><path fill="#1559E9" data-fill="accent" d="M-2 -9L3 -10 1 1 4 8 -1 8 -4 1Z"/></g></g><g transform="translate(506 158) rotate(-6) scale(0.8)"><path fill="#6389B3" d="M-33 -5Q-16 -9 -6 -11Q15 -16 30 -9Q45 0 26 8Q1 13 -8 6L-34 7Q-40 1 -33 -5Z"/><path fill="#36577F" d="M-31 -5L-17 -6 -16 5 -33 5Q-36 0 -31 -5Z"/><g transform="translate(-10 0) scale(0.7)"><path fill="#1559E9" data-fill="accent" d="M-2 -9L3 -10 1 1 4 8 -1 8 -4 1Z"/></g><g transform="translate(-2 0) scale(0.91)"><path fill="#1559E9" data-fill="accent" d="M-2 -9L3 -10 1 1 4 8 -1 8 -4 1Z"/></g><g transform="translate(6 0) scale(1.03)"><path fill="#1559E9" data-fill="accent" d="M-2 -9L3 -10 1 1 4 8 -1 8 -4 1Z"/></g><g transform="translate(14 0) scale(1.02)"><path fill="#1559E9" data-fill="accent" d="M-2 -9L3 -10 1 1 4 8 -1 8 -4 1Z"/></g><g transform="translate(22 0) scale(0.88)"><path fill="#1559E9" data-fill="accent" d="M-2 -9L3 -10 1 1 4 8 -1 8 -4 1Z"/></g></g><g data-layer="ice">
+<g transform="translate(551 170) rotate(0) scale(3)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="369" cy="208" rx="1.6" ry="1.6" fill="#1559E9" data-fill="accent"/><ellipse cx="382" cy="197" rx="1.2" ry="1.2" fill="#1559E9" data-fill="accent"/>
+</g>
+
+</g>
+</g>
+</svg>

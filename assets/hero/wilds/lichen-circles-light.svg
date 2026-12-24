@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Loose circles of scarlet and blue lichen trace a sloping ledge."><title>Rings in the lichen</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="wilds-lichen-circles-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="wilds-lichen-circles-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="wilds-lichen-circles-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="wilds-lichen-circles-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-wilds-lichen-circles-light-glints{50%{opacity:.62}}
+.hero-motion [data-orb-hero="wilds-lichen-circles-light"] [data-layer="glints"]{animation:comet-wilds-lichen-circles-light-glints 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="wilds-lichen-circles-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<g transform="translate(454 71) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="502" cy="40" rx="1.5" ry="1.5" fill="#101D33" data-fill="text-primary"/><ellipse cx="351" cy="79" rx="1.2" ry="1.2" fill="#101D33" data-fill="text-primary"/><path fill-rule="evenodd" fill="#D3D7E2" d="M0 198L241 183 348 128 414 164 543 106 600 145V220H0Z"/><path fill-rule="evenodd" fill="#8A9EBB" d="M36 220L310 181 415 165 461 91 509 70 568 95 600 150V220Z"/><path fill-rule="evenodd" fill="#546282" d="M243 220L365 167 457 122 436 170 515 110 555 125 600 97V220Z"/><path fill-rule="evenodd" fill="#24304E" d="M348 220L426 169 422 196 492 165 585 147 600 131V220Z"/><path fill-rule="evenodd" fill="#97B1D7" d="M317 213L364 180 401 160 383 181ZM518 87L550 97 531 111 502 96ZM459 121L477 97 510 81 477 119Z"/><g transform="translate(457 147) rotate(-24)"><path fill-rule="evenodd" fill="#F33E2E" data-fill="primary" d="M-40 7Q-51 5 -40 -3Q-48 -16 -27 -14Q-23 -29 -11 -23C1 -33 15 -18 19 -23Q32 -24 31 -15C47 -19 50 -11 43 -6Q52 -2 44 3Q44 13 27 10Q19 27 9 21C-6 28 -12 13 -24 21Q-45 21 -40 7ZM-18 7Q-12 0 -19 -4Q-9 -16 3 -9Q15 -13 21 -4Q13 3 26 4Q15 12 3 7Q-12 16 -18 7Z"/><path fill-rule="evenodd" fill="#FB8B69" d="M-39 -7Q-37 -14 -22 -12Q-21 -23 -12 -18L-5 -14Q-15 -12 -28 -6L-25 0ZM6 -19Q22 -18 23 -11L35 -11 28 -4Q22 -14 6 -19ZM-39 9Q-25 16 -22 11Q-29 23 -39 9Z"/><path fill-rule="evenodd" fill="#D83739" d="M-3 -17Q1 -29 14 -19L4 -15ZM29 7Q41 6 40 0Q49 6 36 8ZM-33 6Q-25 3 -30 -4Q-15 -5 -24 6Z"/><path fill-rule="evenodd" fill="#F33E2E" data-fill="primary" d="M45 -9Q42 -19 56 -18Q57 -28 67 -22Q71 -31 87 -25Q101 -19 91 -14Q99 -4 88 -4Q83 3 71 -3Q54 3 50 -6ZM60 -12Q63 -2 76 -9Q83 -7 85 -16Q64 -20 60 -12ZM-58 6Q-51 5 -48 14Q-29 18 -40 24C-32 31 -60 36 -56 27Q-74 26 -68 18Q-71 12 -58 6Z"/><path fill-rule="evenodd" fill="#FB8B69" d="M54 -16Q65 -24 63 -16L52 -9ZM72 -22Q81 -27 91 -18L83 -19ZM-58 16Q-51 11 -45 22L-52 27Z"/><path fill-rule="evenodd" fill="#1559E9" data-fill="accent" d="M30 19Q28 11 43 12Q51 5 59 16Q66 27 51 24Q35 31 30 19ZM41 17Q44 21 51 17Q47 11 41 17ZM-21 27Q-16 20 -8 26Q-1 35 -17 33Z"/><ellipse cx="63" cy="10" rx="2.3" ry="2.3" fill="#FB8B69"/><ellipse cx="57" cy="6" rx="1.5" ry="1.5" fill="#FB8B69"/><ellipse cx="-15" cy="16" rx="1.8" ry="1.8" fill="#FB8B69"/><ellipse cx="14" cy="4" rx="2" ry="2" fill="#FB8B69"/><ellipse cx="7" cy="1" rx="1.6" ry="1.6" fill="#FB8B69"/><g data-layer="glints">
+<ellipse cx="1" cy="-12" rx="1.5" ry="1.5" fill="#FFF7E6"/><ellipse cx="31" cy="-8" rx="1.5" ry="1.5" fill="#FFF7E6"/><ellipse cx="-25" cy="15" rx="2" ry="2" fill="#FFF7E6"/><ellipse cx="51" cy="-9" rx="1.6" ry="1.6" fill="#FFF7E6"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A curling red fern unfurls from a green seam in the rock."><title>Ferns in the fracture</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="wilds-fracture-ferns-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="wilds-fracture-ferns-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="wilds-fracture-ferns-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#F33E2E)}
+[data-orb-hero="wilds-fracture-ferns-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-wilds-fracture-ferns-light-spores{50%{transform:translate(1px,-4px)}}
+.hero-motion [data-orb-hero="wilds-fracture-ferns-light"] [data-layer="spores"]{animation:comet-wilds-fracture-ferns-light-spores 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="wilds-fracture-ferns-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="442" cy="103" rx="65" ry="65" fill="#70AAA6"/><path fill="#C1DFD3" d="M0 189L264 179 351 145 401 157 452 146 600 94V220H0Z"/><path fill="#28655F" d="M62 220L358 164 400 155 426 176 459 141 551 165 600 121V220Z"/><path fill="#103B43" d="M241 220L370 165 400 155 435 182 419 220ZM430 220L459 141 498 164 600 147V220Z"/><path fill="#386960" d="M389 220L418 186 410 162 429 185 465 157 446 201 463 220Z"/><path fill="#1559E9" data-fill="accent" d="M445 186L478 159 452 184 478 177 448 193Z"/><path fill="none" stroke="#F33E2E" data-stroke="primary" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M429 197C414 146 420 55 491 50C538 46 536 101 504 100Q478 98 488 80Q496 68 506 82"/><ellipse cx="503" cy="84" rx="7" ry="7" fill="#F33E2E" data-fill="primary"/><g transform="translate(426 181) scale(1.2)"><path fill="#F33E2E" data-fill="primary" d="M0 0Q-26 -2 -39 -25Q-16 -23 0 0ZM0 -3Q23 -30 47 -18Q29 -3 0 -3Z"/><path fill="#FB8B69" d="M1 -4L35 -17Q21 -8 1 -4ZM-2 -2L-32 -19Q-20 -17 -2 -2Z"/></g><g transform="translate(423 164) rotate(3) scale(1.11)"><path fill="#F33E2E" data-fill="primary" d="M0 0Q-26 -2 -39 -25Q-16 -23 0 0ZM0 -3Q23 -30 47 -18Q29 -3 0 -3Z"/><path fill="#FB8B69" d="M1 -4L35 -17Q21 -8 1 -4ZM-2 -2L-32 -19Q-20 -17 -2 -2Z"/></g><g transform="translate(422 147) rotate(7) scale(1.01)"><path fill="#F33E2E" data-fill="primary" d="M0 0Q-26 -2 -39 -25Q-16 -23 0 0ZM0 -3Q23 -30 47 -18Q29 -3 0 -3Z"/><path fill="#FB8B69" d="M1 -4L35 -17Q21 -8 1 -4ZM-2 -2L-32 -19Q-20 -17 -2 -2Z"/></g><g transform="translate(423 131) rotate(12) scale(0.91)"><path fill="#F33E2E" data-fill="primary" d="M0 0Q-26 -2 -39 -25Q-16 -23 0 0ZM0 -3Q23 -30 47 -18Q29 -3 0 -3Z"/><path fill="#FB8B69" d="M1 -4L35 -17Q21 -8 1 -4ZM-2 -2L-32 -19Q-20 -17 -2 -2Z"/></g><g transform="translate(428 115) rotate(16) scale(0.82)"><path fill="#F33E2E" data-fill="primary" d="M0 0Q-26 -2 -39 -25Q-16 -23 0 0ZM0 -3Q23 -30 47 -18Q29 -3 0 -3Z"/><path fill="#FB8B69" d="M1 -4L35 -17Q21 -8 1 -4ZM-2 -2L-32 -19Q-20 -17 -2 -2Z"/></g><g transform="translate(434 98) rotate(23) scale(0.73)"><path fill="#F33E2E" data-fill="primary" d="M0 0Q-26 -2 -39 -25Q-16 -23 0 0ZM0 -3Q23 -30 47 -18Q29 -3 0 -3Z"/><path fill="#FB8B69" d="M1 -4L35 -17Q21 -8 1 -4ZM-2 -2L-32 -19Q-20 -17 -2 -2Z"/></g><g transform="translate(443 84) rotate(36) scale(0.63)"><path fill="#F33E2E" data-fill="primary" d="M0 0Q-26 -2 -39 -25Q-16 -23 0 0ZM0 -3Q23 -30 47 -18Q29 -3 0 -3Z"/><path fill="#FB8B69" d="M1 -4L35 -17Q21 -8 1 -4ZM-2 -2L-32 -19Q-20 -17 -2 -2Z"/></g><g data-layer="spores">
+<ellipse cx="489" cy="115" rx="2.4" ry="2.4" fill="#D1F3E0"/><ellipse cx="505" cy="121" rx="1.8" ry="1.8" fill="#D1F3E0"/><ellipse cx="520" cy="115" rx="1.4" ry="1.4" fill="#D1F3E0"/><ellipse cx="537" cy="104" rx="1.1" ry="1.1" fill="#D1F3E0"/>
+</g>
+
+</g>
+</g>
+</svg>

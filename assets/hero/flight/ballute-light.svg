@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="An inflated red braking canopy tows a small blue capsule."><title>Atmospheric brake</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-ballute-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="flight-ballute-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="flight-ballute-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="flight-ballute-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="flight-ballute-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="flight-ballute-light"] [data-stroke="background-secondary"]{stroke:var(--orb-background-secondary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-flight-ballute-light-lamp{50%{opacity:.61}}
+.hero-motion [data-orb-hero="flight-ballute-light"] [data-layer="lamp"]{animation:comet-flight-ballute-light-lamp 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-ballute-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<g transform="translate(414 39) rotate(0) scale(3)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="393" cy="81" r="1.3" fill="#101D33" data-fill="text-primary"/><circle cx="558" cy="132" r="1" fill="#101D33" data-fill="text-primary"/><g opacity="0.74"><path fill="#E3C6AE" d="M647-11Q472 53 403 128Q380 157 370 220h32Q429 158 484 104Q545 53 633 25Z"/></g><path fill="#E3C6AE" d="M0 220l331-17 57-43 113-7 99-26v93Z"/><path fill="#BB8271" d="M234 220l140-21 106-26 80-7 40-20v74Z"/><path fill="#76495B" d="M357 220l74-21 47-5 65-19 57-3v48Z"/><g transform="translate(477 116) rotate(-33)"><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-42-5L62-45M-42 4L62 45M-42-5L78-29M-42 4L79 25M-42 0H90"/><path fill="#F33E2E" data-fill="primary" d="M55-55C126-55 126 55 55 55Q79 0 55-55Z"/><path fill="#FB8B69" d="M55-55q48-1 52 46Q95-36 62-34Z"/><path fill="#C73532" d="M55 55q30 0 42-25Q76 40 61 36Z"/><path fill="none" stroke="#C73532" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M60-36q32 36 0 72m6-57q18 21 0 42"/><path fill="none" stroke="#FFF9EF" data-stroke="background-secondary" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M62-51q29 1 39 23"/><path fill="#312438" d="M-85-4l11-8h32v24h-32l-11-8Z"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-83-6h-5V6h5"/><path fill="#1559E9" data-fill="accent" d="M-70-10h21v20h-21Z"/><path fill="#C9DEFA" d="M-70-10h21v5h-21Z"/><path fill="none" stroke="#071523" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-67-4v12m6-12v12m6-12v12"/><g data-layer="lamp">
+<g transform="translate(-45 0) rotate(0) scale(5)"><path fill="#FFF9EF" data-fill="background-secondary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="-79" cy="0" r="2" fill="#F33E2E" data-fill="primary"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

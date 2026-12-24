@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A red star ploughs a bright arc through a stream of dust above wind-sculpted cliffs."><title>Bow shock</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="beyond-bow-shock-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="beyond-bow-shock-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="beyond-bow-shock-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="beyond-bow-shock-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#FF5041)}
+[data-orb-hero="beyond-bow-shock-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#76B8FF)}
+[data-orb-hero="beyond-bow-shock-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-beyond-bow-shock-dark-light{50%{opacity:.65}}
+.hero-motion [data-orb-hero="beyond-bow-shock-dark"] [data-layer="light"]{animation:comet-beyond-bow-shock-dark-light 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="beyond-bow-shock-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="333" cy="76" r="1.3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="388" cy="34" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="501" cy="48" r="1" fill="#FFF9EF" data-fill="text-primary"/><circle cx="564" cy="116" r="2" fill="#76B8FF" data-fill="accent"/><circle cx="417" cy="133" r="1" fill="#FFF9EF" data-fill="text-primary"/><circle cx="537" cy="71" r="1" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(469 89) rotate(-17) scale(1)"><path fill="#603648" d="M105-56C-75-117-188 8 44 66C-110 8-97-70 105-56Z"/><path fill="#442D42" d="M-49-33Q-112 3-8 47Q-89 1-49-33"/><path fill="#FF997E" d="M81-43C-33-90-157 11 80 53C-116 5-27-56 81-43"/><path fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M52-47Q-98-55-23 23M-32-37Q9-62 77-51"/><path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M20-3L96-13M31 4L69 9"/><circle cx="0" cy="0" r="15" fill="#FF5041" data-fill="primary"/><circle cx="-3" cy="-3" r="9" fill="#FF997E"/><g data-layer="light">
+<g transform="translate(0 0) rotate(0) scale(9)"><path fill="#FFFEF8" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="-38" cy="26" r="1" fill="#FFF9EF" data-fill="text-primary"/><circle cx="-28" cy="-24" r="1.4" fill="#FFF9EF" data-fill="text-primary"/><circle cx="37" cy="32" r="1.3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="53" cy="-31" r="1" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+</g><path fill="#603648" d="M0 220L260 199 356 155 381 154 406 172 472 183 554 146 600 131V220Z"/><path fill="#442D42" d="M0 220L240 198 365 184 384 177 466 187 552 147 600 144V220Z"/><path fill="#2D2033" d="M173 220L376 195 420 198 585 147 600 152V220Z"/><path fill="#161525" d="M0 220L331 204 419 212 600 160V220Z"/><path fill="#864F61" d="M459 204L484 192L573 174Z"/>
+</g>
+</g>
+</svg>

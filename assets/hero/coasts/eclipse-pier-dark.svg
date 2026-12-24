@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A jetty points towards a red crescent of sunlight."><title>The eclipse pier</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="coasts-eclipse-pier-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="coasts-eclipse-pier-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="coasts-eclipse-pier-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="coasts-eclipse-pier-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="coasts-eclipse-pier-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-coasts-eclipse-pier-dark-echo{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="coasts-eclipse-pier-dark"] [data-layer="echo"]{animation:comet-coasts-eclipse-pier-dark-echo 16s ease-in-out infinite}
+@keyframes comet-coasts-eclipse-pier-dark-lamp{50%{opacity:.62}}
+.hero-motion [data-orb-hero="coasts-eclipse-pier-dark"] [data-layer="lamp"]{animation:comet-coasts-eclipse-pier-dark-lamp 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="coasts-eclipse-pier-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="454" cy="111" rx="68" ry="68" fill="#FF5041" data-fill="primary"/><ellipse cx="464" cy="104" rx="66" ry="66" fill="#070F22"/><g transform="translate(356 72) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="536" cy="72" rx="1.5" ry="1.5" fill="#FFF9EF" data-fill="text-primary"/><ellipse cx="555" cy="94" rx="1.4" ry="1.4" fill="#FFF9EF" data-fill="text-primary"/><path fill="#273757" d="M0 193L308 167 376 139 418 158 527 155 600 115V220H0Z"/><path fill="#1C2A48" d="M0 212L355 166 600 157V220H0Z"/><path fill="#11223D" d="M0 220Q479 161 600 179V220Z"/><g data-layer="echo">
+<g transform="translate(443 169) scale(0.66)"><path fill="#FF997E" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(458 176) scale(0.49)"><path fill="#FF997E" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(420 181) scale(0.47)"><path fill="#FF997E" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(472 190) scale(0.31)"><path fill="#FF997E" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(532 177) scale(0.31)"><path fill="#B8C8EB" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(345 207) scale(0.89)"><path fill="#B8C8EB" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+<path fill="#070F22" d="M264 220L438 157 470 157 392 220Z"/><path fill="none" stroke="#475882" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M284 213L407 207M334 196L419 193M367 184L433 182M392 175L445 175M412 167H456"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M279 215V185M333 195V171M382 177.5V158.5M413 166V150.5M438 157V144M469 158V144M447 175.5V151M419 198V160M392 220V169"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M279 185L438 144M392 169L469 144"/><path fill="#76B8FF" data-fill="accent" d="M444 157V132H460V157Z"/><g data-layer="lamp">
+<ellipse cx="452" cy="134" rx="4" ry="4" fill="#FFF7E6"/>
+</g>
+
+</g>
+</g>
+</svg>

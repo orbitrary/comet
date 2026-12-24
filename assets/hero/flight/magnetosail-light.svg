@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small craft tows a red magnetic sail across a pale arc."><title>Magnetic sail</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-magnetosail-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="flight-magnetosail-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="flight-magnetosail-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="flight-magnetosail-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="flight-magnetosail-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-flight-magnetosail-light-flare{50%{opacity:.61}}
+.hero-motion [data-orb-hero="flight-magnetosail-light"] [data-layer="flare"]{animation:comet-flight-magnetosail-light-flare 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-magnetosail-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<g opacity="0.46"><path fill="#CBC0D9" d="M303 189Q388 131 419 125Q507 105 600 62V82Q505 125 437 140Z"/></g><g transform="translate(408 47) rotate(0) scale(4)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="464" cy="72" r="1" fill="#101D33" data-fill="text-primary"/><circle cx="581" cy="26" r="1.4" fill="#1559E9" data-fill="accent"/><circle cx="545" cy="167" r="1.2" fill="#101D33" data-fill="text-primary"/><path fill="#CBC0D9" d="M229 220Q488 192 600 128v92Z"/><path fill="#8D80AD" d="M321 220q144-11 279-84v84Z"/><path fill="#534069" d="M401 220q133-22 199-69v69Z"/><g transform="translate(431 141) rotate(-24)"><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M-75 1L0 0 64-66M0 0l64 66M0 0H120"/><path fill="#F33E2E" data-fill="primary" d="M64-66q43 12 56 66-11 47-56 66Q85 0 64-66Z"/><path fill="#FB8B69" d="M64-66Q94-54 101 0H74Z"/><path fill="#C73532" d="M75 1h45q-9 43-56 65Q98 35 99 4Z"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M65-66q67 47 0 132M65-66q-15 63 0 132M65-66Q85 1 64 66"/><path fill="none" stroke="#FFFCF5" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M74 0h45m-11-23 6 11"/><path fill="#101D33" data-fill="text-primary" d="M-29-7h30l14 7-14 7h-30Z"/><path fill="#1559E9" data-fill="accent" d="M-25-14h14v28h-14Z"/><path fill="none" stroke="#F0E9F7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M-18-14v28m-7-9h14m-14-10h14"/><g data-layer="flare">
+<g transform="translate(119 0) rotate(0) scale(5)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="-73" cy="1" r="2" fill="#F33E2E" data-fill="primary"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

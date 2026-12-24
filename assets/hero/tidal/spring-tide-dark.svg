@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="The tide sweeps through a notch in the headland under a rising red moon."><title>Spring tide</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="tidal-spring-tide-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="tidal-spring-tide-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="tidal-spring-tide-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="tidal-spring-tide-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-tidal-spring-tide-dark-spray{50%{transform:translateY(-2px)}}
+.hero-motion [data-orb-hero="tidal-spring-tide-dark"] [data-layer="spray"]{animation:comet-tidal-spring-tide-dark-spray 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="tidal-spring-tide-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="456" cy="107" rx="73" ry="73" fill="#FF5041" data-fill="primary"/><path fill="#FF997E" d="M409 62L483 59 477 64 438 63ZM476 70L499 69 493 72 475 72Z"/><ellipse cx="346" cy="85" rx="1.3" ry="1.3" fill="#FFF9EF" data-fill="text-primary"/><ellipse cx="556" cy="37" rx="1.2" ry="1.2" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(371 53) rotate(0) scale(3.2)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><path fill="#254758" d="M0 190L279 163Q359 146 389 145L514 142 563 133 600 122V220H0Z"/><path fill="#97C8D6" d="M0 209Q285 159 426 146L487 144 416 162 481 167Q503 166 546 134L600 123V220H0Z"/><path fill="#163844" d="M0 220Q248 176 427 156L464 164 494 142 575 134 600 119V220H0Z"/><path fill="#FF997E" d="M371 148L534 140 477 149 507 150 383 157 441 150Z"/><path fill="#FF5041" data-fill="primary" d="M421 147L507 145 442 153 485 153 402 160 438 152 404 153Z"/><path fill="#0F273B" d="M142 220Q360 187 447 164Q477 151 532 148L600 140V220Z"/><path fill="#0F273B" d="M582 105L600 80V153L558 165 513 162 534 152 538 130 552 120 556 106Z"/><path fill="#061923" d="M568 107L600 86V148L535 172 549 153 553 134Z"/><path fill="#254758" d="M563 108L558 125 555 124 548 145 547 131Z"/><path fill="#061923" d="M586 100L588 71 600 60V108Z"/><g transform="translate(103 43) scale(0.75)"><path fill="#061923" d="M333 211L370 174 386 173 401 141 416 129 423 108 464 99 485 117 490 142 511 155 511 173 483 184 436 212Z"/><path fill="#0F273B" d="M371 173L401 141 416 129 423 108 464 99 480 116 449 108 445 129 432 128 420 150 412 148 401 174Z"/><path fill="#163844" d="M384 176L408 149 418 146 410 142 424 127 422 137 446 114 453 106 459 108 467 103 449 101 423 108 415 129 400 139Z"/><path fill="#254758" d="M414 128L424 107 459 100 429 111Z"/><path fill="#061923" d="M448 156L452 119 458 137 470 129 468 151Z"/></g><path fill="#163844" d="M142 220C316 202 333 176 392 172Q434 172 453 182Q482 194 508 173Q540 150 600 151V220Z"/><path fill="#97C8D6" d="M260 220Q364 178 395 179Q452 201 488 183C540 153 519 124 495 143Q514 108 534 129C546 145 522 165 547 161L600 141V184L481 205 342 213Z"/><path fill="#254758" d="M275 220Q382 179 404 188C490 222 549 159 515 139Q529 134 539 149Q543 168 600 146V220Z"/><path fill="#235570" d="M266 220C386 201 461 219 505 185Q541 163 529 146Q547 183 600 160V220Z"/><path fill="#0F273B" d="M336 220C447 211 522 207 540 168Q554 181 600 169V220Z"/><path fill="#061923" d="M468 220Q541 210 567 186L600 180V220Z"/><path fill="#97C8D6" d="M247 220C328 185 368 157 417 177Q373 170 347 191Q395 170 455 199Q387 181 338 203L311 217 322 203Z"/><path fill="#97C8D6" d="M486 217Q534 195 541 181L545 188 565 184Q545 206 486 217Z"/><path fill="#76B8FF" data-fill="accent" d="M529 181Q568 172 600 139V151Q572 180 529 185Z"/><path fill="none" stroke="#97C8D6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M407 171Q422 174 447 183M514 192Q533 181 534 177M547 147Q560 151 578 141"/><g data-layer="spray">
+<ellipse cx="488" cy="138" rx="2" ry="2" fill="#97C8D6"/><ellipse cx="498" cy="124" rx="2.8" ry="2.8" fill="#97C8D6"/><ellipse cx="508" cy="118" rx="1.25" ry="1.25" fill="#97C8D6"/><ellipse cx="527" cy="116" rx="1.5" ry="1.5" fill="#97C8D6"/><ellipse cx="524" cy="110" rx="0.9" ry="0.9" fill="#97C8D6"/><ellipse cx="513" cy="112" rx="1.6" ry="1.6" fill="#97C8D6"/><ellipse cx="492" cy="130" rx="1.3" ry="1.3" fill="#97C8D6"/><ellipse cx="539" cy="132" rx="2.2" ry="2.2" fill="#97C8D6"/><ellipse cx="539" cy="121" rx="1" ry="1" fill="#97C8D6"/><path fill="#97C8D6" d="M521 134Q509 124 494 136Q508 117 521 134ZM523 130Q522 116 510 115Q522 115 529 130Z"/>
+</g>
+
+</g>
+</g>
+</svg>

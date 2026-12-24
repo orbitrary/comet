@@ -28,19 +28,31 @@ function write(file,text){
  fs.mkdirSync(path.dirname(full),{recursive:true})
  fs.writeFileSync(full,text+'\n')
 }
+function animation(prefix,key,scope,body,track) {
+ const {layer,action}=track
+ const [effect,time,origin]=action ? motion[action]||[] : [track.effect,track.seconds,track.origin]
+ if(!effect||!Number.isFinite(time)||time<=0||!body.includes('data-layer="'+layer+'"'))throw Error(key+' motion '+layer)
+ const tag=prefix+'-'+key+'-'+(action||layer)
+ const rule=(origin?'transform-box:fill-box;transform-origin:'+origin+';':'')+'animation:'+tag+' '+time+'s ease-in-out infinite'
+ return '@keyframes '+tag+'{50%{'+effect+'}}\n'+
+  '.hero-motion '+scope+' [data-layer="'+layer+'"]{'+rule+'}\n'
+}
 function collection(prefix,colors) {
  const rows=[]
+ const families=new Map()
  const at=process.argv.indexOf('--only')
  const only=at<0 ? null : process.argv[at+1]
  if(at>=0&&(!only||!/^[a-z0-9-]+$/.test(only)))throw Error('Use --only <existing-id>')
  const previous=only ? JSON.parse(fs.readFileSync(path.join(root,'catalog/hero.json'),'utf8')) : []
  const slot=only ? previous.findIndex(o=>o.id===only) : -1
  if(only&&slot<0)throw Error('Unknown panorama: '+only)
- function add(dir,slug,category,category_de,title,title_de,alt,alt_de,layer,action,draw){
+ function add(dir,slug,category,category_de,title,title_de,alt,alt_de,tracks,draw){
   if(!/^[a-z0-9-]+$/.test(dir+slug))throw Error('Slug: '+slug)
   const id=dir+'-'+slug
+  families.set(dir,[category,category_de])
   if(only&&id!==only)return
-  if(rows.some(a=>a.id===id)||![category,category_de,title,title_de,alt,alt_de,layer,action].every(x=>x))throw Error(id)
+  if(rows.some(a=>a.id===id)||![category,category_de,title,title_de,alt,alt_de].every(x=>x))throw Error(id)
+  if(!tracks.length||new Set(tracks.map(t=>t.layer)).size!==tracks.length)throw Error(id+' motion layers')
   const file='assets/hero/'+dir+'/'+slug
   const data={id,title,title_de,category,category_de,path:file+'-light.svg',dark:file+'-dark.svg',alt,alt_de}
   if(only&&(data.path!==previous[slot].path||data.dark!==previous[slot].dark))throw Error('Changed asset path: '+id)
@@ -55,21 +67,16 @@ function collection(prefix,colors) {
     styles.add(scope+' [data-'+k+'="'+token+'"]{'+k+':var(--orb-'+token+','+raw+')}') 
     return m+' data-'+k+'="'+token+'"'
    })
-   if(!body||/undefined|NaN|Infinity|<script|<image|<svg/.test(body)||!body.includes('data-layer="'+layer+'"'))throw Error(key+' motion '+layer)
-   const [effect,time,origin]=motion[action]||[]
-   if(!effect)throw Error(action)
-   const tag=prefix+'-'+key+'-'+action
-   const rule=(origin?'transform-box:fill-box;transform-origin:'+origin+';':'')+'animation:'+tag+' '+time+'s ease-in-out infinite'
+   if(!body||/undefined|NaN|Infinity|<script|<image|<svg/.test(body))throw Error(key+' drawing')
    const style='<style>\n@supports (color: var(--orb-test)) {\n'+[...styles].join('\n')+'\n}\n'+
     '@media screen and (prefers-reduced-motion:no-preference){\n'+
-    '@keyframes '+tag+'{50%{'+effect+'}}\n'+
-    '.hero-motion '+scope+' [data-layer="'+layer+'"]{'+rule+'}\n}\n</style>\n'
+    tracks.map(track=>animation(prefix,key,scope,body,track)).join('')+'}\n</style>\n'
    const svg='<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="'+escape(alt)+'"><title>'+escape(title)+'</title>\n'+style+'<g data-orb-hero="'+key+'">\n'+body+'\n</g>\n</svg>'
    write(dark?data.dark:data.path,svg)
   }
   rows.push(data)
  }
- return {add,save(){
+ return {add,families,save(){
   if(only){
    if(rows.length!==1)throw Error('Expected one drawing for '+only)
    previous[slot]=rows[0]

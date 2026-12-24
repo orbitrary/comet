@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A breaking swell rises above a red reef."><title>Swell over the reef</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="coasts-ground-swell-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="coasts-ground-swell-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="coasts-ground-swell-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="coasts-ground-swell-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-coasts-ground-swell-light-spray{50%{transform:translate(1px,-4px)}}
+.hero-motion [data-orb-hero="coasts-ground-swell-light"] [data-layer="spray"]{animation:comet-coasts-ground-swell-light-spray 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="coasts-ground-swell-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="399" cy="126" rx="60" ry="60" fill="#F33E2E" data-fill="primary"/><g transform="translate(352 64) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="510" cy="49" rx="1.6" ry="1.6" fill="#101D33" data-fill="text-primary"/><ellipse cx="575" cy="76" rx="1.4" ry="1.4" fill="#101D33" data-fill="text-primary"/><path fill="#B7DCD9" d="M0 203C373 183 413 57 543 88Q600 98 600 148V220H0Z"/><path fill="#73AFB4" d="M0 220Q383 182 468 124Q521 106 544 119Q512 73 455 98Q565 47 600 157V220Z"/><path fill="#296073" d="M179 220Q396 182 473 101Q444 136 500 151Q569 169 600 131V220Z"/><path fill="#112E43" d="M270 220Q418 171 462 127Q511 203 600 152V220Z"/><path fill="#E3F4EF" d="M365 156Q492 55 556 100Q529 57 454 91L495 72Q544 40 565 77Q581 81 578 102Q604 98 600 135Q549 102 527 111Q557 121 565 149Q546 129 507 123L543 119Q521 79 365 156Z"/><g data-layer="spray">
+<ellipse cx="568" cy="62" rx="4" ry="4" fill="#E3F4EF"/><ellipse cx="545" cy="50" rx="2" ry="2" fill="#E3F4EF"/><ellipse cx="586" cy="75" rx="4" ry="4" fill="#E3F4EF"/><ellipse cx="585" cy="58" rx="2.2" ry="2.2" fill="#E3F4EF"/><path fill="none" stroke="#E3F4EF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M393 160Q460 116 497 111M425 178Q462 151 470 138"/>
+</g>
+<path fill="#F33E2E" data-fill="primary" d="M346 220L405 183 425 178 437 159 469 165 495 195 473 185 490 220Z"/><path fill="#D83739" d="M379 220L430 188 454 167 469 165 495 195 473 185 490 220Z"/><path fill="#1559E9" data-fill="accent" d="M414 220L453 207 475 191 523 190 484 202 493 207 448 220Z"/>
+</g>
+</g>
+</svg>

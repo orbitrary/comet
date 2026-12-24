@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A whale surfaces and blows a plume of spray beneath a red sun."><title>Road of whales</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="coasts-whale-road-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="coasts-whale-road-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="coasts-whale-road-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="coasts-whale-road-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-coasts-whale-road-dark-spray{50%{transform:translateY(-2px)}}
+.hero-motion [data-orb-hero="coasts-whale-road-dark"] [data-layer="spray"]{animation:comet-coasts-whale-road-dark-spray 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="coasts-whale-road-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="482" cy="105" rx="66" ry="66" fill="#FF5041" data-fill="primary"/><g transform="translate(349 87) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="543" cy="46" rx="1.4" ry="1.4" fill="#FFF9EF" data-fill="text-primary"/><ellipse cx="361" cy="63" rx="1.2" ry="1.2" fill="#FFF9EF" data-fill="text-primary"/><path fill="#254758" d="M0 204Q306 180 429 138Q487 122 600 145V220H0Z"/><path fill="#163844" d="M0 211Q280 200 400 153Q467 133 600 156V220H0Z"/><path fill="#0F273B" d="M136 220Q317 199 429 164Q514 133 600 166V220Z"/><path fill="#061923" d="M329 188Q337 157 370 148C422 129 440 121 476 133Q521 147 540 145L568 125 569 149Q576 153 590 151Q576 168 551 170L481 179 390 199Z"/><path fill="#76B8FF" data-fill="accent" d="M384 144Q427 123 462 133Q427 128 407 146Z"/><path fill="#235570" d="M330 182Q383 196 417 153L384 184Z"/><path fill="#97C8D6" d="M339 164Q375 168 391 157Q371 172 339 164Z"/><ellipse cx="374" cy="154" rx="1.8" ry="1.8" fill="#FFF7E6"/><g data-layer="spray">
+<path fill="#97C8D6" d="M420 135Q412 89 371 80Q401 78 418 112Q405 83 389 65Q416 79 422 110Q428 70 470 57Q440 78 423 135Z"/><ellipse cx="390" cy="70" rx="2.1" ry="2.1" fill="#97C8D6"/><ellipse cx="408" cy="73" rx="1.2" ry="1.2" fill="#97C8D6"/><ellipse cx="432" cy="79" rx="2.2" ry="2.2" fill="#97C8D6"/><ellipse cx="459" cy="71" rx="1.4" ry="1.4" fill="#97C8D6"/>
+</g>
+<path fill="#0F273B" d="M300 220Q346 183 433 175Q531 174 600 146V220Z"/><path fill="#061923" d="M302 220Q405 182 466 186Q532 185 600 167V220Z"/><path fill="none" stroke="#97C8D6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M336 186Q375 186 431 168M463 174Q516 174 556 159"/>
+</g>
+</g>
+</svg>

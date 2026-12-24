@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A blue relay beacon rounds a cratered moon above a field of circular impact basins."><title>Lantern over a wobbling moon</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="cosmos-libration-lantern-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="cosmos-libration-lantern-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="cosmos-libration-lantern-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="cosmos-libration-lantern-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="cosmos-libration-lantern-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="cosmos-libration-lantern-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-cosmos-libration-lantern-dark-light{50%{opacity:.65}}
+.hero-motion [data-orb-hero="cosmos-libration-lantern-dark"] [data-layer="light"]{animation:comet-cosmos-libration-lantern-dark-light 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="cosmos-libration-lantern-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="341" cy="72" r="1.7" fill="#FFF9EF" data-fill="text-primary"/><circle cx="519" cy="40" r="1.5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="553" cy="142" r="1.3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="405" cy="45" r="1.5" fill="#FFF9EF" data-fill="text-primary"/><circle cx="463" cy="176" r="1" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(458 101) rotate(-23) scale(1)"><ellipse rx="125" ry="40" fill="none" stroke="#A1B6D8" stroke-width="0.8"/></g><circle cx="458" cy="101" r="62" fill="#FF5041" data-fill="primary"/><path fill="#FF997E" d="M402 128A62 62 0 0 1 502 57Q424 19 402 128"/><g transform="translate(438 66) rotate(-21) scale(1.3)"><ellipse cx="0" cy="0" rx="9" ry="5" fill="#C72F31"/><path fill="#FF997E" d="M-8 2Q-4 9 8 2Q-1 6-8 2"/></g><g transform="translate(461 94) rotate(-21) scale(1.7)"><ellipse cx="0" cy="0" rx="9" ry="5" fill="#C32A35"/><path fill="#FF997E" d="M-8 2Q-4 9 8 2Q-1 6-8 2"/></g><g transform="translate(433 92) rotate(-21) scale(0.53)"><ellipse cx="0" cy="0" rx="9" ry="5" fill="#FF997E"/><path fill="#D62630" d="M-8 2Q-4 9 8 2Q-1 6-8 2"/></g><path fill="#070F22" d="M458 39Q544 101 458 163A62 62 0 0 0 458 39"/><g transform="translate(458 101) rotate(-23) scale(1)"><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" d="M-125 0A125 40 0 0 0 125 0"/></g><g transform="translate(564 67) rotate(0) scale(1)"><circle cx="0" cy="0" r="12" fill="#76B8FF" data-fill="accent"/><g transform="translate(0 0) rotate(0) scale(7)"><path fill="#101D33" data-fill="background-secondary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g data-layer="light">
+<g transform="translate(0 0) rotate(0) scale(1)"><ellipse rx="18" ry="18" fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="0.8"/></g><path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M-11 21Q-26 14-24-3M20-12Q14-23 0-24"/>
+</g>
+</g><path fill="#273757" d="M0 220Q377 148 600 197V220Z"/><path fill="#1C2A48" d="M159 220Q332 166 600 214V220Z"/><g transform="translate(375 198) rotate(-3) scale(1)"><ellipse cx="0" cy="0" rx="40" ry="6" fill="#B8C8EB"/></g><g transform="translate(373 196) rotate(-3) scale(1)"><ellipse cx="0" cy="0" rx="34" ry="4" fill="#11223D"/></g><ellipse cx="500" cy="206" rx="18" ry="4" fill="#B8C8EB"/><ellipse cx="499" cy="205" rx="15" ry="3" fill="#11223D"/><path fill="#070F22" d="M162 220Q338 202 447 220Z"/>
+</g>
+</g>
+</svg>

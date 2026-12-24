@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A wandering planet crosses a band of dust. Its thin red rim is mirrored in a high alpine lake."><title>Rogue in the dark</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="beyond-rogue-night-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="beyond-rogue-night-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="beyond-rogue-night-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="beyond-rogue-night-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="beyond-rogue-night-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#FF5041)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-beyond-rogue-night-dark-light{50%{opacity:.65}}
+.hero-motion [data-orb-hero="beyond-rogue-night-dark"] [data-layer="light"]{animation:comet-beyond-rogue-night-dark-light 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="beyond-rogue-night-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="340" cy="55" r="1" fill="#FFF9EF" data-fill="text-primary"/><circle cx="372" cy="97" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="509" cy="35" r="1" fill="#FFF9EF" data-fill="text-primary"/><circle cx="551" cy="63" r="4" fill="#76B8FF" data-fill="accent"/><circle cx="563" cy="48" r="1.6" fill="#FFF9EF" data-fill="text-primary"/><circle cx="405" cy="91" r="1" fill="#FFF9EF" data-fill="text-primary"/><path fill="#3B3159" d="M320 148Q492 122 600 34V51Q489 125 320 148"/><path fill="none" stroke="#484B84" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M393 142Q534 98 600 44"/><circle cx="460" cy="94" r="64" fill="#FF5041" data-fill="primary"/><circle cx="470" cy="95" r="61" fill="#1C1936"/><path fill="#3E345B" d="M412 75Q424 110 526 71L530 85Q449 120 412 85M421 125Q483 124 526 107Q510 122 478 126Z"/><path fill="#1B1630" d="M457 67Q490 59 509 60Q476 69 457 67"/><path fill="#3B3159" d="M0 220L273 186 340 142 359 159 369 157 416 175 516 161 561 137 600 164V220Z"/><path fill="#2D2446" d="M85 220L368 170 470 181 531 166 600 166V220Z"/><path fill="#0F0F21" d="M0 220L316 168 396 181 428 192H391L472 220ZM474 182L557 145 600 126V195L515 188 546 183Z"/><path fill="#1B1630" d="M600 204L467 220H600Z"/><g data-layer="light">
+<path fill="none" stroke="#FF5041" data-stroke="primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M423 186h25m-13 4h27m-21 6h-19m23 8h6"/><g transform="translate(367 43) rotate(0) scale(5)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+</g>
+</g>
+</svg>

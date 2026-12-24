@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A pale plume curls away from a glowing basalt chimney."><title>Basalt chimney</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="summits-basalt-pipe-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="summits-basalt-pipe-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="summits-basalt-pipe-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="summits-basalt-pipe-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-summits-basalt-pipe-light-steam{50%{transform:translate(-3px,1px)}}
+.hero-motion [data-orb-hero="summits-basalt-pipe-light"] [data-layer="steam"]{animation:comet-summits-basalt-pipe-light-steam 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="summits-basalt-pipe-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="456" cy="107" rx="67" ry="67" fill="#CBC0D9"/><g transform="translate(354 65) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="398" cy="62" rx="1.4" ry="1.4" fill="#101D33" data-fill="text-primary"/><ellipse cx="561" cy="41" rx="1.2" ry="1.2" fill="#101D33" data-fill="text-primary"/><path fill="#8D80AD" d="M0 197L286 171 349 114 399 142 462 124 513 178 600 99V220H0Z"/><path fill="#534069" d="M0 220L337 147 406 172 551 143 600 119V220Z"/><path fill="#262040" d="M183 220L371 169 426 157 451 115 459 85 491 79 516 154 558 169 600 140V220Z"/><path fill="#948CC3" d="M335 196L423 165 451 119 458 86 471 94 458 130 446 138 445 154Z"/><path fill="#F33E2E" data-fill="primary" d="M457 86L472 77 492 79 483 89 470 94ZM477 89L488 112 480 126 494 142 486 126 493 111 484 86Z"/><path fill="#FFCE91" d="M465 84L477 78 489 80 473 87Z"/><path fill="#1559E9" data-fill="accent" d="M406 181L443 165 438 185 391 193Z"/><g data-layer="steam">
+<path fill="#F0E9F7" d="M476 83C472 59 506 67 493 47C481 30 439 48 418 34C390 14 375 47 342 37C367 49 398 23 424 46Q438 56 478 53C508 50 460 72 476 83Z"/><path fill="#FB8B69" d="M476 80Q476 73 489 64Q491 71 476 80Z"/>
+</g>
+
+</g>
+</g>
+</svg>

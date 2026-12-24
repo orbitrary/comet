@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Cables link three red weather stations on a broken ridge."><title>A chain of weather stations</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="places-weather-chain-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="places-weather-chain-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="places-weather-chain-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="places-weather-chain-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="places-weather-chain-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1559E9)}
+[data-orb-hero="places-weather-chain-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-places-weather-chain-light-gauge{50%{opacity:.61}}
+.hero-motion [data-orb-hero="places-weather-chain-light"] [data-layer="gauge"]{animation:comet-places-weather-chain-light-gauge 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="places-weather-chain-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="426" cy="114" r="44" fill="#F33E2E" data-fill="primary"/><g transform="translate(354 58) rotate(0) scale(3)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="515" cy="49" r="1" fill="#1559E9" data-fill="accent"/><path fill="#D3D7E2" d="M0 192l288-12 91-49 90 23 101-60 30 18v108H0Z"/><path fill="#546282" d="M0 212l304-20 77-46 92 25 97-60 30 20v89Z"/><path fill="#24304E" d="M0 220l258-22 92-27 90 18 42-9 64-47 54-3v90Z"/><path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M365 139Q418 167 453 128Q512 145 560 74"/><g transform="translate(365 178) scale(0.53)"><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M-17 0L0-85 17 0m-28-24 20-12-17-11 14-11-9-7"/><path fill="#F33E2E" data-fill="primary" d="M-19-61v-20l19-9 19 9v20Z"/><path fill="#C73532" d="M-19-80l19 8v11h-19Z"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M0-89v-19m-11 5h22"/><circle cx="-11" cy="-103" r="3" fill="#1559E9" data-fill="accent"/><circle cx="11" cy="-103" r="3" fill="#1559E9" data-fill="accent"/><g data-layer="gauge">
+<rect x="5" y="-72" width="9" height="5" rx="0" fill="#FFCA91"/>
+</g>
+</g><g transform="translate(453 195) scale(0.84)"><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M-17 0L0-85 17 0m-28-24 20-12-17-11 14-11-9-7"/><path fill="#F33E2E" data-fill="primary" d="M-19-61v-20l19-9 19 9v20Z"/><path fill="#C73532" d="M-19-80l19 8v11h-19Z"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M0-89v-19m-11 5h22"/><circle cx="-11" cy="-103" r="3" fill="#1559E9" data-fill="accent"/><circle cx="11" cy="-103" r="3" fill="#1559E9" data-fill="accent"/><g data-layer="gauge">
+<rect x="5" y="-72" width="9" height="5" rx="0" fill="#FFCA91"/>
+</g>
+</g><g transform="translate(560 148)"><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M-17 0L0-85 17 0m-28-24 20-12-17-11 14-11-9-7"/><path fill="#F33E2E" data-fill="primary" d="M-19-61v-20l19-9 19 9v20Z"/><path fill="#C73532" d="M-19-80l19 8v11h-19Z"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M0-89v-19m-11 5h22"/><circle cx="-11" cy="-103" r="3" fill="#1559E9" data-fill="accent"/><circle cx="11" cy="-103" r="3" fill="#1559E9" data-fill="accent"/><g data-layer="gauge">
+<rect x="5" y="-72" width="9" height="5" rx="0" fill="#FFCA91"/>
+</g>
+</g><path fill="#97B1D7" d="M326 207l53-21 26 6-29-1Zm126 12 35-26 83-42-40 25 57-10Z"/><g transform="translate(331 191) rotate(0) scale(0.26)"><path fill="#24304E" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(304 196) rotate(0) scale(0.37)"><path fill="#24304E" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(590 160) rotate(0) scale(0.52)"><path fill="#24304E" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g>
+</g>
+</g>
+</svg>

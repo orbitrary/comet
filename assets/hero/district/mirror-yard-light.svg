@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A beam bounces between two tilted mirrors in a sunken courtyard."><title>Courtyard of mirrors</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="district-mirror-yard-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="district-mirror-yard-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="district-mirror-yard-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="district-mirror-yard-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-district-mirror-yard-light-detail1{50%{opacity:.61}}
+.hero-motion [data-orb-hero="district-mirror-yard-light"] [data-layer="detail1"]{animation:comet-district-mirror-yard-light-detail1 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="district-mirror-yard-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="406" cy="102" r="48" fill="#F33E2E" data-fill="primary"/><g transform="translate(342 53) rotate(0) scale(3)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="516" cy="44" r="1" fill="#101D33" data-fill="text-primary"/><path fill="#E3C6AE" d="M0 194Q238 190 342 159L456 122 600 89V220H0Z"/><path fill="#BB8271" d="M0 208l312-18 113-40 80-28 95-18v116Z"/><path fill="#76495B" d="M244 220l201-52 155-37v89Z"/><path fill="#76495B" d="M351 220l57-40 144-33 48 11v62Z"/><path fill="#312438" d="M356 220l93-42 151-11v53Z"/><path fill="none" stroke="#BB8271" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M389 220l84-54m-17 54 74-56m5 56 48-56m-118 42 122-22"/><g transform="translate(-11 0)"><path fill="#312438" d="M372 192l40-36 25-60 66-30 44 13-6 19-48 31-17 65-48 8Z"/><path fill="#76495B" d="M412 157l25-61 65-30 1 12-48 30-25 52Z"/><path fill="#182B46" d="M442 169l15-65 49-32 23 13-15 67-46 27Z"/><path fill="#F33E2E" data-fill="primary" d="M452 168l14-59 42-30 14 6-14 59-37 29Z"/><path fill="#FB8B69" d="M466 109l42-30 14 6-40 29-13 57-17-3Z"/><path fill="#FFF0D7" d="M478 118l33-24-11 47-31 22Z"/><path fill="#DE9977" d="M507 184l14-42 45-36 34 8v55l-66 24Z"/><path fill="#312438" d="M515 182l15-39 38-33 32 12v34l-63 29Z"/><path fill="#1559E9" data-fill="accent" d="M529 176l12-30 30-26 29 12v22l-58 24Z"/><path fill="#E3C6AE" d="M540 175l10-26 25-21 24 11v13l-48 19Z"/><path fill="#FFCA91" d="M477 120l94 22 9 9-101-19Z"/><g data-layer="detail1">
+<path fill="none" stroke="#FFFCF5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M427 218 492 124 571 147 526 208"/><path fill="#FFFCF5" d="M492 117q0 7 7 7q-7 0 -7 7q0 -7 -7 -7q7 0 7 -7Z"/><path fill="#FFFCF5" d="M571 141q0 6 6 6q-6 0 -6 6q0 -6 -6 -6q6 0 6 -6Z"/>
+</g>
+</g><path fill="none" stroke="#FFF0D7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M483 194l55-18m-55 23 57-17m-164 18 42-9"/><g transform="translate(368 195) rotate(0) scale(0.31)"><path fill="#312438" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(357 201) rotate(0) scale(0.25)"><path fill="#312438" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(345 204) rotate(0) scale(0.17)"><path fill="#312438" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g>
+</g>
+</g>
+</svg>

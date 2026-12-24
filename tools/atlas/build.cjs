@@ -6,7 +6,7 @@ const path = require('node:path')
 const root = path.resolve(__dirname, '../../..')
 const destination = path.resolve(process.argv[2] || 'Aurora-Comet-Atlas.html')
 const read = file => fs.readFileSync(file, 'utf8')
-const data = {aurora: {}, comet: {}, images: {}, palette: {}}
+const data = {aurora: {}, comet: {}, images: {aurora: {}, comet: {}}, palette: {}}
 const brandTitles = {
   wordmark: 'Wortmarke',
   mark: 'Bildmarke',
@@ -25,11 +25,8 @@ const profileTitles = {
 }
 
 function store(theme, url) {
-  const source = read(path.join(root, theme, url))
-  if (Object.hasOwn(data.images, url) && data.images[url] !== source) {
-    throw Error('Asset collision ' + url)
-  }
-  data.images[url] = source
+  // The same relative path can identify distinct parent and child drawings.
+  data.images[theme][url] ??= read(path.join(root, theme, url))
 }
 
 function collect(theme) {
@@ -52,7 +49,7 @@ function collect(theme) {
   const folder = theme === 'comet' ? 'comet/assets/brand/orbitrary/' : 'aurora/assets/brand/'
   index.brand = Object.entries(brandTitles).map(([id, title]) => {
     const url = folder + id + '.svg'
-    data.images[url] = read(path.join(root, url))
+    data.images[theme][url] = read(path.join(root, url))
     return {id, title, path: url}
   })
 }
@@ -85,4 +82,5 @@ const html = read(path.join(__dirname, 'index.html'))
   .replace('/*CODE*/', () => read(path.join(__dirname, 'atlas.js')))
   .replace('/*DATA*/', () => JSON.stringify(data).replaceAll('<', '\\u003c'))
 fs.writeFileSync(destination, html)
-console.log(Object.keys(data.images).length, 'sources', html.length, 'characters')
+const count = Object.values(data.images).reduce((sum, images) => sum + Object.keys(images).length, 0)
+console.log(count, 'sources', html.length, 'characters')

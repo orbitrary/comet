@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A stepped walkway coils up from the ridge to a hovering red platform."><title>Walk of gravity</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="places-gravitic-walk-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="places-gravitic-walk-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="places-gravitic-walk-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="places-gravitic-walk-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-places-gravitic-walk-light-field{50%{transform:translateY(2px)}}
+.hero-motion [data-orb-hero="places-gravitic-walk-light"] [data-layer="field"]{animation:comet-places-gravitic-walk-light-field 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="places-gravitic-walk-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="402" cy="111" r="47" fill="#F33E2E" data-fill="primary"/><circle cx="364" cy="49" r="1" fill="#101D33" data-fill="text-primary"/><g transform="translate(551 27) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><path fill="#CBC0D9" d="M0 199l317-12 76-37 101-23 106-9v102H0Z"/><path fill="#8D80AD" d="M243 220l161-55 123-33 73 12v76Z"/><path fill="#534069" d="M311 220l90-57 105 3 94-27v81Z"/><path fill="#262040" d="M230 220l165-23 57-31 70-12 78 12v54Z"/><path fill="#262040" d="M474 139l12-48 85-18-17 53-22 19Z"/><path fill="#534069" d="M475 139l30-37 34 8-7 36Z"/><path fill="#F33E2E" data-fill="primary" d="M466 86l74-27 44 14v9l-76 25-42-10Z"/><path fill="#FB8B69" d="M466 86l74-27 44 14-76 23Z"/><ellipse cx="528" cy="79" rx="25" ry="6" fill="#FFCA91"/><g data-layer="field">
+<circle cx="528" cy="50" r="19" fill="#1559E9" data-fill="accent"/><g transform="translate(522 46) rotate(0) scale(5)"><path fill="#FFF9EF" data-fill="background-secondary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse fill="none" stroke="#F0E9F7" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" cx="528" cy="50" rx="27" ry="8"/>
+</g>
+<path fill="#F0E9F7" d="M349 220l76-49 90-26 23-22-21-26 13-4 28 31-32 31-91 27-48 38Z"/><path fill="none" stroke="#948CC3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M371 206.0l30 4"/><path fill="none" stroke="#948CC3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M381 199.6l30 4"/><path fill="none" stroke="#948CC3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M391 193.2l30 4"/><path fill="none" stroke="#948CC3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M401 186.8l30 4"/><path fill="none" stroke="#948CC3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M411 180.4l30 4"/><path fill="none" stroke="#948CC3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M421 174.0l30 4"/><path fill="none" stroke="#948CC3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M454 163l17 5m2-11 16 6m5-12 13 7m7-12 11 8m-4-16 13 8m-6-16 14 8m-6-16 20 3m-20-9 12-3m-27-6 12-8"/>
+</g>
+</g>
+</svg>

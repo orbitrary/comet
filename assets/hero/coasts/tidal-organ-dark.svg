@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Foam surges into the pipes at the foot of a cliff."><title>Organ in the sea caves</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="coasts-tidal-organ-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="coasts-tidal-organ-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="coasts-tidal-organ-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="coasts-tidal-organ-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-coasts-tidal-organ-dark-foam{50%{transform:translateY(-2px)}}
+.hero-motion [data-orb-hero="coasts-tidal-organ-dark"] [data-layer="foam"]{animation:comet-coasts-tidal-organ-dark-foam 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="coasts-tidal-organ-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="402" cy="136" rx="50" ry="50" fill="#FF5041" data-fill="primary"/><g transform="translate(360 70) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="408" cy="61" rx="1.3" ry="1.3" fill="#FFF9EF" data-fill="text-primary"/><path fill="#3B3159" d="M0 199Q323 175 478 150L600 141V220H0Z"/><path fill="#2D2446" d="M0 220Q347 188 433 157L600 153V220Z"/><path fill="#0F0F21" d="M357 186L387 114 436 92 485 101 513 66 600 35V220H499L452 189 445 143 404 130 386 173Z"/><path fill="#1B1630" d="M367 161L386 117 414 105 389 157ZM421 105L463 81 498 87 538 54 600 35 575 64 511 105 500 95 460 107Z"/><g transform="translate(459 177)"><path fill="#484B84" d="M-12 5V-62L4 -68 11 -62V0Z"/><path fill="#1B1630" d="M4 -68L11 -62V0L4 -3Z"/><path fill="#FF5041" data-fill="primary" d="M-8 -11L-6 -54 -1 -26Z"/></g><g transform="translate(485 165)"><path fill="#484B84" d="M-12 5V-47L4 -53 11 -47V0Z"/><path fill="#1B1630" d="M4 -53L11 -47V0L4 -3Z"/><path fill="#FF5041" data-fill="primary" d="M-8 -11L-6 -39 -1 -26Z"/></g><g transform="translate(512 157)"><path fill="#484B84" d="M-12 5V-72L4 -78 11 -72V0Z"/><path fill="#1B1630" d="M4 -78L11 -72V0L4 -3Z"/><path fill="#FF5041" data-fill="primary" d="M-8 -11L-6 -64 -1 -26Z"/></g><g transform="translate(539 144)"><path fill="#484B84" d="M-12 5V-63L4 -69 11 -63V0Z"/><path fill="#1B1630" d="M4 -69L11 -63V0L4 -3Z"/><path fill="#FF5041" data-fill="primary" d="M-8 -11L-6 -55 -1 -26Z"/></g><g transform="translate(566 141)"><path fill="#484B84" d="M-12 5V-79L4 -85 11 -79V0Z"/><path fill="#1B1630" d="M4 -85L11 -79V0L4 -3Z"/><path fill="#FF5041" data-fill="primary" d="M-8 -11L-6 -71 -1 -26Z"/></g><g transform="translate(593 125)"><path fill="#484B84" d="M-12 5V-75L4 -81 11 -75V0Z"/><path fill="#1B1630" d="M4 -81L11 -75V0L4 -3Z"/><path fill="#FF5041" data-fill="primary" d="M-8 -11L-6 -67 -1 -26Z"/></g><path fill="#1B1630" d="M333 220Q442 185 514 152Q567 127 600 126V220Z"/><g data-layer="foam">
+<path fill="#C2B6D7" d="M338 220Q402 186 448 176Q463 167 457 143Q472 158 463 167Q488 165 484 127Q502 143 490 157C515 156 517 116 506 108Q533 123 522 146Q581 128 600 124V134Q527 144 446 184Z"/><ellipse cx="451" cy="140" rx="2.3" ry="2.3" fill="#C2B6D7"/><ellipse cx="477" cy="130" rx="1.7" ry="1.7" fill="#C2B6D7"/><ellipse cx="492" cy="120" rx="1.6" ry="1.6" fill="#C2B6D7"/><ellipse cx="519" cy="105" rx="3" ry="3" fill="#C2B6D7"/><ellipse cx="528" cy="114" rx="1.9" ry="1.9" fill="#C2B6D7"/>
+</g>
+<path fill="#76B8FF" data-fill="accent" d="M418 220L506 181 466 210 451 204Z"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two groups of rocky companions travel sixty degrees ahead of and behind a blue planet."><title>Trojan companions</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="cosmos-trojan-tandem-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="cosmos-trojan-tandem-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="cosmos-trojan-tandem-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="cosmos-trojan-tandem-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-cosmos-trojan-tandem-dark-light{50%{opacity:.65}}
+.hero-motion [data-orb-hero="cosmos-trojan-tandem-dark"] [data-layer="light"]{animation:comet-cosmos-trojan-tandem-dark-light 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="cosmos-trojan-tandem-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="349" cy="71" r="1.7" fill="#FFF9EF" data-fill="text-primary"/><circle cx="415" cy="38" r="1" fill="#FFF9EF" data-fill="text-primary"/><circle cx="536" cy="163" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="570" cy="43" r="1.4" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(450 97) rotate(-22) scale(1)"><g transform="translate(0 0) rotate(0) scale(1)"><ellipse rx="121" ry="73" fill="none" stroke="#1C2A48" stroke-width="0.8"/></g><path fill="none" stroke="#A1B6D8" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M60.5-63L121 0L60.5 63L0 0ZM0 0H121" stroke-dasharray="3 4"/><circle cx="0" cy="0" r="31" fill="#FF5041" data-fill="primary"/><path fill="#FF997E" d="M-28 2Q-25-24-2-26Q-18-22-28 2"/><g data-layer="light">
+<g transform="translate(0 0) rotate(0) scale(9)"><path fill="#FFFEF8" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(-75 -18) rotate(0) scale(4)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+<circle cx="121" cy="0" r="19" fill="#76B8FF" data-fill="accent"/><path fill="#B8C8EB" d="M103-6Q121 0 139-6L139-1Q128 4 103-2Z"/><g transform="translate(61 -63) rotate(18) scale(1)"><path fill="#11223D" d="M-10-3L-2-8L6-4L7 3L-2 7L-9 5Z"/><path fill="#475882" d="M-10-3L-2-8L6-4L0-1Z"/><circle cx="13" cy="3" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="-16" cy="-2" r="1.7" fill="#FFF9EF" data-fill="text-primary"/><circle cx="19" cy="-3" r="3.8" fill="#1C2A48"/><circle cx="-22" cy="4" r="2.5" fill="#FFF9EF" data-fill="text-primary"/></g><g transform="translate(61 63) rotate(-18) scale(1)"><path fill="#11223D" d="M-10-3L-2-8L6-4L7 3L-2 7L-9 5Z"/><path fill="#475882" d="M-10-3L-2-8L6-4L0-1Z"/><circle cx="13" cy="3" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="-16" cy="-2" r="1.7" fill="#FFF9EF" data-fill="text-primary"/><circle cx="19" cy="-3" r="3.8" fill="#1C2A48"/><circle cx="-22" cy="4" r="2.5" fill="#FFF9EF" data-fill="text-primary"/></g></g><path fill="#273757" d="M0 220L283 187 444 196 548 169 600 180V220Z"/><path fill="#1C2A48" d="M134 220L327 200 437 211 600 177V220Z"/><path fill="#070F22" d="M200 220L478 211 565 196 600 205V220Z"/>
+</g>
+</g>
+</svg>

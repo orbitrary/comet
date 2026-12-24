@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Red rubble tumbles between darker boulders on the steep slope."><title>Scarlet scree</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="summits-scarlet-scree-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="summits-scarlet-scree-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="summits-scarlet-scree-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="summits-scarlet-scree-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-summits-scarlet-scree-light-fleck{50%{opacity:.62}}
+.hero-motion [data-orb-hero="summits-scarlet-scree-light"] [data-layer="fleck"]{animation:comet-summits-scarlet-scree-light-fleck 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="summits-scarlet-scree-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<g transform="translate(379 66) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="340" cy="90" rx="1.4" ry="1.4" fill="#101D33" data-fill="text-primary"/><ellipse cx="548" cy="38" rx="1.6" ry="1.6" fill="#101D33" data-fill="text-primary"/><path fill="#E3C6AE" d="M0 192L283 175 378 146 417 103 470 54 512 63 548 103 600 78V220H0Z"/><path fill="#BB8271" d="M58 220L334 162 391 147 470 54 508 77 553 134 600 109V220Z"/><path fill="#76495B" d="M200 220L391 147 471 71 512 90 537 135 600 114V220Z"/><path fill="#312438" d="M317 220L468 91 493 98 483 134 541 165 600 124V220Z"/><path fill="#DE9977" d="M341 220L467 89 490 99 448 143 488 130 459 162 381 220Z"/><path fill="#F33E2E" data-fill="primary" d="M365 220L404 192 430 177 451 155 477 139 459 165 413 201 384 220ZM436 138L461 112 473 110 450 140Z"/><g transform="translate(436 176)"><path fill="#F33E2E" data-fill="primary" d="M-12 0L-3 -9 11 -3 8 9 -5 7Z"/><path fill="#76394B" d="M-12 0L-3 -9 10 -3 2 1Z"/></g><g transform="translate(418 192) rotate(48) scale(0.65)"><path fill="#F33E2E" data-fill="primary" d="M-12 0L-3 -9 11 -3 8 9 -5 7Z"/><path fill="#FB8B69" d="M-12 0L-3 -9 10 -3 2 1Z"/></g><g transform="translate(411 166) rotate(96) scale(0.82)"><path fill="#F33E2E" data-fill="primary" d="M-12 0L-3 -9 11 -3 8 9 -5 7Z"/><path fill="#76394B" d="M-12 0L-3 -9 10 -3 2 1Z"/></g><g transform="translate(447 153) rotate(144) scale(0.35)"><path fill="#F33E2E" data-fill="primary" d="M-12 0L-3 -9 11 -3 8 9 -5 7Z"/><path fill="#FB8B69" d="M-12 0L-3 -9 10 -3 2 1Z"/></g><g transform="translate(467 142) rotate(192) scale(0.52)"><path fill="#F33E2E" data-fill="primary" d="M-12 0L-3 -9 11 -3 8 9 -5 7Z"/><path fill="#76394B" d="M-12 0L-3 -9 10 -3 2 1Z"/></g><g transform="translate(459 155) rotate(240) scale(0.53)"><path fill="#F33E2E" data-fill="primary" d="M-12 0L-3 -9 11 -3 8 9 -5 7Z"/><path fill="#FB8B69" d="M-12 0L-3 -9 10 -3 2 1Z"/></g><g transform="translate(440 169) rotate(288) scale(0.46)"><path fill="#F33E2E" data-fill="primary" d="M-12 0L-3 -9 11 -3 8 9 -5 7Z"/><path fill="#76394B" d="M-12 0L-3 -9 10 -3 2 1Z"/></g><g transform="translate(383 206) rotate(336) scale(0.81)"><path fill="#F33E2E" data-fill="primary" d="M-12 0L-3 -9 11 -3 8 9 -5 7Z"/><path fill="#FB8B69" d="M-12 0L-3 -9 10 -3 2 1Z"/></g><g transform="translate(398 210) rotate(384) scale(0.43)"><path fill="#F33E2E" data-fill="primary" d="M-12 0L-3 -9 11 -3 8 9 -5 7Z"/><path fill="#76394B" d="M-12 0L-3 -9 10 -3 2 1Z"/></g><g transform="translate(485 129) rotate(432) scale(0.45)"><path fill="#F33E2E" data-fill="primary" d="M-12 0L-3 -9 11 -3 8 9 -5 7Z"/><path fill="#FB8B69" d="M-12 0L-3 -9 10 -3 2 1Z"/></g><path fill="#76495B" d="M439 220L454 196 511 162 526 165 545 198 600 167V220Z"/><path fill="#1559E9" data-fill="accent" d="M481 184L510 160 523 162 516 179Z"/><g data-layer="fleck">
+<g transform="translate(505 170) rotate(0) scale(6)"><path fill="#FFF7E6" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="436" cy="144" rx="2" ry="2" fill="#FB8B69"/><ellipse cx="443" cy="130" rx="1.7" ry="1.7" fill="#FB8B69"/><ellipse cx="452" cy="128" rx="1.4" ry="1.4" fill="#FB8B69"/>
+</g>
+
+</g>
+</g>
+</svg>

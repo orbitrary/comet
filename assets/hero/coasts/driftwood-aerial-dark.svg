@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A blue receiver sits at the fork of a driftwood aerial."><title>Aerial of driftwood</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="coasts-driftwood-aerial-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="coasts-driftwood-aerial-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="coasts-driftwood-aerial-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="coasts-driftwood-aerial-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="coasts-driftwood-aerial-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="coasts-driftwood-aerial-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-coasts-driftwood-aerial-dark-pulse{50%{opacity:.62}}
+.hero-motion [data-orb-hero="coasts-driftwood-aerial-dark"] [data-layer="pulse"]{animation:comet-coasts-driftwood-aerial-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="coasts-driftwood-aerial-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="413" cy="120" rx="64" ry="64" fill="#FF5041" data-fill="primary"/><g transform="translate(352 49) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="546" cy="111" rx="1.3" ry="1.3" fill="#FFF9EF" data-fill="text-primary"/><ellipse cx="368" cy="71" rx="1.1" ry="1.1" fill="#FFF9EF" data-fill="text-primary"/><path fill="#603648" d="M0 201L342 151 468 155 600 137V220H0Z"/><path fill="#E8BBA4" d="M0 218L364 162H555L441 176 482 178 370 204Z"/><path fill="#442D42" d="M199 220L427 178 545 162 600 154V220Z"/><path fill="#2D2033" d="M324 220L489 186 600 173V220Z"/><path fill="#864F61" d="M332 220L437 190 462 176Q492 139 478 115L439 91 436 72 450 89 478 99 491 62 516 38 501 77 497 113 532 101 556 74 548 101 510 131 492 168 529 158 568 171 531 168 472 195Z"/><path fill="#E8BBA4" d="M429 193L461 181 492 117 484 162 480 180ZM478 115L485 111 437 77 441 92ZM497 108L500 69 516 38 498 57Z"/><path fill="#76B8FF" data-fill="accent" d="M471 90L500 86 502 102 476 110Z"/><ellipse cx="484" cy="98" rx="4" ry="4" fill="#FFF7E6"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M485 90L469 62M479 97Q477 114 490 117L500 139"/><g data-layer="pulse">
+<path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M455 64Q464 48 482 54M445 59Q456 37 486 46M433 54Q448 25 490 35"/><g transform="translate(413 164) scale(0.59)"><path fill="#FF997E" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(396 169) scale(0.37)"><path fill="#FF997E" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+
+</g>
+</g>
+</svg>

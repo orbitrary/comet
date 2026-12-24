@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A line of stone fragments rises in a wave of dust below a banded moon."><title>A wave of dust</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="tidal-lunar-swash-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="tidal-lunar-swash-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="tidal-lunar-swash-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="tidal-lunar-swash-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-tidal-lunar-swash-dark-lifted{50%{transform:translate(1px,-4px)}}
+.hero-motion [data-orb-hero="tidal-lunar-swash-dark"] [data-layer="lifted"]{animation:comet-tidal-lunar-swash-dark-lifted 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="tidal-lunar-swash-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<g transform="translate(365 77) rotate(0) scale(5)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="542" cy="56" rx="1.4" ry="1.4" fill="#FFF9EF" data-fill="text-primary"/><ellipse cx="558" cy="83" rx="1.3" ry="1.3" fill="#FFF9EF" data-fill="text-primary"/><ellipse cx="456" cy="83" rx="58" ry="58" fill="#FF5041" data-fill="primary"/><path fill="#FF997E" d="M400 66Q457 81 514 76L514 86Q461 93 398 76ZM406 96Q473 111 506 103L499 113Q446 120 406 96Z"/><path fill="#76394B" d="M417 126Q449 142 497 124Q465 156 417 126Z"/><path fill="#273757" d="M0 207Q375 200 444 162Q546 113 600 156V220H0Z"/><path fill="#1C2A48" d="M0 220Q383 214 479 159Q558 130 600 184V220Z"/><path fill="#11223D" d="M147 220Q417 202 496 170Q548 142 600 194V220Z"/><path fill="#070F22" d="M225 220Q438 208 509 180Q551 166 600 210V220Z"/><path fill="#B8C8EB" d="M264 203Q415 180 485 149Q534 124 573 146Q542 140 518 146Q558 142 582 169Q536 139 494 156Q372 206 264 203Z"/><g data-layer="lifted">
+<path fill="#11223D" d="M423 156L439 149 452 153 431 160ZM483 147L491 132 502 130 510 144ZM529 128L547 117 558 127 550 141 530 135Z"/><path fill="#76B8FF" data-fill="accent" d="M438 148L449 154 431 157ZM529 128L547 117 545 132 540 134Z"/><ellipse cx="462" cy="144" rx="2.7" ry="2.7" fill="#1C2A48"/><ellipse cx="516" cy="121" rx="3.2" ry="3.2" fill="#1C2A48"/><ellipse cx="572" cy="127" rx="3.8" ry="3.8" fill="#1C2A48"/><ellipse cx="559" cy="106" rx="2.6" ry="2.6" fill="#1C2A48"/><ellipse cx="505" cy="121" rx="1.6" ry="1.6" fill="#1C2A48"/><ellipse cx="483" cy="139" rx="1.5" ry="1.5" fill="#1C2A48"/>
+</g>
+
+</g>
+</g>
+</svg>

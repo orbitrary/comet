@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,p,l,dot,disc,ring,box,g,tr,rep,star,gear}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,oval,ring,box,g,tr,rep,star,gear}=require('./primitives.cjs')
 module.exports=['Planning and progress','Planung und Fortschritt',[
   ['flag','Milestone','Meilenstein',2,
     l('M22 10V109M5 110H39',7,R)+p('M30 19C61-8 81 40 112 13V68C77 95 64 48 30 74Z')+star(55,40,14)],
@@ -32,5 +32,59 @@ module.exports=['Planning and progress','Planung und Fortschritt',[
     box(9,76,27,34,4)+box(46,57,27,53,4)+box(83,39,27,71,4)+l('M11 56 48 33 67 40 106 9M87 9H106V28',7,R)],
   ['timer','Stopwatch','Stoppuhr',4,
     disc(60,69,46)+box(54,9,12,17,4)+box(41,2,38,12,4)+g(39,box(48,6,24,10,4),60,69)+p('M60 69V34A35 35 0 0 1 90 87Z',W)+
-    dot(60,69,7)+l('M60 69 90 87',5)+rep(7,i=>g(i*30+150,dot(60,34,3),60,69))]
+    dot(60,69,7)+l('M60 69 90 87',5)+rep(7,i=>g(i*30+150,dot(60,34,3),60,69))],
+  ['branching-plan','Branching plan','Verzweigter Plan',23,
+    tr(-4,5.5,g(-9,l('M25 60H50V23H81M50 60V97H81',8,R)+box(4,38,33,44)+box(74,5,45,36)+box(74,79,45,36)+
+      l('M14 53H27M14 65H23M85 22L94 30 107 15M89 89L104 104M89 104L104 89',4))),0,0.976],
+  ['burn-sequence','Burn sequence','Abfolge der Triebwerkszündungen',6,
+    tr(-4.5,-0.5,g(11,tr(24,93,p('M-16 11V-10Q-16-29 0-40Q16-29 16-10V11L25 24H-25Z')+dot(0,-12,7)+l('M-16 9H16',4)+
+      p('M-8 29H8L0 51Z'),0.65)+tr(61,62,p('M-16 11V-10Q-16-29 0-40Q16-29 16-10V11L25 24H-25Z')+dot(0,-12,7)+
+      l('M-16 9H16',4)+p('M-8 29H8L0 51Z'),0.84)+tr(104,25,p('M-16 11V-10Q-16-29 0-40Q16-29 16-10V11L25 24H-25Z')+
+      dot(0,-12,7)+l('M-16 9H16',4)+p('M-8 29H8L0 51Z'))+l('M80 111L88 91M42 129L48 117',4,R))),0,1.015],
+  ['contingency','Contingency loop','Schleife im Notfallplan',3,
+    g(-10,l('M9 65A51 51 0 0 1 91 19M111 55A51 51 0 0 1 29 101',8,R)+p('M78 26L102 36 96 7ZM42 94L18 84 24 113Z')+
+      disc(60,60,32)+l('M44 59L56 71 77 46'))],
+  ['crew-rotation','Crew rotation','Wechsel der Besatzung',23,
+    tr(0,-0.5,g(8,tr(36,60,disc(0,-11,11)+p('M-21 22Q-20 4 0 4Q20 4 21 22Z'))+tr(84,60,disc(0,-11,11)+
+      p('M-21 22Q-20 4 0 4Q20 4 21 22Z'))+l('M5 40Q41-13 104 22M115 80Q79 133 16 98',8,R)+
+      p('M91 33L117 30 104 4ZM29 87L3 90 16 116Z'))),0,1.033],
+  ['duty-roster','Duty roster','Dienstplan',7,
+    tr(-1,0,g(-10,box(13,11,94,105,9)+box(32,2,56,29,8,W)+box(37,0,46,26,6)+l('M50 13H70',4)+dot(36,45,8)+
+      l('M53 45H88',5)+tr(0,24,dot(36,45,8)+l('M53 45H88',5))+tr(0,48,dot(36,45,8)+l('M53 45H88',5))+
+      l('M32 45L35 48 41 41',2.5,R))),0,0.944],
+  ['ground-track','Ground-track schedule','Zeitplan der Bodenspur',4,
+    tr(-1.5,-1.5,g(-8,g(-39,l('M-7 60A67 23 0 0 1 127 60',6,R))+disc(60,60,49)+
+      l('M60 12Q23 60 60 108Q97 60 60 12ZM12 60H108M20 33Q60 49 100 33M20 87Q60 71 100 87',3.3)+
+      g(-39,l('M1 71Q61 97 119 71',13)+l('M-7 60A67 23 0 0 0 127 60',7,R)+dot(80,82,13)+disc(80,82,9)))),0,1.144],
+  ['launch-window','Launch window','Startfenster',6,
+    tr(-0.5,-6,g(-4,l('M5 67A55 55 0 0 1 115 67M6 67H21M99 67H114',7,R)+
+      tr(60,72,p('M-16 11V-10Q-16-29 0-40Q16-29 16-10V11L25 24H-25Z')+dot(0,-12,7)+l('M-16 9H16',4)+
+      p('M-8 29H8L0 51Z'),1.14)+l('M22 30L15 23M98 30L105 23M60 14V5',5,R))),0,0.952],
+  ['mission-board','Mission board','Missionstafel',2,
+    tr(1,0.5,g(-7,l('M59 4V108M31 111L46 85M89 111L74 85',7,R)+box(2,14,116,76)+l('M12 32H108M42 32V80M78 32V80',4)+
+      box(13,43,19,16,3,W)+box(50,59,19,15,3,W)+l('M85 48L91 54 102 42',4))),0,1.033],
+  ['night-shift','Night shift wheel','Drehscheibe für Nachtschichten',19,
+    g(13,disc(60,60,54)+rep(12,i=>g(30*i,l('M60 9V16',3.8)))+
+      p('M62 27C8 27 21 108 72 91Q90 84 93 66Q79 77 63 64C47 50 56 34 62 27Z',W)+star(78,44,13)),0,1.019],
+  ['resupply-ledger','Resupply ledger','Nachschubverzeichnis',21,
+    tr(-2,-1.5,g(-6,box(10,0,96,98)+l('M30 0V64M46 15H89M46 26H70M46 37H83',4)+
+      p('M-4 63L30 45 63 62 89 49 121 65V121H-4Z',W)+tr(3,49,p('M0 16L27 2 54 16V52L27 66 0 52Z')+
+      l('M1 17L27 31 53 17M27 32V64M14 10L40 24V35',3.5))+tr(65,53,p('M0 16L27 2 54 16V52L27 66 0 52Z')+
+      l('M1 17L27 31 53 17M27 32V64M14 10L40 24V35',3.5),0.9))),0,0.885],
+  ['retro-count','Terminal countdown','Letzte Phase des Countdowns',16,
+    tr(0,-1,g(-12,box(1,21,118,77,11)+box(37,101,46,10,5)+box(47,9,26,8,2)+box(13,38,22,42,4,W)+box(18,43,12,32,2)+
+      box(47,38,22,42,4,W)+box(52,43,12,32,2)+l('M82 40H103V78H82M86 59H102',5)+l('M8 60H75',3.2,R))),0,0.945],
+  ['tally-counter','Sample tally counter','Handzähler für Proben',1,
+    tr(-2,3.5,g(-10,box(10,22,100,87,21)+box(42,0,36,12,4)+box(50,10,20,16,3)+box(20,35,80,44,6,W)+l('M34 45V69',5,R)+
+      l('M51 45V69',5,R)+l('M68 45V69',5,R)+l('M85 45V69',5,R)+l('M26 70L93 44',5,R)+l('M45 94H75',4)+box(108,43,9,22,3))),0,1.026],
+  ['timeline-clips','Timeline clips','Markierungen am Zeitstrahl',14,
+    tr(-2.5,1,g(-10,box(4,43,32,36,5)+box(11,51,18,6,3,W)+box(17,74,6,35,3)+tr(39,0,box(4,25,32,54,5)+box(11,33,18,6,3,W)+
+      box(17,74,6,35,3))+tr(78,0,box(4,7,32,72,5)+box(11,15,18,6,3,W)+box(17,74,6,35,3))+box(0,83,118,10,4)+
+      rep(3,i=>disc(20+39*i,108,5)))),0,0.992],
+  ['transfer-window','Transfer window','Transferfenster',17,
+    g(-24,oval(60,60,62,38)+oval(60,60,52,27,W)+p('M43 7L68 25 43 41ZM77 79L52 95 77 113Z')+dot(1,60,25)+disc(1,60,20)+
+      dot(1,60,8)+dot(119,60,25)+disc(119,60,20)+dot(119,60,8)),0,0.867],
+  ['waypoint-stack','Waypoint stack','Stapel von Wegpunkten',8,
+    tr(-2.5,-1.5,g(-7,p('M1 55L60 30 119 55 60 80ZM1 78L20 70 60 88 100 70 119 78 60 105ZM1 100L20 92 60 112 100 92 119 100 60 128Z')+
+      p('M60 71C18 40 27-4 60-4C93-4 102 40 60 71Z',W)+p('M60 64C24 35 33 0 60 0C87 0 96 35 60 64Z')+dot(60,24,11))),0,0.916]
 ]]

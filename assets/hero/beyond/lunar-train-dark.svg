@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three little moons rise in succession above a broken ice shelf. A larger red moon leads the way."><title>Caught in a tidal train</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="beyond-lunar-train-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="beyond-lunar-train-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="beyond-lunar-train-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="beyond-lunar-train-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-beyond-lunar-train-dark-light{50%{opacity:.65}}
+.hero-motion [data-orb-hero="beyond-lunar-train-dark"] [data-layer="light"]{animation:comet-beyond-lunar-train-dark-light 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="beyond-lunar-train-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="345" cy="66" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="451" cy="47" r="1.3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="573" cy="129" r="1.4" fill="#FFF9EF" data-fill="text-primary"/><circle cx="490" cy="144" r="2" fill="#76B8FF" data-fill="accent"/><circle cx="378" cy="140" r="1" fill="#FFF9EF" data-fill="text-primary"/><path fill="none" stroke="#A1B6D8" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M318 123Q457 228 580 20" stroke-dasharray="2 5"/><circle cx="512" cy="97" r="51" fill="#FF5041" data-fill="primary"/><path fill="#FF997E" d="M468 123A51 51 0 0 1 556 71C519 35 459 74 468 123"/><path fill="#0F273B" d="M485 140Q541 150 561 83A51 51 0 0 1 485 140"/><g transform="translate(492 95) rotate(-21) scale(1.3)"><ellipse cx="0" cy="0" rx="9" ry="5" fill="#AE2935"/><path fill="#FF997E" d="M-8 2Q-4 9 8 2Q-1 6-8 2"/></g><g transform="translate(510 114) rotate(-21) scale(0.7)"><ellipse cx="0" cy="0" rx="9" ry="5" fill="#C12830"/><path fill="#FF997E" d="M-8 2Q-4 9 8 2Q-1 6-8 2"/></g><circle cx="529" cy="75" r="4" fill="#FF997E"/><g transform="translate(432 132) rotate(0) scale(1)"><circle cx="0" cy="0" r="18" fill="#76B8FF" data-fill="accent"/><path fill="#061923" d="M-10 15Q12 11 17-6A18 18 0 0 1-10 15"/></g><circle cx="383" cy="145" r="11" fill="#235570"/><circle cx="347" cy="140" r="6" fill="#A1B6D8"/><g data-layer="light">
+<g transform="translate(541 40) rotate(0) scale(5)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(413 91) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="403" cy="161" r="1.6" fill="#FFF9EF" data-fill="text-primary"/>
+</g>
+<path fill="#254758" d="M0 220L295 192 357 182 401 188 510 173 600 140V220Z"/><path fill="#163844" d="M0 220L331 187 408 201 531 176 600 168V220Z"/><path fill="#0F273B" d="M159 220L344 199 380 205 411 220ZM441 220L514 189 600 158V220Z"/><path fill="#061923" d="M490 220L516 198 575 191 568 181 600 168V220Z"/><path fill="#97C8D6" d="M355 218L485 203 451 201 535 183 490 201 510 202Z"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A rocky island breaks up into lilac reflections beneath the sun."><title>The inverted island</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="tidal-inverted-island-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="tidal-inverted-island-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="tidal-inverted-island-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-tidal-inverted-island-dark-cloud{50%{transform:translate(-3px,1px)}}
+.hero-motion [data-orb-hero="tidal-inverted-island-dark"] [data-layer="cloud"]{animation:comet-tidal-inverted-island-dark-cloud 18s ease-in-out infinite}
+@keyframes comet-tidal-inverted-island-dark-reflected{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="tidal-inverted-island-dark"] [data-layer="reflected"]{animation:comet-tidal-inverted-island-dark-reflected 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="tidal-inverted-island-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<ellipse cx="492" cy="107" rx="67" ry="67" fill="#FF5041" data-fill="primary"/><g data-layer="cloud">
+<g transform="translate(499 75) scale(0.61)"><path fill="#101D33" data-fill="background-secondary" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(521 82) scale(0.48)"><path fill="#101D33" data-fill="background-secondary" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(369 72) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+<path fill="#3B3159" d="M0 189L223 169 320 140 370 163 502 155 600 115V220H0Z"/><path fill="#2D2446" d="M11 220L340 161H600V220Z"/><path fill="#0F0F21" d="M295 165L378 142 407 101 432 111 449 97 474 118 496 155 545 165Z"/><path fill="#1B1630" d="M306 163L384 144 408 103 405 131 426 124 418 140 446 127 483 157 435 148 409 159Z"/><g transform="translate(386 141) rotate(0) scale(0.32)"><path fill="#0F0F21" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(394 129) rotate(0) scale(0.21)"><path fill="#0F0F21" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(457 112) rotate(0) scale(0.31)"><path fill="#0F0F21" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(466 122) rotate(0) scale(0.2)"><path fill="#0F0F21" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(475 126) rotate(0) scale(0.25)"><path fill="#0F0F21" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(503 158) rotate(0) scale(0.24)"><path fill="#0F0F21" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g data-layer="reflected">
+<path fill="#484B84" d="M324 168L524 167 496 172 519 174 458 184 481 186 450 209 421 199 406 209 388 184 413 186 391 178 368 178Z"/><g transform="translate(526 171) scale(0.38)"><path fill="#FF997E" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(512 177) scale(0.21)"><path fill="#FF997E" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(500 185) scale(0.4)"><path fill="#FF997E" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(525 191) scale(0.17)"><path fill="#FF997E" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(417 173) scale(0.88)"><path fill="#2D2446" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(472 180) scale(0.68)"><path fill="#2D2446" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(431 191) scale(0.42)"><path fill="#2D2446" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g><g transform="translate(412 203) scale(0.17)"><path fill="#2D2446" d="M-49 0L45 -1L22 1L8 3L37 4L-29 6L-11 4L-19 2L-46 2Z"/></g>
+</g>
+<path fill="#C2B6D7" d="M47 220L241 185 328 171 269 190 364 180 291 220ZM600 172L550 184 566 184 521 204 600 189Z"/>
+</g>
+</g>
+</svg>

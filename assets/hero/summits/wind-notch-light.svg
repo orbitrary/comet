@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two gusts pass through a snowy notch and curl past a red shelter."><title>Wind through the notch</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="summits-wind-notch-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="summits-wind-notch-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="summits-wind-notch-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="summits-wind-notch-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-summits-wind-notch-light-gusts{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="summits-wind-notch-light"] [data-layer="gusts"]{animation:comet-summits-wind-notch-light-gusts 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="summits-wind-notch-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<g transform="translate(366 77) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="481" cy="53" rx="1.4" ry="1.4" fill="#101D33" data-fill="text-primary"/><ellipse cx="556" cy="37" rx="1" ry="1" fill="#101D33" data-fill="text-primary"/><path fill="#BACDE7" d="M0 197L287 161 394 73 468 144 517 112 600 45V220H0Z"/><path fill="#36577F" d="M79 220L330 157 396 72 436 116 482 162 548 118 600 78V220Z"/><path fill="#E9F1F8" d="M288 178L396 72 454 147 414 114 410 127 394 99 376 139 376 114ZM493 176L551 95 600 45 579 88 551 121 549 111Z"/><path fill="#172B46" d="M31 220L372 147 398 124 454 185 600 111V220Z"/><path fill="#7294BB" d="M257 220L468 170 525 165 600 143V220Z"/><path fill="#E9F1F8" d="M305 220Q426 174 600 163Q563 185 514 187L450 220Z"/><g transform="translate(558 168) rotate(0) scale(0.48)"><path fill="#172B46" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(579 166) rotate(0) scale(0.76)"><path fill="#172B46" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(542 169) rotate(0) scale(0.23)"><path fill="#172B46" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><path fill="#F33E2E" data-fill="primary" d="M432 194Q435 148 462 148L494 153Q511 160 511 184Z"/><path fill="#76394B" d="M434 194Q434 153 460 148Q483 148 483 189Z"/><path fill="#1559E9" data-fill="accent" d="M445 192V169L462 167V190Z"/><ellipse cx="495" cy="170" rx="5" ry="5" fill="#FFCE91"/><g data-layer="gusts">
+<path fill="none" stroke="#FFF7E6" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M586 76Q492 185 419 128C394 105 371 150 401 140M572 111Q503 166 463 146C422 130 369 176 375 191Q378 198 390 187"/>
+</g>
+
+</g>
+</g>
+</svg>

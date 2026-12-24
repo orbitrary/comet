@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A blue craft rises above the vanishing point of a red horizon grid."><title>Coordinates over the horizon</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="lines-horizon-grid-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="lines-horizon-grid-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
+[data-orb-hero="lines-horizon-grid-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="lines-horizon-grid-light"] [data-stroke="background-secondary"]{stroke:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="lines-horizon-grid-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="lines-horizon-grid-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-lines-horizon-grid-light-light{50%{opacity:.65}}
+.hero-motion [data-orb-hero="lines-horizon-grid-light"] [data-layer="light"]{animation:comet-lines-horizon-grid-light-light 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="lines-horizon-grid-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<g transform="translate(458 108) rotate(0) scale(1)"><g transform="translate(0 0) rotate(0) scale(1)"><g transform="translate(0 0) rotate(24) scale(1)"><ellipse rx="120" ry="47" fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="0.8"/></g><g transform="translate(0 0) rotate(-30) scale(1)"><ellipse rx="112" ry="64" fill="none" stroke="#465778" stroke-width="0.78" stroke-dasharray="1 3.2"/></g></g><path fill="#F33E2E" data-fill="primary" d="M-69 14A69 69 0 0 1 69 14Z"/><path fill="#F33E2E" data-fill="primary" d="M-68 19H68L65 32H-65ZM-62 37H62L55 47H-55ZM-51 52H51L43 59H-43ZM-36 64H36L26 69H-26Z"/><path fill="none" stroke="#FFF9EF" data-stroke="background-secondary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M-54 57L0 14L54 57M-23 74L0 14L23 74"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round" d="M-113 14H113M-40 79L0 14L40 79M-100 64L0 14L100 64"/><path fill="#FFF9EF" data-fill="background-secondary" d="M-23 17Q4-8 80-51L4 13Z"/><path fill="#1559E9" data-fill="accent" d="M32-27L97-60L61-10L60-30Z"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M-48 39L95-59"/><g data-layer="light">
+<g transform="translate(-86 -41) rotate(0) scale(7)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(53 61) rotate(0) scale(5)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="-112" cy="14" r="4" fill="#F33E2E" data-fill="primary"/><circle cx="113" cy="14" r="2" fill="#101D33" data-fill="text-primary"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

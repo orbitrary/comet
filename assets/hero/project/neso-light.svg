@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A distant red point marks Neso on a long orbit around a striped planet."><title>Neso</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="project-neso-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
+[data-orb-hero="project-neso-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
+[data-orb-hero="project-neso-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-neso-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-neso-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-neso-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-project-neso-light-motion{50%{opacity:.61}}
+.hero-motion [data-orb-hero="project-neso-light"] [data-layer="motion"]{animation:comet-project-neso-light-motion 10s ease-in-out infinite}
+@keyframes comet-project-neso-light-detail1{50%{opacity:.61}}
+.hero-motion [data-orb-hero="project-neso-light"] [data-layer="detail1"]{animation:comet-project-neso-light-detail1 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="project-neso-light">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<g transform="translate(349 81) rotate(0) scale(4)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="411" cy="50" r="1" fill="#101D33" data-fill="text-primary"/><g transform="translate(474 37) rotate(0) scale(3)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="391" cy="154" r="1" fill="#101D33" data-fill="text-primary"/><g transform="translate(466 111) rotate(0) scale(2.8)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><path fill="#BACDE7" d="M197 220l126-23 96-3 74-23 37-4 70-32v85Z"/><path fill="#7294BB" d="M281 220l138-20 52-20 56-3 73-36v79Z"/><path fill="#172B46" d="M325 220l161-25 55-2 59-33v60Z"/><g transform="translate(28 9) scale(.91)"><path fill="#BACDE7" d="M282 191Q337 110 469 53Q544 25 591 71L562 66Q524 48 471 67Q350 113 291 197Z"/><path fill="none" stroke="#36577F" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" d="M288 191C320 131 419 62 495 52C567 39 620 64 590 114C548 186 424 215 354 211C309 208 279 209 288 191Z"/><path fill="none" stroke="#F33E2E" data-stroke="primary" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M291 188q16-31 44-50m25-21 19-14"/><path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" d="M348 196q128 20 230-74m-106-66 37-7 31 1"/><circle cx="548" cy="111" r="53" fill="#172B46"/><circle cx="546" cy="108" r="49" fill="#1559E9" data-fill="accent"/><path fill="#6389B3" d="M500 89q14-3 28-2 31-2 54-16l11 12q-23 20-94 21Z"/><path fill="#36577F" d="M497 110q58 9 98-18l1 11q-34 25-98 17Zm4 16q56 10 95-14l-4 13q-41 23-88 11Z"/><path fill="#6389B3" d="M509 138q48 10 78-8l-9 13q-22 16-60 6Z"/><path fill="#C73532" d="M515 121q10-8 23-5 2 5-23 5Z"/><path fill="#C9DEFA" d="M521 119l8-2 4 1Z"/><path fill="#172B46" d="M509 143q29 1 54-15 15-10 31-30 11 35-23 56-35 17-62-11Z"/><path fill="none" stroke="#E9F1F8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M508 82q17-15 40-15m-39 36q35 1 57-10m-63 25 34 3"/><g data-layer="motion">
+<path fill="#F33E2E" data-fill="primary" d="M284 187l7-7 10 2 3 6-6 7-12-2Z"/><path fill="#FFFCF5" d="M290.5 186 Q296 186 296 180.5 Q296 186 301.5 186 Q296 186 296 191.5 Q296 186 290.5 186Z"/>
+</g>
+<g data-layer="detail1">
+<circle fill="none" stroke="#F33E2E" data-stroke="primary" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="293" cy="187" r="12"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

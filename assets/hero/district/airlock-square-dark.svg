@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A ramp crosses a landing square and enters the red pressure lock."><title>Airlock square</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="district-airlock-square-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
+[data-orb-hero="district-airlock-square-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="district-airlock-square-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="district-airlock-square-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
+[data-orb-hero="district-airlock-square-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes comet-district-airlock-square-dark-mast{50%{opacity:.52}}
+.hero-motion [data-orb-hero="district-airlock-square-dark"] [data-layer="mast"]{animation:comet-district-airlock-square-dark-mast 8s ease-in-out infinite}
+@keyframes comet-district-airlock-square-dark-guides{50%{opacity:.61}}
+.hero-motion [data-orb-hero="district-airlock-square-dark"] [data-layer="guides"]{animation:comet-district-airlock-square-dark-guides 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="district-airlock-square-dark">
+<g data-layer="himmel">
+<rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
+</g>
+<g transform="scale(2)">
+<circle cx="395" cy="99" r="46" fill="#FF5041" data-fill="primary"/><g transform="translate(347 55) rotate(0) scale(3)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="467" cy="24" r="1" fill="#FFF9EF" data-fill="text-primary"/><circle cx="339" cy="80" r="1" fill="#FFF9EF" data-fill="text-primary"/><path fill="#293E66" d="M0 190L220 180l110-22 83-47 104-31 83 11v129H0Z"/><path fill="#1B3255" d="M0 204l326-37 84-46 107-33 83 12v120Z"/><path fill="#0E233E" d="M278 220l147-60 123-33 52 6v87Z"/><path fill="#071221" d="M382 186l18-90 72-48 103 11 25 41v109l-141-15Z"/><path fill="#0E233E" d="M400 96l72-48 103 11-68 44-39 49-9 42-77-8Z"/><path fill="#1B3255" d="M407 100l65-45 100 8-66 39-41 13Z"/><path fill="#395988" d="M416 104l84-11 38-22-67-11Z"/><path fill="#E5EFFD" d="M468 145l48-33 73 4 11 23v58l-144-12Z"/><path fill="#0E233E" d="M479 146l43-30 60 4 8 15v55l-117-13Z"/><path fill="#071221" d="M382 185l17-75 10 5-7 54 15-6 10-48 12 4-6 35 47-21-9 12-9 35Z"/><path fill="none" stroke="#395988" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M402 111l-7 54m34-43-6 34m38-38 36-16"/><path fill="none" stroke="#071221" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M461 72l2-30m0 8 11 2m-11 5-6 3"/><g data-layer="mast">
+<circle cx="463" cy="42" r="3" fill="#FF5041" data-fill="primary"/>
+</g>
+<path fill="#071221" d="M491 177l5-36 29-20 47 4 11 15v49Z"/><path fill="#FF5041" data-fill="primary" d="M497 175l4-32 26-18 40 4 10 13v44l-9-1-2-41-6-7-31-3-18 13-4 30Z"/><path fill="#FF9973" d="M501 143l26-18 40 4-7 8-31-3Z"/><path fill="#395988" d="M516 177l4-28 11-9 28 3 2 40Z"/><path fill="none" stroke="#071221" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M541 141v16l-6 4v19"/><path fill="#76B8FF" data-fill="accent" d="M525 149l12-3v11l-13-2ZM545 147l11 1v9l-11 1Z"/><path fill="none" stroke="#A4BFDF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M525 150l3-1m18-1h5m21 0v15"/><g data-layer="guides">
+<circle cx="508" cy="143" r="1.8" fill="#FFE5A6"/><circle cx="571" cy="138" r="1.8" fill="#FFE5A6"/>
+</g>
+<path fill="#789CBF" d="M347 220 522 177 567 183 490 220Z"/><path fill="#203A60" d="M388 220 529 179 560 183 459 220Z"/><path fill="none" stroke="#FFE5A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M441 211l14-4m17-5 11-3m11-3 8-2m8-3 6-2"/><path fill="none" stroke="#C8E6FC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M425 105l50-35 42 5M534 169l15 2"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M368 215v-12l143-34v10m-61 5v11m-39-2v11"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M562 185.4v-10m-52 35v-13"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M510 197.4L562 175.4"/><path fill="#A4BFDF" d="M529 179l19 2-4 1-22-1Z"/>
+</g>
+</g>
+</svg>
