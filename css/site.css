@@ -30,6 +30,9 @@
 @import "../../aurora/css/parts/forms.css" layer(components);
 @import "../../aurora/css/parts/navigation.css" layer(components);
 @import "../../aurora/css/parts/documentation.css" layer(components);
+@import "../../aurora/css/parts/components.css" layer(components);
+@import "../../aurora/css/parts/course.css" layer(components);
+@import "../../aurora/css/parts/publishing.css" layer(components);
 @import "../../aurora/css/parts/versions.css" layer(components);
 @import "../../aurora/css/parts/modules.css" layer(components);
 @import "../../aurora/css/parts/plugins.css";

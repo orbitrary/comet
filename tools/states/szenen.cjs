@@ -1,5 +1,5 @@
-// Szenen in einem gemeinsamen 1280 × 800-Koordinatenraum.
-// Größen der Originalpfade bleiben im Bezugssystem ihrer jeweiligen Vorlage.
+// Scenes share a 1280 × 800 canvas.
+// Original paths retain the scale of their source drawings.
 const {
   ink, red, blue, white, paper, silver, sky, sand, group, place, shape, solid, line, dot, oval, rect, star, dashed, pieces, grip, paw, standing
 } = require('./figur.cjs')

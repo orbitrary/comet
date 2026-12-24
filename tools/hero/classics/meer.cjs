@@ -1,6 +1,6 @@
-/* Orbitrary · Horizonte | Meer und Eis
- * draw(key,dark) -> SVG-Inhalt; Format 1200 x 440. Die linke Textfläche bleibt frei.
- * Die Eigennamen von Schichten lassen sich im SVG über data-layer ansprechen.
+/* Horizons, sea and ice.
+ * draw(key, dark) returns a 1200 × 440 SVG fragment with room for text on the left.
+ * Use data-layer to select a named layer in the SVG.
  */
 const C=(x,y,r,f)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+f+'"/>'
 const R=(x,y,w,h,f,r=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+f+'"/>'

@@ -11,6 +11,7 @@
 
 ### Changed
 
+- Updated the generated forms and compiled styles for Aurora's navigation, documentation, API references, journals, galleries and courses.
 - Converted Comet into an Aurora child theme. Aurora supplies shared layouts, plugin integrations, editor labels and artwork discovery.
 - Combined Comet and Aurora artwork in the editor while keeping brand assets, palette defaults and mascot artwork in Comet.
 - Refined panoramic scenes and animation loops. The mascot now keeps the same fur, suit and scarf colours in both modes.
@@ -21,6 +22,7 @@
 
 ### Fixed
 
+- Aligned the child stylesheet imports with the parent build so Comet needs no separate Tailwind installation.
 - Assigned explicit IDs to the six panoramas in the *Quiet horizons* series so reordering them preserves saved selections.
 - Kept the IDs and paths of all 34 frontier panoramas stable when inserting or moving drawings.
 - Matched atlas profile names by file ID and isolated SVGs with local IDs in repeated previews.

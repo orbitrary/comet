@@ -69,8 +69,12 @@ This page uses the Star atlas palette. Remove `orb.palette` to inherit the neare
 | --- | --- |
 | `default.md`, `blog.md`, `item.md`, `modular.md` | Publish an article, a list of posts, a single post or a page built from sections. |
 | `docs.md`, `doc.md`, `chapter.md` | Build a documentation tree. Configure the root route, versions and table of contents under **Documentation**. |
+| `api-collection.md`, `api-endpoint.md` | Combine linked endpoint pages and inline reference sections. |
+| `course.md`, `lesson.md` | Group lessons, add local videos with captions and let readers track progress in their browser. |
 | `static.md`, `static-print.md`, `static-redirect.md` | Publish a full-page document, a print view or a redirect. The plain static template places the content directly in the body and keeps the shared head, assets and optional footer. |
 | `empty.md` | Explain a state and offer an optional next step. Use `orb.style: mascot` to show Comet on that page. |
+
+The [Aurora guides](https://github.com/orbitrary/aurora#guides) cover shared settings and examples. Apply the theme settings to `user/config/themes/comet.yaml`. For version-specific YetiSearch Pro results, rebuild the pages index with Comet active. Optional documentation navigation uses `docs_htmx: true`.
 
 ## Choose artwork
 

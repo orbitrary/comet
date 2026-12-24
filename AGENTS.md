@@ -11,6 +11,8 @@ Comet is a Grav 2.x child theme. It brings the Orbitrary identity to a site runn
 - Follow [Site artwork](docs/Artwork.md) for trusted files under `user/artwork/assets/`. The inherited PHP providers refresh the editor choices after `php bin/grav clearcache` from the Grav root. Keep uploads separate. Site additions need no Node.js build or changes to theme catalogues or blueprints.
 - For changes to the field schema, use `node ../aurora/tools/system/blueprints.cjs --child` from this root with the installed parent next to Comet. Append `--check` to verify. Aurora generates the shared editor text with `npm run blueprints` in its own root. Use `node ../aurora/tools/system/child.cjs` only to refresh the CSS import list. Compile CSS from the Grav root with `php bin/plugin tailwind4 compile comet`.
 
+With both checkouts present, an alternative to the Grav CSS compiler is to run `npm ci` and `npm run build:child` from Aurora. The parent provides the build dependencies. Verify inherited documentation, courses, galleries and editor choices against the installed parent's `docs/QA.md` with Comet active.
+
 ## Draw for the collection
 
 Read the [art direction guide](docs/Comet-Designguide.md). Compare `tidal-strait` and `tidal-manta` before drawing. Design the whole scene individually with a clear relationship between subject, horizon and light. Leave room for live text. Match neighbouring illustrations in silhouette, orbit weight and scale. Preserve the orbit O, warm red and blue accent. Keep celestial pairs free of product labels.

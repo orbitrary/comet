@@ -1,4 +1,4 @@
-/* Orbitrary · schlichte Vektorpinsel. Koordinaten in der Bühne 1200 × 440. */
+/* Orbitrary vector brushes for a 1200 × 440 canvas. */
 const P=(f,d)=>'<path fill="'+f+'" d="'+d+'"/>'
 const L=(f,w,d,dash='')=>'<path fill="none" stroke="'+f+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round" d="'+d+'"'+(dash?' stroke-dasharray="'+dash+'"':'')+'/>'
 const R=(f,x,y,w,h,r=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+f+'"/>'
@@ -7,7 +7,7 @@ const E=(f,x,y,a,b)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+a+'" ry="'+b+'" fill=
 const T=(x,y,s,deg=0,k=1)=>'<g transform="translate('+x+' '+y+') rotate('+deg+') scale('+k+')">'+s+'</g>'
 const G=(name,s)=>'<g data-layer="'+name+'">\n'+s+'\n</g>\n'
 const rep=(count,fn)=>Array.from({length:count},(_,i)=>fn(i)).join('')
-// Fernsicht, Mittelgrund, Hang, Silhouette, Licht, Spiegelung.
+// Distance, middle ground, hillside, silhouette, light and reflection.
 const tones={
  cobalt:['BACDE7 7294BB 36577F 172B46 E9F1F8 6389B3','293E66 1B3255 0E233E 071221 A4BFDF 395988'],
  fjord:['B7DCD9 73AFB4 296073 112E43 E3F4EF 80BFD0','254758 163844 0F273B 061923 97C8D6 235570'],

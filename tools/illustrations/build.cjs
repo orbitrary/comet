@@ -1,4 +1,4 @@
-// Aufruf im Theme-Verzeichnis mit node tools/illustrations/build.cjs [--check]
+// From the theme root, run node tools/illustrations/build.cjs [--check].
 'use strict'
 const fs = require('node:fs')
 const path = require('node:path')
@@ -12,7 +12,7 @@ const shapes = new Set()
 const labels = new Set()
 const slugPattern = /^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/
 
-// Erst alles prüfen. Eine fehlerhafte neue Form lässt den letzten Satz unberührt.
+// Validate every drawing before replacing the previous set.
 for (const file of groups) {
   const [category, category_de, items] = require('./'+file)
   const topic = file.slice(3, -4)

@@ -1,4 +1,4 @@
-/* Horizonte. Native SVG panoramas. Artboard 1200 x 440. */
+/* Horizons. Native SVG panoramas on a 1200 × 440 canvas. */
 const C=(x,y,r,f)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+f+'"/>'
 const R=(x,y,w,h,f,r=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+f+'"/>'
 const P=(f,d,o=1)=>'<path fill="'+f+'" d="'+d+'"'+(o===1?'':' opacity="'+o+'"')+'/>'

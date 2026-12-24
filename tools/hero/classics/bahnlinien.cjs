@@ -1,4 +1,4 @@
-/* Bahnlinien | 1200 x 440. Die lokalen Koordinaten beginnen im Motivzentrum. */
+/* Railways. Local coordinates start at the centre of the subject on a 1200 × 440 canvas. */
 const round=x=>Math.round(x*100)/100
 const pt=(x,y)=>round(x)+' '+round(y)
 const C=(x,y,r,f)=>'<circle cx="'+round(x)+'" cy="'+round(y)+'" r="'+round(r)+'" fill="'+f+'"/>'

@@ -1,10 +1,10 @@
-// Jede Bahn enthält einen ruhigen Strich und eine kurze gepunktete Spur.
-// Der blaue Satellit sitzt am Ende der Spur. Alle Koordinaten beziehen
-// sich auf die fertige Zeichnung mit 320 × 200 Einheiten.
+// Each orbit combines a solid line and a short dotted trail.
+// The blue satellite sits at the end of the trail. Coordinates refer
+// to the finished 320 × 200 drawing.
 'use strict'
 const {l,dot,star,g,tr,transform,layer,esc,A,I,S}=require('./primitives.cjs')
 const paths=[
- // Linie, Wegpunkt, Stern, Staub, Spur und Satellit
+ // Line, waypoint, star, dust, trail and satellite
  ['M160 100C50 78 11 158 85 155C156 152 288 77 259 54',[85,155],[67,61],[249,138],'M254 51Q244 46 226 48',[226,48]],
  ['M160 100C43 113 8 73 70 65C133 57 267 105 273 132',[70,65],[88,145],[252,59],'M273 138Q272 155 230 150',[230,150]],
  ['M160 100Q103 70 78 82C-5 122 73 156 168 124Q231 104 253 78',[78,82],[64,39],[254,145],'M253 78Q272 56 251 43',[251,43]],

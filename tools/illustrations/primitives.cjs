@@ -1,5 +1,5 @@
-// Das Motiv liegt in einer lokalen Zeichenfläche von 120 × 120.
-// Die Grundfarbe ist Rot. Details folgen der hellen oder dunklen Papierfarbe.
+// Draw the subject in a local 120 × 120 coordinate system.
+// Use red as the base colour. Details follow the light or dark paper colour.
 'use strict'
 const R='primary', W='background-primary', A='accent', I='text-primary', S='text-secondary'
 const palette={[R]:'#F33E2E',[A]:'#1559E9',[W]:'#FFFEFA',[I]:'#101D33',[S]:'#495974'}
