@@ -10,6 +10,8 @@ Deploy Comet with the exact Aurora revision tested with it. Both themes can shar
 4. Run `php user/themes/aurora/tools/preflight.php . --theme=comet` from the Grav root. Review the report before changing `pages.theme` to `comet`. Clear the Grav cache with `php bin/grav clearcache` and refresh any external caches. Rebuild the YetiSearch Pro pages index if using edition filters.
 5. Verify the Orbitrary identity, both display modes, an inherited page, child artwork, language switching, anonymous and authenticated views, a missing route and a disposable edit in Admin. Use the same asset and cache settings as the intended production site.
 
+Use the matching Aurora build for the new page types, visual artwork picker and chapter decorations. To check for stylesheet drift without rewriting files, run `npm run check:css -- --child` from the sibling Aurora checkout after `npm ci`.
+
 ## Roll back
 
 Restore the previous pair and configuration together. Restore any content changed to an incompatible format. If the previous site used a different theme, restore that theme selection. Clear Grav and external page caches, restore or rebuild the prior index and repeat the route checks. Include both commit IDs in a private issue report when relevant.

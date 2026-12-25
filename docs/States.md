@@ -2,6 +2,19 @@
 
 Use an empty state when the visitor needs to know what happened and what to do next. Each bundled state includes a neutral illustration, a still mascot and an animated mascot. The page supplies the message and the link independently of the picture. See [Site artwork](Artwork.md) to add your own drawings or translations without a build.
 
+## Show Comet after a chapter
+
+In the **Comet** tab of a manual or chapter, choose **Show Comet at the end of the chapter**. To enable it for a whole guide, add this setting to the guide's `docs.md` file.
+
+~~~yaml
+orb:
+  chapter_end: true
+~~~
+
+The nearest explicit setting in the manual wins. Set it to `false` on a section to hide the decoration there. Leave the field empty to inherit. The default is off.
+
+Comet reads before a link to the next chapter and waves on the last page. The small drawing is decorative and omitted from print. The normal navigation links remain available independently. The [motion settings](Motion.md) apply to both poses.
+
 ## Show a state on a page
 
 Create an `empty.md` page. This example shows a search result with Comet and a link back to the home page.

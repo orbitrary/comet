@@ -71,10 +71,15 @@ This page uses the Star atlas palette. Remove `orb.palette` to inherit the neare
 | --- | --- |
 | `default.md`, `blog.md`, `item.md`, `modular.md` | Publish an article, a list of posts, a single post or a page built from sections. |
 | `docs.md`, `doc.md`, `chapter.md` | Build a documentation tree. Configure the root route, versions and table of contents under **Documentation**. |
+| `projects.md`, `project.md`, `releases.md`, `release.md`, `decision.md` | Publish projects with versioned downloads and linked architecture decisions. |
+| `migration.md`, `glossary.md`, `diff.md` | Guide upgrades, link to terms on a single page or compare two text samples. |
+| `status.md` | Show a manual service check and public notices from the optional Flex Objects directory. |
 | `api-collection.md`, `api-endpoint.md` | Combine linked endpoint pages and inline reference sections. |
 | `course.md`, `lesson.md` | Group lessons, add local videos with captions and let readers track progress in their browser. |
 | `static.md`, `static-print.md`, `static-redirect.md` | Publish a full-page document, a print view or a redirect. The plain static template places the content directly in the body and keeps the shared head, assets and optional footer. |
 | `empty.md` | Explain a state and offer an optional next step. Use `orb.style: mascot` to show Comet on that page. |
+
+To add a small reading or waving pose above the chapter links, enable [chapter decorations](docs/States.md#show-comet-after-a-chapter) on the manual. The setting is off by default.
 
 The [Aurora guides](https://github.com/orbitrary/aurora#guides) cover preflight, the bilingual demo, inherited page visibility and Twig extension blocks. Apply the theme settings to `user/config/themes/comet.yaml`. For version-specific YetiSearch Pro results, rebuild the pages index with Comet active. Optional documentation navigation uses `docs_htmx: true`.
 

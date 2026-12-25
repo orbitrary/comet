@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### Added
+
+- Expose Aurora's new project, release, decision, documentation and service status forms in the Comet tab.
+- Show local artwork previews in compatible Admin 2 editors.
+- Optionally show Comet reading or waving at the end of a chapter.
+- Check that the atlas keeps same-named parent and child drawings separate in previews, downloads and Twig examples.
+
 ### v0.1.1
 
 #### Added
