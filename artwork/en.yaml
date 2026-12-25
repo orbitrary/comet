@@ -970,6 +970,10 @@ ORB_ART:
         TITLE: "Aegaeon"
         CATEGORY: "Celestial names"
         ALT: "A blue moonlet gleams in a thin arc of dust beyond the broad rings of Saturn."
+      "PROJECT_ANALEMMA":
+        TITLE: "Analemma"
+        CATEGORY: "Celestial names"
+        ALT: "A person in a red scarf looks into an alpine lake. Comet sits in the reflection with a matching scarf and a curled striped tail."
       "PROJECT_ANTLIA":
         TITLE: "Antlia"
         CATEGORY: "Celestial names"
@@ -2339,6 +2343,8 @@ ORB_ART:
         CATEGORY: "Celestial names"
       "PROJECT_AEGAEON":
         CATEGORY: "Celestial names"
+      "PROJECT_ANALEMMA":
+        CATEGORY: "Celestial names"
       "PROJECT_ANTLIA":
         CATEGORY: "Celestial names"
       "PROJECT_ARROKOTH":
@@ -2849,6 +2855,8 @@ ORB_ART:
         CATEGORY: "Asterism"
       "PROJECT_AEGAEON":
         CATEGORY: "Moon"
+      "PROJECT_ANALEMMA":
+        CATEGORY: "Solar path"
       "PROJECT_ANTLIA":
         CATEGORY: "Constellation"
       "PROJECT_ARROKOTH":

@@ -4,6 +4,7 @@
 
 ### Added
 
+- Add Analemma (`project-analemma`) with day and night views of Comet reflected in a mountain lake and a matching illustration.
 - Expose Aurora's new project, release, decision, documentation and service status forms in the Comet tab.
 - Show local artwork previews in compatible Admin 2 editors.
 - Optionally show Comet reading or waving at the end of a chapter.

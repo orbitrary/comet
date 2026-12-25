@@ -1,6 +1,6 @@
 # Illustrations
 
-Each bundled drawing occupies a transparent 320 × 200 canvas with a red central shape, an orbital line and a small blue satellite. The [illustration catalog](../catalog/illustrations.json) lists searchable IDs, file paths and titles in English and German. See [Site artwork](Artwork.md) to add your own trusted SVGs without rebuilding the theme.
+Each bundled drawing occupies a transparent 320 × 200 canvas with an orbital line and a small blue satellite. Most subjects are red. In [Analemma](../assets/illustrations/project/analemma.svg), Comet wears a red scarf above two ripples. The [illustration catalog](../catalog/illustrations.json) lists searchable IDs, file paths and titles in English and German. See [Site artwork](Artwork.md) to add your own trusted SVGs without rebuilding the theme.
 
 ## Add an illustration to a page
 
@@ -74,6 +74,8 @@ An external image uses its embedded light colors. When loading an SVG with an im
 ## Draw an illustration
 
 Compare two drawings in the same series before sketching. Follow the [shape and color guidance](Comet-Designguide.md#small-illustrations) and use [the celestial objects source](../tools/illustrations/01-cosmos.cjs) as a structural example.
+
+For a [hand-drawn orbit like Analemma's](Comet-Designguide.md#celestial-pairs), supply the complete set of layers and go straight to step 3. For a numbered orbit, follow all three steps.
 
 1. Choose a numbered series file under [tools/illustrations/](../tools/illustrations/). Each entry contains a slug, English and German titles, orbit number 0–23, drawing, optional rotation and optional scale. A final placement object can set the subject's center (`x` and `y`, default 160 and 100) and the solid orbit (`path`) in canvas coordinates. Keep the orbit aligned with the waypoint and dotted trail.
 2. Draw the subject in local coordinates on a 120 × 120 stage using [the shared primitives](../tools/illustrations/primitives.cjs). Keep the silhouette recognizable on its own. The [orbit renderer](../tools/illustrations/orbits.cjs) places the subject on the larger canvas.

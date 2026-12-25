@@ -5,7 +5,7 @@ const root=path.resolve(__dirname,'../..')
 const paintings=[...require('./studio.cjs'),...require('./outer.cjs')]
 const catalog=name=>new Map(JSON.parse(fs.readFileSync(path.join(root,'catalog',name+'.json'),'utf8')).map(row=>[row.id,row]))
 const categories={
- Star:'Stern',Moon:'Mond',Constellation:'Sternbild',Asterism:'Asterismus',
+ Star:'Stern',Moon:'Mond',Constellation:'Sternbild',Asterism:'Asterismus','Solar path':'Sonnenbahn',
  'Kuiper belt object':'Kuipergürtelobjekt','Historical constellation':'Historisches Sternbild'
 }
 const heroes=catalog('hero'),images=catalog('illustrations'),seen=new Set()

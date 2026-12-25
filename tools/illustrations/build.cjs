@@ -21,10 +21,14 @@ for (const file of groups) {
     const [slug, title, title_de, track, shape, rotation=0, zoom=1, placement] = item
     const id = topic+'-'+slug
     if (!slugPattern.test(slug) || ids.has(id) || !title || !title_de || !category_de || labels.has(title)) throw Error('Verify labels: '+id)
-    if (!Number.isInteger(track) || track<0 || track>23) throw Error('Invalid orbit: '+id)
+    if (track!=='custom' && (!Number.isInteger(track) || track<0 || track>23)) throw Error('Invalid orbit: '+id)
+    if (track==='custom' && item.length!==5) throw Error('Custom layers use canvas coordinates: '+id)
     if (!Number.isFinite(rotation) || !Number.isFinite(zoom) || zoom<=0) throw Error('Invalid transform: '+id)
     if (!shape || shapes.has(shape)) throw Error('Missing or duplicate artwork: '+id)
     const svg = draw({title,track,shape,rotation,zoom,placement})
+    for (const layer of ['bahn', 'zeichen', 'satellit']) {
+      if (!svg.includes('data-layer="'+layer+'"')) throw Error('Missing '+layer+' layer: '+id)
+    }
     if (/(?:undefined|NaN|null|Infinity)/.test(svg)) throw Error('Check drawing: '+id)
     const rel = 'assets/illustrations/'+topic+'/'+slug+'.svg'
     files.set(rel,svg)

@@ -1,6 +1,6 @@
 # Celestial names
 
-Each of the 63 names pairs a panorama in two brightness modes with a small illustration. Use the same ID in `hero.art` for the [panorama](Hero.md) and `orb.art` for the [illustration](Illustrations.md) on a standard page. For example, `project-azimuth` selects Pyxis. The ID stays the same in every language.
+Each of the 64 names pairs a panorama in two brightness modes with a small illustration. Use the same ID in `hero.art` for the [panorama](Hero.md) and `orb.art` for the [illustration](Illustrations.md) on a standard page. For example, `project-azimuth` selects Pyxis. The ID stays the same in every language.
 
 Choose the name and artwork independently of any project purpose. The drawings interpret the names freely. Star positions and paths are schematic. Check name and domain availability before adopting a public identity.
 
@@ -58,6 +58,7 @@ Choose the name and artwork independently of any project purpose. The drawings i
 | **Perdita** | Moon | `project-pendulum` | [Day](../assets/hero/project/pendulum-light.svg) · [Night](../assets/hero/project/pendulum-dark.svg) · [Illustration](../assets/illustrations/project/pendulum.svg) |
 | **Asterism** | Asterism | `project-asterism` | [Day](../assets/hero/project/asterism-light.svg) · [Night](../assets/hero/project/asterism-dark.svg) · [Illustration](../assets/illustrations/project/asterism.svg) |
 | **Aegaeon** | Moon | `project-aegaeon` | [Day](../assets/hero/project/aegaeon-light.svg) · [Night](../assets/hero/project/aegaeon-dark.svg) · [Illustration](../assets/illustrations/project/aegaeon.svg) |
+| **Analemma** | Solar path | `project-analemma` | [Day](../assets/hero/project/analemma-light.svg) · [Night](../assets/hero/project/analemma-dark.svg) · [Illustration](../assets/illustrations/project/analemma.svg) |
 | **Antlia** | Constellation | `project-antlia` | [Day](../assets/hero/project/antlia-light.svg) · [Night](../assets/hero/project/antlia-dark.svg) · [Illustration](../assets/illustrations/project/antlia.svg) |
 | **Arrokoth** | Kuiper belt object | `project-arrokoth` | [Day](../assets/hero/project/arrokoth-light.svg) · [Night](../assets/hero/project/arrokoth-dark.svg) · [Illustration](../assets/illustrations/project/arrokoth.svg) |
 | **Hippocamp** | Moon | `project-hippocamp` | [Day](../assets/hero/project/hippocamp-light.svg) · [Night](../assets/hero/project/hippocamp-dark.svg) · [Illustration](../assets/illustrations/project/hippocamp.svg) |

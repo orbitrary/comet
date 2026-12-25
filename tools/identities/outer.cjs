@@ -8,6 +8,11 @@ module.exports = [
     de: "Ein kleiner blauer Mond leuchtet in einem dünnen Staubbogen jenseits der breiten Saturnringe."
   },
   {
+    id: 'analemma', title: 'Analemma', category: 'Solar path',
+    en: "A person in a red scarf looks into an alpine lake. Comet sits in the reflection with a matching scarf and a curled striped tail.",
+    de: "Eine Person mit rotem Schal blickt in einen Bergsee. Im Spiegelbild sitzt Comet mit dem gleichen Schal und einem geringelten, gestreiften Schwanz."
+  },
+  {
     id: 'antlia', title: 'Antlia', category: 'Constellation',
     en: "A feather hangs in a bell jar connected by a narrow pipe to the brass cylinder of an air pump.",
     de: "Unter einer Glasglocke schwebt eine Feder. Ein dünnes Rohr verbindet die Glocke mit dem Messingzylinder einer Luftpumpe."

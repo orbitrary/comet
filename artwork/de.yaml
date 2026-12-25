@@ -970,6 +970,10 @@ ORB_ART:
         TITLE: "Aegaeon"
         CATEGORY: "Himmelsnamen"
         ALT: "Ein kleiner blauer Mond leuchtet in einem dünnen Staubbogen jenseits der breiten Saturnringe."
+      "PROJECT_ANALEMMA":
+        TITLE: "Analemma"
+        CATEGORY: "Himmelsnamen"
+        ALT: "Eine Person mit rotem Schal blickt in einen Bergsee. Im Spiegelbild sitzt Comet mit dem gleichen Schal und einem geringelten, gestreiften Schwanz."
       "PROJECT_ANTLIA":
         TITLE: "Antlia"
         CATEGORY: "Himmelsnamen"
@@ -2339,6 +2343,8 @@ ORB_ART:
         CATEGORY: "Himmelsnamen"
       "PROJECT_AEGAEON":
         CATEGORY: "Himmelsnamen"
+      "PROJECT_ANALEMMA":
+        CATEGORY: "Himmelsnamen"
       "PROJECT_ANTLIA":
         CATEGORY: "Himmelsnamen"
       "PROJECT_ARROKOTH":
@@ -2849,6 +2855,8 @@ ORB_ART:
         CATEGORY: "Asterismus"
       "PROJECT_AEGAEON":
         CATEGORY: "Mond"
+      "PROJECT_ANALEMMA":
+        CATEGORY: "Sonnenbahn"
       "PROJECT_ANTLIA":
         CATEGORY: "Sternbild"
       "PROJECT_ARROKOTH":

@@ -84,6 +84,8 @@ Each [celestial name](IDENTITIES.md) connects a panorama to a smaller illustrati
 
 For individual scenes such as Antlia, keep the name, category and bilingual description in [identities/outer.cjs](../tools/identities/outer.cjs). Use the same short ID for the [panorama filename](../tools/hero/scenes/project/antlia.cjs) and the [illustration key](../tools/illustrations/outer.cjs). The builders add the `project-` prefix.
 
+The [Analemma reflection](../tools/hero/scenes/project/analemma.cjs) and illustration share [Comet's portrait](../tools/identities/analemma.cjs). The orbit leaves a gap for the scarf and cheek tufts. For a hand-drawn orbit, use `'custom'` in place of the orbit number and supply the `bahn`, `zeichen` and `satellit` layers on the full 320 × 200 canvas. The builder supplies the outer SVG and its accessible name.
+
 For pairs listed in [names.txt](../tools/identities/names.txt), edit both drawings in the matching file under [tools/identities/](../tools/identities/). The five source files are `bearing.cjs`, `spectra.cjs`, `seeds.cjs`, `voyage.cjs` and `apogee.cjs`. The [drawing helpers](../tools/identities/studio.cjs) interpret the colors and coordinates. Prefix the moving parts with `~`.
 
 For example, edit the `azimuth` entry in [bearing.cjs](../tools/identities/bearing.cjs) to work on Pyxis. Rebuild both drawings before updating the index. The index builder also writes the linked Markdown table.
