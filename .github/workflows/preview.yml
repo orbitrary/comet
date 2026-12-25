@@ -52,3 +52,5 @@ jobs:
           php: '8.5'
           grav: '2.2.48'
           child: 'true'
+      - name: Verify the offline atlas with both artwork sources
+        run: node comet/tools/atlas/check.cjs

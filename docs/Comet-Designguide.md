@@ -129,6 +129,8 @@ With Aurora installed beside Comet, run `node tools/atlas/build.cjs ../Aurora-Co
 
 The atlas keeps the two themes' drawings separate even when their paths match. For example, search for `flight-space-elevator` in each illustration collection. With Comet active, `orb_svg('illustrations', 'flight-space-elevator')` selects Comet's drawing. Use `orb_svg('aurora:illustrations', 'flight-space-elevator')` to select Aurora's drawing explicitly.
 
+Run `node tools/atlas/check.cjs` with both source checkouts present to exercise the generated atlas in a temporary directory. It switches collections twice and checks the grid, enlarged drawing, SVG download and copied Twig call against each original. The combined preview job runs this check after building the archives.
+
 The atlas discovers SVGs in [assets/profiles/](../assets/profiles/). To give a new profile a German display name, add its filename without the extension to `profileTitles` in the [atlas builder](../tools/atlas/build.cjs). Unlisted files use their ID as the title. Drawings with local SVG IDs use separate image documents so the grid and the enlarged preview can show the same drawing together.
 
 ## Review before publishing

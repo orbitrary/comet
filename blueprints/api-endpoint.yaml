@@ -27,6 +27,7 @@ form:
             header.orb.toc: {"type":"select","label":"ORB.UI.TABLE_OF_CONTENTS","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
             header.orb.edit: {"type":"text","label":"ORB.UI.EDIT_LINK","placeholder":""}
             header.orb.version: {"type":"text","label":"Version","placeholder":""}
+            header.orb.chapter_end: {"type":"select","label":"COMET.CHAPTER_END","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
             header.api.method: {"type":"select","label":"HTTP","default":"GET","options":{"GET":"GET","POST":"POST","PUT":"PUT","PATCH":"PATCH","DELETE":"DELETE","HEAD":"HEAD","OPTIONS":"OPTIONS"}}
             header.api.path: {"type":"text","label":"ORB.UI.PATH","placeholder":""}
             header.api.description: {"type":"textarea","label":"ORB.UI.DESCRIPTION","rows":4}

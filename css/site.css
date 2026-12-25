@@ -33,6 +33,9 @@
 @import "../../aurora/css/parts/components.css" layer(components);
 @import "../../aurora/css/parts/course.css" layer(components);
 @import "../../aurora/css/parts/publishing.css" layer(components);
+@import "../../aurora/css/parts/status.css" layer(components);
+@import "../../aurora/css/parts/projects.css" layer(components);
+@import "../../aurora/css/parts/reference.css" layer(components);
 @import "../../aurora/css/parts/versions.css" layer(components);
 @import "../../aurora/css/parts/modules.css" layer(components);
 @import "../../aurora/css/parts/plugins.css";
@@ -44,4 +47,5 @@
 @source "../../aurora/js";
 @source "../../aurora/available-classes.md";
 
+@source "../templates";
 @source "../available-classes.md";

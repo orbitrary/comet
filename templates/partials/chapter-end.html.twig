@@ -1,0 +1,10 @@
+{% set decorated = false %}
+{% for section in handbook.ancestors|merge([page]) %}
+  {% set setting = section.header.orb.chapter_end ?? '' %}
+  {% if setting is not same as('') %}{% set decorated = setting %}{% endif %}
+{% endfor %}
+{% if decorated %}
+  <div class="orb-no-print ms-auto mt-6 w-20 [&_svg]:w-full [&_svg]:h-auto" data-comet-chapter-end aria-hidden="true">
+    {{ orb_svg('poses',handbook.next ? 'read' : 'winken')|raw }}
+  </div>
+{% endif %}
