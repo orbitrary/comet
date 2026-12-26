@@ -29,6 +29,17 @@ for (const row of rows) {
   }
 }
 assert(catalogue.size, 'Empty panorama collection')
+// An unregistered drawing would otherwise leave the previous scene in place.
+const {load} = require('./plates/compose.cjs')
+for (const file of fs.readdirSync(path.join(__dirname, 'plates'))) {
+  if (!file.endsWith('.art')) continue
+  const family = path.basename(file, '.art')
+  const plates = load(family)
+  assert(plates.size, 'Empty drawing file ' + file)
+  for (const slug of plates.keys()) {
+    assert(files.has('assets/hero/' + family + '/' + slug + '-light.svg'), 'Unknown plate ' + family + '-' + slug)
+  }
+}
 // A reordered source must still publish each drawing under its declared family and slug.
 for (const [family, en, de, [slug, title]] of require('./frontier.cjs')) {
   const id = family + '-' + slug

@@ -547,9 +547,9 @@ ORB_ART:
         CATEGORY: "Viertel"
         ALT: "Die Sonne scheint durch die Bögen des Glashauses und durch die Wedel einer Palme."
       "DISTRICT_TRAM":
-        TITLE: "Talwärts"
+        TITLE: "Absturzstelle"
         CATEGORY: "Viertel"
-        ALT: "Eine rote Straßenbahn folgt den Schienen talwärts. Der Stromabnehmer berührt den Fahrdraht."
+        ALT: "Am Fuß eines Sandsteinmassivs liegt das Wrack eines Frachters. Eine geschwungene Spur führt von einer kleinen Siedlung zur Absturzstelle."
       "ROUTE_BIKE":
         TITLE: "Straße am Kap"
         CATEGORY: "Unterwegs"
@@ -673,7 +673,7 @@ ORB_ART:
       "COASTS_DRIFTWOOD_AERIAL":
         TITLE: "Treibholzantenne"
         CATEGORY: "Küsten"
-        ALT: "Ein blauer Empfänger sitzt in der Astgabel eines Stücks Treibholz, das als Antenne dient."
+        ALT: "Eine blaue Antenne ist direkt an der Astgabel des Treibholzes befestigt und sendet ein Signal über das Ufer."
       "COASTS_DUNE_BREACH":
         TITLE: "Durchbruch in den Dünen"
         CATEGORY: "Küsten"
@@ -1121,7 +1121,7 @@ ORB_ART:
       "SUMMITS_CLIFF_HARP":
         TITLE: "Harfe an der Felswand"
         CATEGORY: "Gipfel"
-        ALT: "Die Saiten einer scharlachroten Harfe überspannen eine Felsspalte im Gebirge."
+        ALT: "Eine rote Harfe ist in die Felswand eingelassen. Über den Tannen glitzern ihre Saiten im Licht."
       "SUMMITS_CRATER_HUT":
         TITLE: "Hütte in der Caldera"
         CATEGORY: "Gipfel"
@@ -1141,7 +1141,7 @@ ORB_ART:
       "SUMMITS_SKY_HOOK":
         TITLE: "Der Himmelshaken"
         CATEGORY: "Gipfel"
-        ALT: "Ein Seilzug lässt eine rote Kiste in ein Bergtal hinab."
+        ALT: "Über einem Bergtal formt der Wind eine Wolke im Abendlicht zu einem Haken."
       "SUMMITS_TERMINATOR_COL":
         TITLE: "Sattel an der Taggrenze"
         CATEGORY: "Gipfel"
@@ -1266,6 +1266,78 @@ ORB_ART:
         TITLE: "Samen in geringer Schwerkraft"
         CATEGORY: "Wildnis"
         ALT: "Samen lösen sich aus einer roten Kapsel und gleiten im Wind über einen Hang."
+      "ANOMALIES_IRIS":
+        TITLE: "Gruß vom Asteroiden"
+        CATEGORY: "Anomalien"
+        ALT: "Comet zwinkert durch den gläsernen Helm und winkt im Raumanzug von einem kleinen Asteroiden. Der blaue Punkt kreist um einen roten Planeten."
+      "ANOMALIES_TIDE_CLOCK":
+        TITLE: "Die Gezeitenuhr"
+        CATEGORY: "Anomalien"
+        ALT: "Vier Mondphasen sitzen auf einem dunklen Ring im Wasser. Der lange Zeiger weist zum roten Vollmond."
+      "ANOMALIES_UPDRAFT":
+        TITLE: "Der umgekehrte Wasserfall"
+        CATEGORY: "Anomalien"
+        ALT: "Aus einem Kratersee steigen Tropfen in einem Bogen zur schwebenden Felseninsel hinauf. Oben speisen sie einen Bach zwischen den Bäumen."
+      "ANOMALIES_DOUBLE_HELIX":
+        TITLE: "Sternenhelix"
+        CATEGORY: "Anomalien"
+        ALT: "Ein roter und ein blauer Staubstrom winden sich über einen Kraterrand. An den Kreuzungen entzünden sich Sterne."
+      "ANOMALIES_ARCHIVE":
+        TITLE: "Sternenwurzeln"
+        CATEGORY: "Anomalien"
+        ALT: "Ein Baum steht im Gegenlicht einer roten Sonne. Unter der Erde umschließen seine leuchtenden Wurzeln kleine Planeten."
+      "ANOMALIES_SEQUENCE":
+        TITLE: "Ringsprung"
+        CATEGORY: "Anomalien"
+        ALT: "Ein glühender Komet durchquert drei versetzte Ringe. Sein Schweif zieht eine helle Spur über die dunkle Ebene."
+      "ANOMALIES_CURTAINS":
+        TITLE: "Polarfalten"
+        CATEGORY: "Anomalien"
+        ALT: "Grünblaue Lichtschleier hängen in langen Falten über dem Fjord. Ihr heller Saum spiegelt sich zwischen den dunklen Ufern."
+      "ANOMALIES_NULL":
+        TITLE: "Nullpunkt"
+        CATEGORY: "Anomalien"
+        ALT: "Zwischen zwei aufeinander gerichteten Kristallspitzen schwebt eine rote Lichtkugel. Gesteinssplitter stehen mitten im Fall still."
+      "ANOMALIES_EXCHANGE":
+        TITLE: "Auf dem Sternenstrom"
+        CATEGORY: "Anomalien"
+        ALT: "Ein Schiff mit roten Segeln gleitet über eine Spur aus Sternenstaub. In den Segeln leuchten Sternbilder."
+      "ANOMALIES_STEPS":
+        TITLE: "Sternenschmiede"
+        CATEGORY: "Anomalien"
+        ALT: "Über einem terrassenförmigen Vulkan wirbelt die Glut zu einer Spiralgalaxie. Lava fließt über die Felssimse ins Tal."
+      "ANOMALIES_DROP":
+        TITLE: "Tropfenzeit"
+        CATEGORY: "Anomalien"
+        ALT: "In einem schwebenden Wassertropfen steht die Landschaft kopf. Unter der roten Sonne breiten sich Ringe auf dem See aus."
+      "ANOMALIES_RIFT":
+        TITLE: "Scherbenwelt"
+        CATEGORY: "Anomalien"
+        ALT: "Ein glühender Riss teilt die Eiskruste eines Planeten. Schollen und Geröll ziehen in einem weiten Bogen davon."
+      "ANOMALIES_RESONANCE":
+        TITLE: "Glutnebel"
+        CATEGORY: "Anomalien"
+        ALT: "In einem kosmischen Nebel leuchten junge Sterne zwischen korallenroten Gaswolken und blauen Staubschleiern."
+      "ANOMALIES_HOURGLASS":
+        TITLE: "Sand der Zeit"
+        CATEGORY: "Anomalien"
+        ALT: "Zwei Wirbel aus Sternenstaub bilden eine Sanduhr. An der engsten Stelle wechselt der Staub von Rot zu Blau."
+      "ANOMALIES_OPPOSITE":
+        TITLE: "Gegenstadt"
+        CATEGORY: "Anomalien"
+        ALT: "Zwei Städte wachsen von gegenüberliegenden Horizonten aufeinander zu. Zwischen ihren Türmen zieht eine Fähre an der roten Sonne vorbei."
+      "ANOMALIES_SPECTRUM":
+        TITLE: "Lichtfächer"
+        CATEGORY: "Anomalien"
+        ALT: "In einer schwebenden Kristallnadel bricht sich ein Lichtstrahl. Seine Farben ziehen als breite Bögen über den Horizont."
+      "ANOMALIES_INSIDE":
+        TITLE: "Innenwelt"
+        CATEGORY: "Anomalien"
+        ALT: "Im Inneren einer hohlen Welt krümmen sich Berge und Wälder um eine rote Sonne. Ein Fluss mündet in einen kleinen See."
+      "ANOMALIES_FOLD":
+        TITLE: "Raumfalte"
+        CATEGORY: "Anomalien"
+        ALT: "Vor einer roten Sonne knickt die Landschaft wie gefaltetes Papier ab. Ein blauer Fluss folgt der scharfen Kante bis ins Tal."
     ILLUSTRATIONS:
       "COSMOS_SATURN":
         TITLE: "Ringplanet"

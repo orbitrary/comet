@@ -26,8 +26,9 @@ function addScene(dir, en, de, [id, title, title_de, alt, alt_de, ink, layer, ac
   library.add(dir, id, en, de, title, title_de, alt, alt_de, [{layer, action}], dark => stage(ink, {dark, draw}))
 }
 
-for (const scene of require('./project.cjs')) addScene('project', 'Celestial names', 'Himmelsnamen', scene)
+require('./project.cjs')(library)
 for (const entry of require('./frontier.cjs')) addScene(...entry)
 for (const scene of require('./tidal.cjs')) addScene('tidal', 'Tidal studies', 'Gezeiten', scene)
 require('./scenes.cjs')(library)
+require('./anomalies/index.cjs')(library)
 library.save()

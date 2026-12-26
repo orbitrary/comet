@@ -1,26 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Daphnis">
   <g data-layer="bahn">
-    <path d="M160 100C-2 2 38 139 143 133C185 131 249 119 269 86" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="104" cy="130" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
-    <g transform="translate(79 158) scale(0.8)">
+    <path d="M90 81Q84 79 78 82C-5 116 49 159 99 137M235 95Q243 91 253 78" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="78" cy="82" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    <g transform="translate(64 39) scale(0.8)">
     <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
     </g>
-    <circle cx="231" cy="50" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
+    <circle cx="254" cy="145" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
   </g>
   <g data-layer="zeichen">
-    <g transform="translate(160 100)">
-    <g transform="rotate(0 0 0)">
+    <g transform="translate(160 100) scale(0.99)">
+    <g transform="rotate(-16 0 0)">
     <g transform="translate(-60 -60)">
-    <circle cx="81" cy="37" r="33" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
-<path d="M5 89L115 38M17 107L119 61" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="56" cy="77" r="17" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
-<circle cx="56" cy="77" r="12" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
+    <g transform="rotate(0 60 60)">
+    <path d="M-7 42C16 6 59-7 100 10.5C42.5 2 25 42-7 42Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M-7 50C24 50 41 17 84 17C103 17 117 23.5 127 33C108 33 104 45 90 45C78.4 45 74 36 60 36C36 36 40 61 17 61C6.5 61-2 55.8-7 50Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    </g>
+    <g transform="rotate(180 60 60)">
+    <path d="M-7 42C16 6 59-7 100 10.5C42.5 2 25 42-7 42Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M-7 50C24 50 41 17 84 17C103 17 117 23.5 127 33C108 33 104 45 90 45C78.4 45 74 36 60 36C36 36 40 61 17 61C6.5 61-2 55.8-7 50Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    </g>
+    <circle cx="60" cy="60" r="17.7" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
+    <path d="M48 58Q60 63 72 58" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
     </g>
     </g>
   </g>
   <g data-layer="satellit">
-    <path d="M269 86Q279 67 268 53" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".6 7"/>
-    <circle cx="268" cy="53" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
+    <path d="M253 78Q272 56 251 43" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".6 7"/>
+    <circle cx="251" cy="43" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
   </g>
 </svg>

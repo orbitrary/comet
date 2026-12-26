@@ -1,4 +1,5 @@
 // Static SVG attributes for publishing. Optional, scoped CSS when the art is embedded inline.
+const {compose}=require('./plates/compose.cjs')
 const fs=require('node:fs'),path=require('node:path')
 const root=path.resolve(__dirname,'../..')
 const escape=x=>x.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;')
@@ -7,6 +8,8 @@ const motion={
  glide:['transform:translate(6px,-3px)',17],
  drift:['transform:translate(-5px,3px)',17],
  rise:['transform:translateY(-3px)',24],
+ // Hide the droplets before resetting them below their starting position.
+ upstream:[{'42%':'opacity:0;transform:translateY(-11px)','58%':'opacity:0;transform:translateY(11px)'},8],
  lift:['transform:translateY(-5px)',14],
  wash:['transform:translateX(4px)',13],
  sail:['transform:translateX(-8px)',24],
@@ -16,6 +19,7 @@ const motion={
  turn:['transform:rotate(3deg)',17,'50% 50%'],
  sway:['transform:rotate(1.7deg)',12,'50% 100%'],
  hang:['transform:rotate(-4deg)',12,'50% 0%'],
+ pendulum:['transform:rotate(5deg)',12,'4% 0%'],
  pan:['transform:rotate(-8deg)',19,'50% 50%'],
  swing:['transform:rotate(5deg)',9,'50% 0%'],
  flicker:['transform:scale(1.07,.95)',7,'50% 100%'],
@@ -34,7 +38,9 @@ function animation(prefix,key,scope,body,track) {
  if(!effect||!Number.isFinite(time)||time<=0||!body.includes('data-layer="'+layer+'"'))throw Error(key+' motion '+layer)
  const tag=prefix+'-'+key+'-'+(action||layer)
  const rule=(origin?'transform-box:fill-box;transform-origin:'+origin+';':'')+'animation:'+tag+' '+time+'s ease-in-out infinite'
- return '@keyframes '+tag+'{50%{'+effect+'}}\n'+
+ const stops=typeof effect==='string'?{'50%':effect}:effect
+ const frames=Object.entries(stops).map(([time,style])=>time+'{'+style+'}').join('')
+ return '@keyframes '+tag+'{'+frames+'}\n'+
   '.hero-motion '+scope+' [data-layer="'+layer+'"]{'+rule+'}\n'
 }
 function collection(prefix,colors) {
@@ -52,7 +58,7 @@ function collection(prefix,colors) {
   families.set(dir,[category,category_de])
   if(only&&id!==only)return
   if(rows.some(a=>a.id===id)||![category,category_de,title,title_de,alt,alt_de].every(x=>x))throw Error(id)
-  if(!tracks.length||new Set(tracks.map(t=>t.layer)).size!==tracks.length)throw Error(id+' motion layers')
+  if((draw&&!tracks.length)||new Set(tracks.map(t=>t.layer)).size!==tracks.length)throw Error(id+' motion layers')
   const file='assets/hero/'+dir+'/'+slug
   const data={id,title,title_de,category,category_de,path:file+'-light.svg',dark:file+'-dark.svg',alt,alt_de}
   if(only&&(data.path!==previous[slot].path||data.dark!==previous[slot].dark))throw Error('Changed asset path: '+id)
@@ -61,7 +67,8 @@ function collection(prefix,colors) {
    const scope='[data-orb-hero="'+key+'"]'
    const map=colors[+dark]
    const styles=new Set()
-   const body=draw(dark).replace(/(fill|stroke)="(#[\dA-F]{6})"/gi,(m,k,raw)=>{
+   const picture=compose(dir,slug,dark,draw,tracks)
+   const body=picture.body.replace(/(fill|stroke)="(#[\dA-F]{6})"/gi,(m,k,raw)=>{
     const token=map[raw.toUpperCase()]
     if(!token)return m
     styles.add(scope+' [data-'+k+'="'+token+'"]{'+k+':var(--orb-'+token+','+raw+')}') 
@@ -70,7 +77,7 @@ function collection(prefix,colors) {
    if(!body||/undefined|NaN|Infinity|<script|<image|<svg/.test(body))throw Error(key+' drawing')
    const style='<style>\n@supports (color: var(--orb-test)) {\n'+[...styles].join('\n')+'\n}\n'+
     '@media screen and (prefers-reduced-motion:no-preference){\n'+
-    tracks.map(track=>animation(prefix,key,scope,body,track)).join('')+'}\n</style>\n'
+    picture.tracks.map(track=>animation(prefix,key,scope,body,track)).join('')+'}\n</style>\n'
    const svg='<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="'+escape(alt)+'"><title>'+escape(title)+'</title>\n'+style+'<g data-orb-hero="'+key+'">\n'+body+'\n</g>\n</svg>'
    write(dark?data.dark:data.path,svg)
   }

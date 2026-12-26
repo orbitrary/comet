@@ -20,6 +20,11 @@ module.exports = function addScenes(library) {
       if (dir === 'project' && !pair) throw Error('Missing celestial name: ' + slug)
       const labels = pair ? [pair.title, pair.title, pair.en, pair.de]
         : [scene.title, scene.title_de, scene.alt, scene.alt_de]
+      // A caption-only entry has its complete drawing and motion in the family plate.
+      if (!draw) {
+        library.add(dir, slug, ...category, ...labels, [], null)
+        continue
+      }
       library.add(dir, slug, ...category, ...labels, tracks, dark => stage(ink, {
         dark,
         draw: colors => '<g transform="scale(2)">\n' + draw(colors) + '\n</g>'

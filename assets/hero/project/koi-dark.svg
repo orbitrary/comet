@@ -8,34 +8,55 @@
 [data-orb-hero="project-koi-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
 }
 @media screen and (prefers-reduced-motion:no-preference){
-@keyframes comet-project-koi-dark-track{50%{transform:translate(5px,-1px)}}
-.hero-motion [data-orb-hero="project-koi-dark"] [data-layer="breath"]{animation:comet-project-koi-dark-track 15s ease-in-out infinite}
+@keyframes comet-project-koi-dark-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="project-koi-dark"] [data-layer="scene-light"]{animation:comet-project-koi-dark-glide 17s ease-in-out infinite}
 }
 </style>
 <g data-orb-hero="project-koi-dark">
 <g data-layer="himmel">
 <rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
 </g>
-<circle cx="931" cy="198" r="88" fill="#FF5041" data-fill="primary"/>
-<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M896 71L1045 93L1133 151L995 140Z M995 140L964 206"/>
-<circle cx="896" cy="71" r="4" fill="#FFF9EF" data-fill="text-primary"/>
-<circle cx="1045" cy="93" r="4" fill="#FFF9EF" data-fill="text-primary"/>
-<circle cx="1133" cy="151" r="3" fill="#FFF9EF" data-fill="text-primary"/>
-<g transform="translate(995 140) rotate(0) scale(10)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
-<path fill="#293E66" d="M0 373Q574 356 789 310Q1003 271 1200 348V440H0Z"/>
-<g data-layer="breath">
-<path fill="#071221" d="M774 292Q800 228 858 225L890 189L895 223Q941 227 978 269L1005 287Q990 292 973 282Q895 232 812 293Z"/>
-
-
-<path fill="#A4BFDF" d="M873 242Q923 233 965 272Q917 254 873 242Z"/>
-
-
-<circle cx="960" cy="259" r="3" fill="#A4BFDF"/>
+<g transform="scale(2)"><circle cx="462" cy="104" r="53" fill="#FF5041" data-fill="primary"/>
+<path fill="#B93445" d="M417 132Q480 145 513 90A53 53 0 0 1 417 132Z"/>
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M479 99L504 60L548 36L579 66L504 60L445 24L548 36"/>
+<circle cx="445" cy="24" r="2.4" fill="#FFF9EF" data-fill="text-primary"/>
+<circle cx="548" cy="36" r="2.1" fill="#FFF9EF" data-fill="text-primary"/>
+<circle cx="579" cy="66" r="2.4" fill="#FFF9EF" data-fill="text-primary"/>
+<g transform="translate(504 60) rotate(0) scale(0.68)"><g transform="translate(0 0) rotate(0) scale(13)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(0 0) rotate(0) scale(6)"><path fill="#101D33" data-fill="background-secondary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g></g>
+<path fill="#293E66" d="M0 193Q286 176 340 187Q502 164 600 123V220H0Z"/>
+<path fill="#1B3255" d="M0 205C224 191 321 150 449 160Q542 172 600 141V220Z"/>
+<path fill="#A4BFDF" d="M226 196C306 162 414 164 462 129Q437 155 403 158L421 158L347 182Z"/>
+<path fill="#0E233E" d="M0 215C225 187 288 160 400 179Q503 190 600 155V220H0Z"/>
+<path fill="#071221" d="M0 220Q332 153 490 196Q562 218 600 193V220H0Z"/>
+<path fill="#395988" d="M339 189Q417 162 532 202Q427 183 339 189"/>
+<g data-layer="scene-light">
+<path fill="#071221" d="M387 161Q389 125 419 111Q428 103 428 88Q448 88 451 102Q478 99 516 126L529 127Q537 132 508 134Q476 118 449 126L470 140Q449 143 428 132Q406 139 400 158L408 167L383 159L367 163L380 151Z"/>
 </g>
 
-<path fill="#1B3255" d="M0 383Q520 409 797 280Q811 320 1008 295Q1118 270 1200 268V440H0Z"/>
-<path fill="#A4BFDF" d="M576 364Q748 287 837 279L807 294L876 290L754 326Z"/>
-<path fill="#0E233E" d="M0 399Q596 372 923 346T1200 317V440H0Z"/>
-<path fill="#071221" d="M0 425Q750 338 1200 406V440H0Z"/>
+<g data-layer="scene-light">
+<path fill="#A4BFDF" d="M414 135Q447 104 484 120L512 133Q475 119 449 126L430 125Z"/>
+</g>
+
+<g data-layer="scene-light">
+<path fill="none" stroke="#395988" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M511 123Q517 127 528 127Q537 132 508 134"/>
+</g>
+
+<g data-layer="scene-light">
+<path fill="#76B8FF" data-fill="accent" d="M385 157Q390 130 423 109Q409 124 403 137Z"/>
+</g>
+
+<g data-layer="scene-light">
+<circle cx="504" cy="125" r="2.1" fill="#FFF9EC"/>
+</g>
+
+<g data-layer="scene-light">
+<g transform="translate(396 154) rotate(0) scale(6)"><path fill="#FFF9EC" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<g data-layer="scene-light">
+<circle cx="384" cy="132" r="2.4" fill="#101D33" data-fill="background-secondary"/>
+</g>
+
+<path fill="#A4BFDF" d="M317 175Q372 150 369 140L378 152L378 144L387 158L401 152L418 161L405 161L435 174Q378 158 317 175Z"/></g>
 </g>
 </svg>

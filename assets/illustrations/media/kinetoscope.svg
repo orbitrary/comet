@@ -1,32 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Kinetoscope drum">
   <g data-layer="bahn">
     <g transform="translate(320 0) scale(-1 1)">
-    <path d="M160 100C106 84 54 115 45 136C33 164 112 149 161 122Q207 97 229 76" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="45" cy="136" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
-    <g transform="translate(83 62) scale(0.8)">
+    <path d="M53 109C38 89 61 69 99 66M233 104C252 120 259 140 245 151" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="99" cy="66" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    <g transform="translate(66 148) scale(0.8)">
     <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
     </g>
-    <circle cx="243" cy="119" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
+    <circle cx="255" cy="72" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
+    <circle cx="53" cy="109" r="2.6" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
     </g>
   </g>
   <g data-layer="zeichen">
-    <g transform="translate(160 100) scale(1.017)">
-    <g transform="rotate(0 0 0)">
+    <g transform="translate(160 100) scale(0.986)">
+    <g transform="rotate(-9 0 0)">
     <g transform="translate(-60 -60)">
-    <g transform="translate(0.5 -3)">
-    <g transform="rotate(-7 60 60)">
-    <ellipse cx="60" cy="29" rx="55" ry="17" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
-    <path d="M5 30H115V76Q81 102 5 80Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
-    <ellipse cx="60" cy="29" rx="43" ry="10" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
-    <path d="M7 36Q48 62 113 37" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M17 49v18" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M36 55v18" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M60 57v18" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M84 55v18" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M103 49v18" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="53" y="84" width="14" height="20" rx="2" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
-    <ellipse cx="60" cy="106" rx="38" ry="8" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <ellipse cx="60" cy="109" rx="35" ry="7" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <rect x="53" y="78" width="14" height="31" rx="2" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M5 25H115V80C105 102 15 102 5 80Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <ellipse cx="60" cy="25" rx="55" ry="18" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <ellipse cx="60" cy="24" rx="44" ry="10" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <path d="M5 26C10 50 110 50 115 26" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(15 40.52)">
+    <rect x="-2.6" y="3" width="5.2" height="13" rx="2.6" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
     </g>
+    <g transform="translate(30 44.12)">
+    <rect x="-2.6" y="3" width="5.2" height="13" rx="2.6" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    </g>
+    <g transform="translate(45 46.28)">
+    <rect x="-2.6" y="3" width="5.2" height="13" rx="2.6" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    </g>
+    <g transform="translate(60 47)">
+    <rect x="-2.6" y="3" width="5.2" height="13" rx="2.6" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    </g>
+    <g transform="translate(75 46.28)">
+    <rect x="-2.6" y="3" width="5.2" height="13" rx="2.6" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    </g>
+    <g transform="translate(90 44.12)">
+    <rect x="-2.6" y="3" width="5.2" height="13" rx="2.6" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    </g>
+    <g transform="translate(105 40.52)">
+    <rect x="-2.6" y="3" width="5.2" height="13" rx="2.6" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    </g>
+    <g transform="translate(19 62.2)">
+    <rect x="-8" y="0" width="16" height="20" rx="2.5" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <circle cx="0" cy="14" r="3.5" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    </g>
+    <g transform="translate(39.5 68.05)">
+    <rect x="-8" y="0" width="16" height="20" rx="2.5" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <circle cx="0" cy="11" r="3.5" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    </g>
+    <g transform="translate(60 70)">
+    <rect x="-8" y="0" width="16" height="20" rx="2.5" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <circle cx="0" cy="6" r="3.5" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    </g>
+    <g transform="translate(80.5 68.05)">
+    <rect x="-8" y="0" width="16" height="20" rx="2.5" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <circle cx="0" cy="11" r="3.5" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    </g>
+    <g transform="translate(101 62.2)">
+    <rect x="-8" y="0" width="16" height="20" rx="2.5" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <circle cx="0" cy="14" r="3.5" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
     </g>
     </g>
     </g>
@@ -34,8 +67,8 @@
   </g>
   <g data-layer="satellit">
     <g transform="translate(320 0) scale(-1 1)">
-    <path d="M229 76C274 25 218 30 242 61Q259 79 277 42" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".6 7"/>
-    <circle cx="277" cy="42" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
+    <path d="M245 151Q237 157 218 154" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".6 7"/>
+    <circle cx="218" cy="154" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
     </g>
   </g>
 </svg>

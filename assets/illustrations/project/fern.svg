@@ -1,34 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Aludra">
   <g data-layer="bahn">
-    <g transform="translate(320 0) scale(-1 1)">
-    <path d="M160 100C73 148 23 119 63 87C101 55 229 38 270 85" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="63" cy="87" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
-    <g transform="translate(76 154) scale(0.8)">
+    <path d="M99 103C57 122 22 74 66 66Q79 63 89 65Q99 66 105 68M213 115Q229 122 243 128" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="89" cy="65" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    <g transform="translate(80 154) scale(0.8)">
     <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
     </g>
-    <circle cx="226" cy="161" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
-    </g>
+    <circle cx="233" cy="55" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
   </g>
   <g data-layer="zeichen">
-    <g transform="translate(160 100)">
-    <g transform="rotate(0 0 0)">
+    <g transform="translate(161 96) scale(1.02)">
+    <g transform="rotate(4 0 0)">
     <g transform="translate(-60 -60)">
-    <circle cx="80" cy="38" r="35" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
-<g transform="translate(86 31) scale(1.6)">
-    <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <path d="M4 115C18 91 45 69 84 41Q54 75 13 119Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M24 96Q-1 75 12 38Q39 67 24 96ZM44 78Q28 46 48 22Q58 47 44 78ZM61 60Q55 30 74 14Q77 39 61 60Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M24 100Q55 79 92 96Q53 117 24 100ZM47 80Q68 58 112 62Q78 88 47 80ZM68 58Q90 39 114 44Q101 56 68 58Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <g transform="translate(94 21) scale(1.7)">
+    <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
     </g>
-<path d="M7 111L30 92L30 48L42 73L55 30L58 65L103 51L63 81L92 78L52 98Z" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
-<g transform="translate(22 29) scale(0.9)">
-    <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
-    </g>
+    <circle cx="115" cy="9" r="4" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
+    <circle cx="29" cy="24" r="4" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
     </g>
     </g>
     </g>
   </g>
   <g data-layer="satellit">
-    <g transform="translate(320 0) scale(-1 1)">
-    <path d="M270 85Q285 105 255 125" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".6 7"/>
-    <circle cx="255" cy="125" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
-    </g>
+    <path d="M243 128Q284 137 277 110" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".6 7"/>
+    <circle cx="277" cy="110" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
   </g>
 </svg>

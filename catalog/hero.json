@@ -1497,14 +1497,14 @@
   },
   {
     "id": "district-tram",
-    "title": "Down the avenue",
-    "title_de": "Talwärts",
+    "title": "Crash site",
+    "title_de": "Absturzstelle",
     "category": "Districts",
     "category_de": "Viertel",
     "path": "assets/hero/district/tram-light.svg",
     "dark": "assets/hero/district/tram-dark.svg",
-    "alt": "A scarlet tram follows two tracks downhill. Its pantograph meets the overhead line.",
-    "alt_de": "Eine rote Straßenbahn folgt den Schienen talwärts. Der Stromabnehmer berührt den Fahrdraht."
+    "alt": "A wrecked freighter rests beneath a sandstone ridge. A winding track leads from a small settlement to the crash site.",
+    "alt_de": "Am Fuß eines Sandsteinmassivs liegt das Wrack eines Frachters. Eine geschwungene Spur führt von einer kleinen Siedlung zur Absturzstelle."
   },
   {
     "id": "route-bike",
@@ -1844,8 +1844,8 @@
     "category_de": "Küsten",
     "path": "assets/hero/coasts/driftwood-aerial-light.svg",
     "dark": "assets/hero/coasts/driftwood-aerial-dark.svg",
-    "alt": "A blue receiver sits at the fork of a driftwood aerial.",
-    "alt_de": "Ein blauer Empfänger sitzt in der Astgabel eines Stücks Treibholz, das als Antenne dient."
+    "alt": "A blue antenna fastened to a forked branch sends a signal across the shore.",
+    "alt_de": "Eine blaue Antenne ist direkt an der Astgabel des Treibholzes befestigt und sendet ein Signal über das Ufer."
   },
   {
     "id": "coasts-dune-breach",
@@ -3076,8 +3076,8 @@
     "category_de": "Gipfel",
     "path": "assets/hero/summits/cliff-harp-light.svg",
     "dark": "assets/hero/summits/cliff-harp-dark.svg",
-    "alt": "The strings of a scarlet harp bridge an alpine cleft.",
-    "alt_de": "Die Saiten einer scharlachroten Harfe überspannen eine Felsspalte im Gebirge."
+    "alt": "A scarlet harp is set into the cliff face. Light glints on its strings above the pines.",
+    "alt_de": "Eine rote Harfe ist in die Felswand eingelassen. Über den Tannen glitzern ihre Saiten im Licht."
   },
   {
     "id": "summits-crater-hut",
@@ -3131,8 +3131,8 @@
     "category_de": "Gipfel",
     "path": "assets/hero/summits/sky-hook-light.svg",
     "dark": "assets/hero/summits/sky-hook-dark.svg",
-    "alt": "A cable hoist lowers a red crate into a mountain valley.",
-    "alt_de": "Ein Seilzug lässt eine rote Kiste in ein Bergtal hinab."
+    "alt": "A windblown cloud curls into a hook above a mountain valley at sunset.",
+    "alt_de": "Über einem Bergtal formt der Wind eine Wolke im Abendlicht zu einem Haken."
   },
   {
     "id": "summits-terminator-col",
@@ -3474,5 +3474,203 @@
     "dark": "assets/hero/wilds/wind-borne-seeds-dark.svg",
     "alt": "Seeds spill from a red pod and ride the air above a windswept hillside.",
     "alt_de": "Samen lösen sich aus einer roten Kapsel und gleiten im Wind über einen Hang."
+  },
+  {
+    "id": "anomalies-iris",
+    "title": "Greetings from an asteroid",
+    "title_de": "Gruß vom Asteroiden",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/iris-light.svg",
+    "dark": "assets/hero/anomalies/iris-dark.svg",
+    "alt": "Wearing a spacesuit, Comet winks through the glass helmet and waves from a little asteroid. The blue dot orbits a red planet.",
+    "alt_de": "Comet zwinkert durch den gläsernen Helm und winkt im Raumanzug von einem kleinen Asteroiden. Der blaue Punkt kreist um einen roten Planeten."
+  },
+  {
+    "id": "anomalies-tide-clock",
+    "title": "Tide clock",
+    "title_de": "Die Gezeitenuhr",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/tide-clock-light.svg",
+    "dark": "assets/hero/anomalies/tide-clock-dark.svg",
+    "alt": "Four lunar phases mark a dark ring standing in the water. A long hand points to the red full moon.",
+    "alt_de": "Vier Mondphasen sitzen auf einem dunklen Ring im Wasser. Der lange Zeiger weist zum roten Vollmond."
+  },
+  {
+    "id": "anomalies-updraft",
+    "title": "The reversed waterfall",
+    "title_de": "Der umgekehrte Wasserfall",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/updraft-light.svg",
+    "dark": "assets/hero/anomalies/updraft-dark.svg",
+    "alt": "A column of drops rises from a crater lake to a floating island and feeds a brook between the trees.",
+    "alt_de": "Aus einem Kratersee steigen Tropfen in einem Bogen zur schwebenden Felseninsel hinauf. Oben speisen sie einen Bach zwischen den Bäumen."
+  },
+  {
+    "id": "anomalies-double-helix",
+    "title": "Stellar helix",
+    "title_de": "Sternenhelix",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/double-helix-light.svg",
+    "dark": "assets/hero/anomalies/double-helix-dark.svg",
+    "alt": "A red and a blue dust stream twist above a crater rim. Stars flare at the crossings.",
+    "alt_de": "Ein roter und ein blauer Staubstrom winden sich über einen Kraterrand. An den Kreuzungen entzünden sich Sterne."
+  },
+  {
+    "id": "anomalies-archive",
+    "title": "Star roots",
+    "title_de": "Sternenwurzeln",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/archive-light.svg",
+    "dark": "assets/hero/anomalies/archive-dark.svg",
+    "alt": "A tree stands against a red sun. Below the ground its luminous roots cradle small planets.",
+    "alt_de": "Ein Baum steht im Gegenlicht einer roten Sonne. Unter der Erde umschließen seine leuchtenden Wurzeln kleine Planeten."
+  },
+  {
+    "id": "anomalies-sequence",
+    "title": "Ring jump",
+    "title_de": "Ringsprung",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/sequence-light.svg",
+    "dark": "assets/hero/anomalies/sequence-dark.svg",
+    "alt": "A glowing comet passes through three staggered rings, leaving a bright trail over a dark plain.",
+    "alt_de": "Ein glühender Komet durchquert drei versetzte Ringe. Sein Schweif zieht eine helle Spur über die dunkle Ebene."
+  },
+  {
+    "id": "anomalies-curtains",
+    "title": "Polar folds",
+    "title_de": "Polarfalten",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/curtains-light.svg",
+    "dark": "assets/hero/anomalies/curtains-dark.svg",
+    "alt": "Blue and green curtains of light hang in long folds above a fjord. Their luminous hem reflects between the dark shores.",
+    "alt_de": "Grünblaue Lichtschleier hängen in langen Falten über dem Fjord. Ihr heller Saum spiegelt sich zwischen den dunklen Ufern."
+  },
+  {
+    "id": "anomalies-null",
+    "title": "Null point",
+    "title_de": "Nullpunkt",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/null-light.svg",
+    "dark": "assets/hero/anomalies/null-dark.svg",
+    "alt": "A red sphere hovers between two crystal tips. Fragments of rock hang in midair.",
+    "alt_de": "Zwischen zwei aufeinander gerichteten Kristallspitzen schwebt eine rote Lichtkugel. Gesteinssplitter stehen mitten im Fall still."
+  },
+  {
+    "id": "anomalies-exchange",
+    "title": "On the star river",
+    "title_de": "Auf dem Sternenstrom",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/exchange-light.svg",
+    "dark": "assets/hero/anomalies/exchange-dark.svg",
+    "alt": "A ship with red sails glides along a river of stardust. Constellations shine in its sails.",
+    "alt_de": "Ein Schiff mit roten Segeln gleitet über eine Spur aus Sternenstaub. In den Segeln leuchten Sternbilder."
+  },
+  {
+    "id": "anomalies-steps",
+    "title": "Star forge",
+    "title_de": "Sternenschmiede",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/steps-light.svg",
+    "dark": "assets/hero/anomalies/steps-dark.svg",
+    "alt": "Embers spiral into a galaxy above a terraced volcano. Lava spills over the ledges into the valley.",
+    "alt_de": "Über einem terrassenförmigen Vulkan wirbelt die Glut zu einer Spiralgalaxie. Lava fließt über die Felssimse ins Tal."
+  },
+  {
+    "id": "anomalies-drop",
+    "title": "Time in a drop",
+    "title_de": "Tropfenzeit",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/drop-light.svg",
+    "dark": "assets/hero/anomalies/drop-dark.svg",
+    "alt": "A suspended drop holds an upside-down reflection of the shore and its red sun. Ripples spread across the lake below.",
+    "alt_de": "In einem schwebenden Wassertropfen steht die Landschaft kopf. Unter der roten Sonne breiten sich Ringe auf dem See aus."
+  },
+  {
+    "id": "anomalies-rift",
+    "title": "A world in pieces",
+    "title_de": "Scherbenwelt",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/rift-light.svg",
+    "dark": "assets/hero/anomalies/rift-dark.svg",
+    "alt": "A glowing rift splits the icy crust of a planet. Slabs of ice and rock drift away in a long arc.",
+    "alt_de": "Ein glühender Riss teilt die Eiskruste eines Planeten. Schollen und Geröll ziehen in einem weiten Bogen davon."
+  },
+  {
+    "id": "anomalies-resonance",
+    "title": "Ember nebula",
+    "title_de": "Glutnebel",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/resonance-light.svg",
+    "dark": "assets/hero/anomalies/resonance-dark.svg",
+    "alt": "Young stars shine through an opening between coral clouds of gas and blue veils of dust in a cosmic nebula.",
+    "alt_de": "In einem kosmischen Nebel leuchten junge Sterne zwischen korallenroten Gaswolken und blauen Staubschleiern."
+  },
+  {
+    "id": "anomalies-hourglass",
+    "title": "Sands of time",
+    "title_de": "Sand der Zeit",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/hourglass-light.svg",
+    "dark": "assets/hero/anomalies/hourglass-dark.svg",
+    "alt": "Two clouds of stardust form an hourglass. The dust changes from red to blue at the narrow waist.",
+    "alt_de": "Zwei Wirbel aus Sternenstaub bilden eine Sanduhr. An der engsten Stelle wechselt der Staub von Rot zu Blau."
+  },
+  {
+    "id": "anomalies-opposite",
+    "title": "The city above",
+    "title_de": "Gegenstadt",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/opposite-light.svg",
+    "dark": "assets/hero/anomalies/opposite-dark.svg",
+    "alt": "Two cities grow toward one another from opposite horizons. A ferry crosses the red sun between their towers.",
+    "alt_de": "Zwei Städte wachsen von gegenüberliegenden Horizonten aufeinander zu. Zwischen ihren Türmen zieht eine Fähre an der roten Sonne vorbei."
+  },
+  {
+    "id": "anomalies-spectrum",
+    "title": "Fan of light",
+    "title_de": "Lichtfächer",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/spectrum-light.svg",
+    "dark": "assets/hero/anomalies/spectrum-dark.svg",
+    "alt": "A beam of light splits inside a floating crystal needle. Its colors arc across the horizon.",
+    "alt_de": "In einer schwebenden Kristallnadel bricht sich ein Lichtstrahl. Seine Farben ziehen als breite Bögen über den Horizont."
+  },
+  {
+    "id": "anomalies-inside",
+    "title": "Inner world",
+    "title_de": "Innenwelt",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/inside-light.svg",
+    "dark": "assets/hero/anomalies/inside-dark.svg",
+    "alt": "Mountains and forests curve around a red sun inside a hollow world. A river empties into a small lake.",
+    "alt_de": "Im Inneren einer hohlen Welt krümmen sich Berge und Wälder um eine rote Sonne. Ein Fluss mündet in einen kleinen See."
+  },
+  {
+    "id": "anomalies-fold",
+    "title": "Fold in space",
+    "title_de": "Raumfalte",
+    "category": "Anomalies",
+    "category_de": "Anomalien",
+    "path": "assets/hero/anomalies/fold-light.svg",
+    "dark": "assets/hero/anomalies/fold-dark.svg",
+    "alt": "A landscape bends like folded paper in front of a red sun. A blue river follows the crease into the valley.",
+    "alt_de": "Vor einer roten Sonne knickt die Landschaft wie gefaltetes Papier ab. Ein blauer Fluss folgt der scharfen Kante bis ins Tal."
   }
 ]

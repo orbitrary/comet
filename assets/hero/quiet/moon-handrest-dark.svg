@@ -15,11 +15,31 @@
 <g data-layer="himmel">
 <rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
 </g>
-<g transform="scale(2)">
-<circle cx="343" cy="103" r="1.1" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(381 68) rotate(0) scale(5)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="529" cy="38" r="1.2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="554" cy="94" r="1.3" fill="#FFF9EF" data-fill="text-primary"/><circle cx="568" cy="82" r="1" fill="#FFF9EF" data-fill="text-primary"/><circle cx="465" cy="90" r="64" fill="#0B1429"/><path fill="#FF5041" data-fill="primary" d="M433 34.57A64 64 0 1 0 514.03 131.14A64 64 0 0 1 433 34.57Z"/><path fill="none" stroke="#6D536F" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M439 31.52A64 64 0 0 1 518 125.87"/><g data-layer="light">
+<g transform="scale(2)"><circle cx="343" cy="103" r="1.1" fill="#FFF9EF" data-fill="text-primary"/>
+<g transform="translate(381 68) rotate(0) scale(5)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="529" cy="38" r="1.2" fill="#FFF9EF" data-fill="text-primary"/>
+<circle cx="554" cy="94" r="1.3" fill="#FFF9EF" data-fill="text-primary"/>
+<circle cx="568" cy="82" r="1" fill="#FFF9EF" data-fill="text-primary"/>
+<circle cx="465" cy="90" r="64" fill="#0B1429"/>
+<path fill="#3B3159" d="M423 64Q436 43 463 39Q447 47 438 64ZM440 74L450 70L453 79L446 84Z"/>
+<circle cx="496" cy="52" r="3" fill="#484B84"/>
+<circle cx="488" cy="44" r="2" fill="#3B3159"/>
+<path fill="#FF5041" data-fill="primary" d="M433 34.57A64 64 0 1 0 514.03 131.14A64 64 0 0 1 433 34.57Z"/>
+<path fill="none" stroke="#6D536F" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M439 31.52A64 64 0 0 1 518 125.87"/>
+<g data-layer="light">
 <g transform="translate(537 67) rotate(0) scale(5.3)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(545 61) rotate(0) scale(2.1)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
 </g>
-<path fill="#3B3159" d="M0 189Q250 181 345 166Q436 152 513 169L600 148V220H0Z"/><path fill="#2D2446" d="M0 207Q241 183 373 182T600 169V220H0Z"/><path fill="#1B1630" d="M69 220L370 190 439 180 473 178 525 183 600 166V220Z"/><path fill="#0F0F21" d="M187 220L393 195 452 180 489 186 546 181 600 189V220Z"/><path fill="#484B84" d="M314 220L437 190 458 185 473 185 416 206Z"/><path fill="#0F0F21" d="M426 189L447 171 474 163 485 169 493 182 477 191Z"/><path fill="#76B8FF" data-fill="accent" d="M429 187L447 171 474 163 456 180Z"/><path fill="#C2B6D7" d="M433 184L447 171 474 163 454 173Z"/><path fill="#2D2446" d="M474 163L488 171 493 183 486 180Z"/><path fill="#0F0F21" d="M460 191L493 181 537 188Z"/>
-</g>
+<path fill="#3B3159" d="M0 202Q308 160 382 155L475 180L600 136V220H0Z"/>
+<path fill="#2D2446" d="M0 209Q334 172 417 178L490 185L600 163V220Z"/>
+<path fill="#1B1630" d="M0 220L359 181L411 184L479 168L600 179V220Z"/>
+<path fill="#0F0F21" d="M130 220L342 198L397 200L433 174L491 167L527 189L600 186V220Z"/>
+<path fill="#484B84" d="M264 220L420 187L450 170L424 194Z"/>
+<path fill="#76B8FF" data-fill="accent" d="M407 193L445 164L477 159L495 173L507 194L458 189Z"/>
+<path fill="#688DB3" d="M454 181L477 159L493 170L507 194L463 186Z"/>
+<path fill="#C2B6D7" d="M409 191L445 164L477 159L454 166L439 179L440 171Z"/>
+<path fill="#091729" d="M430 200L468 183L497 188L523 196L600 178V220H505L482 201Z"/>
+<path fill="none" stroke="#FF9973" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M443 164L478 159L491 169"/>
+<g transform="translate(533 195) rotate(0) scale(0.45)"><path fill="#1B1630" d="M-21 0L-13-10L4-13L17-8L22 0Z"/><path fill="#2D2446" d="M-21 0L-13-10L4-13L-4-7Z"/><path fill="#0F0F21" d="M-11 0L11-5L8-10L17-8L22 0Z"/></g>
+<g transform="translate(404 197) rotate(0) scale(0.3)"><path fill="#1B1630" d="M-21 0L-13-10L4-13L17-8L22 0Z"/><path fill="#2D2446" d="M-21 0L-13-10L4-13L-4-7Z"/><path fill="#0F0F21" d="M-11 0L11-5L8-10L17-8L22 0Z"/></g></g>
 </g>
 </svg>

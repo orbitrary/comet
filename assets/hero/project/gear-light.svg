@@ -3,31 +3,45 @@
 @supports (color: var(--orb-test)) {
 [data-orb-hero="project-gear-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
 [data-orb-hero="project-gear-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
-[data-orb-hero="project-gear-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
+[data-orb-hero="project-gear-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
 [data-orb-hero="project-gear-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
+[data-orb-hero="project-gear-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
 }
 @media screen and (prefers-reduced-motion:no-preference){
-@keyframes comet-project-gear-light-drift{50%{transform:translate(-5px,3px)}}
-.hero-motion [data-orb-hero="project-gear-light"] [data-layer="breath"]{animation:comet-project-gear-light-drift 17s ease-in-out infinite}
+@keyframes comet-project-gear-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="project-gear-light"] [data-layer="scene-light"]{animation:comet-project-gear-light-wash 13s ease-in-out infinite}
 }
 </style>
 <g data-orb-hero="project-gear-light">
 <g data-layer="himmel">
 <rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
 </g>
-<path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M546 349Q751 39 1199 91M635 90Q897 68 1178 303"/>
-<circle cx="894" cy="133" r="68" fill="#F33E2E" data-fill="primary"/>
-<g data-layer="breath">
-<circle cx="973" cy="148" r="39" fill="#1559E9" data-fill="accent"/>
-
-
-<path fill="#F2F4FF" d="M950 118Q978 129 986 184L998 178Q1006 103 950 118Z"/>
+<g transform="scale(2)"><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M284 162Q360 20 597 44M309 26Q457 22 588 133"/>
+<circle cx="323" cy="112" r="2.2" fill="#101D33" data-fill="text-primary"/>
+<circle cx="539" cy="99" r="2.1" fill="#101D33" data-fill="text-primary"/>
+<g transform="translate(566 62) rotate(0) scale(4.7)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="394" cy="51" r="1.4" fill="#101D33" data-fill="text-primary"/>
+<circle cx="438" cy="66" r="44" fill="#F33E2E" data-fill="primary"/>
+<path fill="#C73532" d="M399 87Q452 101 482 62A44 44 0 0 1 399 87"/>
+<path fill="#FB8B69" d="M395 60Q431 70 474 45L477 52L451 62L421 70Z"/>
+<circle cx="484" cy="81" r="31" fill="#FFF9EF" data-fill="background-secondary"/>
+<circle cx="484" cy="81" r="28" fill="#1559E9" data-fill="accent"/>
+<path fill="#F2F4FF" d="M466 61Q506 75 497 106A28 28 0 0 0 466 61"/>
+<g data-layer="scene-light">
+<g transform="translate(464 69) rotate(0) scale(0.86)"><g transform="translate(0 0) rotate(0) scale(13)"><path fill="#FFF9EC" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><g transform="translate(0 0) rotate(0) scale(6)"><path fill="#FFF9EF" data-fill="background-secondary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g></g>
 </g>
 
-<path fill="#D3D7E2" d="M0 359L629 329L804 206L918 295L1075 173L1200 225V440H0Z"/>
-<path fill="#8A9EBB" d="M0 398L510 325L698 362L804 206L816 317L935 331L1008 260L1111 248L1200 222V440H0Z"/>
-<path fill="#546282" d="M0 415L702 290L864 372L910 322L913 440H0Z"/>
-<path fill="#24304E" d="M0 423L707 371L854 414L924 440H0Z M934 440L965 299L1011 252L1043 311L1200 253V440Z"/>
-<path fill="#F2F4FF" d="M910 322L923 413L965 299L931 440H913Z"/>
+<path fill="#D3D7E2" d="M0 184L323 151L409 92L457 134L535 99L600 123V220H0Z"/>
+<path fill="#8A9EBB" d="M0 196L353 155L409 92L415 129L469 154L512 131L600 93V220H0Z"/>
+<path fill="#F2F4FF" d="M346 142L409 92L380 128L392 121L374 139L363 136Z"/>
+<path fill="#546282" d="M0 206L348 129L419 158L453 204L494 130L521 148L600 101V220H0Z"/>
+<path fill="#24304E" d="M0 218L253 191L347 196L412 176L450 220L478 175L552 165L600 125V220H0Z"/>
+<path fill="#97B1D7" d="M287 199L414 164L456 214L398 181Z"/>
+<path fill="#D3D7E2" d="M408 146L449 176L500 126L478 169L470 220H423L440 204Z"/>
+<path fill="#F2F4FF" d="M408 146L444 183L450 217L474 166L500 126L456 187L450 176Z"/>
+<g data-layer="scene-light">
+<path fill="#1559E9" data-fill="accent" d="M445 184L450 191L465 170L451 209Z"/>
+</g>
+</g>
 </g>
 </svg>

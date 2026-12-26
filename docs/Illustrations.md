@@ -46,6 +46,8 @@ For text and gallery modules, a valid local `image` takes priority. Use `alt` fo
 
 The [celestial names](IDENTITIES.md) share their IDs with matching panoramas. For a state message or a mascot, use the separate [state and pose catalogs](States.md).
 
+The illustration can interpret the name from a different angle. [Daphnis](../assets/illustrations/project/keyframe.svg) follows the rippled edge of a ring, while [Umbriel](../assets/illustrations/project/archive.svg) shows a watchful figure on a moon. Choose `project-keyframe` or `project-archive` respectively.
+
 ## Place an illustration in a template
 
 Embed a trusted drawing in Twig to use the page palette. This example hides a decorative picture from assistive technology.
@@ -70,6 +72,8 @@ The cuts inside the main shape use the paper color. On a card, match that color 
 ~~~
 
 An external image uses its embedded light colors. When loading an SVG with an image element, set `alt` in the page language. For decoration, use `alt=""`. The catalog's `title` and `title_de` describe the subject. Replace a generic label with a specific description if the picture conveys additional information.
+
+The cables in [Field telegraph cable](../assets/illustrations/messages/relay-spool.svg) use `--orb-accent` and pass behind the nearer mast. The center of [Black hole](../assets/illustrations/cosmos/black-hole.svg) stays dark even when a palette uses light text on its primary color. For a custom dark center, set `--orb-black-hole-core` on the surrounding element. It falls back to `--color-black-hole-core` and then `#0A1426`. The eclipse continues to use `--orb-on-primary`.
 
 ## Draw an illustration
 

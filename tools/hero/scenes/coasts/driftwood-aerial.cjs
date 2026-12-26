@@ -5,8 +5,8 @@ const {E, G, L, P, ripple, star} = require('../../brush.cjs')
 module.exports = {
   title: 'Aerial of driftwood',
   title_de: 'Treibholzantenne',
-  alt: 'A blue receiver sits at the fork of a driftwood aerial.',
-  alt_de: 'Ein blauer Empfänger sitzt in der Astgabel eines Stücks Treibholz, das als Antenne dient.',
+  alt: 'A blue antenna fastened to a forked branch sends a signal across the shore.',
+  alt_de: 'Eine blaue Antenne ist direkt an der Astgabel des Treibholzes befestigt und sendet ein Signal über das Ufer.',
   ink: 'clay',
   tracks: [{layer: 'pulse', effect: 'opacity:.62', seconds: 11}],
   draw({a, b, dark, h, m, n, r, v, w}) {

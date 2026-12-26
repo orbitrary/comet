@@ -9,21 +9,45 @@
 @media screen and (prefers-reduced-motion:no-preference){
 @keyframes comet-cosmos-pulsar-light-pulse{50%{opacity:.79}}
 .hero-motion [data-orb-hero="cosmos-pulsar-light"] [data-layer="feld"]{animation:comet-cosmos-pulsar-light-pulse 11s ease-in-out infinite}
+@keyframes comet-cosmos-pulsar-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="cosmos-pulsar-light"] [data-layer="scene-light"]{animation:comet-cosmos-pulsar-light-pulse 11s ease-in-out infinite}
 }
 </style>
 <g data-orb-hero="cosmos-pulsar-light">
 <g data-layer="himmel">
 <rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
 </g>
-<g data-layer="himmel">
+<g transform="scale(2)"><g transform="scale(.5)"><g data-layer="himmel">
 <g transform="translate(745 103) rotate(0) scale(6)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="813" cy="256" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="1058" cy="82" r="2" fill="#101D33" data-fill="text-primary"/><circle cx="1095" cy="196" r="3" fill="#1559E9" data-fill="accent"/><circle cx="732" cy="270" r="2.4" fill="#1559E9" data-fill="accent"/>
-</g>
-<g data-layer="feld">
+</g></g>
+<path fill="#CBC0D9" d="M0 205Q258 180 362 167C448 151 521 98 600 122V220H0Z"/>
+<path fill="#F0E9F7" d="M219 194C333 163 451 177 600 108Q483 168 219 194Z"/>
+<path fill="#8D80AD" d="M0 205Q181 179 409 183Q535 182 600 131V220H0Z"/>
+<path fill="#948CC3" d="M236 220C329 178 539 206 599 133Q577 184 463 192T382 220Z"/>
+<path fill="#534069" d="M0 204Q176 162 380 203Q510 229 600 162V220H0Z"/>
+<path fill="#262040" d="M0 220Q107 177 343 207T600 171V220Z"/>
+<path fill="#1559E9" data-fill="accent" d="M268 220Q350 176 435 181Q367 180 307 220Z"/>
+<path fill="none" stroke="#948CC3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M341 201Q392 166 480 168M490 167L511 165"/>
+<path fill="none" stroke="#948CC3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M383 162C329 63 427 8 472 63M443 123C517 194 576 107 512 46" stroke-dasharray="1.5 4"/>
+<g transform="translate(-32 -3) scale(1.06) rotate(0)"><g transform="scale(.5)"><g data-layer="feld">
 <g transform="translate(912 190) rotate(41) scale(1)"><g transform="translate(25 0) rotate(0) scale(1)"><ellipse rx="31" ry="43" stroke="#465778" stroke-width="2" fill="none"/></g><g transform="translate(-25 0) rotate(0) scale(1)"><ellipse rx="31" ry="43" stroke="#465778" stroke-width="2" fill="none"/></g><g transform="translate(35 0) rotate(0) scale(1)"><ellipse rx="43" ry="56" stroke="#465778" stroke-width="2" fill="none"/></g><g transform="translate(-35 0) rotate(0) scale(1)"><ellipse rx="43" ry="56" stroke="#465778" stroke-width="2" fill="none"/></g><g transform="translate(45 0) rotate(0) scale(1)"><ellipse rx="55" ry="69" stroke="#465778" stroke-width="2" fill="none"/></g><g transform="translate(-45 0) rotate(0) scale(1)"><ellipse rx="55" ry="69" stroke="#465778" stroke-width="2" fill="none"/></g><path fill="#1559E9" data-fill="accent" d="M0 0L-14 -165H14L0 0L14 165H-14Z"/><circle cx="0" cy="0" r="36" fill="#F33E2E" data-fill="primary"/><path fill="none" stroke="#FB8B69" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M-23 -4Q-20 -21 -7 -23"/></g>
-</g>
-<g data-layer="rand">
-<path fill="#CBC0D9" d="M0 423Q504 376 835 330T1200 320V440H0Z"/><path fill="#8D80AD" d="M0 423Q641 349 931 348T1200 328V440H0Z"/><path fill="#534069" d="M0 426Q433 322 795 382T1200 342V440H0Z"/><path fill="#262040" d="M0 417Q351 365 742 419T1200 379V440H0Z"/>
+</g></g></g>
+<g data-layer="scene-light">
+<path fill="#C0F2F1" d="M394 162L439 115L399 166ZM465 85L511 25L515 28Z"/>
 </g>
 
+<g data-layer="scene-light">
+<path fill="#FFCA91" d="M440 94Q446 76 464 83L450 83Z"/>
+</g>
+
+<g data-layer="scene-light">
+<g transform="translate(451 89) rotate(0) scale(6.2)"><path fill="#FFF9EC" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<circle cx="404" cy="45" r="3.3" fill="#1559E9" data-fill="accent"/>
+<circle cx="501" cy="154" r="3.8" fill="#1559E9" data-fill="accent"/>
+<circle cx="388" cy="109" r="1.8" fill="#FB8B69"/>
+<circle cx="519" cy="130" r="2.1" fill="#FB8B69"/>
+<g transform="translate(344 92) rotate(0) scale(3.5)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g></g>
 </g>
 </svg>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Shooting star">
   <g data-layer="bahn">
-    <path d="M160 100C45 152 50 177 103 154C164 127 202 58 253 51" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M87 130C51 156 59 173 103 154M239 54Q245 52 253 51" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
     <circle cx="103" cy="154" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
     <g transform="translate(55 95) scale(0.8)">
     <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
@@ -8,16 +8,18 @@
     <circle cx="247" cy="133" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
   </g>
   <g data-layer="zeichen">
-    <g transform="translate(160 100)">
-    <g transform="rotate(2 0 0)">
+    <g transform="translate(161 99) scale(1.03)">
+    <g transform="rotate(1 0 0)">
     <g transform="translate(-60 -60)">
-    <path d="M14 54 115 3 65 107A36 36 0 1 1 14 54Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
-    <circle cx="34" cy="84" r="21" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
-    <g transform="translate(34 84) scale(1.4)">
-    <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M28 57C49 25 86 9 127 4Q64 25 44 66ZM44 65Q83 19 127 13Q85 31 56 81ZM52 87Q91 43 118 33Q85 63 61 100Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <g transform="rotate(-14 40 76)">
+    <path d="M37 33Q40 26 44 34L54 56L79 59Q86 60 81 66L62 83L67 108Q68 115 61 112L40 100L18 112Q11 115 13 107L18 83L0 66Q-5 60 2 59L27 56Z" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M37 33Q40 26 44 34L54 56L79 59Q86 60 81 66L62 83L67 108Q68 115 61 112L40 100L18 112Q11 115 13 107L18 83L0 66Q-5 60 2 59L27 56Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M19 68L34 66L40 53" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <path d="M42 61 84 32M57 77 71 56" fill="none" stroke="#FFFEFA" style="stroke:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M3 43 57 16M80 105 107 49" fill="none" stroke="#F33E2E" style="stroke:var(--orb-primary,var(--color-primary,#F33E2E))" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(91 81) scale(1.2)">
+    <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
+    </g>
     </g>
     </g>
     </g>

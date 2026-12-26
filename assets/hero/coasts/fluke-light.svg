@@ -8,25 +8,51 @@
 }
 @media screen and (prefers-reduced-motion:no-preference){
 @keyframes comet-coasts-fluke-light-wash{50%{transform:translateX(4px)}}
-.hero-motion [data-orb-hero="coasts-fluke-light"] [data-layer="wellen"]{animation:comet-coasts-fluke-light-wash 13s ease-in-out infinite}
+.hero-motion [data-orb-hero="coasts-fluke-light"] [data-layer="scene-light"]{animation:comet-coasts-fluke-light-wash 13s ease-in-out infinite}
 }
 </style>
 <g data-orb-hero="coasts-fluke-light">
 <g data-layer="himmel">
 <rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
 </g>
-<g data-layer="licht">
-<circle cx="923" cy="245" r="88" fill="#F33E2E" data-fill="primary"/><circle cx="741" cy="156" r="2.7" fill="#101D33" data-fill="text-primary"/><g transform="translate(1120 127) rotate(0) scale(7)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="695" cy="243" r="2" fill="#101D33" data-fill="text-primary"/>
-</g>
-<g data-layer="wasser">
-<path fill="#BACDE7" d="M0 364Q443 355 671 323T1200 307V440H0Z"/><path fill="#7294BB" d="M0 374Q313 363 712 332C880 320 964 358 1200 314V440H0Z"/>
-</g>
-<g data-layer="fluke">
+<g transform="scale(2)"><circle cx="469" cy="112" r="62" fill="#F33E2E" data-fill="primary"/>
+<g transform="translate(357 90) rotate(0) scale(4)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="535" cy="48" r="1.2" fill="#101D33" data-fill="text-primary"/>
+<circle cx="379" cy="44" r="1.6" fill="#1559E9" data-fill="accent"/>
+<path fill="#BACDE7" d="M0 192L289 161L349 133L413 133L461 156L520 147L561 126L600 123V220H0Z"/>
+<path fill="#6389B3" d="M315 151L349 133L383 139L394 148L361 141Z"/>
+<path fill="#7294BB" d="M0 185C198 213 379 142 462 151Q537 159 600 145V220H0Z"/>
+<path fill="#E9F1F8" d="M300 176Q376 145 480 156L506 164L425 159L441 163L395 160Z"/>
+<g transform="translate(-95 -36) scale(1.22) rotate(0)"><g transform="scale(.5)"><g data-layer="fluke">
 <g transform="translate(928 322) rotate(-12) scale(1)"><path fill="#172B46" d="M-24 0Q-16 -43 -58 -54Q-97 -64 -108 -98C-72 -90 -30 -102 -3 -71Q23 -102 96 -110C88 -81 68 -64 42 -54Q16 -39 19 0Z"/><path fill="none" stroke="#E9F1F8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M-1 -67Q-6 -54 -1 -26M4 -68Q37 -91 76 -96"/><circle cx="96" cy="-67" r="6" fill="#1559E9" data-fill="accent"/><circle cx="109" cy="-82" r="3.8" fill="#1559E9" data-fill="accent"/><circle cx="95" cy="-101" r="2" fill="#1559E9" data-fill="accent"/></g>
-</g>
-<g data-layer="wellen">
-<path fill="#7294BB" d="M607 339Q796 340 874 307Q907 290 959 311Q1025 335 1200 319V440H607Z"/><path fill="none" stroke="#E9F1F8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M719 337Q834 328 886 305Q914 295 950 310T1045 327"/><path fill="none" stroke="#E9F1F8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M817 331Q898 297 935 315"/><path fill="#36577F" d="M0 357C466 412 633 331 827 355C946 370 1003 330 1200 326V440H0Z"/><path fill="#172B46" d="M0 407C235 327 529 435 821 390C1040 356 1034 408 1200 366V440H0Z"/>
+</g></g></g>
+<path fill="#36577F" d="M0 196Q200 212 371 179Q474 147 522 167Q561 175 600 164V220H0Z"/>
+<g data-layer="scene-light">
+<path fill="#E9F1F8" d="M306 190C358 186 451 138 526 166Q554 177 591 170Q557 183 516 169Q473 155 431 167L449 164L381 182L407 173Z"/>
 </g>
 
+<g data-layer="scene-light">
+<path fill="#C0F2F1" d="M384 166Q425 160 440 150L434 157Q444 155 450 147L449 156Q471 146 493 160L471 157L407 169Z"/>
+</g>
+
+<g data-layer="scene-light">
+<circle cx="434" cy="145" r="2.3" fill="#E9F1F8"/>
+</g>
+
+<g data-layer="scene-light">
+<circle cx="425" cy="149" r="1.1" fill="#E9F1F8"/>
+</g>
+
+<g data-layer="scene-light">
+<circle cx="482" cy="149" r="1.7" fill="#E9F1F8"/>
+</g>
+
+<path fill="#172B46" d="M0 214C211 194 238 225 381 201Q539 178 600 154V220H0Z"/>
+<path fill="#6389B3" d="M116 204Q246 191 398 194Q246 201 201 198Z"/>
+<g data-layer="scene-light">
+<path fill="#FB8B69" d="M401 191L469 183L495 183L476 186L534 182L467 189Z"/>
+</g>
+
+<path fill="#1559E9" data-fill="accent" d="M313 220L416 211L519 193L444 213Z"/></g>
 </g>
 </svg>
