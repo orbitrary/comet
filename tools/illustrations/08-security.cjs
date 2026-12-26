@@ -1,10 +1,15 @@
 'use strict'
-const {R,W,p,l,dot,disc,oval,ring,box,transform,g,tr,rep,gear}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,oval,ring,box,transform,g,tr,rep,gear,star}=require('./primitives.cjs')
 module.exports=['Access and protection','Zugang und Schutz',[
   ['shield','Protected','Geschützt',22,
     p('M60 4Q81 18 108 19V49Q108 94 60 116Q12 94 12 49V19Q39 18 60 4Z')+l('M34 57 53 76 86 41',9),-6],
   ['key','Key','Schlüssel',11,
-    disc(35,60,35)+p('M65 48H114L122 58V70H111V83H96V71H89V79H78V70H65Z')+dot(25,60,11),-39],
+    disc(15,60,21)+disc(32,44,20)+disc(32,76,20)+disc(39,60,20)+
+    box(42,50,87,20,5)+box(58,44,10,32,3)+
+    p('M87 64H128V90H115V80H105V89H90Z')+
+    star(26,60,18)+dot(26,60,7)+
+    l('M76 57H119',4)+l('M10 49Q6 51 5 56M27 33Q32 30 37 33',3.5),-37,1.04,
+    {x:161,y:97,path:'M49 150C67 140 70 105 99 94M243 88Q260 87 272 73'}],
   ['fingerprint','Fingerprint','Fingerabdruck',11,
     l('M25 21C51-4 93 5 105 38M12 82C17 62 8 44 31 26Q42 18 55 18M68 19Q98 25 99 59Q100 71 109 79M23 95Q30 76 29 57C30 24 79 16 87 53Q89 76 102 91M35 105Q44 78 42 57C43 37 74 34 75 58Q76 86 92 103M48 110Q55 86 54 60C54 52 63 52 63 60Q64 88 78 111M60 114L62 99',6,R),-10],
   ['safe','Safe','Tresor',10,

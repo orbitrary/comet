@@ -9,21 +9,36 @@
 @media screen and (prefers-reduced-motion:no-preference){
 @keyframes comet-flight-sailplane-dark-track{50%{transform:translate(5px,-1px)}}
 .hero-motion [data-orb-hero="flight-sailplane-dark"] [data-layer="flug"]{animation:comet-flight-sailplane-dark-track 15s ease-in-out infinite}
+@keyframes comet-flight-sailplane-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="flight-sailplane-dark"] [data-layer="scene-light"]{animation:comet-flight-sailplane-dark-pulse 11s ease-in-out infinite}
 }
 </style>
 <g data-orb-hero="flight-sailplane-dark">
 <g data-layer="himmel">
 <rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
 </g>
-<g data-layer="himmel">
+<g transform="scale(2)"><g transform="scale(.5)"><g data-layer="himmel">
 <circle cx="921" cy="195" r="90" fill="#FF5041" data-fill="primary"/><g transform="translate(690 177) rotate(0) scale(7)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="848" cy="95" r="2" fill="#FFF9EF" data-fill="text-primary"/><circle cx="1096" cy="146" r="2.7" fill="#FFF9EF" data-fill="text-primary"/>
-</g>
-<g data-layer="flug">
-<path fill="none" stroke="#A1B6D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M625 335C715 243 836 359 1080 271C1232 214 1141 105 1022 182" stroke-dasharray="4 7"/><g transform="translate(959 191) rotate(-23) scale(1)"><path fill="#FFF9EF" data-fill="text-primary" d="M-105 -6Q-102 -14 -72 -11L-28 -9L32 -85L43 -85L6 -8L74 -4L90 -27L100 -27L91 -2L105 1L92 3L101 26L91 26L74 5L5 9L46 92H34L-30 9L-84 6Q-104 3 -105 -6Z"/><path fill="#76B8FF" data-fill="accent" d="M-81 -9H-49Q-43 -4 -47 1H-79Z"/><path fill="none" stroke="#97C8D6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M-97 -4H-71M-8 -7L40 -6"/></g>
-</g>
-<g data-layer="berge">
-<path fill="#254758" d="M0 359L519 352L666 301L710 310L766 285L837 333L962 308L1081 326L1200 266V440H0Z"/><path fill="#163844" d="M0 397L435 377L701 327L828 336L938 360L1002 331L1200 314V440H0Z"/><path fill="#0F273B" d="M0 374L385 354L744 390L973 369L1200 329V440H0Z"/><path fill="#061923" d="M0 409L432 376L798 432L1200 364V440H0Z"/>
+</g></g>
+<path fill="#254758" d="M0 184L241 163L332 128L366 154L409 132L477 155L529 140L600 110V220H0Z"/>
+<path fill="#163844" d="M0 201L223 169L317 149L343 158L399 148L465 169L496 168L600 119V220H0Z"/>
+<path fill="#97C8D6" d="M246 160L332 128L359 148L333 136L332 146L320 139ZM375 150L409 132L430 139L407 138L394 148L396 141Z"/>
+<path fill="#0F273B" d="M0 192L247 172L374 173L451 183L535 166L600 128V220H0Z"/>
+<path fill="#235570" d="M139 220L324 196L419 179L456 182L406 188L468 196L371 220Z"/>
+<path fill="#97C8D6" d="M357 220L424 203L400 190L450 180L414 190L436 204L408 220Z"/>
+<path fill="#061923" d="M0 207L204 191L373 183L396 192L285 204L365 208L213 220H0ZM418 220L463 198L507 195L600 143V220Z"/>
+<g transform="translate(523 195) rotate(0) scale(0.31)"><path fill="#061923" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(538 184) rotate(0) scale(0.25)"><path fill="#061923" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(544 182) rotate(0) scale(0.14)"><path fill="#061923" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(569 170) rotate(0) scale(0.36)"><path fill="#061923" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(583 164) rotate(0) scale(0.17)"><path fill="#061923" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(595 169) rotate(0) scale(0.47)"><path fill="#061923" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g>
+<g data-layer="scene-light">
+<g transform="translate(458 168) rotate(-2) scale(0.89)"><path fill="#FFF9EC" d="M-50 0Q-16-2 4-2L50-1L14 0L29 1L-14 3L-4 .5Z"/></g>
 </g>
 
+<g data-layer="scene-light">
+<g transform="translate(299 119) rotate(-4) scale(0.95)"><path fill="#97C8D6" d="M-50 0Q-16-2 4-2L50-1L14 0L29 1L-14 3L-4 .5Z"/></g>
+</g>
+
+<g transform="translate(-42 -7) scale(1.065) rotate(0)"><g transform="scale(.5)"><g data-layer="flug">
+<path fill="none" stroke="#A1B6D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M625 335C715 243 836 359 1080 271C1232 214 1141 105 1022 182" stroke-dasharray="4 7"/><g transform="translate(959 191) rotate(-23) scale(1)"><path fill="#FFF9EF" data-fill="text-primary" d="M-105 -6Q-102 -14 -72 -11L-28 -9L32 -85L43 -85L6 -8L74 -4L90 -27L100 -27L91 -2L105 1L92 3L101 26L91 26L74 5L5 9L46 92H34L-30 9L-84 6Q-104 3 -105 -6Z"/><path fill="#76B8FF" data-fill="accent" d="M-81 -9H-49Q-43 -4 -47 1H-79Z"/><path fill="none" stroke="#97C8D6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M-97 -4H-71M-8 -7L40 -6"/></g>
+</g></g></g>
+<g transform="translate(397 65) rotate(-4) scale(0.54)"><path fill="#254758" d="M-50 0Q-16-2 4-2L50-1L14 0L29 1L-14 3L-4 .5Z"/></g></g>
 </g>
 </svg>

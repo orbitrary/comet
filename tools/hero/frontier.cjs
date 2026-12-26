@@ -323,9 +323,9 @@ district('skylight','Winter garden','Unter Glas',
  P(d,'M0 419Q584 363 692 339H1108L1200 272V440H0Z')+
  P(m,'M724 440L880 345H947L1035 440Z')+P(b,'M764 440L896 345H913L846 440Z')+stars(n,[626,218,2],[765,88,5,b])
 })
-district('tram','Down the avenue','Talwärts',
- 'A scarlet tram follows two tracks downhill. Its pantograph meets the overhead line.',
- 'Eine rote Straßenbahn folgt den Schienen talwärts. Der Stromabnehmer berührt den Fahrdraht.',
+district('tram','Crash site','Absturzstelle',
+ 'A wrecked freighter rests beneath a sandstone ridge. A winding track leads from a small settlement to the crash site.',
+ 'Am Fuß eines Sandsteinmassivs liegt das Wrack eines Frachters. Eine geschwungene Spur führt von einer kleinen Siedlung zur Absturzstelle.',
  'cobalt','lamps','soft',({w,b,r,d,h,m,a,n})=>
  P(a,'M0 391L647 295V256H702V289H821V196L930 145V356H1200V440H0Z')+
  P(m,'M0 420L708 287L815 326V162L852 137L890 167V322H1018V240L1117 172L1200 189V440H0Z')+

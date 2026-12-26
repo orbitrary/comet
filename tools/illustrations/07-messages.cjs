@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,p,l,dot,disc,oval,ring,box,g,tr,star}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,oval,ring,box,g,tr,star,A,rep}=require('./primitives.cjs')
 module.exports=['Communication','Kommunikation',[
   ['envelope','Letter','Brief',23,
     box(4,22,112,76,10)+l('M5 26 54 65Q60 70 66 65L115 26M12 95 43 58M108 95 77 58',5),-12],
@@ -72,21 +72,39 @@ module.exports=['Communication','Kommunikation',[
   ['long-delay','Round-trip delay','Signallaufzeit für Hin- und Rückweg',8,
     tr(0.5,1.5,g(3,disc(29,82,27)+disc(90,35,27)+l('M29 66V83L42 91M90 19V37L80 43',5.5)+
       l('M9 49Q8 14 53 13M104 72Q103 103 65 105',6,R)+p('M42-1L63 13L42 26ZM75 92L54 105L75 118Z'))),0,0.966],
-  ['navigation-ping','Navigation ping','Navigationsimpuls',0,
-    tr(-2.5,-1.5,g(10,disc(55,65,46)+dot(55,65,37)+p('M22 98L60 46L81 35L67 72Z')+p('M39 81L71 46L54 71Z',W)+
-      l('M83 11Q109 13 111 39M87 24Q96 25 99 35',5,R)+disc(82,38,5))),0,1.064],
-  ['optical-relay','Optical relay','Optisches Relais',1,
-    tr(3,1.5,g(-15,p('M7 86L16 23L31 16L21 80ZM89 103L99 40L114 34L103 97Z')+
-      l('M4 23L17 53L8 77M15 70L40 105M98 49L75 15M107 48L116 73L105 95',5.5,R)+p('M20 49L96 63V73L20 55Z')+
-      star(59,60,15,R)+l('M31 103H50M64 13H85',6,R))),0,0.96],
+  ['navigation-ping','Navigation ping','Navigationsimpuls',2,
+    l('M47 8C80 4 114 30 112 67M52 25Q92 25 95 63',8,R)+
+    p('M-1 58L75 42Q80 41 78 47L54 120Q52 125 48 119L34 80L-1 63Q-6 60-1 58Z')+
+    l('M35 79L60 57',4.5)+
+    disc(16,96,12,A)+dot(16,96,4),-6,1.04,
+    {x:165,y:99,path:'M90 81Q84 79 78 82C-5 116 49 159 99 137M235 95Q243 91 253 78'}],
+  ['optical-relay','Optical relay','Optisches Relais',13,
+    rep(2,i=>g(180*i,
+      p('M14 24H30V96H14Q0 91 0 60Q0 29 14 24Z')+
+      oval(30,60,15,37,W)+oval(30,60,11,34)+
+      box(15,17,14,16,3)+box(15,88,14,15,3)+box(6,11,31,9,3)+box(6,100,31,9,3)))+
+    l('M33 44L87 76M33 76L87 44',9)+
+    l('M33 44L87 76M33 76L87 44',4.5,A)+
+    dot(60,60,11)+star(60,60,23)+star(60,60,15,A),-17,.98,
+    {path:'M88 111C39 123 26 61 70 65Q81 65 93 68M230 101Q260 111 273 132'}],
   ['parity-packet','Parity packet','Datenpaket mit Paritätsprüfung',2,
-    tr(-1,-1,g(-9,p('M4 32L58 5L113 29V87L57 115L4 88Z')+l('M4 31L57 59L114 29M57 58V114M29 17L85 45M84 15L30 45',5)+
-      g(24,box(13,50,12,12,1,W)+box(31,50,12,12,1,W)+box(13,68,12,12,1,W),13,50)+dot(92,84,29)+disc(92,84,24)+
-      l('M79 83L89 93L106 73',5.6))),0,0.937],
-  ['relay-spool','Field telegraph cable','Telegrafenkabel im Gelände',4,
-    tr(-2,-4,g(-12,oval(40,56,35,41)+box(45,14,24,84)+oval(66,56,31,42)+oval(38,56,28,32,W)+oval(38,56,22,26)+
-      oval(38,56,8,10,W)+l('M62 15Q94 52 63 96M75 17Q106 55 75 93',4)+l('M31 95C37 127 129 116 108 84L103 74',5,R)+
-      g(-16,box(91,51,22,29,5)+box(96,38,12,17,2)+l('M91 66H113',4),99,69))),0,1.034],
+    box(2,17,113,84,13)+l('M14 58H101M82 23V95',4.5)+
+    l('M19 31V45M60 31V45M39 71V85',6)+
+    oval(39,38,7,9,W,4.4)+oval(19,78,7,9,W,4.4)+oval(60,78,7,9,W,4.4)+
+    dot(98,38,6)+disc(98,83,29,W)+disc(98,83,24,A)+
+    l('M86 83L94 91L109 75',6),-10,.965,
+    {path:'M90 81Q84 79 78 82C-5 116 49 159 99 137M235 95Q243 91 253 78'}],
+  ['relay-spool','Field telegraph cable','Telegrafenkabel im Gelände',23,
+    p('M-8 113Q22 69 83 105Q94 111 122 109Q88 123 56 111Q25 100-8 113Z')+
+    p('M61 91Q98 67 127 89L127 101Q98 104 61 91Z')+
+    p('M93 37H100L103 90H91Z')+
+    l('M78 48H115M83 61H110',6,R)+l('M82 48V41M110 48V41',4,R)+
+    l('M55 15Q77 73 110 43M48 33Q66 97 108 59',4,A)+
+    p('M27 5H38L40 95H24Z')+
+    l('M3 22H61M10 40H54',8,R)+
+    l('M9 22V12M55 22V12M16 40V32M48 40V32',5.5,R)+
+    l('M31 54L30 78',3)+disc(84,13,10),-3,.99,
+    {y:95,path:'M49 150C67 140 70 105 93 97M231 87Q257 89 272 73'}],
   ['scope-beacon','Horizon beacon','Funkfeuer am Horizont',17,
     tr(-3,6,g(-5,box(3,96,114,14,5)+p('M16 98L28 80H92L105 98Z')+box(40,44,40,44,9)+disc(60,51,20)+
       l('M26 48A34 34 0 0 1 94 48M9 48A51 51 0 0 1 111 48',6,R)+star(60,52,14)+l('M41 73H80',5))),0,0.983],

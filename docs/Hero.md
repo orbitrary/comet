@@ -48,15 +48,22 @@ Page images are rendered with an image element. The site cannot control the inte
 | Scene | Light | Dark | Good fit |
 | --- | --- | --- | --- |
 | `quiet-tides` | [Lake](../assets/hero/quiet/tides-light.svg) | [Lake](../assets/hero/quiet/tides-dark.svg) | A short introduction with ample open space |
+| `summits-cliff-harp` | [Harp](../assets/hero/summits/cliff-harp-light.svg) | [Harp](../assets/hero/summits/cliff-harp-dark.svg) | Glints on the strings of a harp set into the cliff |
+| `district-tram` | [Crash site](../assets/hero/district/tram-light.svg) | [Crash site](../assets/hero/district/tram-dark.svg) | A winding trail leading to a wreck on the mountainside |
 | `tidal-strait` | [Bridge](../assets/hero/tidal/strait-light.svg) | [Bridge](../assets/hero/tidal/strait-dark.svg) | A crossing or a change of perspective |
 | `tidal-manta` | [Manta](../assets/hero/tidal/manta-light.svg) | [Manta](../assets/hero/tidal/manta-dark.svg) | A strong diagonal beneath the heading |
 | `project-azimuth` | [Pyxis](../assets/hero/project/azimuth-light.svg) | [Pyxis](../assets/hero/project/azimuth-dark.svg) | A scene with a [matching illustration](IDENTITIES.md) |
+| `anomalies-iris` | [Asteroid](../assets/hero/anomalies/iris-light.svg) | [Asteroid](../assets/hero/anomalies/iris-dark.svg) | A welcome from Comet in a spacesuit |
+| `anomalies-curtains` | [Polar folds](../assets/hero/anomalies/curtains-light.svg) | [Polar folds](../assets/hero/anomalies/curtains-dark.svg) | Curtains of light reflected in a fjord |
+| `anomalies-resonance` | [Ember nebula](../assets/hero/anomalies/resonance-light.svg) | [Ember nebula](../assets/hero/anomalies/resonance-dark.svg) | A star nursery framed by clouds of dust |
+
+The **Anomalies** category contains 18 scenes inspired by Aurora's abstract space landscapes. Select them in the Comet panorama picker or set `hero.art` to an `anomalies-` ID. Existing pages that used **Down the avenue** now show **Crash site** under the same ID, `district-tram`.
 
 Keep the heading in HTML. The 1200 × 440 drawings leave the upper left area through (580, 315) quiet. For a custom narrow layout, keep the subject on the right in view or move the heading above the drawing. Center cropping can place the focal point behind the text.
 
 ## Motion and custom templates
 
-Each panorama includes a subtle loop. Enable it once in **Themes → Comet → Identity → Enable SVG animations** or set `svg_motion: true` in `user/config/themes/comet.yaml`. The default is off. Printed pages and screens requesting reduced motion show a still scene.
+Each panorama includes a subtle loop. Enable it once in **Themes → Comet → Identity → Enable SVG animations** or set `svg_motion: true` in `user/config/themes/comet.yaml`. The default is off. Reduced motion keeps the drawing still. The print layout hides the decorative panorama and retains the heading and text.
 
 Use the built-in hero partial for the complete banner. For a custom decorative placement inside a theme template, keep both variants together.
 

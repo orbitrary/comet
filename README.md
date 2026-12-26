@@ -88,9 +88,9 @@ The [Aurora guides](https://github.com/orbitrary/aurora#guides) cover preflight,
 | Guide | What it covers |
 | --- | --- |
 | [Add a project identity](docs/Artwork.md) | Three trusted SVGs, optional translations and a cache clear |
-| [Panoramas](docs/Hero.md) | 315 scenes with separate light and dark drawings, page images and motion |
-| [Illustrations](docs/Illustrations.md) | 414 small drawings across 14 series |
-| [Celestial names](docs/IDENTITIES.md) | 63 named pairs drawn from the panoramas and illustrations |
+| [Panoramas](docs/Hero.md) | 334 scenes in 16 categories, including 18 Anomalies, with light and dark drawings and optional motion |
+| [Illustrations](docs/Illustrations.md) | 415 small drawings across 14 series |
+| [Celestial names](docs/IDENTITIES.md) | 64 named pairs drawn from the panoramas and illustrations |
 | [Empty states and poses](docs/States.md) | 50 states with a choice of illustration or mascot, plus 50 independent poses |
 | [Profile pictures](docs/Profiles.md) | Four Orbitrary profile pictures in SVG and PNG formats |
 | [Art direction](docs/Comet-Designguide.md) | Composition, animation, source files and review steps for new artwork |

@@ -17,14 +17,24 @@
 <g data-layer="himmel">
 <rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
 </g>
-<g transform="scale(2)">
-<ellipse cx="500" cy="113" rx="53" ry="53" fill="#F33E2E" data-fill="primary"/><g data-layer="stars">
+<g transform="scale(2)"><ellipse cx="500" cy="113" rx="53" ry="53" fill="#F33E2E" data-fill="primary"/>
+<g data-layer="stars">
 <g transform="translate(346 84) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><ellipse cx="377" cy="106" rx="1" ry="1" fill="#101D33" data-fill="text-primary"/><ellipse cx="550" cy="41" rx="1.5" ry="1.5" fill="#101D33" data-fill="text-primary"/>
 </g>
-<path fill="#C1DFD3" d="M0 190C347 186 316 98 451 135Q548 166 600 82V220H0Z"/><path fill="#70AAA6" d="M0 220Q307 201 381 155C458 131 500 207 600 108V220Z"/><path fill="#28655F" d="M46 220Q335 200 375 175Q404 160 478 177Q547 190 600 140V220Z"/><path fill="#103B43" d="M225 220Q357 171 448 190Q538 216 600 159V220Z"/><g data-layer="wave">
+<path fill="#FB8B69" d="M449 124Q489 151 548 129Q490 163 449 124Z"/>
+<path fill="#C1DFD3" d="M0 205C189 182 267 180 342 118C402 70 447 174 540 133L600 83V220H0Z"/>
+<path fill="#E0F3DC" d="M289 152Q381 69 424 127C376 89 315 164 289 152Z"/>
+<path fill="#C1DFD3" d="M0 190C347 186 316 98 451 135Q548 166 600 82V220H0Z"/>
+<path fill="#70AAA6" d="M0 220Q307 201 381 155C458 131 500 207 600 108V220Z"/>
+<path fill="#28655F" d="M46 220Q335 200 375 175Q404 160 478 177Q547 190 600 140V220Z"/>
+<path fill="#103B43" d="M225 220Q357 171 448 190Q538 216 600 159V220Z"/>
+<path fill="#6FAD95" d="M302 183C384 144 399 159 469 172C503 182 555 166 601 129C512 218 402 125 302 183Z"/>
+<g data-layer="wave">
 <path fill="#F33E2E" data-fill="primary" d="M342 162Q388 123 453 150Q521 174 596 106Q533 177 454 155Q395 127 342 162Z"/>
 </g>
-
-</g>
+<path fill="#091729" d="M280 220Q347 188 398 192C452 195 500 238 600 174V220Z"/>
+<path fill="#C0F2F1" d="M424 207Q467 215 489 213Q528 213 566 193Q527 220 475 217Z"/>
+<g transform="translate(406 79) rotate(-10) scale(0.525)"><path fill="#101D33" data-fill="text-primary" d="M-20-5Q-10-9 0-1Q8-11 20-8Q8-6 0 4Q-9-5-20-5Z"/></g>
+<g transform="translate(389 91) rotate(6) scale(0.3)"><path fill="#101D33" data-fill="text-primary" d="M-20-5Q-10-9 0-1Q8-11 20-8Q8-6 0 4Q-9-5-20-5Z"/></g></g>
 </g>
 </svg>

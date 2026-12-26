@@ -51,5 +51,5 @@ function stage(f,source){
  const c=inks(f,source.dark)
  return G('himmel',R(c.p,0,0,1200,440))+source.draw(c)
 }
-module.exports={P,L,R,C,E,T,G,transform,rep,star,stars,pine,pines,fleck,ripple,stage}
+module.exports={inks,P,L,R,C,E,T,G,transform,rep,star,stars,pine,pines,fleck,ripple,stage}
 

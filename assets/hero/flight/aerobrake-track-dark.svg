@@ -10,17 +10,73 @@
 @media screen and (prefers-reduced-motion:no-preference){
 @keyframes comet-flight-aerobrake-track-dark-embers{50%{opacity:.61}}
 .hero-motion [data-orb-hero="flight-aerobrake-track-dark"] [data-layer="embers"]{animation:comet-flight-aerobrake-track-dark-embers 10s ease-in-out infinite}
+@keyframes comet-flight-aerobrake-track-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="flight-aerobrake-track-dark"] [data-layer="scene-light"]{animation:comet-flight-aerobrake-track-dark-pulse 11s ease-in-out infinite}
 }
 </style>
 <g data-orb-hero="flight-aerobrake-track-dark">
 <g data-layer="himmel">
 <rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
 </g>
-<g transform="scale(2)">
-<circle cx="399" cy="91" r="46" fill="#FF5041" data-fill="primary"/><path fill="#FF9973" d="M354 84q48 10 87-10l3 8q-40 24-89 16Z"/><g transform="translate(332 111) rotate(0) scale(3)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="348" cy="49" r="1.3" fill="#FFF9EF" data-fill="text-primary"/><g transform="translate(543 36) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><path fill="#3B3159" d="M160 220Q421 174 600 95v125Z"/><path fill="#2D2446" d="M234 220Q470 152 600 111v109Z"/><path fill="#1B1630" d="M331 220Q451 169 600 121v99Z"/><path fill="#0F0F21" d="M382 220Q507 159 600 142v78Z"/><path fill="#484B84" d="M444 209l74-37-22 18 98-30-84 39-5-6Z"/><path fill="none" stroke="#C2B6D7" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M374 181q112-42 190-67m-52 49 88-38"/><path fill="#FF5041" data-fill="primary" d="M312 174Q456 134 514 59l-12 30Q420 154 312 174Z"/><g data-layer="embers">
+<g transform="scale(2)"><g transform="translate(-10 -4) scale(1) rotate(0)"><circle cx="399" cy="91" r="46" fill="#FF5041" data-fill="primary"/>
+<path fill="#FF9973" d="M354 84q48 10 87-10l3 8q-40 24-89 16Z"/>
+<g transform="translate(332 111) rotate(0) scale(3)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="348" cy="49" r="1.3" fill="#FFF9EF" data-fill="text-primary"/>
+<g transform="translate(543 36) rotate(0) scale(4)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g></g>
+<path fill="#B93445" d="M353 114Q401 118 434 80Q439 116 403 132L415 120Q397 125 384 123Q415 118 414 110Q381 123 353 114Z"/>
+<path fill="#FF997E" d="M347 70Q382 77 418 58Q396 72 376 74L385 77L354 74Z"/>
+<path fill="none" stroke="#FFF9EC" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M367 97Q376 99 391 98M415 90L431 84"/>
+<path fill="#3B3159" d="M160 220Q421 174 600 95v125Z"/>
+<path fill="#2D2446" d="M234 220Q470 152 600 111v109Z"/>
+<path fill="#1B1630" d="M331 220Q451 169 600 121v99Z"/>
+<path fill="#0F0F21" d="M382 220Q507 159 600 142v78Z"/>
+<path fill="#484B84" d="M444 209l74-37-22 18 98-30-84 39-5-6Z"/>
+<path fill="none" stroke="#C2B6D7" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M374 181q112-42 190-67m-52 49 88-38"/>
+<path fill="#1B1630" d="M0 220Q222 220 486 145Q324 197 187 220Z"/>
+<path fill="#3B3159" d="M341 220L478 161L442 182L451 182L405 208ZM512 158L561 134L547 137L600 119L528 157Z"/>
+<path fill="#C2B6D7" d="M256 199Q494 143 600 85L600 91Q448 162 256 199Z"/>
+<g data-layer="scene-light">
+<path fill="#76B8FF" data-fill="accent" d="M370 177L439 157L473 144L455 153L470 151L385 175Z"/>
+</g>
+
+<g data-layer="scene-light">
+<path fill="none" stroke="#FFDFB1" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M512 195L551 182M526 202L556 191M473 196L479 193"/>
+</g>
+
+<g data-layer="scene-light">
+<circle cx="502" cy="202" r="1.6" fill="#FFF9EC"/>
+</g>
+
+<g data-layer="scene-light">
+<circle cx="524" cy="188" r="1.9" fill="#FFE5A6"/>
+</g>
+
+<g data-layer="scene-light">
+<circle cx="530" cy="188" r="1.2" fill="#FFF9EC"/>
+</g>
+
+<g data-layer="scene-light">
+<circle cx="543" cy="183" r="1.5" fill="#FFF9EC"/>
+</g>
+
+<path fill="#FF5041" data-fill="primary" d="M312 174Q456 134 514 59l-12 30Q420 154 312 174Z"/>
+<g data-layer="embers">
 <path fill="none" stroke="#FF9973" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M419 135l42-24m8 1 43-34m-86 51 24-19"/>
 </g>
-<g transform="translate(507 79) rotate(-38)"><path fill="#FFF9EF" data-fill="text-primary" d="M-18-17l38 4q21 13 0 26l-38 4Z"/><path fill="#76B8FF" data-fill="accent" d="M-16-13l30 2 6 8h-36Z"/><path fill="#484B84" d="M-16 3h37l-6 7-31 2Z"/><path fill="#11233D" d="M-18-20q-10 20 0 40h4v-40Z"/><path fill="#FF9973" d="M-19-19q-14 19 0 38l-4 3q-16-22 0-44Z"/><circle cx="4" cy="-6" r="3" fill="#C2B6D7"/><path fill="none" stroke="#11233D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M14-9l2 4m-21 0v-6"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-8 6h13"/></g>
+<path fill="#FF997E" d="M330 165Q407 157 492 92L468 118L433 134Q411 151 330 165Z"/>
+<path fill="#FFE5A6" d="M390 159L451 134L437 142L462 131Z"/>
+<g transform="translate(-85 -14) scale(1.17) rotate(0)"><g transform="translate(507 79) rotate(-38)"><path fill="#FFF9EF" data-fill="text-primary" d="M-18-17l38 4q21 13 0 26l-38 4Z"/><path fill="#76B8FF" data-fill="accent" d="M-16-13l30 2 6 8h-36Z"/><path fill="#484B84" d="M-16 3h37l-6 7-31 2Z"/><path fill="#11233D" d="M-18-20q-10 20 0 40h4v-40Z"/><path fill="#FF9973" d="M-19-19q-14 19 0 38l-4 3q-16-22 0-44Z"/><circle cx="4" cy="-6" r="3" fill="#C2B6D7"/><path fill="none" stroke="#11233D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M14-9l2 4m-21 0v-6"/><path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-8 6h13"/></g></g>
+<g data-layer="scene-light">
+<g transform="translate(507 69) rotate(0) scale(3.2)"><path fill="#FFF9EC" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<g data-layer="scene-light">
+<circle cx="449" cy="138" r="2.3" fill="#FF9973"/>
+</g>
+
+<g data-layer="scene-light">
+<circle cx="456" cy="133" r="1.5" fill="#FF9973"/>
+</g>
 </g>
 </g>
 </svg>

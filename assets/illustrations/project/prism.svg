@@ -1,34 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" role="img" aria-label="Alnair">
   <g data-layer="bahn">
-    <g transform="translate(320 0) scale(-1 1)">
-    <path d="M160 100C80 130 34 107 49 81Q59 63 89 65Q117 66 160 85T243 128" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-    <circle cx="89" cy="65" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
-    <g transform="translate(80 154) scale(0.8)">
+    <path d="M120 59C63 33 23 72 76 98Q81 100 87 101M218 143Q230 146 244 147" fill="none" stroke="#101D33" style="stroke:var(--orb-text-primary,var(--color-text-primary,#101D33))" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="76" cy="98" r="4" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
+    <g transform="translate(77 143) scale(0.8)">
     <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
     </g>
-    <circle cx="233" cy="55" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
-    </g>
+    <circle cx="242" cy="50" r="2.4" fill="#495974" style="fill:var(--orb-text-secondary,var(--color-text-secondary,#495974))"/>
   </g>
   <g data-layer="zeichen">
-    <g transform="translate(160 100)">
-    <g transform="rotate(0 0 0)">
+    <g transform="translate(156 100) scale(0.98)">
+    <g transform="rotate(-3 0 0)">
     <g transform="translate(-60 -60)">
-    <g transform="translate(17 52) scale(1.6)">
+    <path d="M13 105L56 8Q58 4 61 8L103 105Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M57 25L30 92L51 68L58 75Z" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <path d="M19 55L63 57L78 62" fill="none" stroke="#F33E2E" style="stroke:var(--orb-primary,var(--color-primary,#F33E2E))" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(9 55) scale(1.2)">
     <path d="M0-10Q1-1 10 0Q1 1 0 10Q-1 1-10 0Q-1-1 0-10" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
     </g>
-<path d="M17 52L68 62" fill="none" stroke="#F33E2E" style="stroke:var(--orb-primary,var(--color-primary,#F33E2E))" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M59 10L97 103L21 103Z" fill="#101D33" style="fill:var(--orb-text-primary,var(--color-text-primary,#101D33))"/>
-<path d="M59 10L52 86L21 103Z" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
-<path d="M57 57L117 31V52Z" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
-<path d="M57 57L117 61V78Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M64 61L116 27L128 90Z" fill="#FFFEFA" style="fill:var(--orb-background-primary,var(--color-background-primary,#FFFEFA))"/>
+    <path d="M66 58L113 25L117 40ZM72 61L123 54V65Z" fill="#F33E2E" style="fill:var(--orb-primary,var(--color-primary,#F33E2E))"/>
+    <path d="M70 66L118 78L115 91Z" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
+    <path d="M34 114H92" fill="none" stroke="#F33E2E" style="stroke:var(--orb-primary,var(--color-primary,#F33E2E))" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
     </g>
     </g>
   </g>
   <g data-layer="satellit">
-    <g transform="translate(320 0) scale(-1 1)">
-    <path d="M243 128Q284 137 277 110" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".6 7"/>
-    <circle cx="277" cy="110" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
-    </g>
+    <path d="M244 147Q271 144 267 122" fill="none" stroke="#495974" style="stroke:var(--orb-text-secondary,var(--color-text-secondary,#495974))" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray=".6 7"/>
+    <circle cx="267" cy="122" r="10.5" fill="#1559E9" style="fill:var(--orb-accent,var(--color-accent,#1559E9))"/>
   </g>
 </svg>

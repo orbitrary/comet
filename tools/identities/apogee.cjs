@@ -1,102 +1,24 @@
 'use strict'
 module.exports=[
-["beacon","iris","pulse","A red star opens a dark corridor in a fan of interstellar dust.","Ein roter Stern öffnet eine dunkle Schneise im interstellaren Staub.",
-`a M0 397Q569 428 811 229T1200 39V440H0Z
-m M0 421Q870 409 889 166Q923 34 1200 14Q848 157 995 244L1200 277V440Z
-h M0 411Q814 412 929 192Q1003 63 1200 55Q930 181 1200 312V440H0Z
-d M0 439Q938 319 952 196Q1000 383 1200 346V440Z
-r 947 191 69|~w *947 191 53|w 947 191 7|b *723 239 14|n 783 198 3
-w1.6 M662 383Q939 294 976 142Q1010 63 1156 33M949 191Q988 303 1128 327`,12,
-`r 64 58 47|w *64 58 39|n M0 105Q33 102 67 72Q50 107 0 111Z|b *100 19 11`],
+["beacon","A red star opens a dark corridor in a fan of interstellar dust.","Ein roter Stern öffnet eine dunkle Schneise im interstellaren Staub."],
 
-["radar","steel","turn","A many-sided moon grazes the edge of a widening blue signal.","Ein kantiger Mond streift ein sich ausbreitendes blaues Signal.",
-`r M871 99L981 63L1072 142L1046 241L947 285L837 209Z|v M871 99L963 99L981 63L1072 142L940 131L837 209Z
-h M837 209L946 142L1016 217L947 285Z|d M947 285L1016 217L1072 142L1046 241Z
-a M0 415Q372 400 828 295L1200 386V440H0Z
-m M0 397L456 370L626 326L730 386L992 339L1200 399V440Z
-d M0 440L467 361L651 354L748 274L871 346L970 421L1200 365V440Z
-~b2 M770 166Q857 238 837 302M800 120Q908 215 886 316M829 84Q942 196 926 308|b 755 276 7|w3 M755 276L727 318M755 276L792 322`,6,
-`r M16 31L61 8L107 32L90 90L47 106L11 73Z|n M10 73L65 32L90 91L47 106Z|b4 M16 101Q55 56 33 31M45 109Q79 67 50 22`],
+["radar","A many-sided moon grazes the edge of a widening blue signal.","Ein kantiger Mond streift ein sich ausbreitendes blaues Signal."],
 
-["kite","cobalt","glide","A silver sail bends like a wing as it crosses the last ray of a red star.","Ein silbernes Segel biegt sich im letzten Strahl eines roten Sterns wie ein Flügel.",
-`r 1028 121 97|v M636 379L1038 83L1068 147L604 415Z
-p M540 406L994 154L739 353Z
-n1 M608 261Q852 347 1176 66|n 668 276 4|n 1141 97 4
-a M0 350Q700 393 1200 249V440H0Z|m M0 401Q777 336 1200 306V440H0Z
-d M0 415Q516 370 959 415Q1105 419 1200 345V440Z
-~b M777 114Q840 185 930 200Q865 248 847 300Q841 182 777 114Z
-~w M777 114L934 200L886 203Z|~d M847 300L883 200L934 200Z|~w *884 202 9`,2,
-`r 86 31 27|b M4 22Q51 55 96 53L40 112Z|n M40 112L56 54L96 53Z|w *52 56 10`],
+["kite","A silver sail bends like a wing as it crosses the last ray of a red star.","Ein silbernes Segel biegt sich im letzten Strahl eines roten Sterns wie ein Flügel."],
 
-["capsule","clay","glide","A parachute traces the curve of a red moon as the capsule descends.","Ein Fallschirm wiederholt die Mondkurve über einer sinkenden Kapsel.",
-`r 995 148 105|v M891 172Q985 133 1095 184L1081 211Q994 159 904 198Z
-a M0 401Q461 334 669 366Q794 360 990 290L1200 318V440H0Z
-m M0 409Q477 363 606 400Q1091 218 1200 271V440H0Z
-h M0 405Q581 384 839 322Q927 292 1200 364V440Z
-d M0 420Q640 343 960 418L1200 371V440Z
-~n1.6 M781 186L862 286L931 169M821 178L862 286L897 171
-~b M781 187Q788 102 853 102Q926 107 931 171Q850 148 781 187Z|~w M808 175Q821 112 854 102Q839 142 842 168Z
-~d M848 281L872 278L881 302L842 305Z|~r M844 296L878 292L883 304L841 308Z`,1,
-`r M7 51Q11 4 57 4Q109 8 109 52Q57 28 7 51Z|n4 M8 47L58 98L107 47M52 40L58 98|b M42 88L72 88L77 112H37Z`],
+["capsule","A parachute traces the curve of a red moon as the capsule descends.","Ein Fallschirm wiederholt die Mondkurve über einer sinkenden Kapsel."],
 
-["comets","iris","drift","Two threads of light pass a branching trail above a flooded valley.","Zwei Lichtspuren ziehen über das verzweigte Flussbett eines gefluteten Tals.",
-`n *984 75 7|n 831 136 3|n 679 241 3
-~r M1161 34Q980 136 879 245Q806 308 822 242Q865 175 1161 34Z|~v M1122 67Q926 184 836 255L852 226Z|~w *852 239 19
-~b M1187 147L984 248Q948 265 974 232Z|~w 982 239 6
-a M0 382L493 356L808 298L845 321L936 277L1055 343L1200 295V440H0Z
-m M0 378L537 352L820 310L925 324L1060 321L1200 393V440H0Z
-d M0 397L583 346L874 342L774 440H0Z M1026 329L1200 256V440H1108L883 376Z
-w M576 440L909 345L865 318L928 344L1031 314L941 353L723 440Z|v M690 440L911 358L761 430Z`,12,
-`r M111 3L50 89Q21 116 11 90Q1 67 111 3Z|w *32 80 13|b M114 55L71 105Q49 113 61 95Z`],
+["comets","Two threads of light pass a branching trail above a flooded valley.","Zwei Lichtspuren ziehen über das verzweigte Flussbett eines gefluteten Tals."],
 
-["meteorite","fjord","track","A string of fragments winds round a shattered red moon.","Ein Band aus Gestein zieht sich um den zerbrochenen roten Mond.",
-`r M899 75Q974 36 1031 116L988 166L953 155L914 216L814 185Q819 106 899 75Z
-h M899 75L908 129L953 155L914 216L814 185L867 151Z
-r M1054 125Q1100 244 955 288L945 230L1000 182L1018 187Z|v M1054 125L1018 187L1000 182L969 232L986 193L1006 150Z
-~b M877 237L912 218L934 263L888 279Z|~n M853 271L869 292L829 299Z
-n1 M768 207Q666 77 855 116M985 263Q1228 318 1083 192
-n 738 143 4|b 1116 235 5
-a M0 373Q813 445 1200 269V440H0Z|m M0 418Q761 346 1200 384V440Z
-d M0 440L683 396L1200 439Z`,4,
-`r M18 14L67 6L101 26L56 61L39 49L9 73Z|n M104 42L111 76L72 109L62 75Z|b M37 62L59 83L27 105L10 89Z`],
+["meteorite","A string of fragments winds round a shattered red moon.","Ein Band aus Gestein zieht sich um den zerbrochenen roten Mond."],
 
-["moonrise","cobalt","rise","The illuminated side of a moon lines up with a ridge of white spires.","Die helle Mondsichel folgt dem Schwung einer Reihe weißer Felsspitzen.",
-`~r 955 158 103|~p 911 138 97|b *843 96 10|n 802 177 2|n 878 129 3
-a M0 361L636 335L750 211L831 250L906 219L995 338L1200 305V440H0Z
-m M0 410L653 330L797 283L848 316L887 254L958 290L1111 184L1200 267V440Z
-h M0 395L645 366L883 350L954 258L1007 303L1077 197L1111 184L1200 301V440H0Z
-w M823 371L954 258L928 313L899 318Z M974 344L1077 197L1039 302L1027 279Z M1064 289L1111 184L1141 226L1107 219Z
-d M0 428L707 379L881 404L1018 349L1200 327V440Z`,11,
-`r 67 52 46|w 37 37 48|n M9 112L66 59L51 99L103 64L88 112Z|b *42 29 12`],
+["moonrise","The illuminated side of a moon lines up with a ridge of white spires.","Die helle Mondsichel folgt dem Schwung einer Reihe weißer Felsspitzen."],
 
-["gravity","steel","pulse","An arc of debris curls between a pale moon and a swollen red horizon.","Ein Staubbogen zieht sich zwischen einem blassen Mond und einem roten Horizont entlang.",
-`r M0 440Q881 367 1200 50V440Z|v M516 380Q884 303 1200 129V153Q924 292 516 380Z
-h M0 440Q688 390 1200 240V440H0Z|d M0 440Q824 352 1200 304V440Z
-a 859 148 80|w M781 132Q884 213 933 118Q885 291 781 132Z
-b1.7 M618 352Q1122 -64 1115 108Q1097 224 779 244|b 1081 55 6|n 666 314 4
-~n M752 330L817 255L798 297Z M853 276L882 246L912 239L885 267Z M1020 230L1047 204L1059 211Z
-~w *1005 256 9`,6,
-`r M5 100L116 50V99L7 115Z|n 41 36 29|b4 M11 75Q109 -3 109 26Q103 61 66 64|w *65 91 13`],
+["gravity","An arc of debris curls between a pale moon and a swollen red horizon.","Ein Staubbogen zieht sich zwischen einem blassen Mond und einem roten Horizont entlang."],
 
-["equinox","clay","wash","The line between two colours divides a moon and its reflection.","Die Grenze zweier Farbfelder teilt einen Mond und sein Spiegelbild.",
-`r 940 158 93|b M940 65A93 93 0 0 1 940 251Z
-n1 M639 158H1191|n 706 158 4|n 1132 158 3
-a M0 367L645 354L819 231L935 286L1069 219L1200 255V440H0Z
-m M0 392L788 325L940 265L1198 328L1200 440H0Z
-w M636 440L940 265L1181 440Z
-~r M895 301H940V323L863 318Z M844 341L940 335V361Z M887 381L940 370V392Z
-~b M940 301H978L999 327L940 323Z M940 335L1014 341L940 361Z M940 370L969 377L940 392Z
-d M0 386Q649 303 857 295L724 377L872 440H0Z M1027 301L1200 271V440H1024L1121 391Z`,3,
-`r 61 45 39|b M61 6A39 39 0 0 1 61 84Z|n4 M5 46H114|r M12 92H61V109Z|b M61 92H108L61 109Z`],
+["equinox","The line between two colours divides a moon and its reflection.","Die Grenze zweier Farbfelder teilt einen Mond und sein Spiegelbild."],
 
-["pendulum","iris","swing","A small blue satellite marks the hour inside a huge crescent of stone.","Ein blauer Satellit markiert die Stunde in einer gewaltigen Sichel aus Stein.",
-`r 937 200 93|n1.5 M674 91Q905 500 1163 92|n 733 174 5|n 1108 171 5|n *881 74 9
-~n2 M923 92L937 248|~b 937 248 19|~w 931 242 6
-a M0 350Q738 479 1200 222V440H0Z|m M0 421Q534 330 700 393Q998 452 1200 287V440H0Z
-d M0 434Q588 375 880 419Q648 295 802 107Q853 55 960 73Q706 142 894 293Q1021 357 1151 198Q1060 407 947 411L1200 440H0Z
-h M698 330Q761 326 737 263Q890 465 1101 293Q974 438 815 409Z
-w2 M920 83L949 74`,0,
-`r 60 59 51|w 71 48 45|n4 M65 11L69 82|b 69 82 15`],
+["pendulum","A small blue satellite marks the hour inside a huge crescent of stone.","Ein blauer Satellit markiert die Stunde in einer gewaltigen Sichel aus Stein."],
 
 ["asterism","cobalt","pulse","Three red stars guide a sailboat along a ribbon of light between two snowy peaks.","Drei rote Sterne weisen einem Segelboot den Weg über eine Lichtspur zwischen zwei verschneiten Gipfeln.",
 `n1.25 M744 194Q937 -114 1130 194

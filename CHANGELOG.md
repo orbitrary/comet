@@ -2,12 +2,26 @@
 
 ## [Unreleased]
 
-### Added
+### v0.1.2
 
+#### Added
+
+- Add Analemma (`project-analemma`) with day and night views of Comet reflected in a mountain lake and a matching illustration.
+- Add 18 light and dark panorama pairs to the new Anomalies category, including Comet waving from an asteroid.
 - Expose Aurora's new project, release, decision, documentation and service status forms in the Comet tab.
 - Show local artwork previews in compatible Admin 2 editors.
 - Optionally show Comet reading or waving at the end of a chapter.
 - Check that the atlas keeps same-named parent and child drawings separate in previews, downloads and Twig examples.
+
+#### Changed
+
+- Redraw 257 existing panorama pairs and refresh their English and German catalog entries. Crash site replaces Down the avenue under the existing `district-tram` ID.
+- Redraw 18 illustrations and 62 celestial marks. Keep the Asterism and Analemma artwork and all existing IDs and paths.
+
+#### Fixed
+
+- Keep the center of the black hole dark across palettes and draw the telegraph cables behind the nearer mast.
+- Link the chapter pose instructions to the motion settings in the same guide.
 
 ### v0.1.1
 

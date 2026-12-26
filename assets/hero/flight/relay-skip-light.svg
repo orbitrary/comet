@@ -4,24 +4,84 @@
 [data-orb-hero="flight-relay-skip-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#FFF9EF)}
 [data-orb-hero="flight-relay-skip-light"] [data-fill="primary"]{fill:var(--orb-primary,#F33E2E)}
 [data-orb-hero="flight-relay-skip-light"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#101D33)}
-[data-orb-hero="flight-relay-skip-light"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#101D33)}
 [data-orb-hero="flight-relay-skip-light"] [data-fill="accent"]{fill:var(--orb-accent,#1559E9)}
-[data-orb-hero="flight-relay-skip-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1559E9)}
 }
 @media screen and (prefers-reduced-motion:no-preference){
-@keyframes comet-flight-relay-skip-light-pulse{50%{opacity:.61}}
-.hero-motion [data-orb-hero="flight-relay-skip-light"] [data-layer="pulse"]{animation:comet-flight-relay-skip-light-pulse 10s ease-in-out infinite}
+@keyframes comet-flight-relay-skip-light-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="flight-relay-skip-light"] [data-layer="scene-light"]{animation:comet-flight-relay-skip-light-glide 17s ease-in-out infinite}
 }
 </style>
 <g data-orb-hero="flight-relay-skip-light">
 <g data-layer="himmel">
 <rect x="0" y="0" width="1200" height="440" rx="0" fill="#FFF9EF" data-fill="background-secondary"/>
 </g>
-<g transform="scale(2)">
-<circle cx="391" cy="114" r="42" fill="#F33E2E" data-fill="primary"/><g transform="translate(332 65) rotate(0) scale(4)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g><circle cx="462" cy="48" r="1" fill="#101D33" data-fill="text-primary"/><path fill="#CBC0D9" d="M0 187l260-6 133-25 40-3 100-53 67-22v142H0Z"/><path fill="#8D80AD" d="M0 210q189-5 305-25l128-20 167-73v128Z"/><path fill="#262040" d="M234 220l125-22 77-18 83-26 81-54v120Z"/><path fill="#534069" d="M438 220l84-54 78-64v22l-69 54-50 42Z"/><g transform="translate(482 206) rotate(0) scale(0.3)"><path fill="#262040" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(493 202) rotate(0) scale(0.43)"><path fill="#262040" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><path fill="none" stroke="#262040" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M506 184l24-77 27 60m-43-10 35-7-28-15 18-9"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M530 106l48 46m-50-47-58 81m42-27 38-6"/><g transform="translate(531 106) rotate(-29)"><path fill="#11233D" d="M-41-13q42 46 83 0Z"/><path fill="#F33E2E" data-fill="primary" d="M-42-14q42-19 84 0-42 19-84 0Z"/><path fill="#FB8B69" d="M-38-14q29-13 64-3l-43 4Z"/><path fill="none" stroke="#101D33" data-stroke="text-primary" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M-1-47l-25 31m25-31 31 30m-31-30v38"/><g data-layer="pulse">
-<circle cx="-1" cy="-48" r="3" fill="#1559E9" data-fill="accent"/><path fill="none" stroke="#1559E9" data-stroke="accent" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M-10-58q11-10 20 0m-26-6q16-14 32 0"/>
+<g transform="scale(2)"><circle cx="507" cy="88" r="56" fill="#F33E2E" data-fill="primary"/>
+<g transform="translate(395 58) rotate(0) scale(4)"><path fill="#101D33" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<g transform="translate(567 35) rotate(0) scale(4)"><path fill="#1559E9" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="355" cy="78" r="1.3" fill="#101D33" data-fill="text-primary"/>
+<circle cx="580" cy="68" r="1" fill="#101D33" data-fill="text-primary"/>
+<path fill="#CBC0D9" d="M0 207L234 169L306 147L332 156L358 143L450 158L492 138L561 134L600 102V220H0Z"/>
+<path fill="#F0E9F7" d="M262 165L306 147L329 155L304 153L292 159L297 154ZM334 157L358 143L389 148L357 147L348 153L349 150Z"/>
+<path fill="#8D80AD" d="M0 208L224 183L297 161L358 174L422 164L456 173L488 148L600 138V220H0Z"/>
+<path fill="#948CC3" d="M260 191L357 173L433 184L346 179L362 183Z"/>
+<path fill="#534069" d="M0 216L201 183L265 180L344 188L371 183L450 191L544 149L600 167V220H0Z"/>
+<path fill="#262040" d="M330 220L435 191L469 147L485 139L494 110L518 98L559 98L574 112L600 105V220Z"/>
+<path fill="#534069" d="M350 220L449 187L470 147L487 140L495 110L519 98L559 99L547 108L522 115L484 162L511 117L500 126L494 147L489 147L462 193L455 184L438 202Z"/>
+<path fill="#948CC3" d="M421 201L447 187L470 147L486 140L484 146L473 150L469 161L463 164L450 187ZM488 139L495 110L519 98L550 98L511 107L505 116L501 112Z"/>
+<rect x="510" y="93" width="47" height="7" rx="1" fill="#262040"/>
+<rect x="532" y="81" width="20" height="13" rx="0" fill="#262040"/>
+<rect x="535" y="85" width="5" height="4" rx="0" fill="#F0E9F7"/>
+<rect x="543" y="85" width="6" height="4" rx="0" fill="#FFCA91"/>
+<rect x="529" y="80" width="25" height="3" rx="0" fill="#262040"/>
+<path fill="none" stroke="#262040" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M514 93L524 65L532 93M516 87H530M518 80H528"/>
+<path fill="none" stroke="#262040" stroke-width="1.18" stroke-linecap="round" stroke-linejoin="round" d="M517 88L527 79L522 72M531 89L519 79"/>
+<path fill="#262040" d="M520 71L514 62L522 55L530 64L527 71Z"/>
+<path fill="#262040" d="M507 48Q534 46 534 72Q517 70 507 48Z"/>
+<path fill="#1559E9" data-fill="accent" d="M507 48Q512 65 534 72Q508 71 507 48Z"/>
+<path fill="none" stroke="#262040" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M507 48L495 75L534 72M495 75L518 63"/>
+<circle cx="495" cy="75" r="4.1" fill="#262040"/>
+<circle cx="495" cy="75" r="2.8" fill="#1559E9" data-fill="accent"/>
+<circle cx="495" cy="75" r="1.45" fill="#FFF9EC"/>
+<path fill="none" stroke="#FFF9EC" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" d="M477 76Q479 89 489 94M466 76Q470 98 488 104"/>
+<g data-layer="scene-light">
+<path fill="#FB8B69" d="M311 176Q360 157 390 132L394 137Q373 150 311 176Z"/>
 </g>
-</g><g transform="translate(408 74) rotate(-33)"><path fill="#101D33" data-fill="text-primary" d="M-41-8h42l24 7-23 8h-43l9-7Z"/><path fill="#1559E9" data-fill="accent" d="M-21-9l-13-24h7L1-7Zm0 15-17 26h8L1 7Z"/><path fill="#FB8B69" d="M-86 0l44-4v8Z"/><path fill="none" stroke="#FFFCF5" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-24-4h22m-18 5h30"/></g>
+
+<g data-layer="scene-light">
+<path fill="#FFCC8F" d="M364 152L397 130L399 135Z"/>
 </g>
+
+<g data-layer="scene-light">
+<path fill="#262040" d="M389 130L397 122L418 109Q430 104 436 105Q433 113 425 119L403 135L394 137Z"/>
+</g>
+
+<g data-layer="scene-light">
+<path fill="#1559E9" data-fill="accent" d="M399 121L389 121L380 127L399 125ZM403 132L397 146L408 140L414 126Z"/>
+</g>
+
+<g data-layer="scene-light">
+<path fill="#F0E9F7" d="M394 128L417 110L431 106L412 118Z"/>
+</g>
+
+
+<g data-layer="scene-light">
+<circle cx="418" cy="116" r="5" fill="#F0E9F7"/>
+</g>
+
+<g data-layer="scene-light">
+<circle cx="418" cy="116" r="3.2" fill="#1559E9" data-fill="accent"/>
+</g>
+
+<g data-layer="scene-light">
+<circle cx="419" cy="115" r="1.18" fill="#FFF9EC"/>
+</g>
+
+<g data-layer="scene-light">
+<path fill="#FB8B69" d="M390 131L394 136L387 138L386 134Z"/>
+</g>
+
+<path fill="#534069" d="M501 175L548 121L560 113L552 143L600 118L552 172L560 153Z"/>
+<path fill="#091729" d="M0 220L184 196L257 194L285 204L325 210L365 220ZM376 220L476 193L529 158L556 154L600 116V220Z"/>
+<g transform="translate(473 198) rotate(0) scale(0.21)"><path fill="#091729" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(487 192) rotate(0) scale(0.32)"><path fill="#091729" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(496 187) rotate(0) scale(0.26)"><path fill="#091729" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(512 174) rotate(0) scale(0.19)"><path fill="#091729" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(537 167) rotate(0) scale(0.36)"><path fill="#091729" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(550 158) rotate(0) scale(0.24)"><path fill="#091729" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(581 140) rotate(0) scale(0.51)"><path fill="#091729" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g><g transform="translate(595 143) rotate(0) scale(0.37)"><path fill="#091729" d="M-3 0V-12H-19L-11 -35H-16L-7 -61H-12L0 -100L12 -61H7L16 -35H11L19 -12H3V0Z"/></g></g>
 </g>
 </svg>

@@ -8,7 +8,9 @@ Use that relationship as the starting point for every new composition. Build eac
 
 | Reference | What holds the picture together |
 | --- | --- |
-| [Beneath the swell](../assets/hero/tidal/manta-dark.svg) | The wave is both the skyline and the roof of the underwater scene. Broken light places the ray beneath the surface. Only the bubbles move. |
+| [Beneath the swell](../assets/hero/tidal/manta-dark.svg) | The wave is both the skyline and the roof of the underwater scene. Bubbles and glints of light place the ray beneath the surface. |
+| [Harp on the cliff](../assets/hero/summits/cliff-harp-light.svg) | The rock encloses the frame on three sides. A glint on the strings draws the eye into the recess. |
+| [Greetings from an asteroid](../assets/hero/anomalies/iris-dark.svg) | The visor reveals Comet's shoulders. A blue dot orbits the red planet without a line crossing the sky. |
 | [Mountain pass](../assets/hero/quiet/pass-light.svg) | The ridges give the trail a reason to bend toward the sunrise. |
 | [Tides](../assets/hero/quiet/tides-light.svg) | Three ripples carry the sun toward the viewer without filling the lake with detail. |
 | [Against the current](../assets/hero/coasts/kayak-dark.svg) | The banks and reflection narrow around the kayak. Its size makes the width of the channel apparent. |
@@ -57,14 +59,31 @@ Run the following commands from the Comet repository root. The artwork tools use
 
 | Family | Source |
 | --- | --- |
-| Individual scenes in every family | [scenes/](../tools/hero/scenes/), one file per slug inside its family folder |
+| Layered drawings and complete compositions | [plates/](../tools/hero/plates/), one `.art` file per participating family |
+| Anomalies | [anomalies/](../tools/hero/anomalies/), one numbered file per scene |
+| Individually registered scenes | [scenes/](../tools/hero/scenes/), one file per slug inside its family folder |
 | Bridge and manta studies | [tidal.cjs](../tools/hero/tidal.cjs) |
 | Quiet scenes, orbits and horizons | [classics/](../tools/hero/classics/) |
 | Coasts, summits, flight, wildlife, structures and celestial mechanics | [Family files](../tools/hero/) such as [coasts.cjs](../tools/hero/coasts.cjs). English metadata and motion settings are in [captions.cjs](../tools/hero/captions.cjs). |
 | Habitats, districts, routes and deep sky | [frontier.cjs](../tools/hero/frontier.cjs) |
 | Named celestial scenes | [Identity sources](../tools/identities/) |
 
-For individual scenes, look up the path in the catalog and drop the brightness suffix. For example, [district/crater-market.cjs](../tools/hero/scenes/district/crater-market.cjs) draws `district-crater-market` on a 600 × 220 grid. The builder doubles the coordinates and supplies the sky. Each entry in `tracks` targets a distinct layer with either a named `action` or a midpoint CSS `effect` and a duration in `seconds`. Keep fixed transforms on a surrounding group.
+### Find the active geometry
+
+Follow the catalog path and drop the brightness suffix. For `assets/hero/tidal/strait-light.svg`, start with `[strait cobalt wash]` in [tidal.art](../tools/hero/plates/tidal.art). The header gives the slug, landscape palette and motion preset. The [compositor](../tools/hero/plates/compose.cjs) reads the marks in order on a 600 × 220 grid. The builder doubles the coordinates and supplies the sky.
+
+| Mark | Meaning |
+| --- | --- |
+| `=0:5`, `=6`, `=7:` | Keep layers 0 through 4, layer 6 alone, or all layers from 7 onwards. Count complete shapes and groups in the registered drawing, excluding the sky. Optional numbers give x and y offsets, scale and rotation. |
+| `r466 105 53`, `rM400 80L460 100L420 130Z` | Draw a circle or a filled path in the primary color. A width before `M` draws a stroke. See [ink.cjs](../tools/hero/plates/ink.cjs) for colors and primitives. |
+| `@arc c 460.5 107.5 37 184 234 1.65` | Call a [drawing helper](../tools/hero/plates/motifs.cjs) with colors or numbers. |
+| `?`, `!`, `~` | Restrict a mark to day or night, or animate it with the preset in the header. Join marks with `&` to move them together. Separate commands with a newline or vertical bar. |
+
+A section without `=` supplies the whole scene. For example, the [cliff harp registration](../tools/hero/scenes/summits/cliff-harp.cjs) supplies the captions and [summits.art](../tools/hero/plates/summits.art) draws the harp. A scene without a matching section uses its registered geometry. Keep the order of retained layers stable when editing a base drawing.
+
+For **Anomalies**, the [registration code](../tools/hero/anomalies/index.cjs) reads the two-digit file prefix for order and the rest of the filename for the slug. [01-iris.cjs](../tools/hero/anomalies/01-iris.cjs) supplies both languages, the palette, the drawing and independent animation tracks. Keep the slug stable when reordering scenes. Each track targets a distinct layer with a named action or a CSS effect and a duration in seconds. Keep fixed transforms on a surrounding group.
+
+### Export a panorama
 
 For an existing scene, replace `tidal-strait` with its ID. The first command updates just the two drawings and their catalog entry. The other two commands verify the result.
 
@@ -84,9 +103,11 @@ Each [celestial name](IDENTITIES.md) connects a panorama to a smaller illustrati
 
 For individual scenes such as Antlia, keep the name, category and bilingual description in [identities/outer.cjs](../tools/identities/outer.cjs). Use the same short ID for the [panorama filename](../tools/hero/scenes/project/antlia.cjs) and the [illustration key](../tools/illustrations/outer.cjs). The builders add the `project-` prefix.
 
-For pairs listed in [names.txt](../tools/identities/names.txt), edit both drawings in the matching file under [tools/identities/](../tools/identities/). The five source files are `bearing.cjs`, `spectra.cjs`, `seeds.cjs`, `voyage.cjs` and `apogee.cjs`. The [drawing helpers](../tools/identities/studio.cjs) interpret the colors and coordinates. Prefix the moving parts with `~`.
+The [Analemma reflection](../tools/hero/scenes/project/analemma.cjs) and illustration share [Comet's portrait](../tools/identities/analemma.cjs). The orbit leaves a gap for the scarf and cheek tufts. For a hand-drawn orbit, use `'custom'` in place of the orbit number and supply the `bahn`, `zeichen` and `satellit` layers on the full 320 × 200 canvas. The builder supplies the outer SVG and its accessible name.
 
-For example, edit the `azimuth` entry in [bearing.cjs](../tools/identities/bearing.cjs) to work on Pyxis. Rebuild both drawings before updating the index. The index builder also writes the linked Markdown table.
+For pairs in [names.txt](../tools/identities/names.txt), keep the name, category and order there. The five series under [tools/identities/](../tools/identities/) supply the bilingual descriptions. A short entry contains the slug and both descriptions, with geometry in [project.art](../tools/hero/plates/project.art). Full-size scenes carry their own colors, motion and geometry. [Asterism](../tools/identities/apogee.cjs) keeps its original illustration with the scene.
+
+The [illustration builder](../tools/illustrations/13-project.cjs) matches each name to its drawing by slug. For Pyxis, find `azimuth` in the [captions](../tools/identities/bearing.cjs), [panorama](../tools/hero/plates/project.art) and [illustration](../tools/illustrations/project/bearing.cjs). The [sign helper](../tools/illustrations/project/pen.cjs) accepts a numbered orbit, a path on the 320 × 200 canvas and a subject drawn at 120 × 120. Rebuild both drawings before updating the index. The index builder also writes the linked Markdown table.
 
 ~~~sh
 node tools/hero/build.cjs --only project-azimuth
@@ -107,6 +128,8 @@ After rebuilding a collection, run the following from the Comet root with Aurora
 node ../aurora/tools/system/artwork.cjs --child
 node ../aurora/tools/system/artwork.cjs --child --check
 ~~~
+
+Run `npm run build` and `npm run build:child` from the sibling Aurora checkout after regenerating bundled artwork. Review both stylesheets because the builds scan catalog text. To test the combined offline atlas from Comet, run `node tools/atlas/check.cjs`.
 
 To rebuild all bundled collections, translations, CSS imports and editor fields together, run `node ../aurora/tools/system/generate.cjs --child`. Use `node ../aurora/tools/system/blueprints.cjs --child` on its own for changes to the field schema. Run `npm run blueprints` from Aurora for shared editor text. Grav supplies the artwork options dynamically. Clear its cache after installing the changes.
 

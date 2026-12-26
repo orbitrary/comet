@@ -1,6 +1,6 @@
 # Illustrations
 
-Each bundled drawing occupies a transparent 320 × 200 canvas with a red central shape, an orbital line and a small blue satellite. The [illustration catalog](../catalog/illustrations.json) lists searchable IDs, file paths and titles in English and German. See [Site artwork](Artwork.md) to add your own trusted SVGs without rebuilding the theme.
+Each bundled drawing occupies a transparent 320 × 200 canvas with an orbital line and a small blue satellite. Most subjects are red. In [Analemma](../assets/illustrations/project/analemma.svg), Comet wears a red scarf above two ripples. The [illustration catalog](../catalog/illustrations.json) lists searchable IDs, file paths and titles in English and German. See [Site artwork](Artwork.md) to add your own trusted SVGs without rebuilding the theme.
 
 ## Add an illustration to a page
 
@@ -46,6 +46,8 @@ For text and gallery modules, a valid local `image` takes priority. Use `alt` fo
 
 The [celestial names](IDENTITIES.md) share their IDs with matching panoramas. For a state message or a mascot, use the separate [state and pose catalogs](States.md).
 
+The illustration can interpret the name from a different angle. [Daphnis](../assets/illustrations/project/keyframe.svg) follows the rippled edge of a ring, while [Umbriel](../assets/illustrations/project/archive.svg) shows a watchful figure on a moon. Choose `project-keyframe` or `project-archive` respectively.
+
 ## Place an illustration in a template
 
 Embed a trusted drawing in Twig to use the page palette. This example hides a decorative picture from assistive technology.
@@ -71,9 +73,13 @@ The cuts inside the main shape use the paper color. On a card, match that color 
 
 An external image uses its embedded light colors. When loading an SVG with an image element, set `alt` in the page language. For decoration, use `alt=""`. The catalog's `title` and `title_de` describe the subject. Replace a generic label with a specific description if the picture conveys additional information.
 
+The cables in [Field telegraph cable](../assets/illustrations/messages/relay-spool.svg) use `--orb-accent` and pass behind the nearer mast. The center of [Black hole](../assets/illustrations/cosmos/black-hole.svg) stays dark even when a palette uses light text on its primary color. For a custom dark center, set `--orb-black-hole-core` on the surrounding element. It falls back to `--color-black-hole-core` and then `#0A1426`. The eclipse continues to use `--orb-on-primary`.
+
 ## Draw an illustration
 
 Compare two drawings in the same series before sketching. Follow the [shape and color guidance](Comet-Designguide.md#small-illustrations) and use [the celestial objects source](../tools/illustrations/01-cosmos.cjs) as a structural example.
+
+For a [hand-drawn orbit like Analemma's](Comet-Designguide.md#celestial-pairs), supply the complete set of layers and go straight to step 3. For a numbered orbit, follow all three steps.
 
 1. Choose a numbered series file under [tools/illustrations/](../tools/illustrations/). Each entry contains a slug, English and German titles, orbit number 0–23, drawing, optional rotation and optional scale. A final placement object can set the subject's center (`x` and `y`, default 160 and 100) and the solid orbit (`path`) in canvas coordinates. Keep the orbit aligned with the waypoint and dotted trail.
 2. Draw the subject in local coordinates on a 120 × 120 stage using [the shared primitives](../tools/illustrations/primitives.cjs). Keep the silhouette recognizable on its own. The [orbit renderer](../tools/illustrations/orbits.cjs) places the subject on the larger canvas.

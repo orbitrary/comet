@@ -2,38 +2,67 @@
 <style>
 @supports (color: var(--orb-test)) {
 [data-orb-hero="project-relay-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#101D33)}
-[data-orb-hero="project-relay-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
-[data-orb-hero="project-relay-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
 [data-orb-hero="project-relay-dark"] [data-fill="text-primary"]{fill:var(--orb-text-primary,#FFF9EF)}
 [data-orb-hero="project-relay-dark"] [data-fill="accent"]{fill:var(--orb-accent,#76B8FF)}
+[data-orb-hero="project-relay-dark"] [data-fill="primary"]{fill:var(--orb-primary,#FF5041)}
+[data-orb-hero="project-relay-dark"] [data-stroke="text-primary"]{stroke:var(--orb-text-primary,#FFF9EF)}
 [data-orb-hero="project-relay-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#76B8FF)}
 }
 @media screen and (prefers-reduced-motion:no-preference){
-@keyframes comet-project-relay-dark-track{50%{transform:translate(5px,-1px)}}
-.hero-motion [data-orb-hero="project-relay-dark"] [data-layer="breath"]{animation:comet-project-relay-dark-track 15s ease-in-out infinite}
+@keyframes comet-project-relay-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="project-relay-dark"] [data-layer="scene-light"]{animation:comet-project-relay-dark-pulse 11s ease-in-out infinite}
 }
 </style>
 <g data-orb-hero="project-relay-dark">
 <g data-layer="himmel">
 <rect x="0" y="0" width="1200" height="440" rx="0" fill="#101D33" data-fill="background-secondary"/>
 </g>
-<path fill="#293E66" d="M0 407Q627 394 1200 50V440H0Z"/>
-<path fill="#FF5041" data-fill="primary" d="M599 440Q946 158 1200 131V440Z"/>
-<path fill="#FF997E" d="M784 305Q1045 164 1200 169V227Q985 199 784 305Z"/>
-<path fill="#0E233E" d="M659 431Q938 232 1200 252V440H659Z"/>
-<path fill="#071221" d="M0 440Q804 268 1200 306V440Z"/>
-<path fill="#1B3255" d="M853 391Q986 315 1200 323V348Q981 343 853 391Z"/>
-<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M564 319Q744 45 1160 40"/>
-<circle cx="681" cy="197" r="3" fill="#FFF9EF" data-fill="text-primary"/>
-<circle cx="1059" cy="46" r="5" fill="#76B8FF" data-fill="accent"/>
-<g data-layer="breath">
-<path fill="#FFF9EF" data-fill="text-primary" d="M810 99l29 -11l7 21l-28 11ZM849 86l28 -10l8 19l-28 12Z"/>
-
-
-<circle cx="848" cy="104" r="13" fill="#76B8FF" data-fill="accent"/>
+<g transform="scale(2)"><g transform="translate(359 52) rotate(0) scale(4.2)"><path fill="#FFF9EF" data-fill="text-primary" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="555" cy="39" r="1.21" fill="#FFF9EF" data-fill="text-primary"/>
+<g transform="translate(513 25) rotate(0) scale(3.62)"><path fill="#76B8FF" data-fill="accent" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<circle cx="321" cy="94" r="1.09" fill="#FFF9EF" data-fill="text-primary"/>
+<path fill="#FF997E" d="M239 220A367 367 0 0 1 600 125V220Z"/>
+<path fill="#FF5041" data-fill="primary" d="M245 220A363 363 0 0 1 600 129V220Z"/>
+<path fill="#FF997E" d="M321 172Q401 118 523 124Q416 128 321 172Z"/>
+<path fill="#B93445" d="M248 220Q421 106 600 137V220Z"/>
+<path fill="#FF5041" data-fill="primary" d="M369 195Q463 136 600 140V163Q503 142 369 195Z"/>
+<ellipse cx="445" cy="161" rx="25" ry="4" fill="#B93445"/>
+<ellipse cx="442" cy="163" rx="16" ry="1.8" fill="#FF997E"/>
+<path fill="#FF997E" d="M486 148Q531 134 587 149Q542 143 486 148Z"/>
+<path fill="#071221" d="M298 220Q471 152 600 164V220Z"/>
+<path fill="#0E233E" d="M352 218Q474 168 600 164L562 173L528 171L547 174L509 183L535 175L483 178L440 198L446 191Z"/>
+<path fill="#091729" d="M347 220L449 204L474 192L498 195L561 177L600 178V220Z"/>
+<path fill="#0E233E" d="M405 220L482 201L503 202L464 212L475 205Z"/>
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" d="M324 169L330 144L344 160M327 159L338 154"/>
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" d="M552 125L563 104L570 127M557 116H566"/>
+<path fill="#071221" d="M298 189L327 162L345 156L355 159L371 157L384 162L340 175Z"/>
+<path fill="#071221" d="M531 132L541 126L551 124L562 119L567 121L582 119L600 127V145Z"/>
+<path fill="#0E233E" d="M327 162L346 156L366 161L345 160L332 165Z M551 124L562 119L568 121L553 126Z"/>
+<g transform="translate(330 144) rotate(54) scale(0.94)"><path fill="#395988" d="M-19 -12Q-15 0 0 1Q15 0 19 -12Q0 -5 -19 -12Z"/><path fill="#76B8FF" data-fill="accent" d="M-19 -12Q0 -8 19 -12Q0 -3 -19 -12Z"/><path fill="none" stroke="#A4BFDF" stroke-width="1.53" stroke-linecap="round" stroke-linejoin="round" d="M-18 -12L0 -29L18 -12M0 -29V-9"/><circle cx="0" cy="-29" r="3.8" fill="#76B8FF" data-fill="accent"/><circle cx="0" cy="-29" r="1.6" fill="#FFF9EC"/><g transform="translate(0 -29) rotate(0) scale(1)"><path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M-5.92 -12.69A14 14 0 0 1 5.92 -12.69"/></g><g transform="translate(0 -29) rotate(0) scale(1)"><path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" d="M-8.87 -19.03A21 21 0 0 1 8.87 -19.03"/></g></g>
+<g transform="translate(563 104) rotate(-80) scale(0.94)"><path fill="#395988" d="M-19 -12Q-15 0 0 1Q15 0 19 -12Q0 -5 -19 -12Z"/><path fill="#76B8FF" data-fill="accent" d="M-19 -12Q0 -8 19 -12Q0 -3 -19 -12Z"/><path fill="none" stroke="#A4BFDF" stroke-width="1.53" stroke-linecap="round" stroke-linejoin="round" d="M-18 -12L0 -29L18 -12M0 -29V-9"/><circle cx="0" cy="-29" r="3.8" fill="#76B8FF" data-fill="accent"/><circle cx="0" cy="-29" r="1.6" fill="#FFF9EC"/><g transform="translate(0 -29) rotate(0) scale(1)"><path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M-5.92 -12.69A14 14 0 0 1 5.92 -12.69"/></g><g transform="translate(0 -29) rotate(0) scale(1)"><path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" d="M-8.87 -19.03A21 21 0 0 1 8.87 -19.03"/></g></g>
+<g data-layer="scene-light">
+<path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" d="M374 112L414 83M510 95L445 81" stroke-dasharray="1 5"/>
 </g>
 
-<path fill="none" stroke="#76B8FF" data-stroke="accent" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M875 176q31 0 42 -26M888 189q42 -4 50 -38"/>
-<g transform="translate(1183 364) rotate(0) scale(7)"><path fill="#A4BFDF" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M399 65L484 47"/>
+<path fill="#76B8FF" data-fill="accent" d="M389 58L420 51L424 69L393 76ZM457 44L488 37L492 55L461 62Z"/>
+<path fill="none" stroke="#FFF9EC" stroke-width="0.93" stroke-linecap="round" stroke-linejoin="round" d="M391 67L422 60M460 53L490 46M399 56L403 74M410 54L414 71M468 42L472 60M478 39L482 57"/>
+<path fill="#091729" d="M421 48L442 42L456 48L461 66L440 72L426 67Z"/>
+<path fill="#688DB3" d="M424 49L442 44L453 48L435 54Z"/>
+<path fill="#A4BFDF" d="M437 56L455 51L458 64L440 69Z"/>
+<path fill="none" stroke="#071221" stroke-width="1.78" stroke-linecap="round" stroke-linejoin="round" d="M432 45L429 34"/>
+<g data-layer="scene-light">
+<circle cx="429" cy="34" r="3.5" fill="#FF5041" data-fill="primary"/>
+</g>
+
+<circle cx="447" cy="60" r="4.5" fill="#76B8FF" data-fill="accent"/>
+<g data-layer="scene-light">
+<g transform="translate(446 59) rotate(0) scale(3.1)"><path fill="#FFF9EC" d="M-1 0Q-.09 -.09 0 -1Q.09 -.09 1 0Q.09 .09 0 1Q-.09 .09 -1 0Z"/></g>
+</g>
+
+<path fill="none" stroke="#FFF9EF" data-stroke="text-primary" stroke-width="1.68" stroke-linecap="round" stroke-linejoin="round" d="M430 65L429 75"/>
+
+<path fill="#688DB3" d="M418 84Q422 69 440 78Z"/>
+<path fill="#76B8FF" data-fill="accent" d="M418 84Q424 79 440 78Q432 87 418 84Z"/></g>
 </g>
 </svg>

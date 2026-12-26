@@ -58,10 +58,14 @@ module.exports=['Software and technology','Software und Technik',[
     tr(0,0.5,g(-6,l('M20 74V108M99 74V108',7,R)+p('M3 52L60 32 117 52V81L60 102 3 81Z')+
       l('M3 53L60 73 117 53M60 73V102',4)+p('M24 24H96V45C96 65 24 65 24 45Z',W)+p('M29 22H91V42C91 57 29 57 29 42Z')+
       oval(60,20,36,16,W)+oval(60,20,31,12))),0,0.983],
-  ['monocoque-rib','Monocoque ribs','Spanten einer selbsttragenden Hülle',16,
-    tr(3.5,1.5,g(-15,p('M22 18Q61-4 96 14L116 42 104 92 78 108 37 108 10 92 4 44Z')+
-      p('M31 29Q58 13 87 25L103 47 93 83 75 96 42 96 23 84 16 46Z',W)+
-      l('M60 16V101M12 47L60 68 108 47M21 86L60 68 98 86',8,R)+dot(60,68,11)+disc(60,68,6))),0,1.092],
+  ['monocoque-rib','Monocoque ribs','Spanten einer selbsttragenden Hülle',11,
+    oval(99,60,21,32,R,8)+oval(80,60,24,37,R,8)+oval(57,60,29,43,R,8)+
+    l('M44 106L99 92M66 60H120',6,R)+
+    p('M37 10L101 24Q119 26 123 51L61 43Z')+
+    l('M77 25Q85 31 88 39M99 30Q106 34 109 42',3.5)+
+    oval(33,60,35,51,W)+oval(33,60,32,48)+oval(33,60,20,34,W)+
+    rep(8,i=>dot(33+26*Math.cos(i*Math.PI/4),60+41*Math.sin(i*Math.PI/4),2.7)),-21,.995,
+    {path:'M49 150C67 140 70 105 85 102M232 91Q257 89 272 73'}],
   ['optical-bench','Optical bench','Optische Bank',11,
     tr(-2,5,g(-6,box(3,91,114,17,5)+rep(4,i=>dot(16+29*i,99,3))+l('M18 62V92M59 57V92M103 35V91',8,R)+box(2,42,32,26,4)+
       g(25,box(51,29,16,47,4),59,52)+g(-31,box(95,0,16,51,4),103,24)+l('M35 55H56L102 27M102 27L124 48',4,R,'5 7'))),0,0.992],

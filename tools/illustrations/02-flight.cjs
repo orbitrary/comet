@@ -1,5 +1,5 @@
 'use strict'
-const {R,W,p,l,dot,disc,oval,ring,box,g,tr,rep,star}=require('./primitives.cjs')
+const {R,W,p,l,dot,disc,oval,ring,box,g,tr,rep,star,A}=require('./primitives.cjs')
 module.exports=['Spaceflight','Raumfahrt',[
   ['rocket','Rocket launch','Raketenstart',12,
     p('M60 0C87 19 90 60 74 91H46C30 60 33 19 60 0Z M38 46L20 72V100L46 84Z M82 46 100 72V100L74 84Z')+
@@ -10,9 +10,16 @@ module.exports=['Spaceflight','Raumfahrt',[
   ['dome','Observatory','Sternwarte',21,
     p('M11 68A49 49 0 1 1 109 68Z')+l('M37 18Q82 20 80 68M65 16Q105 25 103 68',4)+l('M86 46 106 23',13,W)+l('M86 46 106 23',6,R)+l('M100 18 112 28',7,R)+
     p('M17 73H103V102H110V111H10V102H17Z')+box(31,83,12,16,2,W)+box(54,83,12,16,2,W)+box(77,83,12,16,2,W)],
-  ['array','Radio telescope','Radioteleskop',14,
-    p('M10 15 101 74C37 101-3 72 10 15Z')+l('M25 47Q35 66 64 68',5)+
-    l('M57 43 77 13',6,R)+dot(77,13,7,R)+l('M93 9Q105 15 106 28M90 20Q95 22 96 28',4,R)+p('M46 81 30 110H91L76 81Z')+l('M21 111H98',7,R)],
+  ['array','Radio telescope','Radioteleskop',15,
+    p('M48 61H72L95 111H81L60 79L39 111H25Z')+
+    l('M25 111H96M43 99H77',8,R)+
+    g(26,p('M3 43Q14 84 57 84Q100 84 111 43Z')+
+      oval(57,43,54,18,W)+oval(57,43,51,14)+
+      l('M20 40L57 0L94 40M57 0V46',10)+
+      l('M20 40L57 0L94 40M57 0V46',4.5,R)+
+      disc(57,0,8)+l('M24 64Q32 72 49 74',4),57,43)+
+    l('M94 3Q105 6 108 17M98-7Q113-3 118 12',4,A),0,.99,
+    {x:158,y:102,path:'M94 61C28 35 33 115 104 130Q108 131 111 131M232 115Q259 104 269 86'}],
   ['capsule','Return to Earth','Rückkehr zur Erde',11,
     p('M10 51Q17-17 84 7Q107 18 110 51Q92 37 78 51Q60 37 42 51Q26 37 10 51Z')+l('M38 43Q38 18 60 4Q81 17 81 43',4)+
     l('M14 55 48 86M42 55 54 84M106 55 72 86M78 55 66 84',3,R)+p('M41 109 49 84H71L79 109Q60 119 41 109Z')+dot(60,97,5),11],
@@ -46,8 +53,12 @@ module.exports=['Spaceflight','Raumfahrt',[
     tr(-2,8.5,g(-26,p('M14 54L39 26H81L106 54Q60 69 14 54Z')+box(47,34,26,13,5,W)+
       p('M2 57Q59 77 118 57Q106 92 60 92Q14 91 2 57Z')+l('M5 86Q60 123 115 86',6,R)+l('M23 18V4M97 18V4M60 14V-2',5,R))),0,1.048],
   ['flyby-sail','Solar sail flyby','Vorbeiflug mit Sonnensegel',0,
-    tr(2,-3,g(-9,p('M59 1L119 61 59 121 -1 61Z')+l('M7 61H111M59 8V114M34 36L84 86M84 36L34 86',4)+box(46,48,26,26,6,W)+
-      box(50,52,18,18,4)+p('M-6 81Q3 98 27 114C7 124-9 109-6 81Z')+star(102,25,10,R))),0,1.041],
+    g(-14,p('M12 0Q35 13 102 9L63 43Q35 27 12 0ZM113 8Q104 51 115 108L70 51Q84 31 113 8Z')+
+      p('M14 9Q47 38 57 50L28 74Q30 49 14 9ZM35 82Q45 70 64 56L107 109Q74 91 35 82Z')+
+      g(45,box(53,39,21,21,4,W)+box(57,43,13,13,2,A),63.5,49.5))+
+    disc(14,101,21,A)+
+    l('M-4 101Q16 101 27 89',4.5),3,.952,
+    {x:162,path:'M90 105C46 113 31 155 85 155M220 93Q271 63 259 54'}],
   ['gimbal-trainer','Gimbal trainer','Kardanischer Trainingssimulator',6,
     tr(0,0.5,ring(60,54,49,7,R)+g(30,oval(60,54,28,55)+oval(60,54,21,48,W),60,54)+p('M38 61Q56 67 72 61L64 76H48Z')+
       box(48,40,26,29,6)+l('M56 50H67',5)+p('M12 61L1 114H33ZM108 61L119 114H87Z')+l('M3 114H117',6,R)+disc(12,61,8)+
@@ -63,10 +74,14 @@ module.exports=['Spaceflight','Raumfahrt',[
   ['orbital-tug','Orbital tug','Orbitalschlepper',21,
     tr(-2,-4,g(-23,box(2,29,108,62,18)+p('M26 40L14 17H62L73 33H91L108 54ZM33 79L15 104H53L71 88Z')+
       l('M17 32V89M74 32V91M29 48H57M29 60H45',4)+box(84,46,16,24,5,W)+box(114,41,9,38,3)+l('M34 17V4H49M110 60H115',5,R))),0,1.048],
-  ['pressure-lock','Pressure vestibule','Druckschleuse',2,
-    tr(-0.5,1.5,g(-6,p('M8 87V34C8 3 45-9 84 14C103 24 113 31 113 52V95L85 113H59L15 96Z')+
-      p('M55 106V55C55 25 106 23 106 56V94L84 106Z',W)+p('M64 96V57C64 35 98 35 98 57V89L83 96Z')+dot(81,61,10)+
-      disc(81,61,5)+l('M17 44Q21 19 41 21M19 66L41 75M19 78L41 87M71 84L89 80',4))),0,1.054],
+  ['pressure-lock','Pressure vestibule','Druckschleuse',6,
+    p('M21 5H93L113 25V95L93 115H21L3 97V23Z')+
+    ring(56,60,44,5)+ring(56,60,34,3.5)+
+    box(1,33,24,16,5,W)+box(1,71,24,16,5,W)+
+    box(-1,37,22,8,2)+box(-1,75,22,8,2)+
+    ring(56,60,18,6)+rep(5,i=>g(i*72,l('M56 42V60',4),56,60))+dot(56,60,7)+disc(56,60,3)+
+    box(90,41,31,38,7,W)+box(95,46,22,28,4,A)+dot(106,55,3.5)+l('M102 65H110',3),-10,.93,
+    {path:'M88 109C43 118 25 64 89 65Q92 65 93 66M230 121Q236 125 243 128'}],
   ['skydive','Orbital skydive','Fallschirmsprung aus der Umlaufbahn',10,
     tr(2.5,-3,g(19,p('M41 49L27 45 14 24C9 15-6 22-1 32L14 58Q16 62 22 63L42 68 39 80 20 91 8 89Q-6 89-2 103L0 108 25 111 59 95 89 108 107 109Q122 106 116 93L94 90 81 78 78 66 99 59Q106 56 109 47L120 29Q122 20 111 18Q105 18 98 34L92 43 79 46 72 41H48Z')+
       disc(61,20,19)+box(47,12,28,13,6,W)+disc(54,16,2.5)+l('M46 48L61 63 76 48M44 76H76M22 39L10 47M100 40L112 47',4))),0,0.844],

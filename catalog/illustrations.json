@@ -3008,6 +3008,14 @@
     "path": "assets/illustrations/project/aegaeon.svg"
   },
   {
+    "id": "project-analemma",
+    "title": "Analemma",
+    "title_de": "Analemma",
+    "category": "Celestial names",
+    "category_de": "Himmelsnamen",
+    "path": "assets/illustrations/project/analemma.svg"
+  },
+  {
     "id": "project-antlia",
     "title": "Antlia",
     "title_de": "Antlia",

@@ -1,4 +1,5 @@
-// An identity is an authored landscape and a small glyph. They use independent views.
+// Each short entry supplies the ID and both captions for a drawing in hero/plates/project.art.
+// Full-size scenes carry their own ink, motion and geometry. Only Asterism also defines its mark here.
 // Primitive syntax: a colour and a space followed by an SVG path, a circle (cx cy r),
 // an ellipse (cx cy rx ry) or a four-point star (*x y r). A stroke width after the
 // colour turns a path into a line. Prefix ~ marks the only moving layer.
@@ -28,11 +29,25 @@ function render(source,ink){
   return animate?G('breath',s):s
  }).join('\n').replaceAll('</g>\n\n<g data-layer="breath">','\n')
 }
-for(const series of ['bearing','spectra','seeds','voyage','apogee']){
- for(const [id,ink,action,en,de,scene,track,glyph] of require('./'+series+'.cjs')){
-  if(plates.has(id)||!scene.includes('~')||!glyph||!en||!de)throw Error(id)
-  plates.set(id,{ink,action,en,de,track,glyph:render(glyph),draw:inkset=>render(scene,inkset)})
+function register([id,...record]){
+ if(plates.has(id))throw Error('Repeated identity '+id)
+ if(record.length===2){
+  const [en,de]=record
+  if(!en||!de)throw Error('Missing captions '+id)
+  plates.set(id,{en,de})
+  return
  }
+ const [ink,action,en,de,scene,track,glyph]=record
+ if(!scene?.includes('~')||!ink||!action||!en||!de)throw Error('Incomplete scene '+id)
+ const entry={ink,action,en,de,draw:inkset=>render(scene,inkset)}
+ if(id==='asterism'){
+  entry.track=track
+  entry.glyph=render(glyph)
+ }else if(record.length!==5)throw Error('Unexpected identity data '+id)
+ plates.set(id,entry)
+}
+for(const series of ['bearing','spectra','seeds','voyage','apogee']){
+ for(const entry of require('./'+series+'.cjs'))register(entry)
 }
 const paintings=names.map(([id,title,category])=>{
  if(!plates.has(id))throw Error('Missing plate '+id)

@@ -1,8 +1,8 @@
 // Draw the subject in a local 120 × 120 coordinate system.
 // Use red as the base colour. Details follow the light or dark paper colour.
 'use strict'
-const R='primary', W='background-primary', A='accent', I='text-primary', S='text-secondary'
-const palette={[R]:'#F33E2E',[A]:'#1559E9',[W]:'#FFFEFA',[I]:'#101D33',[S]:'#495974'}
+const CORE='black-hole-core', D='on-primary', R='primary', W='background-primary', A='accent', I='text-primary', S='text-secondary'
+const palette={[CORE]:'#0A1426',[D]:'#0A1426',[R]:'#F33E2E',[A]:'#1559E9',[W]:'#FFFEFA',[I]:'#101D33',[S]:'#495974'}
 const col=(c,k='fill')=>{
   if(!palette[c]) throw Error('Unbekannte Farbe '+c)
   const v=palette[c]
@@ -24,5 +24,5 @@ const gear=(x,y,r,c=R)=>tr(x,y,p('M0-10 2.8-3 10-3 4.3 1.6 6.4 9 0 4.8-6.4 9-4.3
 const sun=(x,y,r,c=R)=>disc(x,y,r,c)+rep(12,i=>g(i*30,l('M'+x+' '+(y-r-8)+'v-7',5,c),x,y))
 const layer=(name,s)=>'  <g data-layer="'+name+'">\n    '+s.replace(/></g,'>\n    <')+'\n  </g>\n'
 const esc=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;')
-module.exports={R,W,A,I,S,palette,col,p,l,dot,disc,oval,ring,box,transform,g,tr,rep,star,gear,sun,layer,esc}
+module.exports={CORE,D,R,W,A,I,S,palette,col,p,l,dot,disc,oval,ring,box,transform,g,tr,rep,star,gear,sun,layer,esc}
 

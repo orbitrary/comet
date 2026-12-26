@@ -13,7 +13,7 @@ orb:
 
 The nearest explicit setting in the manual wins. Set it to `false` on a section to hide the decoration there. Leave the field empty to inherit. The default is off.
 
-Comet reads before a link to the next chapter and waves on the last page. The small drawing is decorative and omitted from print. The normal navigation links remain available independently. The [motion settings](Motion.md) apply to both poses.
+Comet reads before a link to the next chapter and waves on the last page. The small drawing is decorative and omitted from print. The normal navigation links remain available independently. The [motion settings](#choose-a-drawing) apply to both poses.
 
 ## Show a state on a page
 

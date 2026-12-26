@@ -547,9 +547,9 @@ ORB_ART:
         CATEGORY: "Districts"
         ALT: "The setting sun shines through the curved ribs of a glasshouse and the leaves of a tall palm."
       "DISTRICT_TRAM":
-        TITLE: "Down the avenue"
+        TITLE: "Crash site"
         CATEGORY: "Districts"
-        ALT: "A scarlet tram follows two tracks downhill. Its pantograph meets the overhead line."
+        ALT: "A wrecked freighter rests beneath a sandstone ridge. A winding track leads from a small settlement to the crash site."
       "ROUTE_BIKE":
         TITLE: "The headland road"
         CATEGORY: "On the way"
@@ -673,7 +673,7 @@ ORB_ART:
       "COASTS_DRIFTWOOD_AERIAL":
         TITLE: "Aerial of driftwood"
         CATEGORY: "Coasts"
-        ALT: "A blue receiver sits at the fork of a driftwood aerial."
+        ALT: "A blue antenna fastened to a forked branch sends a signal across the shore."
       "COASTS_DUNE_BREACH":
         TITLE: "Breach in the dunes"
         CATEGORY: "Coasts"
@@ -970,6 +970,10 @@ ORB_ART:
         TITLE: "Aegaeon"
         CATEGORY: "Celestial names"
         ALT: "A blue moonlet gleams in a thin arc of dust beyond the broad rings of Saturn."
+      "PROJECT_ANALEMMA":
+        TITLE: "Analemma"
+        CATEGORY: "Celestial names"
+        ALT: "A person in a red scarf looks into an alpine lake. Comet sits in the reflection with a matching scarf and a curled striped tail."
       "PROJECT_ANTLIA":
         TITLE: "Antlia"
         CATEGORY: "Celestial names"
@@ -1117,7 +1121,7 @@ ORB_ART:
       "SUMMITS_CLIFF_HARP":
         TITLE: "Harp on the cliff"
         CATEGORY: "Summits"
-        ALT: "The strings of a scarlet harp bridge an alpine cleft."
+        ALT: "A scarlet harp is set into the cliff face. Light glints on its strings above the pines."
       "SUMMITS_CRATER_HUT":
         TITLE: "Hut in the caldera"
         CATEGORY: "Summits"
@@ -1137,7 +1141,7 @@ ORB_ART:
       "SUMMITS_SKY_HOOK":
         TITLE: "The sky hook"
         CATEGORY: "Summits"
-        ALT: "A cable hoist lowers a red crate into a mountain valley."
+        ALT: "A windblown cloud curls into a hook above a mountain valley at sunset."
       "SUMMITS_TERMINATOR_COL":
         TITLE: "Saddle on the day line"
         CATEGORY: "Summits"
@@ -1262,6 +1266,78 @@ ORB_ART:
         TITLE: "Seeds borne in low gravity"
         CATEGORY: "In the wild"
         ALT: "Seeds spill from a red pod and ride the air above a windswept hillside."
+      "ANOMALIES_IRIS":
+        TITLE: "Greetings from an asteroid"
+        CATEGORY: "Anomalies"
+        ALT: "Wearing a spacesuit, Comet winks through the glass helmet and waves from a little asteroid. The blue dot orbits a red planet."
+      "ANOMALIES_TIDE_CLOCK":
+        TITLE: "Tide clock"
+        CATEGORY: "Anomalies"
+        ALT: "Four lunar phases mark a dark ring standing in the water. A long hand points to the red full moon."
+      "ANOMALIES_UPDRAFT":
+        TITLE: "The reversed waterfall"
+        CATEGORY: "Anomalies"
+        ALT: "A column of drops rises from a crater lake to a floating island and feeds a brook between the trees."
+      "ANOMALIES_DOUBLE_HELIX":
+        TITLE: "Stellar helix"
+        CATEGORY: "Anomalies"
+        ALT: "A red and a blue dust stream twist above a crater rim. Stars flare at the crossings."
+      "ANOMALIES_ARCHIVE":
+        TITLE: "Star roots"
+        CATEGORY: "Anomalies"
+        ALT: "A tree stands against a red sun. Below the ground its luminous roots cradle small planets."
+      "ANOMALIES_SEQUENCE":
+        TITLE: "Ring jump"
+        CATEGORY: "Anomalies"
+        ALT: "A glowing comet passes through three staggered rings, leaving a bright trail over a dark plain."
+      "ANOMALIES_CURTAINS":
+        TITLE: "Polar folds"
+        CATEGORY: "Anomalies"
+        ALT: "Blue and green curtains of light hang in long folds above a fjord. Their luminous hem reflects between the dark shores."
+      "ANOMALIES_NULL":
+        TITLE: "Null point"
+        CATEGORY: "Anomalies"
+        ALT: "A red sphere hovers between two crystal tips. Fragments of rock hang in midair."
+      "ANOMALIES_EXCHANGE":
+        TITLE: "On the star river"
+        CATEGORY: "Anomalies"
+        ALT: "A ship with red sails glides along a river of stardust. Constellations shine in its sails."
+      "ANOMALIES_STEPS":
+        TITLE: "Star forge"
+        CATEGORY: "Anomalies"
+        ALT: "Embers spiral into a galaxy above a terraced volcano. Lava spills over the ledges into the valley."
+      "ANOMALIES_DROP":
+        TITLE: "Time in a drop"
+        CATEGORY: "Anomalies"
+        ALT: "A suspended drop holds an upside-down reflection of the shore and its red sun. Ripples spread across the lake below."
+      "ANOMALIES_RIFT":
+        TITLE: "A world in pieces"
+        CATEGORY: "Anomalies"
+        ALT: "A glowing rift splits the icy crust of a planet. Slabs of ice and rock drift away in a long arc."
+      "ANOMALIES_RESONANCE":
+        TITLE: "Ember nebula"
+        CATEGORY: "Anomalies"
+        ALT: "Young stars shine through an opening between coral clouds of gas and blue veils of dust in a cosmic nebula."
+      "ANOMALIES_HOURGLASS":
+        TITLE: "Sands of time"
+        CATEGORY: "Anomalies"
+        ALT: "Two clouds of stardust form an hourglass. The dust changes from red to blue at the narrow waist."
+      "ANOMALIES_OPPOSITE":
+        TITLE: "The city above"
+        CATEGORY: "Anomalies"
+        ALT: "Two cities grow toward one another from opposite horizons. A ferry crosses the red sun between their towers."
+      "ANOMALIES_SPECTRUM":
+        TITLE: "Fan of light"
+        CATEGORY: "Anomalies"
+        ALT: "A beam of light splits inside a floating crystal needle. Its colors arc across the horizon."
+      "ANOMALIES_INSIDE":
+        TITLE: "Inner world"
+        CATEGORY: "Anomalies"
+        ALT: "Mountains and forests curve around a red sun inside a hollow world. A river empties into a small lake."
+      "ANOMALIES_FOLD":
+        TITLE: "Fold in space"
+        CATEGORY: "Anomalies"
+        ALT: "A landscape bends like folded paper in front of a red sun. A blue river follows the crease into the valley."
     ILLUSTRATIONS:
       "COSMOS_SATURN":
         TITLE: "Ringed planet"
@@ -2339,6 +2415,8 @@ ORB_ART:
         CATEGORY: "Celestial names"
       "PROJECT_AEGAEON":
         CATEGORY: "Celestial names"
+      "PROJECT_ANALEMMA":
+        CATEGORY: "Celestial names"
       "PROJECT_ANTLIA":
         CATEGORY: "Celestial names"
       "PROJECT_ARROKOTH":
@@ -2849,6 +2927,8 @@ ORB_ART:
         CATEGORY: "Asterism"
       "PROJECT_AEGAEON":
         CATEGORY: "Moon"
+      "PROJECT_ANALEMMA":
+        CATEGORY: "Solar path"
       "PROJECT_ANTLIA":
         CATEGORY: "Constellation"
       "PROJECT_ARROKOTH":
