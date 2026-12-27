@@ -23,27 +23,60 @@ Use **Grav 2.2.43 or later in the 2.x series** and **Aurora 0.2.x**. Both themes
 
 Starting with an empty site? You can [try Aurora’s bilingual demo](https://github.com/orbitrary/aurora/blob/preview/docs/examples/README.md) with `pages.theme` set to `comet`. Use a separate test installation with an empty pages directory.
 
-## Set up the site
+## Configuration
 
-Open **Themes → Comet** in Admin or edit `user/config/themes/comet.yaml`. For example, give the site a name and a home panorama. This setup follows the visitor’s colour scheme, allows manual switching and keeps the artwork still.
+Open **Themes → Comet** in Grav Admin or edit `user/config/themes/comet.yaml`. Comet inherits missing settings from Aurora. Put only your changes in the Comet file. For example, to show a still panorama and use Comet on empty pages, try these settings.
 
 ~~~yaml
-brand: Field notes
-palette: comet
-mode: system
-allow_mode: true
-home_hero: quiet-orbit
-svg_motion: false
+brand: Field notes       # Site label beside the logo
+palette: comet           # Use the Orbitrary colours
+home_hero: quiet-orbit   # Show this panorama on the home page
+svg_motion: false        # Keep supported artwork still
+empty_style: mascot      # Empty pages: mascot or illustration
 ~~~
 
-| Task | In Themes → Comet |
-| --- | --- |
-| Change the name next to the logo | Set **Identity → Site label**. If **Logos and icons → Logo text** has a value, it takes precedence. |
-| Use my own logo | In **Logos and icons**, upload a logo and optionally a dark version. Choose **Wordmark** if a single image already contains the logo and name. Add your favicon and Apple Touch Icon here too. |
-| Change the colours or fonts | Choose a palette under **Identity**. Use **Customisation** for colour overrides, text fonts and the separate emoji font. SavEmojis Color is the default. |
-| Turn off movement | Disable **Identity → Enable SVG animations**. The built-in drawings also respect the visitor’s reduced motion preference. |
-| Show the cat | Choose **Comet** under **Identity → Empty states** or [add a pose at the end of a chapter](https://github.com/orbitrary/comet/blob/preview/docs/States.md#show-comet-after-a-chapter). Both are optional. |
-| Adjust sharing or footer content | Follow Aurora’s [site settings guide](https://github.com/orbitrary/aurora/blob/preview/docs/Setup.md). Save your changes in Comet’s settings. |
+For light and dark modes, fonts, navigation, manuals and the footer, use the [same keys as Aurora](https://github.com/orbitrary/aurora/blob/preview/README.md#configuration). You can also [show Comet at the end of a chapter](https://github.com/orbitrary/comet/blob/preview/docs/States.md#show-comet-after-a-chapter) independently of `empty_style`.
+
+<details>
+<summary>All comet.yaml defaults with inline comments</summary>
+
+These are the values in the [bundled configuration](comet.yaml). Leave `streams` and `tailwind4` in the theme file unless you maintain a custom theme or build.
+
+~~~yaml
+enabled: true              # Enable the theme
+brand: Orbitrary           # Site label unless brand_text overrides it
+palette: comet             # Default palette for light and dark modes
+default_art: quiet-orbit   # Fallback when a hero has no usable panorama ID
+
+# Grav searches Comet first, then Aurora
+streams:
+  schemes:
+    theme:
+      type: ReadOnlyStream  # Read theme files through theme://
+      prefixes:
+        '': ['user://themes/comet', 'user://themes/aurora']  # Lookup order
+
+# Tailwind4 builds one stylesheet from both themes
+tailwind4:
+  input: css/site.css       # Comet imports Aurora's styles here
+  output: build/css/site.css  # Compiled stylesheet served by Comet
+  sources:                  # Locations to scan for utility classes
+    - '../aurora/templates'
+    - '../aurora/js'
+    - '../aurora/blueprints'
+    - templates
+    - blueprints
+    - 'user://pages'
+    - 'user://config'
+    - plugin-templates
+  safelist_files:           # Include extra classes from both themes
+    - '../aurora/available-classes.md'
+    - 'available-classes.md'
+~~~
+
+</details>
+
+To replace the logo, upload your images under **Logos and icons**. Choose **Wordmark** if a single image already contains the logo and name. **Logo text** overrides the site label. Use **Customisation** for colour and font overrides, including the emoji font.
 
 ## Publish a page
 
