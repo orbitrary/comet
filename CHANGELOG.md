@@ -2,6 +2,35 @@
 
 ## [Unreleased]
 
+### v0.2.0
+
+Install this preview with Aurora 0.2.x. If you use custom poses, state mascots or direct image links, follow the [upgrade guide](https://github.com/orbitrary/comet/blob/preview/docs/Release.md) before switching. Existing page artwork IDs still work.
+
+#### Added
+
+- Use Aurora’s `[ti=home]` and `[orb-icon=home]` shortcodes for inline icons with optional accessible labels.
+
+#### Changed
+
+- Include the Tabler webfont through Aurora without a separate setting.
+- Use SavEmojis Color and enable SVG animations by default.
+- Load inherited settings and shared editor labels when Admin opens Comet, including while another theme is active.
+- Group the generated settings form and page forms under `blueprints/settings.yaml` and `blueprints/pages/`. Keep the package manifest in `blueprints.yaml`.
+- Move bundled panoramas to `images/hero/`, brand files to `images/` and translations to `languages/`. Keep existing IDs and site panorama paths.
+- Use one SVG per pose or state mascot. Name custom files `comet/poses/<id>.svg` or `comet/states/<id>.svg` under `user/artwork/assets/`. The `static` option in `orb_svg` still renders a resting frame.
+- Keep development sources and catalogs under `dev/` and link to the guides from the packaged README.
+
+#### Removed
+
+- Retire the offline atlas. The Orbitrary brand kit now holds the profile pictures.
+
+### v0.1.3
+
+#### Added
+
+- Choose text, logo and emoji fonts from Aurora in the theme settings. The default is Noto Color Emoji.
+- Use Aurora’s inline typography tools and follow the active Comet palette with colour roles.
+
 ### v0.1.2
 
 #### Added

@@ -1,0 +1,8 @@
+{
+  "id": "comet",
+  "name": "Comet",
+  "chapterEndLabel": "COMET.CHAPTER_END",
+  "styles": {"mascot": "Comet"},
+  "collections": ["hero", "illustrations", "states", "poses", "identities"],
+  "builders": ["illustrations", "hero", "states", "poses", "identities"]
+}

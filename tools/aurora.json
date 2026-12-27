@@ -1,9 +1,0 @@
-{
-  "id": "comet",
-  "name": "Comet",
-  "chapterEndLabel": "COMET.CHAPTER_END",
-  "panorama": "quiet-orbit",
-  "styles": {"mascot": "Comet"},
-  "collections": ["hero", "illustrations", "states", "poses", "identities"],
-  "builders": ["illustrations", "hero", "states", "poses", "identities"]
-}

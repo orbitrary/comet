@@ -1,36 +1,71 @@
 # Comet developer preview
 
-Deploy Comet with the exact Aurora revision tested with it. Both themes can share a version number across different preview builds. Record the commit pair and ZIP digests. See [the support policy](../SECURITY.md) before running a production trial.
+Try Comet on a test site with Grav 2.2.43 or later in the 2.x series. Comet 0.2.0 requires Aurora 0.2.x. Two builds can share a version number and contain different changes. Use both themes from one verified build. See the [support policy](../SECURITY.md) for the limits of preview builds.
 
 ## Install the tested pair
 
-1. Compare `comet-build.json` and `aurora-build.json`. Both must have `draft: false` and the same `commits.aurora` value. Verify both SHA-256 digests with `shasum -a 256 aurora.zip comet.zip`. Keep the manifests with the release record.
-2. On a staging site, back up both theme directories, the active theme name, environment configuration, content, uploads, plugin data and the current search index. Store the backup outside the document root.
-3. Extract both archives in a clean directory. Install `aurora/` and `comet/` side by side under `user/themes/`. Replace both directories together during maintenance. Keep the parent directory named `aurora`. Store Comet overrides in `user/config/themes/comet.yaml`.
-4. Run `php user/themes/aurora/tools/preflight.php . --theme=comet` from the Grav root. Review the report before changing `pages.theme` to `comet`. Clear the Grav cache with `php bin/grav clearcache` and refresh any external caches. Rebuild the YetiSearch Pro pages index if using edition filters.
-5. Verify the Orbitrary identity, both display modes, an inherited page, child artwork, language switching, anonymous and authenticated views, a missing route and a disposable edit in Admin. Use the same asset and cache settings as the intended production site.
+1. Open a successful [Comet preview run](https://github.com/orbitrary/comet/actions/workflows/preview.yml) for the revision you want to test. Download its `verified-grav-…` artifact and unpack it outside the site. Keep `aurora.zip`, `comet.zip` and both `-build.json` files together.
+2. Open `comet-build.json` and `aurora-build.json`. Both should have `draft: false` and the same `commits.aurora` value. Run `shasum -a 256 aurora.zip comet.zip` and compare each result with the corresponding entry under `sha256`. If a value differs, get a fresh pair before continuing.
+3. Before an update, back up both themes, the active theme name, configuration, content, site artwork, uploads, plugin data and search index outside the document root. Review the [changes for 0.1.x sites](#upgrade-from-an-earlier-preview).
+4. Extract both archives in a clean directory. Install `aurora/` and `comet/` side by side under `user/themes/`. For an update, replace the two directories together during maintenance so old files cannot survive. Keep your overrides in `user/config/themes/comet.yaml`.
+5. From the Grav root, run `php user/themes/aurora/tools/preflight.php . --theme=comet`. Review the [findings](https://github.com/orbitrary/aurora/blob/preview/docs/Preflight.md) before activating Comet in Admin or setting `pages.theme` to `comet`. Run `php bin/grav clearcache` and refresh any external caches. If you filter YetiSearch Pro results by manual edition, rebuild its pages index with Comet active.
 
-Use the matching Aurora build for the new page types, visual artwork picker and chapter decorations. To check for stylesheet drift without rewriting files, run `npm run check:css -- --child` from the sibling Aurora checkout after `npm ci`.
+### Verify the update
+
+- Open the home page and [a page with a panorama](Hero.md). Check the header, colours and both versions of the scene. Repeat with your usual cache and asset settings.
+- Check an inherited layout, language switching, a missing route and the pages that differ for signed-in visitors.
+- Save and reopen a disposable page in Admin. Confirm that the selected panorama and illustration still appear. If a check fails, keep both commit IDs with your notes before [rolling back](#roll-back).
+
+## Upgrade from an earlier preview
+
+Your page filenames, saved artwork IDs and site panorama paths stay the same. If you have custom templates, stylesheets or scripts that refer directly to files inside the themes, update those references when moving from 0.1.x.
+
+| Previous path in Comet | Path in 0.2.0 |
+| --- | --- |
+| `forms/settings.yaml` | `blueprints/settings.yaml` |
+| `blueprints/<type>.yaml` | `blueprints/pages/<type>.yaml` |
+| `blueprints/modular/<type>.yaml` | `blueprints/pages/modular/<type>.yaml` |
+| `assets/brand/orbitrary/mark.svg` | `images/mark.svg` |
+| `assets/hero/tidal/strait-light.svg` | `images/hero/tidal/strait-light.svg` |
+
+The root `blueprints.yaml` remains the package manifest. Keep your own panoramas under `user/artwork/assets/hero/`.
+
+If you supply [custom poses or state mascots](Artwork.md#resolve-artwork), keep a backup and update the files under `user/artwork/assets/comet/` before clearing the cache.
+
+- Use one `poses/<id>.svg` per pose. For example, save the drawing for the `code` pose as `poses/code.svg` without a prefix or variant subfolder.
+- Use one `states/<id>.svg` per state mascot. Keep the matching neutral illustration in place. Check that the drawing works with animations disabled.
+- Replace direct links to separate still files and lookups of a `static` catalog path with the [inline Twig helper](States.md#choose-a-drawing). For example, `orb_svg('poses', 'code', 'static')` always shows the resting frame.
 
 ## Roll back
 
-Restore the previous pair and configuration together. Restore any content changed to an incompatible format. If the previous site used a different theme, restore that theme selection. Clear Grav and external page caches, restore or rebuild the prior index and repeat the route checks. Include both commit IDs in a private issue report when relevant.
+Restore the previous pair and configuration together. Restore any site artwork or content changed to an incompatible format. If the previous site used a different theme, restore that theme selection. Clear Grav and external page caches, restore or rebuild the prior index and repeat the route checks. Use the [support policy](../SECURITY.md) to choose the right reporting channel.
+
+## Rebuild CSS in an extracted theme
+
+Both ZIPs include compiled CSS. If you edit the CSS sources and use the Tailwind4 plugin, run `php bin/plugin tailwind4 compile comet` from the Grav root and clear the cache.
+
+Alternatively, extract the matching themes side by side and run these commands from the extracted Aurora directory in a POSIX shell. Comet uses the parent’s local Tailwind installation.
+
+~~~sh
+npm ci
+NODE_PATH="$PWD/node_modules" node_modules/.bin/tailwindcss -i ../comet/css/site.css -o ../comet/build/css/site.css --minify
+~~~
+
+If you add or remove a parent stylesheet, regenerate the import list from the Comet source checkout with `node ../aurora/dev/system/child.cjs` before compiling.
 
 ## Build from source
 
-The initial CLI rehearsal tested both extracted themes together on Grav 2.2.43 and 2.2.48 with PHP 8.5.13. It covered the packaged preflight tool, inherited editor fields, artwork discovery, layout overrides, navigation, publishing and course rendering. Record fresh results against each new commit pair. The parent release guide lists additional plugin checks.
-
-Use sibling `aurora/` and `comet/` checkouts with the selected commits. Comet needs no separate Node.js dependencies. From Aurora, follow its release guide, then run the child checks and packaging commands.
+Use sibling `aurora/` and `comet/` checkouts with the selected commits. Comet uses Aurora’s Node.js dependencies. Run `npm run check:css -- --child` from Aurora after `npm ci` to check Comet’s compiled stylesheet without rewriting it. From the Aurora source checkout, follow its [release guide](https://github.com/orbitrary/aurora/blob/preview/docs/Release.md), then run the child checks and packaging commands.
 
 ~~~sh
 npm run build:child
-node tools/system/check.cjs --child
-node tools/tests/exports.cjs --child
-php tools/tests/motion.php --child
-python3 tools/release.py --child ../packages
+node dev/system/check.cjs --child
+node dev/tests/exports.cjs --child
+php dev/tests/motion.php --child
+python3 dev/release.py --child ../packages
 ~~~
 
-The packaging tool checks both repositories for local changes. Use `--draft` with a separate output directory for an uncommitted rehearsal. Comet supplies only its own branding, styles, editor fields, artwork and entry point. Aurora provides templates, shared scripts, translated editor labels and the preflight tool.
+The packaging tool checks both repositories for local changes. Use `--draft` with a separate output directory for an uncommitted rehearsal. The archive includes the README and installed theme files. Comet’s own [`.gitattributes`](../.gitattributes) marks top-level files and directories to omit with `export-ignore`. This keeps the development sources, alternate brand files and guides out of the archive. Aurora provides templates, shared scripts, translated editor labels and the preflight tool.
 
 ## Run the paired checks
 
