@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### v0.1.3
+
+#### Added
+
+- Choose text, logo and emoji fonts from Aurora in the theme settings. Emoji default to Noto Color Emoji.
+- Use Aurora’s inline typography tools and follow the active Comet palette with colour roles.
+
 ### v0.1.2
 
 #### Added

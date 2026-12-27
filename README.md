@@ -37,12 +37,15 @@ svg_motion: false
 | To change | Where to look |
 | --- | --- |
 | The site name and colors | **Identity** sets the site label, palette and brightness. Color and font overrides apply to the active theme. |
+| Fonts and emoji | **Customisation** sets body text, headings, hero titles, quotations, code and the independent emoji face. Noto Color Emoji is the default. Aurora also supplies Noto Emoji, SavEmojis Color and the pixel-style Mona12 Color Emoji as local WOFF2 files. |
 | The header | **Logos and icons** lets you upload light and dark logos or wordmarks, set the logo text and font, and supply a favicon and Apple Touch Icon. |
 | Motion | **Identity → Enable SVG animations** controls supported inline artwork across the site. Animation starts disabled and respects reduced motion. |
 | Social previews | Enable **Identity → Social previews and structured data** to add sharing defaults. Supply an absolute `og:image` URL in the page metadata. |
 | The footer | **Footer** displays the year and site title by default. Choose your own text, page route or Twig partial, or hide the footer on a page and its descendants. |
 
 With automatic branding, the mark sits to the left of the logo text. An empty text field uses the site label. An uploaded wordmark replaces the text. If your wordmark includes the mark, choose **Wordmark** to avoid showing it twice. The [Orbitrary wordmark](assets/brand/orbitrary/wordmark-light.svg) already includes its initial O.
+
+With Shortcode Core enabled, use `[font=%mono]code font[/font]` or `[color=%accent]accent[/color]` to follow Comet’s settings. A named family such as `[font="Sora"]fixed face[/font]` stays fixed. Editor Pro lists the font, keyboard key, abbreviation and keep-together tags under **Aurora**. The Core colour dialog also accepts theme roles. See [inline typography](https://github.com/orbitrary/aurora/blob/main/docs/Components.md#format-part-of-a-paragraph).
 
 ## Publish a page
 
